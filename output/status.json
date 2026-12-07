@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-07T07:20:32.289671+00:00",
+  "updatedAt": "2026-12-07T07:33:38.073999+00:00",
   "results": {
     "vod": {
-      "updatedAt": "2026-12-07T07:20:32.034973+00:00",
+      "updatedAt": "2026-12-07T07:33:37.900330+00:00",
       "candidateCount": 155,
       "sourceCount": 178,
       "retainedLastGoodCandidates": 131,
-      "respondingApis": 128,
-      "availableCount": 128,
-      "categoryVerifiedCount": 127,
+      "respondingApis": 131,
+      "availableCount": 131,
+      "categoryVerifiedCount": 130,
       "categoryMetadataOnlyCount": 0,
       "categoryMissingCount": 1,
       "categoryUnknownCount": 0,
-      "pendingCount": 3,
+      "pendingCount": 0,
       "addedCount": 0,
       "retiredOrReplacedCount": 0,
       "belowMinimum": false,
@@ -21,19 +21,19 @@
       "maximumAllowed": 500,
       "feedCount": 4,
       "failedFeeds": 0,
-      "elapsedMs": 21872,
+      "elapsedMs": 20866,
       "ratingCounts": {
         "noadult": {
           "count": 131,
-          "available": 128,
-          "pending": 3,
+          "available": 131,
+          "pending": 0,
           "minimum": 100,
           "belowMinimum": false
         },
         "adult": {
           "count": 47,
-          "available": 45,
-          "pending": 2,
+          "available": 47,
+          "pending": 0,
           "minimum": 20,
           "belowMinimum": false,
           "maximum": 50
@@ -60438,8 +60438,8 @@
   "errors": {},
   "attempts": {
     "vod": {
-      "at": "2026-12-07T07:20:32.289649+00:00",
-      "startedAt": "2026-12-07T07:20:01.224474+00:00",
+      "at": "2026-12-07T07:33:38.073975+00:00",
+      "startedAt": "2026-12-07T07:33:01.407395+00:00",
       "trigger": "manual-or-code-update",
       "failures": 0,
       "outcome": "complete"
