@@ -414,7 +414,12 @@ def probe_site(site: dict) -> tuple[bool, int]:
             site["xmintvCategoryState"] = cms_category_state(body)
             site["xmintvCategoryCheckedAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
             import vod_categories
-            vod_categories.probe(site, body, fetch)
+            try:
+                vod_categories.probe(site, body, fetch)
+            except Exception as error:
+                # A supplemental category failure cannot invalidate a working API.
+                site["xmintvCategoryState"] = "unknown"
+                site["xmintvCategoryProbeError"] = type(error).__name__
         return valid, elapsed
     except Exception:
         return False, PROBE_TIMEOUT_SECONDS * 1000

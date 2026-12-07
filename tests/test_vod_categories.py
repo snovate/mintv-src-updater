@@ -117,3 +117,12 @@ class VodCategoryTests(unittest.TestCase):
         self.assertEqual(20, len(sites))
         self.assertTrue(all(site["xmintvCategoryMetadataTruncated"] for site in sites))
         self.assertLess(len(json.dumps({"sites": sites}, indent=2).encode()), 40000)
+
+    def test_ignored_category_parameter_does_not_verify_unrelated_rows(self):
+        import vod_categories
+        native = [{"type_id": "1", "type_name": "Movie"},
+                  {"type_id": "2", "type_name": "Action", "type_pid": "1"},
+                  {"type_id": "3", "type_name": "News"}]
+        content = [{"vod_id": 4, "vod_name": "Film", "type_id": "2"}]
+        self.assertEqual(content, vod_categories.matching_rows(content, native[0], native))
+        self.assertEqual([], vod_categories.matching_rows(content, native[2], native))
