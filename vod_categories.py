@@ -65,6 +65,26 @@ def target(api, route):
                                   urllib.parse.urlencode(query), ""))
 
 
+def matching_rows(content, route, native):
+    """Reject an API ignoring t when it explicitly declares another native ID."""
+    parents = {row["type_id"]: row.get("type_pid", "") for row in native}
+    result = []
+    for item in content:
+        actual = str(item.get("type_id", "")).strip()
+        if not actual:
+            # Missing identity is not enough to assert a mismatch.
+            result.append(item)
+            continue
+        visited = set()
+        cursor = actual
+        while cursor and cursor not in visited and cursor != route["type_id"]:
+            visited.add(cursor)
+            cursor = parents.get(cursor, "")
+        if cursor == route["type_id"]:
+            result.append(item)
+    return result
+
+
 def fit_metadata(sites, budget=1_700_000):
     """Keep the exported catalog below the client's existing 2 MiB transport limit.
 
@@ -131,7 +151,7 @@ def probe(site, body, fetch, timeout=4, budget=12, limit=6):
         try:
             data, elapsed = fetch(target(site["api"], route["type_id"]), 256 * 1024,
                                   timeout=min(timeout, remaining))
-            content = rows(data)
+            content = matching_rows(rows(data), route, native)
             if site.get("contentRating") != "adult":
                 content = [item for item in content if classify(item,
                     str(item.get("type_name", "")) + " " + str(item.get("vod_class", "")),
