@@ -1458,6 +1458,8 @@ def collect_vod(config, max_bytes, max_depth, child_limit, limits=None):
         raise RuntimeError(f"Both VOD rating groups failed; keeping previous: {failures}")
     combined = allocate(combined, site_rating, cap, adult_cap,
                         lambda item: (source_key(item), item.get("api")))
+    import vod_categories
+    vod_categories.fit_metadata(combined)
     rating_counts = counts(combined, site_rating,
         lambda item: item.get("xmintvUpdaterState") == "available",
         normal_min, adult_min, adult_cap)

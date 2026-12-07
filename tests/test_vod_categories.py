@@ -107,3 +107,13 @@ class VodCategoryTests(unittest.TestCase):
                 self.assertEqual(0, UPDATER.main())
                 playlists.assert_not_called()
             self.assertEqual({"vod"}, set(json.loads((output / "status.json").read_text())["attempts"]))
+
+    def test_large_metadata_is_trimmed_without_removing_sources(self):
+        import vod_categories
+        sites = [{"key": str(i), "api": "https://example.com/" + str(i),
+                  "xmintvCategories": [{"type_id": str(n), "type_name": "N" * 30}
+                                      for n in range(100)]} for i in range(20)]
+        vod_categories.fit_metadata(sites, budget=40000)
+        self.assertEqual(20, len(sites))
+        self.assertTrue(all(site["xmintvCategoryMetadataTruncated"] for site in sites))
+        self.assertLess(len(json.dumps({"sites": sites}, indent=2).encode()), 40000)

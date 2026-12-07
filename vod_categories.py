@@ -65,6 +65,34 @@ def target(api, route):
                                   urllib.parse.urlencode(query), ""))
 
 
+def fit_metadata(sites, budget=1_700_000):
+    """Keep the exported catalog below the client's existing 2 MiB transport limit.
+
+    Trims supplementary metadata only, never sources or their original API URLs.
+    """
+    size = len(json.dumps({"sites": sites}, ensure_ascii=False, indent=2).encode())
+    if size <= budget:
+        return
+    base = [{k: v for k, v in site.items() if k != "xmintvCategories"} for site in sites]
+    remaining = budget - len(json.dumps({"sites": base}, ensure_ascii=False, indent=2).encode())
+    quota = max(0, remaining // max(1, len(sites)) - 128)
+    for site in sites:
+        good = {row.get("id") for row in site.get("xmintvCategoryChecks", [])
+                if row.get("state") == "content"}
+        native = site.get("xmintvCategories", [])
+        ordered = sorted(native, key=lambda row: (
+            0 if row.get("xmintvLocalGenre") else 1 if row.get("type_id") in good else 2))
+        selected, used = [], 0
+        for row in ordered:
+            cost = len(json.dumps(row, ensure_ascii=False, indent=2).encode()) + 80
+            if used + cost > quota:
+                continue
+            selected.append(row)
+            used += cost
+        site["xmintvCategories"] = selected
+        site["xmintvCategoryMetadataTruncated"] = len(selected) < len(native)
+
+
 def probe(site, body, fetch, timeout=4, budget=12, limit=6):
     """Check at most six native categories within one per-source time budget.
 
