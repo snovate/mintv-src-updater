@@ -1,5 +1,9 @@
 """VOD category metadata checks, independent of television probe changes."""
 import unittest
+import json
+import os
+import tempfile
+from pathlib import Path
 from unittest import mock
 from test_update_sources import UPDATER
 
@@ -26,5 +30,80 @@ class VodCategoryTests(unittest.TestCase):
             available, elapsed = UPDATER.probe_site(site)
         self.assertTrue(available)
         self.assertEqual(123, elapsed)
-        self.assertEqual("verified", site["xmintvCategoryState"])
+        self.assertEqual("metadata-only", site["xmintvCategoryState"])
         self.assertTrue(site["xmintvCategoryCheckedAt"])
+
+    def test_content_not_category_names_is_required(self):
+        import vod_categories
+        site = {"api": "https://example.com/api?ac=list&pg=8"}
+        metadata = b'{"class":[{"type_id":1,"type_name":"Movie"},{"type_id":2,"type_name":"News"}]}'
+        def fetch(url, size, timeout):
+            if "t=1" in url:
+                return b'{"list":[{"vod_id":4,"vod_name":"Film"}]}', 42
+            raise TimeoutError()
+        vod_categories.probe(site, metadata, fetch)
+        self.assertEqual("content-verified", site["xmintvCategoryState"])
+        self.assertEqual(["content", "error"], [r["state"] for r in site["xmintvCategoryChecks"]])
+        self.assertEqual(2, len(site["xmintvCategories"]))
+        self.assertIn("ac=detail", vod_categories.target(site["api"], 1))
+        self.assertNotIn("pg=8", vod_categories.target(site["api"], 1))
+
+    def test_partial_failure_preserves_last_good_evidence(self):
+        import vod_categories
+        site = {"api": "https://example.com", "xmintvCategoryChecks": [
+            {"id": "1", "lastGoodAt": "yesterday", "state": "content"}]}
+        with mock.patch.object(vod_categories, "rows", return_value=[]):
+            vod_categories.probe(site, b'{"class":[{"id":"1","name":"News"}]}',
+                                 lambda *a, **k: (b'{}', 2))
+        row = site["xmintvCategoryChecks"][0]
+        self.assertEqual("empty", row["state"])
+        self.assertEqual("yesterday", row["lastGoodAt"])
+        self.assertEqual("metadata-only", site["xmintvCategoryState"])
+
+    def test_structured_genre_routes_do_not_guess_from_titles(self):
+        import vod_categories
+        site = {"api": "https://example.com"}
+        metadata = '{"class":[{"type_id":2,"type_name":"国产剧"}]}'.encode()
+        payload = '{"list":[{"vod_id":1,"vod_name":"都市故事","type_name":"国产剧","vod_class":"古装,历史"},{"vod_id":2,"vod_name":"仙侠"}]}'.encode()
+        vod_categories.probe(site, metadata, lambda *a, **k: (payload, 10))
+        genres = [r.get("xmintvLocalGenre") for r in site["xmintvCategories"][1:]]
+        self.assertEqual(["古装", "历史"], genres)
+        self.assertNotIn("都市", genres)
+        self.assertNotIn("仙侠", genres)
+
+    def test_adult_items_do_not_verify_an_ordinary_category(self):
+        import vod_categories
+        site = {"api": "https://example.com", "contentRating": "noadult"}
+        vod_categories.probe(site, b'{"class":[{"id":1,"name":"Movie"}]}',
+            lambda *a, **k: ('{"list":[{"vod_id":1,"vod_name":"X","type_name":"伦理片"}]}'.encode(), 1))
+        self.assertEqual(0, site["xmintvCategoryContentCount"])
+
+    def test_sampling_is_bounded_and_metadata_failure_keeps_mapping(self):
+        import vod_categories
+        site = {"api": "https://example.com", "xmintvCategories": [
+            {"type_id": "last", "type_name": "Movie"}]}
+        vod_categories.probe(site, b'{"list":[]}', mock.Mock())
+        self.assertEqual("last", site["xmintvCategories"][0]["type_id"])
+        body = json.dumps({"class": [{"id": i, "name": str(i)} for i in range(1, 101)]}).encode()
+        fetch = mock.Mock(return_value=(b'{"list":[]}', 10))
+        vod_categories.probe(site, body, fetch, limit=6)
+        self.assertEqual(6, fetch.call_count)
+        self.assertEqual(100, len(site["xmintvCategories"]))
+
+    def test_vod_only_never_collects_television_or_live(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            config = root / "sources.json"
+            config.write_text('{"limits":{}}', encoding="utf-8")
+            output = root / "output"
+            output.mkdir()
+            catalog = {"sites": [{"key": "new", "type": 1, "api": "https://example.com"}]}
+            with mock.patch.dict(os.environ, {"MINTV_UPDATE_ONLY": "vod"}), \
+                    mock.patch.object(UPDATER, "CONFIG", config), \
+                    mock.patch.object(UPDATER, "OUTPUT", output), \
+                    mock.patch.object(UPDATER, "collect_vod", return_value=(catalog,
+                        {"availableCount": 1, "outcome": "partial"})), \
+                    mock.patch.object(UPDATER, "collect_playlists") as playlists:
+                self.assertEqual(0, UPDATER.main())
+                playlists.assert_not_called()
+            self.assertEqual({"vod"}, set(json.loads((output / "status.json").read_text())["attempts"]))

@@ -3,6 +3,10 @@ name: Update MinTV source snapshots
 on:
   workflow_dispatch:
     inputs:
+      vod_only:
+        description: Refresh VOD only
+        type: boolean
+        default: false
       television_only:
         description: Refresh television only
         type: boolean
@@ -13,6 +17,7 @@ on:
     paths:
       - "sources.json"
       - "update_sources.py"
+      - "vod_categories.py"
       - "content_policy.py"
       - "catalog_crypto.py"
       - "television_quality.py"
@@ -52,7 +57,7 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Fetch, filter and publish independent source catalogs
         env:
-          MINTV_UPDATE_ONLY: ${{ inputs.television_only && 'television' || '' }}
+          MINTV_UPDATE_ONLY: ${{ inputs.vod_only && 'vod' || inputs.television_only && 'television' || '' }}
           MINTV_SCHEDULED: ${{ github.event_name == 'schedule' }}
         run: python3 update_sources.py
       - name: Validate output files

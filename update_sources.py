@@ -413,6 +413,8 @@ def probe_site(site: dict) -> tuple[bool, int]:
         if valid:
             site["xmintvCategoryState"] = cms_category_state(body)
             site["xmintvCategoryCheckedAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
+            import vod_categories
+            vod_categories.probe(site, body, fetch)
         return valid, elapsed
     except Exception:
         return False, PROBE_TIMEOUT_SECONDS * 1000
@@ -516,7 +518,9 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
     update_health_state("vod", health_checks)
     health = read_health_state()
     validated.sort(key=lambda item: (
-        0 if item.get("xmintvCategoryState") == "verified" else 1,
+        {"content-verified": 0, "metadata-only": 1, "verified": 2}.get(
+            item.get("xmintvCategoryState"), 3),
+        -int(item.get("xmintvCategoryContentCount", 0)),
         int(item.get("xmintvUpdaterProbeMs", 2**31)),
         source_key(item).casefold(),
     ))
@@ -537,7 +541,9 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
         "respondingApis": len(validated),
         "availableCount": min(len(validated), max_sites),
         "categoryVerifiedCount": sum(1 for item in validated
-                                     if item.get("xmintvCategoryState") == "verified"),
+                                     if item.get("xmintvCategoryState") == "content-verified"),
+        "categoryMetadataOnlyCount": sum(1 for item in validated
+                                         if item.get("xmintvCategoryState") == "metadata-only"),
         "categoryMissingCount": sum(1 for item in validated
                                     if item.get("xmintvCategoryState") == "missing"),
         "categoryUnknownCount": sum(1 for item in ordered_sites
@@ -1643,6 +1649,7 @@ def main() -> int:
     RATING_POLICY = config.get("limits", {}) if config.get("ratingPolicy", {}).get("enabled") else None
     FEED_RATINGS = dict(config.get("ratingPolicy", {}).get("feedRatings", {}))
     television_only = os.environ.get("MINTV_UPDATE_ONLY") == "television"
+    vod_only = os.environ.get("MINTV_UPDATE_ONLY") == "vod"
     recover_outputs()
     try:
         previous_report = read_json((OUTPUT / "status.json").read_bytes())
@@ -1685,6 +1692,8 @@ def main() -> int:
     )
     live_profile_pattern = str(config.get("liveProfilePattern", ""))
     for name, field, route_limit, route_floor, kind in playlist_policy:
+        if vod_only:
+            continue
         if television_only and kind != "television":
             continue
         if not reasons[kind]:
@@ -1712,7 +1721,7 @@ def main() -> int:
         publish("health-state.json", health)
     except Exception as error:
         log("health", "", f"state save failed: {type(error).__name__}: {error}")
-    for kind in ("television",) if television_only else ("vod", "television", "live"):
+    for kind in ("vod",) if vod_only else ("television",) if television_only else ("vod", "television", "live"):
         if not reasons[kind]:
             continue
         attempts[kind] = {
