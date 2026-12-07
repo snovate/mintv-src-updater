@@ -9,6 +9,42 @@ from test_update_sources import UPDATER
 
 
 class VodCategoryTests(unittest.TestCase):
+    def test_xml_retains_real_type_and_genre_without_title_inference(self):
+        import vod_categories as v
+        payload = '<rss><list><video><id>4</id><tid>12</tid><name>军旅名字</name><type>国产剧</type><class>谍战,刑侦</class></video></list></rss>'.encode()
+        item = v.rows(payload)[0]
+        self.assertEqual("12", item["type_id"])
+        self.assertEqual("国产剧", item["type_name"])
+        self.assertEqual(["谍战", "刑侦"], v.genres(item["vod_class"]))
+        self.assertNotIn("军旅", v.genres(item["vod_class"]))
+
+    def test_parent_evidence_and_compound_genres_are_normalized_once(self):
+        import vod_categories as v
+        body = json.dumps({"class": [
+            {"id": "30", "name": "短剧"}, {"id": "40", "name": "古装仙侠", "type_pid": "30"},
+            {"id": "d", "name": "纪录片"}, {"id": "n", "name": "自然", "type_pid": "d"},
+            {"id": "x", "name": "军旅", "type_pid": "y"},
+            {"id": "y", "name": "未知", "type_pid": "x"}]}).encode()
+        result = {r["type_id"]: r for r in v.categories(body)}
+        self.assertEqual("series", result["40"]["xmintvMediaKind"])
+        self.assertEqual(["古装", "仙侠"], result["40"]["xmintvGenres"])
+        self.assertEqual("documentary", result["n"]["xmintvMediaKind"])
+        self.assertNotIn("xmintvMediaKind", result["x"])
+
+    def test_missing_genre_categories_precede_rotation_and_cursor_advances(self):
+        import vod_categories as v
+        site = {"api": "https://example.com"}
+        body = json.dumps({"class": [{"id": str(i), "name": "电影"} for i in range(8)]
+                          + [{"id": "rare", "name": "谍战剧"}]}).encode()
+        seen = []
+        def fetch(url, size, timeout):
+            seen.append(url)
+            return b'{"list":[]}', 10
+        v.probe(site, body, fetch, limit=2)
+        self.assertIn("t=rare", seen[0])
+        self.assertEqual(2, site["xmintvCategoryCursor"])
+        self.assertEqual(1, site["xmintvCategoryRound"])
+
     def test_native_category_ids_and_names_are_required(self):
         for body in (
             b'{"class":[{"type_id":12,"type_name":"Movie"}]}',
