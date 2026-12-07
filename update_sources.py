@@ -360,6 +360,41 @@ def valid_cms_response(body: bytes) -> bool:
         )
 
 
+def cms_category_state(body: bytes) -> str:
+    """Classify whether a valid CMS payload exposes usable native category routes."""
+    try:
+        value = json.loads(body.decode("utf-8-sig", errors="replace"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        try:
+            root = ET.fromstring(body.decode("utf-8-sig", errors="replace"))
+        except ET.ParseError:
+            return "unknown"
+        for parent in root.iter():
+            if parent.tag.rsplit("}", 1)[-1].lower() != "class":
+                continue
+            for row in parent:
+                if str(row.attrib.get("id", "")).strip() and (row.text or "").strip():
+                    return "verified"
+        return "missing"
+    if not isinstance(value, dict):
+        return "unknown"
+    raw = next((value.get(key) for key in ("class", "class_list", "classlist")
+                if key in value), None)
+    if not isinstance(raw, list) or not raw:
+        return "missing"
+    usable = 0
+    for row in raw:
+        if not isinstance(row, dict):
+            continue
+        name = next((row.get(key) for key in ("type_name", "name", "typeName", "type")
+                     if row.get(key)), "")
+        route_id = next((row.get(key) for key in ("type_id", "id", "typeId")
+                         if row.get(key) is not None and str(row.get(key)).strip()), "")
+        if str(name).strip() and str(route_id).strip():
+            usable += 1
+    return "verified" if usable else "missing"
+
+
 def probe_site(site: dict) -> tuple[bool, int]:
     api = str(site.get("api", "")).strip()
     parts = urllib.parse.urlsplit(api)
@@ -374,7 +409,11 @@ def probe_site(site: dict) -> tuple[bool, int]:
     )
     try:
         body, elapsed = fetch(target, 128 * 1024, timeout=PROBE_TIMEOUT_SECONDS)
-        return valid_cms_response(body), elapsed
+        valid = valid_cms_response(body)
+        if valid:
+            site["xmintvCategoryState"] = cms_category_state(body)
+            site["xmintvCategoryCheckedAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
+        return valid, elapsed
     except Exception:
         return False, PROBE_TIMEOUT_SECONDS * 1000
 
@@ -470,12 +509,14 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
     for item, (responded, elapsed) in zip(candidates, measured):
         item["xmintvUpdaterProbeMs"] = elapsed if responded else -1
         item["xmintvUpdaterValidatedAt"] = dt.datetime.now(dt.timezone.utc).isoformat() if responded else ""
+        item.setdefault("xmintvCategoryState", "unknown")
         health_checks.append((source_key(item) + "\n" + str(item.get("api", "")), responded, elapsed))
         if responded:
             validated.append(item)
     update_health_state("vod", health_checks)
     health = read_health_state()
     validated.sort(key=lambda item: (
+        0 if item.get("xmintvCategoryState") == "verified" else 1,
         int(item.get("xmintvUpdaterProbeMs", 2**31)),
         source_key(item).casefold(),
     ))
@@ -495,6 +536,12 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
         "retainedLastGoodCandidates": len(previous_keys),
         "respondingApis": len(validated),
         "availableCount": min(len(validated), max_sites),
+        "categoryVerifiedCount": sum(1 for item in validated
+                                     if item.get("xmintvCategoryState") == "verified"),
+        "categoryMissingCount": sum(1 for item in validated
+                                    if item.get("xmintvCategoryState") == "missing"),
+        "categoryUnknownCount": sum(1 for item in ordered_sites
+                                    if item.get("xmintvCategoryState") == "unknown"),
         "pendingCount": max(0, len(ordered_sites) - len(validated)),
         "addedCount": sum(source_key(item) not in previous_keys for item in ordered_sites),
         "retiredOrReplacedCount": len(previous_keys - {source_key(item) for item in ordered_sites}),
