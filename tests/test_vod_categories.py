@@ -96,16 +96,17 @@ class VodCategoryTests(unittest.TestCase):
         self.assertEqual("yesterday", row["lastGoodAt"])
         self.assertEqual("metadata-only", site["xmintvCategoryState"])
 
-    def test_structured_genre_routes_do_not_guess_from_titles(self):
+    def test_sampled_work_genres_do_not_create_native_categories(self):
         import vod_categories
         site = {"api": "https://example.com"}
         metadata = '{"class":[{"type_id":2,"type_name":"国产剧"}]}'.encode()
         payload = '{"list":[{"vod_id":1,"vod_name":"都市故事","type_name":"国产剧","vod_class":"古装,历史"},{"vod_id":2,"vod_name":"仙侠"}]}'.encode()
         vod_categories.probe(site, metadata, lambda *a, **k: (payload, 10))
-        genres = [r.get("xmintvLocalGenre") for r in site["xmintvCategories"][1:]]
-        self.assertEqual(["古装", "历史"], genres)
-        self.assertNotIn("都市", genres)
-        self.assertNotIn("仙侠", genres)
+        self.assertEqual([("2", "国产剧")], [
+            (row["type_id"], row["type_name"]) for row in site["xmintvCategories"]
+        ])
+        self.assertFalse(any(row.get("xmintvLocalGenre")
+                             for row in site["xmintvCategories"]))
 
     def test_adult_items_do_not_verify_an_ordinary_category(self):
         import vod_categories

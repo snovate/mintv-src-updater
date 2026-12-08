@@ -187,7 +187,6 @@ def probe(site, body, fetch, timeout=4, budget=12, limit=6):
     Unchecked/failed routes keep their identity but are never labelled verified.
     Existing good observations survive transient failures, with current state separate.
     """
-    prior_categories = site.get("xmintvCategories", [])
     native = categories(body)
     if not native:
         # Metadata temporarily absent: retain the last-good native map, without
@@ -198,10 +197,6 @@ def probe(site, body, fetch, timeout=4, budget=12, limit=6):
     previous = {str(row.get("id")): row for row in site.get("xmintvCategoryChecks", [])
                 if isinstance(row, dict)}
     checked = []
-    native_ids = {route["type_id"] for route in native}
-    genre_routes = {(row.get("type_id"), row.get("xmintvLocalGenre")): row
-                    for row in prior_categories if isinstance(row, dict)
-                    and row.get("xmintvLocalGenre") and row.get("type_id") in native_ids}
     started = time.monotonic()
     # Sample across the directory, including later documentary/news entries.
     # Prioritize rare explicit categories; rotate the rest across updates.
@@ -236,18 +231,6 @@ def probe(site, body, fetch, timeout=4, budget=12, limit=6):
                     str(item.get("type_name", "")) + " " + str(item.get("vod_class", "")),
                     "noadult") == "noadult"]
             count = len(content)
-            # Only explicit structured genre evidence, never title/synopsis guesses.
-            for item in content:
-                for genre in genres(item.get("vod_class")):
-                    kind = str(item.get("type_name") or route["type_name"])
-                    # Keep only evidence compatible with the original native route.
-                    resolved = media_kind(kind) or route.get("xmintvMediaKind", "")
-                    if resolved not in ("movie", "series", "documentary"):
-                        continue
-                    genre_routes[(route["type_id"], genre)] = {
-                        "type_id": route["type_id"], "type_name": kind,
-                        "xmintvLocalGenre": genre, "xmintvMediaKind": resolved,
-                        "xmintvStartPage": page}
             observation.update(state="content" if count else "empty", count=count, responseMs=elapsed)
             if count:
                 observation["lastGoodAt"] = now
@@ -259,7 +242,10 @@ def probe(site, body, fetch, timeout=4, budget=12, limit=6):
         previous[route["type_id"]] = observation
         checked.append(observation)
     ids = {route["type_id"] for route in native}
-    site["xmintvCategories"] = native + list(genre_routes.values())
+    # Publish only the source's actual category tree. A genre found on a
+    # sampled work is useful for diagnostics, but it has no native category ID
+    # and therefore cannot become a client route.
+    site["xmintvCategories"] = native
     site["xmintvCategoryCursor"] = (offset + len(checked)) % len(native)
     site["xmintvCategoryRound"] = int(site.get("xmintvCategoryRound", 0)) + 1
     site["xmintvCategoryChecks"] = [value for key, value in previous.items() if key in ids]
