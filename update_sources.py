@@ -1566,7 +1566,7 @@ def atomic_write(path: Path, data: bytes) -> None:
     if path.name in catalog_crypto.NAMES:
         data = catalog_crypto.encode(data, path.name)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.name in ("vod.json", "television.m3u", "live.m3u") and path.is_file():
+    if path.name in ("television.m3u", "live.m3u") and path.is_file():
         try:
             old = path.read_bytes()
             validate_output(path.name, old)
@@ -1608,6 +1608,26 @@ def validate_output(name: str, data: bytes) -> None:
 def recover_outputs() -> None:
     for name in ("vod.json", "television.m3u", "live.m3u"):
         path = OUTPUT / name
+        if name == "vod.json" and path.is_file():
+            try:
+                raw = catalog_crypto.decode(path.read_bytes(), name)
+                current = read_json(raw)
+                import vod_wire
+                canonical = vod_wire.compact(vod_wire.expand(current), VOD_DISPLAY_MODE)
+                vod_wire.validate(canonical)
+                encoded = catalog_crypto.encode(
+                    (json.dumps(canonical, ensure_ascii=False, indent=2) + "
+").encode("utf-8"),
+                    name,
+                )
+                if encoded != path.read_bytes():
+                    temp = path.with_suffix(path.suffix + ".tmp")
+                    temp.write_bytes(encoded)
+                    os.replace(temp, path)
+            except Exception:
+                # Keep an unconvertible last-good file intact. The source refresh
+                # may still succeed and replace it; a failed refresh won't erase it.
+                pass
         try:
             raw = path.read_bytes()
             validate_output(name, raw)
@@ -1622,6 +1642,10 @@ def recover_outputs() -> None:
             continue
         except (OSError, ValueError):
             pass
+        if name == "vod.json":
+            # Do not keep a second VOD version or delete an unconvertible
+            # last-good file. A successful new refresh replaces this path.
+            continue
         try:
             data = path.with_name(name + ".previous").read_bytes()
             validate_output(name, data)

@@ -1,7 +1,9 @@
-"""Compact, versioned VOD snapshot wire format.
+"""Canonical, compact VOD snapshot wire format.
 
 All JSON object keys emitted here are at most 12 characters. Probe diagnostics
 stay in updater status; clients receive only source data and executable routes.
+The updater accepts the previous compact spelling only while migrating the
+last-good input; it always publishes the canonical spelling below.
 """
 from __future__ import annotations
 
@@ -53,6 +55,10 @@ SITE_KEYS = {
     "contentRating": "rate", "header": "head", "headers": "heads",
     "playUrl": "play", "timeout": "tout", "indexs": "idx",
     "xmintvCategories": "cats", "xmintvFixedRoutes": "routes",
+}
+ROUTE_KEYS = {
+    "g": "group", "c": "category", "i": "id", "l": "label",
+    "f": "filters", "p": "page",
 }
 
 
@@ -122,9 +128,9 @@ def _filters(row: dict, wanted: str, kind: str, slots) -> list[dict]:
             actual = str(value.get("v", "")).strip()
             if actual and any((g, c) in _matching_slots(name, kind, slots)
                               for g, c in wanted):
-                output.append({"k": key, "v": actual})
+                output.append({"key": key, "value": actual})
     # One route can carry multiple real native filter conditions.
-    unique = {(item["k"], item["v"]): item for item in output}
+    unique = {(item["key"], item["value"]): item for item in output}
     return list(unique.values())
 
 
@@ -173,21 +179,23 @@ def build_routes(site: dict) -> list[dict]:
                 label = str(value.get("n") or value.get("v") or "").strip()
                 actual = str(value.get("v", "")).strip()
                 if label and actual:
-                    route_specs.append((label, [{"k": key, "v": actual}], label))
+                    route_specs.append((label, [{"key": key, "value": actual}], label))
         for label, filters, genre in route_specs:
             for group_index, category_index in _matching_slots(
                     label, parent_kind or kind, slots):
                 fixed_label = DIRECTORIES[group_index][1][category_index]
                 page = max(1, min(3, int(row.get("xmintvStartPage", 1) or 1)))
-                route = {"g": group_index, "c": category_index, "i": type_id}
+                route = {
+                    "group": group_index, "category": category_index, "id": type_id
+                }
                 if filters:
-                    route["f"] = filters
+                    route["filters"] = filters
                 if genre and fixed_label not in ("电影", "电视剧", "综艺", "动漫", "纪录片"):
-                    route["l"] = fixed_label
+                    route["label"] = fixed_label
                 if page > 1:
-                    route["p"] = page
+                    route["page"] = page
                 signature = (group_index, category_index, type_id,
-                             tuple((item["k"], item["v"]) for item in filters), page,
+                             tuple((item["key"], item["value"]) for item in filters), page,
                              fixed_label if genre else "")
                 routes[signature] = route
     return list(routes.values())
@@ -196,9 +204,9 @@ def build_routes(site: dict) -> list[dict]:
 def _pack_category(row: dict) -> dict:
     packed = {}
     for original, short in (
-            ("type_id", "i"), ("type_name", "n"), ("type_pid", "p"),
-            ("xmintvMediaKind", "k"), ("xmintvGenres", "g"),
-            ("xmintvLocalGenre", "l"), ("xmintvStartPage", "pg")):
+            ("type_id", "id"), ("type_name", "name"), ("type_pid", "pid"),
+            ("xmintvMediaKind", "mkind"), ("xmintvGenres", "genres"),
+            ("xmintvLocalGenre", "localGenre"), ("xmintvStartPage", "startPage")):
         if original in row and row[original] not in (None, "", []):
             packed[short] = row[original]
     filters = row.get("filters")
@@ -214,18 +222,18 @@ def _pack_category(row: dict) -> dict:
                 if isinstance(value, dict):
                     item = {}
                     if value.get("n") not in (None, ""):
-                        item["n"] = value["n"]
+                        item["name"] = value["n"]
                     if value.get("v") not in (None, ""):
-                        item["v"] = value["v"]
+                        item["value"] = value["v"]
                     if item:
                         values.append(item)
             if key and values:
-                compact = {"k": key, "v": values}
+                compact = {"key": key, "values": values}
                 if name:
-                    compact["n"] = name
+                    compact["name"] = name
                 selected.append(compact)
         if selected:
-            packed["f"] = selected
+            packed["filters"] = selected
     return packed
 
 
@@ -251,7 +259,7 @@ def compact(document: dict, mode: int = MODE_GROUPED) -> dict:
         routes = original.get("xmintvFixedRoutes")
         if not isinstance(routes, list):
             routes = build_routes(original)
-        site["routes"] = routes
+        site["routes"] = [_expand_route(row) for row in routes]
         result["sites"].append(site)
     if any(len(key) > 12 for key in _all_keys(result)):
         raise ValueError("VOD wire key exceeds 12 characters")
@@ -266,6 +274,59 @@ def _all_keys(value):
     elif isinstance(value, list):
         for child in value:
             yield from _all_keys(child)
+
+
+def _expand_route(route: dict) -> dict:
+    """Migrate a last-good route from the previous short spelling if needed."""
+    if not isinstance(route, dict):
+        return route
+    result = {ROUTE_KEYS.get(key, key): value for key, value in route.items()}
+    filters = result.get("filters")
+    if isinstance(filters, list):
+        result["filters"] = [
+            {
+                "key": row.get("key", row.get("k", "")),
+                "value": row.get("value", row.get("v", "")),
+            }
+            if isinstance(row, dict) else row
+            for row in filters
+        ]
+    return result
+
+
+def _expand_category(row: dict) -> dict:
+    """Normalize either accepted last-good category spelling to source fields."""
+    if not isinstance(row, dict):
+        return {}
+    item = {}
+    for short, original in (
+            ("id", "type_id"), ("i", "type_id"),
+            ("name", "type_name"), ("n", "type_name"),
+            ("pid", "type_pid"), ("p", "type_pid"),
+            ("mkind", "xmintvMediaKind"), ("k", "xmintvMediaKind"),
+            ("genres", "xmintvGenres"), ("g", "xmintvGenres"),
+            ("localGenre", "xmintvLocalGenre"), ("l", "xmintvLocalGenre"),
+            ("startPage", "xmintvStartPage"), ("pg", "xmintvStartPage")):
+        if short in row and original not in item:
+            item[original] = row[short]
+    fields = row.get("filters", row.get("f", []))
+    for field in fields if isinstance(fields, list) else []:
+        if not isinstance(field, dict):
+            continue
+        values = field.get("values", field.get("v", []))
+        normalized_values = []
+        for value in values if isinstance(values, list) else []:
+            if isinstance(value, dict):
+                normalized_values.append({
+                    "n": value.get("name", value.get("n", "")),
+                    "v": value.get("value", value.get("v", "")),
+                })
+        item.setdefault("filters", []).append({
+            "key": field.get("key", field.get("k", "")),
+            "name": field.get("name", field.get("n", "")),
+            "value": normalized_values,
+        })
+    return item
 
 
 def expand(document: dict) -> dict:
@@ -285,24 +346,11 @@ def expand(document: dict) -> dict:
             site[reverse.get(key, key)] = value
         categories = []
         for row in compact_site.get("cats", []):
-            if not isinstance(row, dict):
-                continue
-            item = {}
-            for short, original in (
-                    ("i", "type_id"), ("n", "type_name"), ("p", "type_pid"),
-                    ("k", "xmintvMediaKind"), ("g", "xmintvGenres"),
-                    ("l", "xmintvLocalGenre"), ("pg", "xmintvStartPage")):
-                if short in row:
-                    item[original] = row[short]
-            for field in row.get("f", []):
-                if not isinstance(field, dict):
-                    continue
-                item.setdefault("filters", []).append({
-                    "key": field.get("k", ""), "name": field.get("n", ""),
-                    "value": field.get("v", [])})
-            categories.append(item)
+            categories.append(_expand_category(row))
         site["xmintvCategories"] = categories
-        site["xmintvFixedRoutes"] = compact_site.get("routes", [])
+        site["xmintvFixedRoutes"] = [
+            _expand_route(row) for row in compact_site.get("routes", [])
+        ]
         result["sites"].append(site)
     for key in ("lives", "parses"):
         if key in document:
@@ -319,6 +367,14 @@ def validate(document: dict) -> None:
     for site in sites:
         if not isinstance(site, dict) or not site.get("key") or not site.get("api"):
             raise ValueError("invalid VOD wire source")
+        for category in site.get("cats", []):
+            if isinstance(category, dict) and any(
+                    key in category for key in ("i", "n", "p", "k", "g", "l", "pg", "f")):
+                raise ValueError("legacy compact category keys are not publishable")
+        for route in site.get("routes", []):
+            if isinstance(route, dict) and any(
+                    key in route for key in ("g", "c", "i", "l", "f", "p")):
+                raise ValueError("legacy compact route keys are not publishable")
     for key in _all_keys(document):
         if len(key) > 12:
             raise ValueError(f"VOD wire key exceeds 12 characters: {key}")
