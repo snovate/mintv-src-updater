@@ -1616,8 +1616,7 @@ def recover_outputs() -> None:
                 canonical = vod_wire.compact(vod_wire.expand(current), VOD_DISPLAY_MODE)
                 vod_wire.validate(canonical)
                 encoded = catalog_crypto.encode(
-                    (json.dumps(canonical, ensure_ascii=False, indent=2) + "
-").encode("utf-8"),
+                    (json.dumps(canonical, ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
                     name,
                 )
                 if encoded != path.read_bytes():
