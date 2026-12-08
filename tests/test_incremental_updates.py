@@ -24,7 +24,11 @@ class IncrementalUpdateTests(unittest.TestCase):
                         catalog, {"availableCount": 1, "outcome": "partial"})), \
                     mock.patch.object(UPDATER, "collect_playlists", side_effect=RuntimeError("offline")):
                 self.assertEqual(0, UPDATER.main())
-            self.assertEqual(catalog, json.loads((output / "vod.json").read_text(encoding="utf-8")))
+            published = json.loads((output / "vod.json").read_text(encoding="utf-8"))
+            self.assertEqual(2, published["ver"])
+            self.assertEqual(0, published["mode"])
+            self.assertEqual("new", published["sites"][0]["key"])
+            self.assertEqual("https://new.example/api", published["sites"][0]["api"])
             self.assertFalse((output / "television.m3u").exists())
             self.assertFalse((output / "live.m3u").exists())
             status = json.loads((output / "status.json").read_text(encoding="utf-8"))

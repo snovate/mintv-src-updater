@@ -50,6 +50,7 @@ PROBE_TIMEOUT_SECONDS = 4
 TELEVISION_DECODE_TIMEOUT_SECONDS = 15
 TELEVISION_DECODE_SAMPLE_SECONDS = 8
 TELEVISION_RECHECK_HOURS = 12
+VOD_DISPLAY_MODE = 0
 TELEVISION_PROBE_WORKERS = 16
 RETIRE_AFTER_FAILURES = 3
 RETIRE_GRACE_HOURS = 24
@@ -442,6 +443,8 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
     previous_keys: set[str] = set()
     try:
         previous = read_json((OUTPUT / "vod.json").read_bytes())
+        import vod_wire
+        previous = vod_wire.expand(previous)
         for site in previous.get("sites", []):
             if eligible_site(site):
                 item = dict(site)
@@ -522,11 +525,13 @@ def _collect_vod(config: dict, max_bytes: int, max_depth: int, child_limit: int,
             validated.append(item)
     update_health_state("vod", health_checks)
     health = read_health_state()
+    # One global source-quality order is shared by fixed and source-native
+    # browsing. Category coverage must not promote/demote a source globally.
     validated.sort(key=lambda item: (
-        {"content-verified": 0, "metadata-only": 1, "verified": 2}.get(
-            item.get("xmintvCategoryState"), 3),
-        -int(item.get("xmintvCategoryContentCount", 0)),
-        int(item.get("xmintvUpdaterProbeMs", 2**31)),
+        int(item.get("xmintvUpdaterProbeMs", 2**31))
+        if str(item.get("xmintvUpdaterProbeMs", "")).isdigit() else 2**31,
+        0 if int(item.get("searchable", 0) or 0) == 1 else 1,
+        0 if int(item.get("quickSearch", 0) or 0) == 1 else 1,
         source_key(item).casefold(),
     ))
     retained = []
@@ -1437,7 +1442,8 @@ def collect_vod(config, max_bytes, max_depth, child_limit, limits=None):
     normal_min, adult_min = int(limits.get("vodMinSites", 100)), int(limits.get("vodAdultMinSites", 20))
     prior = []
     try:
-        prior = read_json(catalog_bytes("vod.json")).get("sites", [])
+        import vod_wire
+        prior = vod_wire.expand(read_json(catalog_bytes("vod.json"))).get("sites", [])
     except Exception:
         pass
     combined, reports, failures = [], {}, {}
@@ -1584,6 +1590,10 @@ def validate_output(name: str, data: bytes) -> None:
         raise ValueError(f"{name}: refusing empty output")
     if name == "vod.json":
         obj = read_json(data)
+        import vod_wire
+        if obj.get("ver") == vod_wire.WIRE_VERSION:
+            vod_wire.validate(obj)
+            obj = vod_wire.expand(obj)
         token = ACTIVE_RATING.set("validation")
         try:
             if not isinstance(obj, dict) or not any(eligible_site(site) for site in obj.get("sites", [])):
@@ -1644,6 +1654,10 @@ def refresh_reason(previous: dict, kind: str, minimum: int, now: dt.datetime,
 
 
 def publish(name: str, value: object) -> None:
+    if name == "vod.json":
+        import vod_wire
+        value = vod_wire.compact(value, VOD_DISPLAY_MODE)
+        vod_wire.validate(value)
     data = (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     if not data.strip():
         raise ValueError(f"{name} empty")
@@ -1651,8 +1665,11 @@ def publish(name: str, value: object) -> None:
 
 
 def main() -> int:
-    global RATING_POLICY, FEED_RATINGS
+    global RATING_POLICY, FEED_RATINGS, VOD_DISPLAY_MODE
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    VOD_DISPLAY_MODE = int(config.get("vodMode", 0))
+    if VOD_DISPLAY_MODE not in (0, 1):
+        raise ValueError("vodMode must be 0 (grouped) or 1 (by source)")
     RATING_POLICY = config.get("limits", {}) if config.get("ratingPolicy", {}).get("enabled") else None
     FEED_RATINGS = dict(config.get("ratingPolicy", {}).get("feedRatings", {}))
     television_only = os.environ.get("MINTV_UPDATE_ONLY") == "television"
