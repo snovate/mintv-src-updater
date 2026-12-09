@@ -1581,6 +1581,8 @@ def atomic_write(path: Path, data: bytes) -> None:
     temp = path.with_suffix(path.suffix + ".tmp")
     temp.write_bytes(data)
     os.replace(temp, path)
+    if path.name == "vod.json":
+        path.with_name(path.name + ".previous").unlink(missing_ok=True)
 
 
 def validate_output(name: str, data: bytes) -> None:
@@ -1630,6 +1632,8 @@ def recover_outputs() -> None:
         try:
             raw = path.read_bytes()
             validate_output(name, raw)
+            if name == "vod.json":
+                path.with_name(name + ".previous").unlink(missing_ok=True)
             if os.environ.get("MINTV_ENCRYPT_CATALOGS", "false").lower() == "true":
                 backup = path.with_name(name + ".previous")
                 if b'"mintv-catalog"' not in raw[:256] or (
