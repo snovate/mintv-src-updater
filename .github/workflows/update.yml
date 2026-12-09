@@ -69,11 +69,18 @@ jobs:
           report = json.loads((root / "status.json").read_text(encoding="utf-8"))
           limits = json.loads(Path("sources.json").read_text(encoding="utf-8"))["limits"]
           if (root / "vod.json").is_file():
+              assert not (root / "vod.json.previous").exists(), "VOD output must have exactly one canonical version"
+          if (root / "vod.json").is_file():
               import catalog_crypto
               vod = json.loads(catalog_crypto.decode((root / "vod.json").read_bytes(), "vod.json"))
               sites = vod.get("sites")
               assert isinstance(sites, list) and 0 < len(sites) <= limits["vodMaxSites"]
               assert all(int(site.get("type", -1)) in (0, 1) and not site.get("jar") for site in sites)
+              if vod.get("ver") == 2:
+                  import vod_wire
+                  vod_wire.validate(vod)
+              else:
+                  raise AssertionError("VOD output must use the single canonical format")
           else:
               assert report.get("errors", {}).get("vod"), "Missing VOD output without failure report"
           import re

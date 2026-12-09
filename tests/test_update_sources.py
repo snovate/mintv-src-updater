@@ -14,6 +14,48 @@ SPEC.loader.exec_module(UPDATER)
 
 
 class SourceUpdaterTests(unittest.TestCase):
+    def test_vod_categories_require_native_ids_and_names(self):
+        self.assertEqual("verified", UPDATER.cms_category_state(
+            b'{"class":[{"type_id":12,"type_name":"Movie"}]}'))
+        self.assertEqual("missing", UPDATER.cms_category_state(
+            b'{"list":[{"vod_id":"1"}]}'))
+        self.assertEqual("missing", UPDATER.cms_category_state(
+            b'{"class":[{"type_name":"Movie"}]}'))
+        self.assertEqual("verified", UPDATER.cms_category_state(
+            b'<rss><class><ty id="12">Movie</ty></class></rss>'))
+        self.assertEqual("unknown", UPDATER.cms_category_state(b'<html>error'))
+
+    def test_cctv5_and_cctv5_plus_have_distinct_route_and_coverage_keys(self):
+        cctv5 = ("CCTV5", "央视", '#EXTINF:-1,CCTV5', ["https://a.example/5.m3u8"])
+        plus = ("CCTV5+", "央视", '#EXTINF:-1,CCTV5+', ["https://b.example/5plus.m3u8"])
+        self.assertEqual("cctv5", UPDATER.channel_key(cctv5))
+        self.assertEqual("cctv5plus", UPDATER.channel_key(plus))
+        self.assertEqual("cctv5", UPDATER.television_coverage_key(cctv5))
+        self.assertEqual("cctv5", UPDATER.television_coverage_key(plus))
+
+    def test_cctv_regional_services_do_not_consume_domestic_channel_slots(self):
+        domestic = ("CCTV-4", "央视", '#EXTINF:-1 tvg-id="CCTV4.cn@SD",CCTV-4', [])
+        europe = ("CCTV-4 Europe", "其他",
+                  '#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD",CCTV-4 Europe', [])
+        america = ("CCTV-4 America", "其他",
+                   '#EXTINF:-1 tvg-id="CCTV4America.cn@SD",CCTV-4 America', [])
+        self.assertEqual("cctv4", UPDATER.channel_key(domestic))
+        self.assertEqual("cctv4europe", UPDATER.channel_key(europe))
+        self.assertEqual("cctv4america", UPDATER.channel_key(america))
+        self.assertEqual("cctv4europe", UPDATER.television_coverage_key(europe))
+        self.assertEqual("cctv4", UPDATER.television_coverage_key(domestic))
+
+    def test_playable_cctv5_candidate_is_not_dropped_or_merged_with_cctv5_plus(self):
+        cctv5 = ("CCTV5", "央视频道", '#EXTINF:-1 group-title="央视频道",CCTV5',
+                 ["https://a.example/cctv5.m3u8"])
+        plus = ("CCTV5+", "央视频道", '#EXTINF:-1 group-title="央视频道",CCTV5+',
+                ["https://b.example/cctv5plus.m3u8"])
+        results = {UPDATER.stream_url(cctv5): (True, 100),
+                   UPDATER.stream_url(plus): (True, 110)}
+        selected = UPDATER.select_playlist_routes([cctv5, plus], results, 10, 5)
+        self.assertEqual({"cctv5", "cctv5plus"},
+                         {UPDATER.channel_key(row) for row in selected})
+
     def test_rejects_private_and_local_urls(self):
         self.assertFalse(UPDATER.public_http_url("http://127.0.0.1/live.m3u"))
         self.assertFalse(UPDATER.public_http_url("http://192.168.1.5/live.m3u"))
@@ -167,6 +209,10 @@ class SourceUpdaterTests(unittest.TestCase):
                 "lastLatencyMs": 321,
             }
         }}
+        self.assertFalse(UPDATER.recent_success("television", identity, health, now, 12))
+        health["routes"][UPDATER.health_identity("television", identity)][
+            "probePolicyVersion"
+        ] = UPDATER.TELEVISION_PROBE_POLICY_VERSION
         self.assertTrue(UPDATER.recent_success("television", identity, health, now, 12))
         self.assertFalse(UPDATER.recent_success(
             "television", identity, health,
@@ -174,6 +220,28 @@ class SourceUpdaterTests(unittest.TestCase):
         ))
         health["routes"][UPDATER.health_identity("television", identity)]["status"] = "quarantined"
         self.assertFalse(UPDATER.recent_success("television", identity, health, now, 12))
+
+    def test_recent_television_cache_requires_current_probe_policy(self):
+        checked = UPDATER.dt.datetime(2026, 12, 4, 0, 0, tzinfo=UPDATER.dt.timezone.utc)
+        now = checked + UPDATER.dt.timedelta(hours=1)
+        identity = "https://media.example/cctv1.m3u8"
+        key = UPDATER.health_identity("television", identity)
+        health = {"routes": {key: {
+            "status": "available",
+            "lastCheckedAt": checked.isoformat(),
+            "lastLatencyMs": 321,
+            "probePolicyVersion": UPDATER.TELEVISION_PROBE_POLICY_VERSION - 1,
+        }}}
+        self.assertFalse(UPDATER.recent_success("television", identity, health, now, 12))
+        health["routes"][key]["probePolicyVersion"] = UPDATER.TELEVISION_PROBE_POLICY_VERSION
+        self.assertTrue(UPDATER.recent_success("television", identity, health, now, 12))
+        self.assertTrue(UPDATER.recent_success(
+            "vod", identity, {"routes": {
+                UPDATER.health_identity("vod", identity): {
+                    "status": "available", "lastCheckedAt": checked.isoformat()
+                }
+            }}, now, 12
+        ))
 
     def test_failed_route_retry_uses_bounded_backoff(self):
         checked = UPDATER.dt.datetime(2026, 12, 4, 0, 0, tzinfo=UPDATER.dt.timezone.utc)
@@ -356,6 +424,52 @@ class SourceUpdaterTests(unittest.TestCase):
         self.assertEqual("https://cdn.example/low.m3u8", api.decoded)
         self.assertEqual(3, metrics["sampledVariants"])
         self.assertEqual("https://cdn.example/low.m3u8", metrics["lowRateFallbackUrl"])
+
+    def test_television_route_requires_fast_consecutive_segments_and_playlist_progress(self):
+        playlist = (
+            b"#EXTM3U\n#EXT-X-TARGETDURATION:4\n"
+            b"#EXTINF:4,\na.ts\n#EXTINF:4,\nb.ts\n#EXTINF:4,\nc.ts\n"
+        )
+        segment = bytes([0x47]) + bytes(187) + bytes([0x47]) + bytes(188)
+
+        class Api:
+            calls = 0
+            def fetch_probe(self, url, max_bytes=256 * 1024, headers=None):
+                if url.endswith(".m3u8"):
+                    self.calls += 1
+                    return (playlist if self.calls == 1 else playlist + b"#EXT-X-DISCONTINUITY\n"), \
+                        "application/vnd.apple.mpegurl"
+                return segment, "video/mp2t"
+            def media_segment_valid(self, body, kind):
+                return True
+
+        with mock.patch.object(UPDATER.television_quality.time, "monotonic",
+                               side_effect=[1.0, 1.01, 1.02, 1.03, 1.04, 1.05, 1.06, 1.07, 1.08, 1.09]):
+            sample = UPDATER.television_quality.sample_playlist(
+                Api(), "https://cdn.example/live.m3u8", {}, 0
+            )
+        self.assertIsNotNone(sample)
+        self.assertEqual(3, sample["sampledSegments"])
+        self.assertEqual("advanced", sample["progression"])
+
+    def test_television_route_rejects_slow_segment_even_if_playlist_advances(self):
+        playlist = (
+            b"#EXTM3U\n#EXT-X-TARGETDURATION:4\n"
+            b"#EXTINF:4,\na.ts\n#EXTINF:4,\nb.ts\n#EXTINF:4,\nc.ts\n"
+        )
+        segment = bytes([0x47]) + bytes(187) + bytes([0x47]) + bytes(188)
+        api = type("Api", (), {
+            "fetch_probe": lambda self, url, max_bytes=256 * 1024, headers=None:
+                (playlist, "application/vnd.apple.mpegurl") if url.endswith(".m3u8")
+                else (segment, "video/mp2t"),
+            "media_segment_valid": lambda self, body, kind: True,
+        })()
+        ticks = iter([1.0, 1.0, 1.0, 10.0, 10.0, 10.0, 10.0, 10.0])
+        with mock.patch.object(UPDATER.television_quality.time, "monotonic",
+                               side_effect=lambda: next(ticks)):
+            self.assertIsNone(UPDATER.television_quality.sample_playlist(
+                api, "https://cdn.example/live.m3u8", {}, 0
+            ))
 
     def test_television_master_is_rejected_when_a_sampled_rendition_fails(self):
         api = type("Api", (), {

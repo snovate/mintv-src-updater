@@ -9,6 +9,40 @@ from test_update_sources import UPDATER
 
 
 class IncrementalUpdateTests(unittest.TestCase):
+    def test_vod_publish_removes_legacy_backup_only_after_valid_publication(self):
+        catalog = {"sites": [{"key": "valid", "name": "Valid", "type": 1,
+                               "api": "https://valid.example/api"}]}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = root / "vod.json"
+            backup = root / "vod.json.previous"
+            with mock.patch.object(UPDATER, "OUTPUT", root):
+                UPDATER.publish("vod.json", catalog)
+                valid = path.read_bytes()
+                backup.write_bytes(valid)
+                with self.assertRaises(ValueError):
+                    UPDATER.atomic_write(path, b"")
+                self.assertEqual(valid, path.read_bytes())
+                self.assertEqual(valid, backup.read_bytes())
+                UPDATER.publish("vod.json", catalog)
+                self.assertEqual(valid, path.read_bytes())
+                self.assertFalse(backup.exists())
+
+    def test_vod_recovery_removes_legacy_backup_after_canonical_validation(self):
+        catalog = {"sites": [{"key": "valid", "name": "Valid", "type": 1,
+                               "api": "https://valid.example/api"}]}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = root / "vod.json"
+            backup = root / "vod.json.previous"
+            with mock.patch.object(UPDATER, "OUTPUT", root):
+                UPDATER.publish("vod.json", catalog)
+                valid = path.read_bytes()
+                backup.write_bytes(valid)
+                UPDATER.recover_outputs()
+                self.assertEqual(valid, path.read_bytes())
+                self.assertFalse(backup.exists())
+
     def test_first_initialization_publishes_successful_category_despite_other_failures(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

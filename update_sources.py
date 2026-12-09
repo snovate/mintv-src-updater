@@ -50,6 +50,7 @@ PROBE_TIMEOUT_SECONDS = 4
 TELEVISION_DECODE_TIMEOUT_SECONDS = 15
 TELEVISION_DECODE_SAMPLE_SECONDS = 8
 TELEVISION_RECHECK_HOURS = 12
+TELEVISION_PROBE_POLICY_VERSION = 2
 VOD_DISPLAY_MODE = 0
 TELEVISION_PROBE_WORKERS = 16
 RETIRE_AFTER_FAILURES = 3
@@ -258,6 +259,8 @@ def update_health_state(kind: str, checks: list[tuple[str, bool, int]]) -> None:
             "lastLatencyMs": elapsed if available else previous.get("lastLatencyMs", -1),
             "consecutiveFailures": failures,
             "firstFailureAt": first_failure,
+            **({"probePolicyVersion": TELEVISION_PROBE_POLICY_VERSION}
+               if kind == "television" and available else {}),
             "status": "available" if available else (
                 "retired" if failures >= RETIRE_AFTER_FAILURES and grace_elapsed else "quarantined"
             ),
@@ -293,6 +296,9 @@ def recent_success(kind: str, identity: str, health: dict | None = None,
         health_identity(kind, identity), {}
     )
     if not isinstance(record, dict) or record.get("status") != "available":
+        return False
+    if kind == "television" and record.get(
+            "probePolicyVersion") != TELEVISION_PROBE_POLICY_VERSION:
         return False
     try:
         checked = dt.datetime.fromisoformat(
@@ -710,8 +716,17 @@ def load_playlist_feed(url: str, max_bytes: int, child_limit: int,
 def channel_key(row: tuple[str, str, str, list[str]]) -> str:
     name, _, info, _ = row
     tvg = re.search(r'(?:^|\s)tvg-id="([^"]+)"', info, re.IGNORECASE)
-    identity = tvg.group(1) if tvg else name
-    return re.sub(r"[^\w]+", "", identity.casefold(), flags=re.UNICODE) or \
+    identity = (tvg.group(1) if tvg else name).casefold()
+    value = re.sub(r"\.cn(?:@.*)?$", "", identity)
+    value = re.sub(r"\s*\((?:\d{3,4}p|hd|sd)\).*$", "", value)
+    cctv = re.search(r"cctv\s*[-_]?\s*(\d{1,2})\s*(\+)?(.*)", value)
+    if cctv:
+        suffix = cctv.group(3)
+        region = re.search(r"(america|europe|asia|美洲|欧洲|亚洲)", suffix)
+        regional = region.group(1) if region else ""
+        return (f"cctv{int(cctv.group(1))}{'plus' if cctv.group(2) else ''}"
+                f"{regional}")
+    return re.sub(r"[^\w]+", "", value, flags=re.UNICODE) or \
         re.sub(r"[^\w]+", "", name.casefold(), flags=re.UNICODE)
 
 
@@ -719,7 +734,10 @@ def television_coverage_key(row: tuple[str, str, str, list[str]]) -> str:
     """Normalize common CCTV aliases for an explicit per-channel coverage report."""
     name, _, info, _ = row
     tvg = re.search(r'(?:^|\s)tvg-id="([^"]+)"', info, re.IGNORECASE)
-    value = (tvg.group(1) if tvg else name).casefold()
+    identity = (tvg.group(1) if tvg else name).casefold()
+    if re.search(r"(america|europe|asia|美洲|欧洲|亚洲)", identity):
+        return channel_key(row)
+    value = identity
     match = re.search(r"cctv\s*[-_]?\s*(\d{1,2})", value)
     return f"cctv{int(match.group(1))}" if match else channel_key(row)
 
@@ -1369,13 +1387,17 @@ def _collect_playlists(urls: list[str], max_bytes: int, child_limit: int,
         "elapsedMs": int((time.monotonic() - started) * 1000),
     }
     if kind == "television":
-        status["quality"] = {url: TELEVISION_METRICS.get(url, {}) for url in verified_urls}
-        status["routeDecisions"] = [
-            {"channel": channel_key(row), "url": stream_url(row),
-             "decision": "verified" if stream_url(row) in verified_urls else
-                         "pending" if stream_url(row) in pending_urls else
-                         "retired" if not retained_candidate(kind, stream_url(row), health) else "capacity-or-quality"}
-            for row in candidates]
+        quality = [TELEVISION_METRICS.get(url, {}) for url in verified_urls]
+        status["qualitySummary"] = {
+            "measuredRoutes": len(quality),
+            "adaptiveRoutes": sum(bool(item.get("adaptive")) for item in quality),
+            "lowRateFallbackRoutes": sum(bool(item.get("lowRateFallbackUrl")) for item in quality),
+            "bandwidthLimitedRoutes": sum(bool(item.get("bandwidthLimited")) for item in quality),
+            "averageResponseMs": (
+                sum(int(item.get("responseMs", 0)) for item in quality) // len(quality)
+                if quality else 0
+            ),
+        }
     if not verified_count:
         raise RuntimeError(
             f"{previous_name} has no successfully validated routes; "
@@ -1566,7 +1588,7 @@ def atomic_write(path: Path, data: bytes) -> None:
     if path.name in catalog_crypto.NAMES:
         data = catalog_crypto.encode(data, path.name)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.name in ("vod.json", "television.m3u", "live.m3u") and path.is_file():
+    if path.name in ("television.m3u", "live.m3u") and path.is_file():
         try:
             old = path.read_bytes()
             validate_output(path.name, old)
@@ -1581,6 +1603,8 @@ def atomic_write(path: Path, data: bytes) -> None:
     temp = path.with_suffix(path.suffix + ".tmp")
     temp.write_bytes(data)
     os.replace(temp, path)
+    if path.name == "vod.json":
+        path.with_name(path.name + ".previous").unlink(missing_ok=True)
 
 
 def validate_output(name: str, data: bytes) -> None:
@@ -1608,9 +1632,30 @@ def validate_output(name: str, data: bytes) -> None:
 def recover_outputs() -> None:
     for name in ("vod.json", "television.m3u", "live.m3u"):
         path = OUTPUT / name
+        if name == "vod.json" and path.is_file():
+            try:
+                raw = catalog_crypto.decode(path.read_bytes(), name)
+                current = read_json(raw)
+                import vod_wire
+                canonical = vod_wire.compact(vod_wire.expand(current), VOD_DISPLAY_MODE)
+                vod_wire.validate(canonical)
+                encoded = catalog_crypto.encode(
+                    (json.dumps(canonical, ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
+                    name,
+                )
+                if encoded != path.read_bytes():
+                    temp = path.with_suffix(path.suffix + ".tmp")
+                    temp.write_bytes(encoded)
+                    os.replace(temp, path)
+            except Exception:
+                # Keep an unconvertible last-good file intact. The source refresh
+                # may still succeed and replace it; a failed refresh won't erase it.
+                pass
         try:
             raw = path.read_bytes()
             validate_output(name, raw)
+            if name == "vod.json":
+                path.with_name(name + ".previous").unlink(missing_ok=True)
             if os.environ.get("MINTV_ENCRYPT_CATALOGS", "false").lower() == "true":
                 backup = path.with_name(name + ".previous")
                 if b'"mintv-catalog"' not in raw[:256] or (
@@ -1622,6 +1667,10 @@ def recover_outputs() -> None:
             continue
         except (OSError, ValueError):
             pass
+        if name == "vod.json":
+            # Do not keep a second VOD version or delete an unconvertible
+            # last-good file. A successful new refresh replaces this path.
+            continue
         try:
             data = path.with_name(name + ".previous").read_bytes()
             validate_output(name, data)

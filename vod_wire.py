@@ -26,16 +26,21 @@ DIRECTORIES = [
     ("综艺地区", ["大陆综艺", "港台综艺", "日韩综艺", "欧美综艺", "海外综艺"]),
     ("动漫地区", ["国产动漫", "港台动漫", "日本动漫", "欧美动漫", "海外动漫", "动漫电影"]),
     ("纪录片", ["自然", "动物", "人文", "历史", "科技", "社会", "旅行", "美食", "其他纪录片"]),
-    ("其他内容", ["影视解说"]),
 ]
 
 ALIASES = {
     "动作片": "动作", "喜剧片": "喜剧", "爱情片": "爱情", "科幻片": "科幻",
     "恐怖片": "恐怖", "剧情片": "剧情", "战争片": "战争", "犯罪片": "犯罪",
     "悬疑片": "悬疑", "惊悚片": "惊悚", "灾难片": "灾难", "冒险片": "冒险",
-    "奇幻片": "奇幻", "武侠片": "武侠", "历史片": "历史", "古装片": "古装",
+    "奇幻片": "奇幻", "武侠片": "武侠", "武侠剧": "武侠",
+    "历史片": "历史", "历史剧": "历史", "古装片": "古装", "古装剧": "古装",
     "军事": "军旅", "军事剧": "军旅", "谍报": "谍战", "侦探": "刑侦",
-    "乡村": "农村", "古装仙侠": "仙侠", "武侠仙侠": "武侠",
+    "乡村": "农村", "古装仙侠": "古装,仙侠", "古装仙侠短剧": "古装,仙侠",
+    "武侠仙侠": "武侠,仙侠", "古典武侠": "武侠", "武侠古典": "武侠",
+    "现代都市": "都市", "都市剧": "都市", "都市剧集": "都市",
+    "家庭篇": "家庭", "家庭剧": "家庭", "青春剧": "青春", "偶像剧": "偶像",
+    "军旅剧": "军旅", "军事剧集": "军旅", "谍战剧": "谍战", "刑侦剧": "刑侦",
+    "农村剧": "农村", "职场剧": "职场",
     "国产剧": "国产剧", "大陆剧": "国产剧", "内地剧": "国产剧",
     "港台剧": "香港剧", "港剧": "香港剧", "台剧": "台湾剧",
     "日韩剧": "日韩剧", "韩剧": "日韩剧", "日剧": "日韩剧",
@@ -47,7 +52,7 @@ ALIASES = {
     "港台动漫": "港台动漫", "海外动漫": "海外动漫",
     "科学": "科技", "旅游": "旅行", "自然地理": "自然", "野生动物": "动物",
     "记录片": "纪录片", "纪录": "纪录片", "纪实": "纪录片",
-    "动画电影": "动画电影", "动漫电影": "动漫电影", "电影解说": "影视解说",
+    "动画电影": "动画电影", "动漫电影": "动漫电影",
 }
 
 SITE_KEYS = {
@@ -93,9 +98,17 @@ def _category_slots():
 
 
 def _matching_slots(label: str, kind: str, slots):
+    # A fine-grained directory is meaningful only when its native category
+    # belongs to a known media branch. Never fan an ambiguous "历史" ID out to
+    # both movie history and series history.
+    if not kind:
+        return []
     normalized = _norm(label)
     canonical = ALIASES.get(normalized, label)
-    candidates = slots.get(_norm(canonical), [])
+    labels = canonical.split(",")
+    candidates = []
+    for item in labels:
+        candidates.extend(slots.get(_norm(item), []))
     if not candidates:
         candidates = slots.get(normalized, [])
     if kind == "movie":
@@ -109,6 +122,22 @@ def _matching_slots(label: str, kind: str, slots):
     elif kind == "anime":
         candidates = [item for item in candidates if item[0] in (0, 5)]
     return candidates
+
+
+def _native_kind(row: dict, by_id: dict[str, dict]) -> str:
+    """Use the native parent tree to disambiguate genre names such as 历史片."""
+    parent_id = str(row.get("type_pid", "")).strip()
+    visited = set()
+    while parent_id and parent_id not in visited:
+        visited.add(parent_id)
+        parent = by_id.get(parent_id)
+        if not parent:
+            break
+        kind = _kind(parent)
+        if kind:
+            return kind
+        parent_id = str(parent.get("type_pid", "")).strip()
+    return _kind(row)
 
 
 def _filters(row: dict, wanted: str, kind: str, slots) -> list[dict]:
@@ -139,71 +168,33 @@ def build_routes(site: dict) -> list[dict]:
     if not isinstance(categories, list):
         return []
     slots = _category_slots()
+    by_id = {
+        str(row.get("type_id", "")).strip(): row
+        for row in categories if isinstance(row, dict) and str(row.get("type_id", "")).strip()
+    }
     routes: dict[tuple, dict] = {}
     for row in categories:
         if not isinstance(row, dict):
+            continue
+        # Older snapshots may contain sampled-content genre pseudo-rows.
+        # They are not source-native category IDs and must never be published
+        # as executable fixed-directory routes.
+        if row.get("xmintvLocalGenre"):
             continue
         type_id = str(row.get("type_id", "")).strip()
         name = str(row.get("type_name", "")).strip()
         if not type_id or not name:
             continue
-        kind = _kind(row)
-        parent_kind = kind
-        parent_id = str(row.get("type_pid", ""))
-        if not parent_kind and parent_id:
-            for parent in categories:
-                if isinstance(parent, dict) and str(parent.get("type_id", "")) == parent_id:
-                    parent_kind = _kind(parent)
-                    break
-        # Native category IDs and executable API filters are authoritative
-        # routes. Only sampled-content genre evidence needs a per-item check.
-        route_specs = [(name, [], "", 0)]
-        explicit = row.get("xmintvGenres", [])
-        if isinstance(explicit, list):
-            for label in explicit:
-                route_specs.append((str(label), [], "", 0))
-        local_genre = str(row.get("xmintvLocalGenre", "")).strip()
-        if local_genre:
-            route_specs.append((local_genre, [], local_genre, 1))
-        # Only create genre routes when the source exposes an executable native
-        # filter value. Category names/metadata alone must not fabricate a route.
-        for field in row.get("filters", []) if isinstance(row.get("filters"), list) else []:
-            if not isinstance(field, dict):
-                continue
-            key = str(field.get("key", "")).strip()
-            title = (key + " " + str(field.get("name", ""))).lower()
-            if not any(word in title for word in (
-                    "class", "genre", "type", "分类", "题材", "类型", "剧情")):
-                continue
-            for value in field.get("value", []) if isinstance(field.get("value"), list) else []:
-                if not isinstance(value, dict):
-                    continue
-                label = str(value.get("n") or value.get("v") or "").strip()
-                actual = str(value.get("v", "")).strip()
-                if label and actual:
-                    route_specs.append((label, [{"key": key, "value": actual}], "", 0))
-        for label, filters, genre, match in route_specs:
-            for group_index, category_index in _matching_slots(
-                    label, parent_kind or kind, slots):
-                fixed_label = DIRECTORIES[group_index][1][category_index]
-                page = max(1, min(3, int(row.get("xmintvStartPage", 1) or 1)))
-                route = {
-                    "group": group_index, "category": category_index, "id": type_id,
-                    "match": match,
-                }
-                if filters:
-                    route["filters"] = filters
-                if genre and fixed_label not in ("电影", "电视剧", "综艺", "动漫", "纪录片"):
-                    route["label"] = fixed_label
-                if page > 1:
-                    route["page"] = page
-                signature = (group_index, category_index, type_id,
-                             tuple((item["key"], item["value"]) for item in filters), page)
-                previous = routes.get(signature)
-                # If both a native route and a sampled genre route resolve to
-                # the same request, retain the authoritative native route.
-                if previous is None or (previous.get("match", 1) and not match):
-                    routes[signature] = route
+        kind = _native_kind(row, by_id)
+        # Only source-native categories with a real ID are executable routes.
+        # Sampled item genres and source filter options are metadata, not IDs;
+        # they must not manufacture fixed-directory routes.
+        for group_index, category_index in _matching_slots(name, kind, slots):
+            route = {
+                "group": group_index, "category": category_index, "id": type_id,
+            }
+            signature = (group_index, category_index, type_id)
+            routes[signature] = route
     return list(routes.values())
 
 
@@ -261,10 +252,13 @@ def compact(document: dict, mode: int = MODE_GROUPED) -> dict:
                 site[SITE_KEYS.get(key, key)] = original[key]
         categories = original.get("xmintvCategories", [])
         if isinstance(categories, list):
-            site["cats"] = [_pack_category(row) for row in categories if isinstance(row, dict)]
-        routes = original.get("xmintvFixedRoutes")
-        if not isinstance(routes, list):
-            routes = build_routes(original)
+            site["cats"] = [
+                _pack_category(row) for row in categories
+                if isinstance(row, dict) and not row.get("xmintvLocalGenre")
+            ]
+        # Always rebuild executable routes from the current native category
+        # tree. This also migrates old snapshots away from sampled/filter routes.
+        routes = build_routes(original)
         site["routes"] = [_expand_route(row) for row in routes]
         result["sites"].append(site)
     if any(len(key) > 12 for key in _all_keys(result)):
@@ -381,6 +375,16 @@ def validate(document: dict) -> None:
             if isinstance(route, dict) and any(
                     key in route for key in ("g", "c", "i", "l", "f", "p")):
                 raise ValueError("legacy compact route keys are not publishable")
+            if isinstance(route, dict):
+                native_ids = {
+                    str(category.get("id", "")).strip()
+                    for category in site.get("cats", [])
+                    if isinstance(category, dict)
+                }
+                if not route.get("id") or str(route.get("id")).strip() not in native_ids:
+                    raise ValueError("fixed route must reference a native category ID")
+                if any(key in route for key in ("filters", "match", "label", "page")):
+                    raise ValueError("fixed route cannot contain synthetic filters or item checks")
     for key in _all_keys(document):
         if len(key) > 12:
             raise ValueError(f"VOD wire key exceeds 12 characters: {key}")

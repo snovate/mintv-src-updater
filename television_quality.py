@@ -108,28 +108,37 @@ def sample_playlist(api, url, headers, bandwidth):
         elif line and not line.startswith("#") and duration:
             segments.append((urllib.parse.urljoin(url, line.strip()), duration))
             duration = 0
-    if not segments:
+    if len(segments) < 2:
         return None
     speeds, ratios, measured = [], [], []
-    for address, duration in segments[-2:]:
+    samples = segments[-3:]
+    for address, duration in samples:
         began = time.monotonic()
         # Read cap+1: never treat a truncated response as a complete segment.
         data, kind = api.fetch_probe(address, 2*1024*1024+1, headers=headers)
         elapsed = max(.001, time.monotonic()-began)
         if not api.media_segment_valid(data, kind):
             return None
+        if len(data) >= 2*1024*1024+1:
+            return None
         speeds.append(len(data)*8/elapsed)
-        if len(data) < 2*1024*1024+1:
-            ratios.append(duration/elapsed)
-            measured.append(len(data)*8/duration)
+        ratios.append(duration/elapsed)
+        measured.append(len(data)*8/duration)
     again, _ = api.fetch_probe(url, headers=headers)
     newer = again.decode("utf-8-sig", errors="replace")
-    # Immediate unchanged snapshots are inconclusive, not proof of a stalled stream.
-    progression = "advanced" if newer != text else "unconfirmed"
+    # Require the live playlist to advance after sampling consecutive media segments.
+    if newer == text:
+        return None
+    progression = "advanced"
+    # A segment must download substantially faster than its playback duration;
+    # otherwise a small live window is likely to expire before playback catches up.
+    if min(ratios) < 1.25:
+        return None
     return {"headroom": round(min(ratios), 3) if ratios else 0,
             "downloadBps": int(min(speeds)), "bitrate": int(max(measured)) if measured else bandwidth,
             "progression": progression,
-            "bandwidthLimited": bool(ratios and min(ratios) < 1.2)}
+            "sampledSegments": len(samples),
+            "bandwidthLimited": False}
 
 
 def rank(api, rows, results, cap, per_channel, metrics):
