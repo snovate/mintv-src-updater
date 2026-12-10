@@ -38,7 +38,7 @@ def client_assets(root, snapshot):
             if supplied:
                 metadata = vod_wire.expand({"ver": 2, "sites": [supplied]})["sites"][0]
                 site["xmintvCategories"] = metadata["xmintvCategories"]
-        packed = vod_wire.compact(raw)
+        packed = vod_wire.compact(raw, int(raw.get("mode", 0)))
         vod_wire.validate(packed)
         # Local envelopes keep the existing internal CatalogFormat schema;
         # transport keys are decoded once, not reinterpreted on every read.

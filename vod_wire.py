@@ -256,7 +256,8 @@ def prepare_categories(categories: list[dict]) -> list[dict]:
             if leaf:
                 add("short", "全部")
                 label = name.removeprefix("短剧").removesuffix("短剧")
-                add("short", shorts.get(name, shorts.get(label, label)))
+                add("short", name if name in DIRECTORIES[5][1]
+                    else shorts.get(name, shorts.get(label, label)))
         elif kind == "documentary" and leaf:
             add("documentary", "全部")
         row["fixed"] = list(dict.fromkeys(membership))

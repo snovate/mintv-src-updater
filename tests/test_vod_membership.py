@@ -58,3 +58,8 @@ class MembershipTests(unittest.TestCase):
         self.assertEqual(["general/全部", "general/纪录片", "documentary/全部"],
                          cats["h"]["fixed"])
         self.assertEqual([], cats["d"].get("fixed", []))
+
+    def test_other_short_category_keeps_its_native_membership(self):
+        cats = self.pack([{"type_id": "5", "type_name": "短剧"},
+                          {"type_id": "599", "type_name": "其他短剧", "type_pid": "5"}])
+        self.assertIn("short/其他短剧", cats["599"]["fixed"])
