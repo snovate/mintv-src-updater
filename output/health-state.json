@@ -1,33 +1,33 @@
 {
   "routes": {
     "vod:3dc57776ce88283d628bf8d73ebbac53473f489293c5d959df40b4af5d1c2501": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 257,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 89,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:9c00ff1a35fb16a6d4017ab4fdb326c25a3a36dcb9c49fce2e73433c6b98dc71": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 46,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 512,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6136bd48e85f2cb34fc19fc846c569244aa40e06b9e88294b4feb58d47fff97b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 45,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 282,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:07dcc493ae5072cf24bcc6c223a4c9fcf1345f700bff19cbb92b495ee0846a18": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 46,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 285,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -41,33 +41,33 @@
       "status": "available"
     },
     "vod:281fbee486534ed79193ebc36b056278bb8e0a01e8a7861780dca111c2540a29": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 44,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 568,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:f33d724b32287e3c22910140b74d94d3195e1a7153a1aaafa27e9e9a56a2ffeb": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 53,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 289,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:c8cc059c9fc2c9cc979ef8261f03437a2474619ce7d2c78f109e5cfab3309baa": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 108,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 88,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:f00ccb0616d765ac6f16793c34f234140808a00d333fcf2dbc401bbd036a4124": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 142,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 250,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -81,9 +81,9 @@
       "status": "available"
     },
     "vod:fba9fe02b21547abddf5d5459519940bd7e06e05999e6e28b6ac95227ddcd746": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 57,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 295,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -97,89 +97,89 @@
       "status": "available"
     },
     "vod:0cb3ae5671ead6778aff77e09044edacfcc9f1841cb76c0b12972c1886120532": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 144,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 192,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2001588a8bbcb399368ff64a40c6eae65033be67cef8b27dc50f8775987538e4": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 65,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 186,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:e5c8610ca7cacab176413e94db49f1e0d0456888ad09c91f0b7a0a3c363fc6fb": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 52,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 350,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:26fe7e23a79395b7426c097c85bd73faf2f1294fd4e879e13081dcc09c01b41c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 59,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 298,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:7869efc812b3db6801d33538edcb155c3457b0058b2c978f55e9459bdd28f46f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 67,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 176,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:adf3349e21f826c8c0ca056d81184951eb1d1def48160d828829e2342548b9e1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 99,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 162,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:5977b0f61f9b5a68aceaf61f2ae021575821a871051e0310df0a325fda230177": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 70,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 222,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:374d08e5693ae9e3deb7476d04bd4c6bda26fcc95a869ee5bce3184aab3f46a5": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 79,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 63,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:a2185db12b402920c777fc71d99221f876013f7b24686b62dbf1f82fad6cf993": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 76,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 223,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:1aebf700b187a0f42df3791ed2cd70c3903c42dd881add0ccc85ed05b1df1269": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 47,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 116,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:e84f2336d6a271e76015f719d9ad962d3ac368654fabae804b149e72f166f106": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 83,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 667,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -193,9 +193,9 @@
       "status": "available"
     },
     "vod:9af147e9227aaa2e1cb6bf9fa60fd50be59742ef9274efb77512b0ed91770a97": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 47,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 241,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -209,17 +209,17 @@
       "status": "available"
     },
     "vod:6e402bbddf60706682437369333d64efeae22f33a7cce5454480a7d9f7688f86": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 89,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 275,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:29431f9de7ada70e6aa8bae8c4091e920c31580914a62478d309e2f85ae85d58": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 127,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 160,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -241,17 +241,17 @@
       "status": "available"
     },
     "vod:bd2c094650afce413ba2a950789f81a3140ae4e90145fbbc799f5590e7526f98": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 36,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 598,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:4758025ce0e963f9d5688ee688b012570d25c7b41ccab97f125492ada2911eb0": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 135,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 324,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -265,25 +265,25 @@
       "status": "available"
     },
     "vod:cb1aaa27b93eb451a79fe98127f020f38304e6ba9d9a2214492eaf50c93fb7cd": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 164,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 203,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:1fa57c6bea53070f1d52376b9e08c27600d0846df5a8c57895c5521b6d623b00": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 54,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 552,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6328f3a3b9b6baf1d83d0d3cf4efea4728d8dd053d1328b3afe8df8542e1a839": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 145,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 241,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -297,33 +297,33 @@
       "status": "available"
     },
     "vod:84fc9e43b55fc2a62025816fdb85f2cdc39882e8e650a97fa6d05ca1c0bbb378": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 197,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 256,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:88dd28479015c50518ac7cd253f38d220f6e6233c1d385edd4049f8290c9b73a": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 122,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 189,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:985ed30b5f4c4f2c367d39dd62f404f8f45a85397e74723c620135c48ce10554": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 90,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 284,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2f5c4fffe65511d1e9c763c7cd0eb98802a2a545eeacb6242a3a7f943c217c2c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 95,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 173,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -337,65 +337,65 @@
       "status": "available"
     },
     "vod:b33614589b939ea8cf3698bc585d25737850bf1fa5ba09c45c8d12fefb2fa1ea": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 94,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 373,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8038a5855d48a4c29a4d971d9f9ea68a925cc275e2eaec54ba0025ba48cf93ea": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 174,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 335,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:906e0eaac32ddb214fc75ac1a950bb06ccc491bbb16050918682b135e178791f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 56,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 135,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:f5ef7d3e2b6cdb3336e0f9fd32ecc5bf951638dcb13207851eb7965a3e12045b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 127,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 187,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:a94b5348cff0d5aadc59dfaf1ab7678c39e19cc3e825ae95f5181809a4d70d43": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 153,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 211,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:a9e9e0ab51d1cc184fbaee36ade0028101569bc3a60dd17e93b32e590f820024": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 193,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 208,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:4cb5fc3de90c94f43afdc4dbc44be4e0821164cfa4776a3402111a046a974066": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 56,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 308,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:583f02d0f1b4d5a79ecbcd381108e7eae1b4a687551c610a0e50b7e3d0c23bc1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 163,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 267,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -409,9 +409,9 @@
       "status": "quarantined"
     },
     "vod:bc89b99e0a16636b28681afb34df3e0896674663bdb04cc91ed70911e0c5dd62": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 162,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 249,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -425,9 +425,9 @@
       "status": "available"
     },
     "vod:4e10e0bc8190b3ad63bf53ae4e0da3d66e9165023fd27d882494b332199d3ec8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 151,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 210,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -441,41 +441,41 @@
       "status": "available"
     },
     "vod:88b6ae07e5a74fe7ae95d03b2acc25f6a162124dc60499cd8eeebad03a30e5ee": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 169,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 248,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8ef5a2a8e7b0f4283916df184492c09bd2eb396d141e4ec69f5bbd3f778c845f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 191,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 341,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:ba33020608033870da414009f2a6fb6905d764fd62d4d067683d15fe174663f8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 138,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 217,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:85190266eef7dd20989c38746fe73494f54993f867de561eba53fa05221bab7c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:f19494cd6c30e7dcb665c998a5daeeb72be9ff36dd045f8d73416f3e2ed68614": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 59,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 131,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -489,25 +489,25 @@
       "status": "available"
     },
     "vod:3ec2abedc5fe5fa06a6bcb151ce97be027038d1d7a2b1241a01a1530c23e3aaa": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 139,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 220,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2f4e0069bebb093fc4daffbaf3b09f1d3834a09a1b59bffda1279c02857ef0fc": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 144,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 324,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:d566aba797867fd27223d45ddb4f1922c68f6afb66182adda49f936bb8f00c53": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 153,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 230,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -521,49 +521,49 @@
       "status": "available"
     },
     "vod:bf7a7728eca6ef18645c23a5e8d58e37d737d3d29d9180bcebdfefb410809445": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 43,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 301,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:1335c3bea5f2857fdf1bfb63b5efd4ceb6b9b42ccf5116a783bf4eba71258e5a": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 105,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 244,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:b3e18827402534f7306f4426381effee6f8b4e195c181280b7c57c585c164d88": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 183,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 354,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:08ed00a2ace2ad1a1ada8e03501f83e54d0c075df03fecd724b7ee42a66aceaa": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 147,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 288,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:91905b417b86745986f635aa586801b2bd17af45dc422645094b4da3124798a8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 55,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 306,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8603b3045af48dc460da917b8eeb456b5209f3d6e53d21a6afd10e130a149c6c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 284,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 380,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -585,9 +585,9 @@
       "status": "available"
     },
     "vod:7a1faec23306b80d4acc50a17673b4700ad9e140d9e604b9df7ed5e3a81e1faf": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 323,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 402,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -601,25 +601,25 @@
       "status": "available"
     },
     "vod:fe85873f40ed021b89728f7c072f8f519a8f41482e5c0c815819d8fae1d74e44": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 102,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 538,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:42698bda027db1353c45b816087e37913fe629047c3018e3a8fc3e27f89d2460": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:b5d791202be8eae92d14fc3165a6eae9e87cb7c7ac9930d1479cd3245ed250da": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 505,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 332,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -641,145 +641,145 @@
       "status": "available"
     },
     "vod:82910ca41e164967497f1325443cc4950419f4ad4a78f1f77ea62adaf6ca44f3": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 564,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 495,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:3f6bda6428aec28af947ce2b5560f393db6c8f9deaea84975ad43f9be5c4c841": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 312,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 885,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8cb75074f02eeaa55c90ff1278e7b218025667967d88b65de8680c5d8518d440": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:4a773776d457c6243bd4f2b6f9301cc556a17453d8b32689958336b128b0738f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 310,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 863,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:76dabbc07032a35320de8db56d0962ec64a1ab44ab3914a0be464c3c04d0b294": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 526,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 481,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:b30f7582c42130cfe034cab027e805daf3f319140ae6ed8045e2a2df6ae57ea4": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 325,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 438,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:d66d28ec30d600ca01d0ddc567c7be325fc2615305bd1b604b638d0f95c58e81": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 193,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 523,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6b7680cb145490a351a155393e970d83c0ddace144ea421b6c06843214b70acc": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 260,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 880,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:10f415954a1505d8586f2e5da015ecf49ed9a07c341c2cc486fe02d936a975a7": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 138,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 232,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8c0c947443e46c0919f0f9ba9cbde5a64626d224340b157cca567966f18e3e55": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 364,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 534,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:a229a40d375894e0f60888aa720ae0a0ee0ed3c2f3627c69d52f71bf78be2b7c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 153,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 299,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:537218d6dbbc44272aaf4496be238df05ea51dfa4a06cdaa5e9a1d3659fa9eda": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 308,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 205,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6f111bfae8f074886d8a3cf222a052d5082c17aa7bf2fa3735e2392f696f093c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 56,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 149,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:23dc76539d0a111d33540551bbef426b0ee5998eee1bb30403acc68f69270744": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 259,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:d2d3122e9d51abb4cea905571400c8ac448501ed07570e9b840ca7bd046313d0": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 249,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:863878fdd520e1a3845a9c1ebe253edc8b4d272e232938e79669b4d6d016e254": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 67,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:51727687baf40534c40345f1c2664ceda69730b726f0d38bbb058fc8a21a5f44": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
       "lastLatencyMs": 84,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
+    "vod:d2d3122e9d51abb4cea905571400c8ac448501ed07570e9b840ca7bd046313d0": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 668,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:863878fdd520e1a3845a9c1ebe253edc8b4d272e232938e79669b4d6d016e254": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 505,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:51727687baf40534c40345f1c2664ceda69730b726f0d38bbb058fc8a21a5f44": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 154,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
     "vod:15340e129c2a2749f3c6154a13f9c316b626a252ad80d132e3bfe9f09f4d198d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 245,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 315,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -801,9 +801,9 @@
       "status": "available"
     },
     "vod:ba71d6a2d3e3424594882f4141468a7f36aa36e9847bb8fd837c3c79c7d2857f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 174,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 282,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -817,33 +817,33 @@
       "status": "available"
     },
     "vod:c15ccf942fce9c43dfbbed903095f58156a9defc2b783944d5cbd10cf3f7f853": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 371,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 498,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:0ddf4a6afbd83ab0f52118e3906099f0deefcfad945f15d69e2e4b9fad1c2945": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 273,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 335,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:08c772eabf0f8fc5166ac39d8c826c153ba2bbc1458971201d500e90d89d4292": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 718,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 501,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:b47f4ce5104533801635e2a1e3c509a0893d01383199abaca3ccc3fc6c162add": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 797,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1352,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -857,57 +857,57 @@
       "status": "available"
     },
     "vod:b2b59581902114488456c78f4e2ce129ba0c318b1e6b28406e4a1d306248abe1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 154,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 331,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:426f0587a0feb280095c3789656963632615bac14dd48a6ee9abb5c64def1598": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 616,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 807,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:139dfaaa766e4cb8a8faa51b23ada617bc50dff70bb6146263231c27a867320a": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 700,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 969,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:87ccea6ef35cdb050fedd7346ce44c3d63f6377cea82b42ee5bdb611872a1a25": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 712,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 769,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:0072f5a49007aabdb356629dd88c4a97f433d5e57eb3deaeab85a42a0cd3370f": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 886,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 720,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:87aa8a083aad05e76f715f060a5da66fea86a6ef73a4e9b45e91690efe6df5bf": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:a1b37aef8e208652d672711df2361f3482504e426b1f31d753760be6a8e5420b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 709,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 839,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -921,9 +921,9 @@
       "status": "available"
     },
     "vod:c8c03391edfdd6f5658b86e1aad5093de391db84a08b00a71a5e0c0ea7225f06": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 544,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 823,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -937,121 +937,121 @@
       "status": "available"
     },
     "vod:7320af09f92b46f2f1a700151e6e4a639e96cc44eb10212985697f27e175b2ea": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 583,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 877,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:183ddf763471b786e4d93fa85aceb40f073b5fddb236011f2fa61ceb2b129392": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 868,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 972,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:78b276447f1889e90227168a1d1aaa6cb80b2adc78fa898b6c36d18cb56326a4": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 888,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 745,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:800716964bfb0b09d0cd5208e40738b6dda8c512c7dee19fd226587afbbdb77b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 71,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 302,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:db54ad4b33241dd769dbf2129c765ed72ef5ea14b690fc8c96425c90f91181a7": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 392,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 516,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:281be223b9aa0d448a531cab28579c396df09a1cba73c8ae10f3923f7e18c81d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 922,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 834,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:30a70ddc38d2962bd46d5cce0911bd0780a4f4bfdbe1f56c21aa5657ba9f7276": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 1261,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1239,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:3ec11f1ca30f3cfa62349c8a7be3074f5b440022186e5598d5d01a46d7fdba8a": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 539,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 557,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:d255d421578af24c1a5bfe82fa3db2f9fd39152514f2bf9a00d1b38657718d4c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 1263,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1122,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:17fd1b347cdab07621e11437f73fc8dc851d24ee1e3d7e23cf96a0224a473718": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 1028,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 681,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2325542c63bc04e8f7ab12261701500d155540ea3437f159d176e1bd75d588e1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-07T07:00:02.559646+00:00",
-      "lastLatencyMs": 943,
-      "consecutiveFailures": 4,
-      "firstFailureAt": "2026-12-09T12:53:30.781426+00:00",
-      "status": "quarantined"
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 580,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
     },
     "vod:545893129c7084855262106f4c10d4948b6d04fb87a3e14464870ec75115d3e1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 1063,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1535,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:e57acab269aa3bb0ff372d0153ccb3bc252c78ff20fff1b2d7efbd4592fa4bb8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 984,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1001,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:d9b82cb872e13335fc63b4a4b7260ca2fc4889f3089e38b1e9efd244c69cb4db": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 377,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 538,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8593198db1871660053044f4f6d3e3a6aec67902147a0a3c5cd277df43b4da47": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 299,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 640,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -1121,17 +1121,17 @@
       "status": "available"
     },
     "vod:94958287eb8b0191fecea46f325a36cacfeff0def8052481ed0a597a28e30b10": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 797,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 606,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6c78745693f72e97bf4981c493b1819f10f7ceead0484235379d78383ca56cd7": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 668,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 878,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -1145,9 +1145,9 @@
       "status": "quarantined"
     },
     "vod:9663580119abb8c8899b114dfc751d5deb9494a5d9548f63eb4d333557ed5254": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 379,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 846,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -1169,10 +1169,10 @@
       "status": "available"
     },
     "vod:2c9483dc36f44a6de6f20fc611add16707c9458c340800cf6d52f04c2471d5ea": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
@@ -1185,138 +1185,138 @@
       "status": "retired"
     },
     "vod:69379a4a168e93703c8d2303e88cedcc2c389523560d5cee1e8d00a6bde6a9c8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:b2bf48a0135abb09b02229a079e7c30e9c602fa3f53adad27d224ddf50932c27": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:5a9d90a4ee28d042902b6d2c98a5609316ea265844e52f6552e0aee09318a031": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:5593532581c2a5c64ca51b87074a349fe6eae2c0311352b8c668d8687b39f85e": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:de919a9b79c5a8bbcc3822e61f4d56a727d21ab5d4bec67f5bd260021f32e6ff": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:b6cb1184388a5e9a7e91e41a260e3fd3e6bcb421c4f2f605872ebba98589ffed": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:8e33db722ebfcab8383ad31ef935518cb3c5a6835dad33860fb44475f89c36bd": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:a53c11f2dec5d6e265fe25244cbe90d062e7f039a770d811edc614168da81a0b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:329630d97a6f3b38c12a535ba8b7adde4d365303f969e3408ad67f436d5f187c": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:102a4dc58b455c8a2dfcb8aa659fdb4aca1d53d2ca0635b7cd2b53eb38d94365": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:1fb03d732ab08b84dce1ddb1460b2901abcc59800909103df5da1fe6798657c8": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:583d06aa5fc8a16bcb23988733a29761ce75e8daa0881895e2c7678a413a017d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:f8bc6a9cc151e1b8662b9ce09bb8719a354b346a891d0715509f0af0d5be8fcc": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:84da3cb974d0b4cfedf20451efb8e7e0c229b443d8f75cdd6e232a815369ca7e": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:7bb7d35e0646d4ac1163851f40366350183b58c64630d5961f6ddd1f6b6c335e": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:0f4f1e2bf80dd882256cdb60b878103f62800399da7b180b9cfe3053c5348f09": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
     "vod:4ab4ed6058e3e68231513099762d4db5f0a907b487b85df65d5b73d58e256f76": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 19,
       "firstFailureAt": "2026-12-03T06:34:06.785998+00:00",
       "status": "retired"
     },
@@ -112763,609 +112763,609 @@
       "status": "quarantined"
     },
     "vod:55e40b0c93d6b2c0503317a0ac256150b433fa670a0e959210555a7c53b7ba60": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 77,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 287,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:33525a4ddec04ccb719bda739197839c74729cca7960a77acb06a579f73b6523": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 245,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1368,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:63bb909a131c8387a8ea2200415712501bed62cf131a8f7a1a36c2d3dbe1eb6d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 233,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1372,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:27842e524685a0fac84a93ae8b3f1100d7f90c888281a3b5fd9aa10f03af0c2e": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 51,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 97,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:1a50ba929fc774549054c2015a1c5ff05c3b931ea5aa0146b0c403ab26443f15": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 149,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 534,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8c7e81075bfcec1212e740894dd47bb3341c3af741fb08311539bb503126761b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 595,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 861,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:3eedf539153d54bbfd021c0bbcaa9385ba71be3db1786b949e96483a9dd9d845": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 69,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 279,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:7b991bfc5ee0d347f3a60481ac897e44d8b335e28b8add768a118c1e6989f663": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 181,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 270,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:f9dd98dd54f0a0872e00f3a4dfa7712fe4aec4cf8eb603b38b228345426bb6b7": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 262,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 327,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:db05670719d798477105e5a93d6eddd4b37b427b66adbdc0de7a9008ddc001b9": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 131,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 197,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:6232fb121e129e8e08ae24af1eb357bdac1f9ddb8d7e3a6fe4e37bf175fc47c4": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 81,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 187,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2a1b52309544a477b3cd1b2748d4aed042a8a8f8bfb0e55a9f24e197161ca472": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 896,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 807,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:bf804f67398c870bb85a4fc9341e148286875cabae2d5ed5ab72a4b6e6883f83": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 99,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 262,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:54da66f79b5ea864960e523d32d58759b927a2c6d512bec324884979178b59b7": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 48,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:d1504fa4b41f5c6b44652945690816c78e6273cfc875187bb3ba4d313d96d4bd": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 252,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:c455789b8c23844debe35d0c0586f1c774548471e86c11ced1881372310f7f4d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 48,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:8f2b27e095b92f4cb1a13762b774ff6e34498aea45152d75e5c4ef1350d4ecee": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 10,
-      "firstFailureAt": "2026-12-03T12:17:05.155472+00:00",
-      "status": "retired"
-    },
-    "vod:7c2c53c93b76d9c6959b60e76e82e5980880836d76343f8e56231d0e31a17a92": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 265,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:e326c2132d32bfcb8dfe1a3716bb2f95c81fa9ce93b6841c46cd63a18b84e5d8": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 58,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:d95938f5298be9e09d71d5dce34a0d7e452289a15ca378e32cfba84d9978d739": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 345,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:4d85ff9811bceb3edc672c66d18ce50ad9d50c706d05f46fd6d5c0140e3a74d2": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 182,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:188c1ea57d03426911658959b3857e66080a022fb5634d9c0f18bd828a062497": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 118,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:2cc93d31acac669760a297dc64777407a2d0ae89d8e3ae4acc1757b5b809d353": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 961,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:47d08fce73ddeded17ffd46b6a233d869e3d7c959daf9be6507463a43535efd7": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 411,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:912504239513ac436d4a6aacebdc8064fbc09ffd4b2a357c0e50c1a6d0621e0d": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 150,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:e13f7ed74804bfed8bc20599fe54ee26af6a43cf3cc53497d3757940bc1019cb": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 211,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:8547405a19d18acf061203853355517f38ca53c57eff3094d402bbe140d346df": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 56,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:82f5044957201e0a4ca0fc1e52c5347231ec10ffe3f4c40b96d1a8cca162b025": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 744,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:f497e37354f386524c71b687530eca3d9e9ccc0d15bf0c4cc36e029584a7562f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 496,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:52527a8dbaeb9661721d2d8f6e4a862fee46e7f937a59f15bea18cfafe6e024c": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 460,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:33e4d1a79f3e2796d8b4ac568faf5dd1790baa2e63413dead776b69dc2bfa32f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 828,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:cb030dfc39ce1459349ba579a09d5d41b8208689139fa05d919d5a5a8c4e9ab0": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 846,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:38d96a9893f2ff7ce6b4a45abbdd3548e45631b0c153f9af3a1f0f1de1fe5b72": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 229,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:9d06d670c6677f26bb5722d4cd7fa18bbd8a2dbe90e5331b7254e8c13c98ef30": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 303,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:a6551edc16fb1d39ffb6e40e1e2a208ee0946c983a43ad20179b0ec1278e24fe": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 298,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:95b42817b5aeafee39504d3cce92091b74b47ab45cf554f0f50bb39803fb752a": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 143,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:61900e0dddee67ae601d7bb10bfedbe54dcb27e9de6efce7256221295c23a8df": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 77,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:d6ac89fa3e1555f17c2060599d340c1d634ae8240e6463afddf5176b7bca8ffd": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-09T12:54:17.969781+00:00",
-      "lastLatencyMs": 3171,
-      "consecutiveFailures": 3,
-      "firstFailureAt": "2026-12-09T12:59:03.529953+00:00",
-      "status": "quarantined"
-    },
-    "vod:e3729db5031302b96c49a706981cebec70a2461b1a9d0823c3332c2f6264407e": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 132,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:111b6e2f51bf901e60fe62a2338e2a3464a4f1f0d4ba530ae17ca9e149ea0e49": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-09T12:54:17.969781+00:00",
-      "lastLatencyMs": 4218,
-      "consecutiveFailures": 3,
-      "firstFailureAt": "2026-12-09T12:59:03.529953+00:00",
-      "status": "quarantined"
-    },
-    "vod:91a2a51454ad15094b8b4d73a397f0a02fd4e43ae6d1d97be2d79225002d58b9": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:f626020a9bc8b0d89b72ca3e222ebcfcc68325dac4d674f4675063cacf0a902f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 150,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:e0724516f6fae193217071d748053f2a83cd522b6fbdd1fd1d873817d9abb8e3": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 143,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:68ba3081797ecc8cf9a05b5a6c02c0733ccba44250715511b6809590277bc377": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 171,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:28e82fbd6887d9da4a7bb54c3be8e56076210c8129ef9505dc5b43404bcb6e28": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:2f61746b745919d81bb563fe2e8013284f4c43d49c7b8258400f349921efab81": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:3f77a2f259a7b7b64d4d6d2d1e493845726dcc43293ed2194c26c4019f4fc4fc": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 558,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:66fc28ddecafcb2c354aad56f0a967452fede551b35b1f8de230e78e9730f315": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:2fb56b211bfb2958aa48936113a2d6d14f73dd24468652bdca39069e93da512f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 867,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:3909f53a68799e3df6fbc2e7b947a7756e1fd55598f30b161c7f76a4979ae10d": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:8f6105befe8b9684cd01ae33eabaa2151753f3dffb60389594a285a929632cc9": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:bcff0e816c2bfa0627226b41695bc1446e88a4c901f92a90dd52e418dae37d78": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 77,
-      "consecutiveFailures": 0,
-      "firstFailureAt": "",
-      "status": "available"
-    },
-    "vod:11e50936892fc2c077536a90ae79dca0a7f627b0efaa629eb5c89d6997af402b": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:ed1a9c933cd2c5356745448e17602bcec63b5cbfae96b197e26734254a2c942e": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
       "lastLatencyMs": 115,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:113a0965a9bc658867657b74e6517f6c5e236bc490a161ab2841f4177cdae763": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:1749471877a112dd8c5b7538af0c78eea31cdc922e3a68416278ac6e5ac7c49a": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:e19f2b1a4fb78b657c2c47f0a6b49c49dbc2eb9751f9d39d72bedbcefa346a2e": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:c19d084c16fc08317c0ae9c6ee0014f481193af3b96374ef09fd1e1e72fbf3dc": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:bb855a0218ba6d6bbefb8e543e9d6564bcbdc0dd89491931196e98d10aafc5c0": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:2d9af29b97be5bf9e7f8b7c3d9a0c51236f2369161a243b9b5732b0fe19a3107": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 128,
+    "vod:d1504fa4b41f5c6b44652945690816c78e6273cfc875187bb3ba4d313d96d4bd": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 83,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:f0827ee1b11be6f61a279aaacfca8f8d0ba32b9483f4138b16b16df7b45d4a46": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 137,
+    "vod:c455789b8c23844debe35d0c0586f1c774548471e86c11ced1881372310f7f4d": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 278,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:8b524afb51cd9a5b8015ea328be8fd88fa4ccd7941cb8e83250bf111a57319b9": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 454,
+    "vod:8f2b27e095b92f4cb1a13762b774ff6e34498aea45152d75e5c4ef1350d4ecee": {
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 11,
+      "firstFailureAt": "2026-12-03T12:17:05.155472+00:00",
+      "status": "retired"
+    },
+    "vod:7c2c53c93b76d9c6959b60e76e82e5980880836d76343f8e56231d0e31a17a92": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 4352,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:91528bf2394b9adff45c9b18d1b7d5b9be80159914f29f271855a5c4d0317b5f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
+    "vod:e326c2132d32bfcb8dfe1a3716bb2f95c81fa9ce93b6841c46cd63a18b84e5d8": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 305,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
     },
-    "vod:425cf5d1f151229506cb24db6e4dc3886aab9435b7ad3ad8b14a0b8e60f771b9": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
+    "vod:d95938f5298be9e09d71d5dce34a0d7e452289a15ca378e32cfba84d9978d739": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 415,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
     },
-    "vod:6fb579417104587676b563539a3ee816d08ebd380de74473e413af9be2477ff2": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
+    "vod:4d85ff9811bceb3edc672c66d18ce50ad9d50c706d05f46fd6d5c0140e3a74d2": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 353,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:188c1ea57d03426911658959b3857e66080a022fb5634d9c0f18bd828a062497": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
       "lastLatencyMs": 175,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:4257dee9d5c74dacc4e4a107d3bd1c8ed1d40a1d34d42d0967fa08d2d85d828a": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:44a2cb708d2fa3654ad715fd4e6daf4251cdc2030cd8d339e1e8b24d4540e025": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 819,
+    "vod:2cc93d31acac669760a297dc64777407a2d0ae89d8e3ae4acc1757b5b809d353": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 821,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:bf6a991845862bfe83fd165415df9ffd6bcbefe9ce94e3469a1f824cfb27fd8b": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 116,
+    "vod:47d08fce73ddeded17ffd46b6a233d869e3d7c959daf9be6507463a43535efd7": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 377,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:93f4aa38be69e78ea5d998293ac44808bbc6463ad7faa41289547dea5a47afcf": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 850,
+    "vod:912504239513ac436d4a6aacebdc8064fbc09ffd4b2a357c0e50c1a6d0621e0d": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 152,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:eae863d5acbb16747b7c1c5be3d035f8f6cb7fac8d28636cd7dae5012d4d803a": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "",
-      "lastLatencyMs": -1,
-      "consecutiveFailures": 9,
-      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
-      "status": "retired"
-    },
-    "vod:691bc0f4e884c106cab9d10286cd982ebf9dc7b92c393dcd5c00c8f6c9bd23c3": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 533,
+    "vod:e13f7ed74804bfed8bc20599fe54ee26af6a43cf3cc53497d3757940bc1019cb": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 190,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:e0d9a70ed14c5d6b0082094b04da9dbe66b3a3f89e332366f04eb26d1f8219bb": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 130,
+    "vod:8547405a19d18acf061203853355517f38ca53c57eff3094d402bbe140d346df": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 88,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:3415f09be5f6da7825a649f41fbae455d1adfac55c14e7a0ab7b17979c7cfa97": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 147,
+    "vod:82f5044957201e0a4ca0fc1e52c5347231ec10ffe3f4c40b96d1a8cca162b025": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 849,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
-    "vod:bf53209f1cdd8e6b49f85eaefbb0886e3fc1ff838e89ba16189539f071d98f78": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
+    "vod:f497e37354f386524c71b687530eca3d9e9ccc0d15bf0c4cc36e029584a7562f": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
       "lastLatencyMs": 492,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
+    "vod:52527a8dbaeb9661721d2d8f6e4a862fee46e7f937a59f15bea18cfafe6e024c": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 519,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:33e4d1a79f3e2796d8b4ac568faf5dd1790baa2e63413dead776b69dc2bfa32f": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 1046,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:cb030dfc39ce1459349ba579a09d5d41b8208689139fa05d919d5a5a8c4e9ab0": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 1020,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:38d96a9893f2ff7ce6b4a45abbdd3548e45631b0c153f9af3a1f0f1de1fe5b72": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 323,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:9d06d670c6677f26bb5722d4cd7fa18bbd8a2dbe90e5331b7254e8c13c98ef30": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 357,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:a6551edc16fb1d39ffb6e40e1e2a208ee0946c983a43ad20179b0ec1278e24fe": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 327,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:95b42817b5aeafee39504d3cce92091b74b47ab45cf554f0f50bb39803fb752a": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 169,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:61900e0dddee67ae601d7bb10bfedbe54dcb27e9de6efce7256221295c23a8df": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 255,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:d6ac89fa3e1555f17c2060599d340c1d634ae8240e6463afddf5176b7bca8ffd": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-09T12:54:17.969781+00:00",
+      "lastLatencyMs": 3171,
+      "consecutiveFailures": 4,
+      "firstFailureAt": "2026-12-09T12:59:03.529953+00:00",
+      "status": "quarantined"
+    },
+    "vod:e3729db5031302b96c49a706981cebec70a2461b1a9d0823c3332c2f6264407e": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 242,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:111b6e2f51bf901e60fe62a2338e2a3464a4f1f0d4ba530ae17ca9e149ea0e49": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-09T12:54:17.969781+00:00",
+      "lastLatencyMs": 4218,
+      "consecutiveFailures": 4,
+      "firstFailureAt": "2026-12-09T12:59:03.529953+00:00",
+      "status": "quarantined"
+    },
+    "vod:91a2a51454ad15094b8b4d73a397f0a02fd4e43ae6d1d97be2d79225002d58b9": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:f626020a9bc8b0d89b72ca3e222ebcfcc68325dac4d674f4675063cacf0a902f": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 304,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:e0724516f6fae193217071d748053f2a83cd522b6fbdd1fd1d873817d9abb8e3": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 254,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:68ba3081797ecc8cf9a05b5a6c02c0733ccba44250715511b6809590277bc377": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 293,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:28e82fbd6887d9da4a7bb54c3be8e56076210c8129ef9505dc5b43404bcb6e28": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:2f61746b745919d81bb563fe2e8013284f4c43d49c7b8258400f349921efab81": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:3f77a2f259a7b7b64d4d6d2d1e493845726dcc43293ed2194c26c4019f4fc4fc": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 220,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:66fc28ddecafcb2c354aad56f0a967452fede551b35b1f8de230e78e9730f315": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:2fb56b211bfb2958aa48936113a2d6d14f73dd24468652bdca39069e93da512f": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 976,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:3909f53a68799e3df6fbc2e7b947a7756e1fd55598f30b161c7f76a4979ae10d": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:8f6105befe8b9684cd01ae33eabaa2151753f3dffb60389594a285a929632cc9": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:bcff0e816c2bfa0627226b41695bc1446e88a4c901f92a90dd52e418dae37d78": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 140,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:11e50936892fc2c077536a90ae79dca0a7f627b0efaa629eb5c89d6997af402b": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:ed1a9c933cd2c5356745448e17602bcec63b5cbfae96b197e26734254a2c942e": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 315,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:113a0965a9bc658867657b74e6517f6c5e236bc490a161ab2841f4177cdae763": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:1749471877a112dd8c5b7538af0c78eea31cdc922e3a68416278ac6e5ac7c49a": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:e19f2b1a4fb78b657c2c47f0a6b49c49dbc2eb9751f9d39d72bedbcefa346a2e": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:c19d084c16fc08317c0ae9c6ee0014f481193af3b96374ef09fd1e1e72fbf3dc": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:bb855a0218ba6d6bbefb8e543e9d6564bcbdc0dd89491931196e98d10aafc5c0": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:2d9af29b97be5bf9e7f8b7c3d9a0c51236f2369161a243b9b5732b0fe19a3107": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 238,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:f0827ee1b11be6f61a279aaacfca8f8d0ba32b9483f4138b16b16df7b45d4a46": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 260,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:8b524afb51cd9a5b8015ea328be8fd88fa4ccd7941cb8e83250bf111a57319b9": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 497,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:91528bf2394b9adff45c9b18d1b7d5b9be80159914f29f271855a5c4d0317b5f": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:425cf5d1f151229506cb24db6e4dc3886aab9435b7ad3ad8b14a0b8e60f771b9": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:6fb579417104587676b563539a3ee816d08ebd380de74473e413af9be2477ff2": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 270,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:4257dee9d5c74dacc4e4a107d3bd1c8ed1d40a1d34d42d0967fa08d2d85d828a": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:44a2cb708d2fa3654ad715fd4e6daf4251cdc2030cd8d339e1e8b24d4540e025": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 940,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:bf6a991845862bfe83fd165415df9ffd6bcbefe9ce94e3469a1f824cfb27fd8b": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 219,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:93f4aa38be69e78ea5d998293ac44808bbc6463ad7faa41289547dea5a47afcf": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 992,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:eae863d5acbb16747b7c1c5be3d035f8f6cb7fac8d28636cd7dae5012d4d803a": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "",
+      "lastLatencyMs": -1,
+      "consecutiveFailures": 10,
+      "firstFailureAt": "2026-12-03T12:17:09.490231+00:00",
+      "status": "retired"
+    },
+    "vod:691bc0f4e884c106cab9d10286cd982ebf9dc7b92c393dcd5c00c8f6c9bd23c3": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 213,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:e0d9a70ed14c5d6b0082094b04da9dbe66b3a3f89e332366f04eb26d1f8219bb": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 709,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:3415f09be5f6da7825a649f41fbae455d1adfac55c14e7a0ab7b17979c7cfa97": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 187,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
+    "vod:bf53209f1cdd8e6b49f85eaefbb0886e3fc1ff838e89ba16189539f071d98f78": {
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 557,
+      "consecutiveFailures": 0,
+      "firstFailureAt": "",
+      "status": "available"
+    },
     "vod:af84cbbed88ba5816c7194b6f566f4b899438484659365b1b6dcacaf72c24ca4": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 108,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 237,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:c59baf95ad843a279bc15bd68c55fde73d4f9a584c952094cbd8f9bd1093651f": {
-      "lastCheckedAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:56.951770+00:00",
-      "lastLatencyMs": 153,
+      "lastCheckedAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastSuccessAt": "2026-12-10T04:04:03.311095+00:00",
+      "lastLatencyMs": 230,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -117310,97 +117310,97 @@
       "status": "quarantined"
     },
     "vod:440562e7dde6b05929e3c3804f79b2f6c4731b545e2bfb986f0230413ab5a441": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 182,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 254,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:64eb62e0a64d9ba03a5c61bf029ff7dd37d84e5b9fc9a7419cca0ddd22637e17": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 940,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 801,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:d57822d2c1ec30cbfe1c5b3c96e2ab5d5d1b0535319d2c5f50392e678c907935": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 717,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 512,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:e1fcc34a97e074f04f018d19732025362ee840ffc380f2f317ab43b8f3a4b163": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 596,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 125,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:db727ae7a9d570146ca29c28f839eb8b3292545bfea6bd542d8a8340515a0ee9": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 910,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 836,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:fa57201a23815d6bd68f48ca1452cfbde68a309dc6501dddb8777a62860245ce": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 349,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 133,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:825cbb6d85d9d27836e0afef1918e5a60e739dbc1b498f08901c597fc1c34188": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 65,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 307,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:defa1547072add3694f65ba1cb6f15a5662f4ea6eb2c10d105fae93ae92c4637": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 184,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 240,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:ba1f3061e7334d78298e0f67cc9f291e21a436cdc7ca4b27db9c24a9bee22917": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 69,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 233,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:eb3c8a76cb087f71fc1be0c929601917f6b5b4f5fdcf4ea0b9036343848b4bc9": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 533,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 144,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:9ea9ef70f378e5f671d7c66022e38db67b27e8da5d5835850deb55f073f1d1d9": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 103,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 211,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:f51e235b1b618ae3bf6ae138f520be20bdeb097003e9ff1ed44121ba38c6d80a": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 257,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 54,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -125950,25 +125950,25 @@
       "status": "quarantined"
     },
     "vod:06bf2b6d657a156c092f3eadf350637a194011f3c0eea566fde96d184cb88ec1": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 351,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 318,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:2f610add90df09aafd39968fbc9be4754fd826c1d6a612a2d47747c20bb6e98b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 45,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 189,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:256d6c778a0d0fa6ecb7cd3e584bf615eb338fb3cad14534b5ebea7d98d9749d": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 108,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1037,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
@@ -137326,57 +137326,57 @@
       "status": "quarantined"
     },
     "vod:cbca05385809f2353ed43115188ce23ce6fe6f52d3a94e3e6eb0f344c391a00b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 78,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 132,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:8d7a77abbb023b49b214b4a98096857d88e75f75a5ef73e8c9df839a00b4468b": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
       "lastSuccessAt": "",
       "lastLatencyMs": -1,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "firstFailureAt": "2026-12-09T12:53:30.781426+00:00",
       "status": "quarantined"
     },
     "vod:b76817ae885b4bac6446e3062aec6930f92496480292c30cec21c9905a3a8f48": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 88,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 222,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:77d72b0fc6569ab77935c509c1a45ea304b0759534a8906807ffa4e6378ca805": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 154,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 230,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:5030c31d2680affe5e3ee5c763c62e3032bda5b2684eda4938acd1e3b9288013": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 881,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 1033,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:fadeca8b5a26f0240dce5b4aa8c4a4bc1ff4b3436a473b7d4965c9c7fa39fd12": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 872,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 710,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
     },
     "vod:b409e09b720b31440afc74a17b4c81fd08dab7935749f698f4aab4db3e3acae7": {
-      "lastCheckedAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastSuccessAt": "2026-12-10T03:54:48.372453+00:00",
-      "lastLatencyMs": 524,
+      "lastCheckedAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastSuccessAt": "2026-12-10T04:03:48.835057+00:00",
+      "lastLatencyMs": 480,
       "consecutiveFailures": 0,
       "firstFailureAt": "",
       "status": "available"
