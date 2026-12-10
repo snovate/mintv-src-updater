@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T04:04:04.134268+00:00",
+  "updatedAt": "2026-12-10T04:07:32.917911+00:00",
   "results": {
     "vod": {
-      "updatedAt": "2026-12-10T04:04:03.582959+00:00",
+      "updatedAt": "2026-12-10T04:07:32.605048+00:00",
       "candidateCount": 162,
       "sourceCount": 185,
       "retainedLastGoodCandidates": 138,
@@ -21,7 +21,7 @@
       "maximumAllowed": 500,
       "feedCount": 4,
       "failedFeeds": 0,
-      "elapsedMs": 23171,
+      "elapsedMs": 20238,
       "ratingCounts": {
         "noadult": {
           "count": 138,
@@ -18228,8 +18228,8 @@
   "errors": {},
   "attempts": {
     "vod": {
-      "at": "2026-12-10T04:04:04.134241+00:00",
-      "startedAt": "2026-12-10T04:03:25.779533+00:00",
+      "at": "2026-12-10T04:07:32.917883+00:00",
+      "startedAt": "2026-12-10T04:07:01.980448+00:00",
       "trigger": "manual-or-code-update",
       "failures": 0,
       "outcome": "complete"
