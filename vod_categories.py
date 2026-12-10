@@ -25,6 +25,10 @@ def genres(value):
 
 def media_kind(name):
     name = str(name or "").lower()
+    if "短剧" in name or name in {
+            "古装仙侠", "现代都市", "反转爽剧", "脑洞悬疑", "年代穿越", "重生民国",
+            "女频恋爱", "言情总裁", "成长逆袭", "穿越年代", "反转爽文"}:
+        return "short"
     if any(x in name for x in ("纪录", "记录", "documentary")):
         return "documentary"
     if any(x in name for x in ("动漫电影", "动画电影")) or name in ("动画片", "动漫片"):
@@ -33,7 +37,7 @@ def media_kind(name):
         return "anime"
     if any(x in name for x in ("综艺", "真人秀", "晚会", "variety")):
         return "variety"
-    if "剧" in name or name in ("series", "tv"):
+    if name.endswith("剧") or name in ("series", "tv", "剧集"):
         return "series"
     if any(x in name for x in ("电影", "片", "movie", "film")):
         return "movie"
@@ -44,6 +48,7 @@ def normalize(native):
     """Resolve genuine parent evidence once on the server, never on page entry."""
     by_id = {row["type_id"]: row for row in native}
     for row in native:
+        row.pop("xmintvMediaKind", None)
         cursor, visited, kind = row, set(), ""
         while cursor and cursor["type_id"] not in visited:
             visited.add(cursor["type_id"])
@@ -53,6 +58,14 @@ def normalize(native):
             cursor = by_id.get(cursor.get("type_pid"))
         if kind:
             row["xmintvMediaKind"] = kind
+        cursor, visited, restricted = row, set(), False
+        while cursor and cursor["type_id"] not in visited:
+            visited.add(cursor["type_id"])
+            text = cursor.get("type_name", "")
+            restricted |= classify(cursor, text, "noadult") == "adult" or bool(
+                re.search(r"理论片|擦边|写真热舞|两性课堂|福利", text))
+            cursor = by_id.get(cursor.get("type_pid"))
+        row["contentRating"] = "adult" if restricted else "noadult"
         labels = genres(row["type_name"])
         if labels:
             row["xmintvGenres"] = labels

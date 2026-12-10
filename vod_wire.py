@@ -14,19 +14,19 @@ WIRE_VERSION = 2
 MODE_GROUPED = 0
 MODE_SOURCE = 1
 
-# Stable indexes must match FixedContentCatalog.VOD in the Android client.
+# Display order only. Published category identities never depend on positions.
 DIRECTORIES = [
     ("综合", ["全部", "电影", "电视剧", "综艺", "动漫", "纪录片", "短剧"]),
-    ("电影题材", ["动作", "喜剧", "爱情", "科幻", "恐怖", "剧情", "战争", "犯罪",
-                 "悬疑", "惊悚", "灾难", "冒险", "奇幻", "武侠", "历史", "古装",
-                 "动画电影", "其他电影"]),
-    ("剧集题材", ["古装", "历史", "武侠", "仙侠", "玄幻", "都市", "家庭", "青春",
-                 "偶像", "军旅", "谍战", "刑侦", "农村", "职场", "其他剧集"]),
-    ("剧集地区", ["国产剧", "香港剧", "台湾剧", "日韩剧", "欧美剧", "泰国剧", "马泰剧", "海外剧"]),
-    ("综艺地区", ["大陆综艺", "港台综艺", "日韩综艺", "欧美综艺", "海外综艺"]),
-    ("动漫地区", ["国产动漫", "港台动漫", "日本动漫", "欧美动漫", "海外动漫", "动漫电影"]),
-    ("纪录片", ["自然", "动物", "人文", "历史", "科技", "社会", "旅行", "美食", "其他纪录片"]),
+    ("电影", ["灾难", "历史", "古装", "犯罪", "奇幻", "悬疑", "动作", "喜剧",
+              "爱情", "科幻", "恐怖", "剧情", "战争"]),
+    ("剧集", ["国产", "香港", "台湾", "日本", "韩国", "日韩", "欧美", "泰国", "马泰", "海外", "其他地区"]),
+    ("综艺", ["大陆", "港台", "日本", "韩国", "日韩", "欧美", "海外"]),
+    ("动漫", ["国产", "港台", "日本", "韩国", "日韩", "欧美", "海外", "动漫电影"]),
+    ("短剧", ["全部", "古装仙侠", "现代都市", "反转爽剧", "脑洞悬疑", "年代穿越",
+              "重生民国", "女频恋爱", "言情总裁", "成长逆袭", "其他短剧"]),
+    ("纪录片", ["全部"]),
 ]
+GROUP_IDS = ["general", "film", "drama-region", "variety", "anime", "short", "documentary"]
 
 ALIASES = {
     "动作片": "动作", "喜剧片": "喜剧", "爱情片": "爱情", "科幻片": "科幻",
@@ -197,12 +197,78 @@ def build_routes(site: dict) -> list[dict]:
             routes[signature] = route
     return list(routes.values())
 
+def prepare_categories(categories: list[dict]) -> list[dict]:
+    """One native tree shared by both modes, with stable fixed memberships."""
+    import copy
+    import vod_categories
+    native = vod_categories.normalize([
+        copy.deepcopy(row) for row in categories
+        if isinstance(row, dict) and row.get("type_id") and row.get("type_name")
+        and not row.get("xmintvLocalGenre")
+    ])
+    by_id = {str(row["type_id"]): row for row in native}
+    parents = {str(row.get("type_pid", "")) for row in native}
+    general = {"movie": "电影", "series": "电视剧", "variety": "综艺",
+               "anime": "动漫", "documentary": "纪录片", "short": "短剧"}
+    regions = {
+        "国产剧": "国产", "内地剧": "国产", "大陆剧": "国产",
+        "香港剧": "香港", "港剧": "香港", "港澳剧": "香港",
+        "台湾剧": "台湾", "台剧": "台湾", "港台剧": "其他地区",
+        "日本剧": "日本", "日剧": "日本", "韩国剧": "韩国", "韩剧": "韩国",
+        "日韩剧": "日韩", "欧美剧": "欧美", "美国剧": "欧美", "美剧": "欧美",
+        "泰国剧": "泰国", "泰剧": "泰国", "马泰剧": "马泰",
+        "海外剧": "海外", "东南亚剧": "海外", "其他剧": "其他地区", "其他剧集": "其他地区",
+    }
+    shorts = {"穿越年代": "年代穿越", "反转爽文": "反转爽剧", "女恋总裁": "女频恋爱",
+              "爽文短剧": "反转爽剧", "短剧大全": "全部"}
+    for row in native:
+        kind = row.get("xmintvMediaKind", "")
+        # A genuine documentary/short subtype keeps its specific identity even
+        # when the source places it below a broad movies/series directory.
+        if not kind:
+            kind = _native_kind(row, by_id)
+        if kind:
+            row["xmintvMediaKind"] = kind
+        name = str(row["type_name"]).strip()
+        membership = []
+        def add(group, label):
+            index = GROUP_IDS.index(group)
+            if label in DIRECTORIES[index][1]:
+                membership.append(group + "/" + label)
+        leaf = str(row["type_id"]) not in parents
+        if leaf and kind in general:
+            add("general", "全部")
+            add("general", general[kind])
+        if kind == "movie":
+            label = ALIASES.get(name, name)
+            if leaf:
+                add("film", label)
+            if name in ("动漫电影", "动画电影", "动画片", "动漫片"):
+                add("anime", "动漫电影")
+        elif kind == "series":
+            add("drama-region", regions.get(name, ""))
+        elif kind in ("variety", "anime"):
+            suffix = "综艺" if kind == "variety" else "动漫"
+            label = name.removesuffix(suffix)
+            label = {"国内": "大陆", "中国": "国产", "国漫": "国产", "日漫": "日本"}.get(label, label)
+            add(kind, label)
+        elif kind == "short":
+            if leaf:
+                add("short", "全部")
+                label = name.removeprefix("短剧").removesuffix("短剧")
+                add("short", shorts.get(name, shorts.get(label, label)))
+        elif kind == "documentary" and leaf:
+            add("documentary", "全部")
+        row["fixed"] = list(dict.fromkeys(membership))
+    return native
+
 
 def _pack_category(row: dict) -> dict:
     packed = {}
     for original, short in (
             ("type_id", "id"), ("type_name", "name"), ("type_pid", "pid"),
             ("xmintvMediaKind", "mkind"), ("xmintvGenres", "genres"),
+            ("contentRating", "rate"), ("fixed", "fixed"),
             ("xmintvLocalGenre", "localGenre"), ("xmintvStartPage", "startPage")):
         if original in row and row[original] not in (None, "", []):
             packed[short] = row[original]
@@ -250,7 +316,7 @@ def compact(document: dict, mode: int = MODE_GROUPED) -> dict:
                 "filterable", "contentRating"):
             if key in original:
                 site[SITE_KEYS.get(key, key)] = original[key]
-        categories = original.get("xmintvCategories", [])
+        categories = prepare_categories(original.get("xmintvCategories", []))
         if isinstance(categories, list):
             site["cats"] = [
                 _pack_category(row) for row in categories
@@ -258,8 +324,7 @@ def compact(document: dict, mode: int = MODE_GROUPED) -> dict:
             ]
         # Always rebuild executable routes from the current native category
         # tree. This also migrates old snapshots away from sampled/filter routes.
-        routes = build_routes(original)
-        site["routes"] = [_expand_route(row) for row in routes]
+        # Memberships live on their native category; no duplicate route table.
         result["sites"].append(site)
     if any(len(key) > 12 for key in _all_keys(result)):
         raise ValueError("VOD wire key exceeds 12 characters")
@@ -304,6 +369,7 @@ def _expand_category(row: dict) -> dict:
             ("name", "type_name"), ("n", "type_name"),
             ("pid", "type_pid"), ("p", "type_pid"),
             ("mkind", "xmintvMediaKind"), ("k", "xmintvMediaKind"),
+            ("rate", "contentRating"), ("fixed", "fixed"),
             ("genres", "xmintvGenres"), ("g", "xmintvGenres"),
             ("localGenre", "xmintvLocalGenre"), ("l", "xmintvLocalGenre"),
             ("startPage", "xmintvStartPage"), ("pg", "xmintvStartPage")):
@@ -348,9 +414,6 @@ def expand(document: dict) -> dict:
         for row in compact_site.get("cats", []):
             categories.append(_expand_category(row))
         site["xmintvCategories"] = categories
-        site["xmintvFixedRoutes"] = [
-            _expand_route(row) for row in compact_site.get("routes", [])
-        ]
         result["sites"].append(site)
     for key in ("lives", "parses"):
         if key in document:
@@ -371,6 +434,14 @@ def validate(document: dict) -> None:
             if isinstance(category, dict) and any(
                     key in category for key in ("i", "n", "p", "k", "g", "l", "pg", "f")):
                 raise ValueError("legacy compact category keys are not publishable")
+            if category.get("rate") not in ("adult", "noadult"):
+                raise ValueError("native category must carry its effective rating")
+            valid = {group + "/" + label for group, (_, labels) in zip(GROUP_IDS, DIRECTORIES)
+                     for label in labels}
+            if any(key not in valid for key in category.get("fixed", [])):
+                raise ValueError("unknown fixed category identity")
+        if "routes" in site:
+            raise ValueError("duplicate route tables are not publishable")
         for route in site.get("routes", []):
             if isinstance(route, dict) and any(
                     key in route for key in ("g", "c", "i", "l", "f", "p")):

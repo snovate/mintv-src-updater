@@ -18,6 +18,7 @@ on:
       - "sources.json"
       - "update_sources.py"
       - "vod_categories.py"
+      - "vod_wire.py"
       - "content_policy.py"
       - "catalog_crypto.py"
       - "television_quality.py"

@@ -26,7 +26,7 @@ class VodCategoryTests(unittest.TestCase):
             {"id": "x", "name": "军旅", "type_pid": "y"},
             {"id": "y", "name": "未知", "type_pid": "x"}]}).encode()
         result = {r["type_id"]: r for r in v.categories(body)}
-        self.assertEqual("series", result["40"]["xmintvMediaKind"])
+        self.assertEqual("short", result["40"]["xmintvMediaKind"])
         self.assertEqual(["古装", "仙侠"], result["40"]["xmintvGenres"])
         self.assertEqual("documentary", result["n"]["xmintvMediaKind"])
         self.assertNotIn("xmintvMediaKind", result["x"])

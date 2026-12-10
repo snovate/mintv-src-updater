@@ -37,6 +37,8 @@ class VodWireTests(unittest.TestCase):
         self.assertEqual("电视剧", category["name"])
         self.assertEqual("series", category["mkind"])
         self.assertEqual(["武侠", "历史"], category["genres"])
+        self.assertEqual(["general/全部", "general/电视剧"], category["fixed"])
+        self.assertNotIn("routes", packed["sites"][0])
         self.assertFalse(any(key in category for key in ("i", "n", "p", "k", "g")))
 
     def test_native_child_category_ids_map_by_media_parent(self):
@@ -47,16 +49,12 @@ class VodWireTests(unittest.TestCase):
             {"type_id": "21", "type_name": "历史剧", "type_pid": "2"},
             {"type_id": "22", "type_name": "武侠剧", "type_pid": "2"},
         ]}
-        routes = vod_wire.build_routes(site)
-        mapped = {
-            (vod_wire.DIRECTORIES[row["group"]][1][row["category"]], row["id"])
-            for row in routes
-        }
-        self.assertIn(("历史", "11"), mapped)
-        self.assertIn(("历史", "21"), mapped)
-        self.assertIn(("武侠", "22"), mapped)
-        self.assertNotIn(("历史", "1"), mapped)
-        self.assertTrue(all(set(row) == {"group", "category", "id"} for row in routes))
+        mapped = {row["type_id"]: row["fixed"]
+                  for row in vod_wire.prepare_categories(site["xmintvCategories"])}
+        self.assertIn("film/历史", mapped["11"])
+        self.assertNotIn("film/历史", mapped["21"])
+        self.assertNotIn("film/历史", mapped["1"])
+        self.assertIn("general/电视剧", mapped["22"])
 
     def test_sampled_genres_cannot_invent_native_category_ids(self):
         site = {"xmintvCategories": [
@@ -65,15 +63,9 @@ class VodWireTests(unittest.TestCase):
             {"type_id": "4", "type_name": "电视剧", "xmintvMediaKind": "series",
              "xmintvGenres": ["武侠", "历史"]},
         ]}
-        routes = vod_wire.build_routes(site)
-        categories = {
-            vod_wire.DIRECTORIES[row["group"]][1][row["category"]]
-            for row in routes
-        }
-        self.assertNotIn("武侠", categories)
-        self.assertNotIn("历史", categories)
-        self.assertEqual({"电视剧"}, categories)
-        self.assertTrue(all(len(key) <= 12 for row in routes for key in row))
+        categories = vod_wire.prepare_categories(site["xmintvCategories"])
+        self.assertEqual(["4"], [row["type_id"] for row in categories])
+        self.assertEqual(["general/全部", "general/电视剧"], categories[0]["fixed"])
         packed = vod_wire.compact({"sites": [{
             "key": "sample", "api": "https://example.test/api",
             "xmintvCategories": site["xmintvCategories"],
@@ -88,7 +80,8 @@ class VodWireTests(unittest.TestCase):
             "xmintvCategories": [{"type_id": "1", "type_name": "武侠",
                                   "xmintvMediaKind": "series"}],
         }]})
-        self.assertTrue(packed["sites"][0]["routes"])
+        self.assertNotIn("routes", packed["sites"][0])
+        self.assertEqual([], packed["sites"][0]["cats"][0].get("fixed", []))
         self.assertNotIn("xmintvUpdaterValidatedAt", packed["sites"][0])
 
     def test_previous_snapshot_drops_synthetic_filter_routes_on_migration(self):
@@ -106,14 +99,11 @@ class VodWireTests(unittest.TestCase):
         expanded = vod_wire.expand(previous)
         canonical = vod_wire.compact(expanded)
         category = canonical["sites"][0]["cats"][0]
-        route = canonical["sites"][0]["routes"][0]
         self.assertEqual("7", category["id"])
         self.assertEqual("题材", category["filters"][0]["name"])
         self.assertEqual("wuxia", category["filters"][0]["values"][0]["value"])
-        self.assertEqual(0, route["group"])
-        self.assertEqual(2, route["category"])
-        self.assertEqual("7", route["id"])
-        self.assertEqual({"group", "category", "id"}, set(route))
+        self.assertEqual(["general/全部", "general/电视剧"], category["fixed"])
+        self.assertNotIn("routes", canonical["sites"][0])
 
 
 if __name__ == "__main__":
