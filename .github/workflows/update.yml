@@ -22,6 +22,7 @@ on:
       - "content_policy.py"
       - "catalog_crypto.py"
       - "television_quality.py"
+      - "update_sources.py"
       - "tests/**"
       - ".github/workflows/update.yml"
 
@@ -69,6 +70,13 @@ jobs:
           root = Path("output")
           report = json.loads((root / "status.json").read_text(encoding="utf-8"))
           limits = json.loads(Path("sources.json").read_text(encoding="utf-8"))["limits"]
+          if (root / "platforms.json").is_file():
+              platforms = json.loads((root / "platforms.json").read_text(encoding="utf-8"))
+              assert platforms.get("ver") == 1
+              assert isinstance(platforms.get("items"), list)
+              assert all(all(len(str(key)) <= 12 for key in row) for row in platforms["items"])
+              assert all(row.get("probe") in ("ok", "fail", "empty", "disabled")
+                         for row in platforms["items"])
           if (root / "vod.json").is_file():
               assert not (root / "vod.json.previous").exists(), "VOD output must have exactly one canonical version"
           if (root / "vod.json").is_file():

@@ -144,6 +144,18 @@ def request_url(url: str) -> str:
     return urllib.parse.urlunsplit((parts.scheme, parts.netloc, path, query, parts.fragment))
 
 
+def fetch_bytes(url: str, limit: int = 262144) -> bytes:
+    validate_public_resolution(url)
+    request = urllib.request.Request(request_url(url), headers={"User-Agent": UA})
+    with urllib.request.urlopen(request, timeout=PROBE_TIMEOUT_SECONDS) as response:
+        if response.status < 200 or response.status >= 400:
+            raise OSError(f"HTTP_{response.status}")
+        data = response.read(limit + 1)
+        if len(data) > limit:
+            return data[:limit]
+        return data
+
+
 def validate_public_resolution(url: str) -> None:
     host = urllib.parse.urlsplit(url).hostname
     try:
@@ -1713,6 +1725,48 @@ def publish(name: str, value: object) -> None:
     atomic_write(OUTPUT / name, data)
 
 
+def collect_platforms(config: dict) -> tuple[list[dict], dict]:
+    """Probe platform entry points and publish a compact capability manifest.
+
+    This is deliberately separate from IPTV playlist collection.  The manifest
+    contains stable platform metadata only; room lists and short-lived play
+    URLs remain client-side concerns.
+    """
+    rows: list[dict] = []
+    stats = {"total": 0, "ok": 0, "failed": 0}
+    for item in config.get("platforms", []):
+        if not isinstance(item, dict):
+            continue
+        pid = str(item.get("id", "")).strip()
+        name = str(item.get("name", "")).strip()
+        url = str(item.get("url", "")).strip()
+        if not pid or not name:
+            continue
+        stats["total"] += 1
+        state = "disabled"
+        if url and public_http_url(url):
+            try:
+                body = fetch_bytes(url, max(64 * 1024, int(config.get("platformProbeBytes", 262144))))
+                state = "ok" if body else "empty"
+            except Exception as error:
+                state = "fail"
+                log("platform", url, f"{pid}: {type(error).__name__}")
+        if state == "ok":
+            stats["ok"] += 1
+        else:
+            stats["failed"] += 1
+        # Keep every key <= 12 chars; clients must not infer playability from
+        # endpoint reachability alone.
+        has_adapter = bool(item.get("adapter", False))
+        rows.append({
+            "id": pid, "name": name, "en": int(bool(item.get("enabled", True) and state == "ok" and has_adapter)),
+            "cat": int(bool(item.get("catalog", False))), "room": int(bool(item.get("rooms", False))),
+            "play": int(bool(item.get("play", False))), "adult": int(bool(item.get("adult", False))),
+            "probe": state, "chk": int(time.time()), "adp": int(has_adapter),
+        })
+    return rows, stats
+
+
 def main() -> int:
     global RATING_POLICY, FEED_RATINGS, VOD_DISPLAY_MODE
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
@@ -1749,6 +1803,17 @@ def main() -> int:
     reasons = {kind: refresh_reason(previous_report, kind, floor, now, scheduled,
                                    (OUTPUT / ("vod.json" if kind == "vod" else kind + ".m3u")).is_file())
                for kind, floor in (("vod", vod_min), ("television", tv_min), ("live", live_min))}
+    # Platform entry-point health is independent from IPTV and VOD refreshes.
+    try:
+        platforms, platform_status = collect_platforms(config)
+        if platforms:
+            publish("platforms.json", {"ver": 1, "at": int(now.timestamp()),
+                                       "items": platforms, "stat": platform_status})
+            results["platforms"] = platform_status | {"outcome": "complete"}
+            errors.pop("platforms", None)
+    except Exception as error:
+        errors["platforms"] = f"{type(error).__name__}: {error}"
+        log("platforms", "", errors["platforms"])
     if not television_only and reasons["vod"]:
         try:
             vod, status = collect_vod(config, max_bytes, depth, children, limits)
