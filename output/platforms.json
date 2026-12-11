@@ -1,53 +1,53 @@
 {
   "ver": 1,
-  "at": 1796956890,
+  "at": 1796973606,
   "items": [
     {
       "id": "bilibili",
       "name": "哔哩哔哩",
-      "en": 0,
+      "en": 1,
       "cat": 1,
       "room": 1,
       "play": 1,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956801,
+      "probe": "ok",
+      "chk": 1796973606,
       "adp": 1
     },
     {
       "id": "douyu",
       "name": "斗鱼",
-      "en": 0,
+      "en": 1,
       "cat": 1,
       "room": 1,
       "play": 1,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956802,
+      "probe": "ok",
+      "chk": 1796973608,
       "adp": 1
     },
     {
       "id": "huya",
       "name": "虎牙",
-      "en": 0,
+      "en": 1,
       "cat": 1,
       "room": 1,
       "play": 1,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956802,
+      "probe": "ok",
+      "chk": 1796973608,
       "adp": 1
     },
     {
       "id": "douyin",
       "name": "抖音",
-      "en": 0,
+      "en": 1,
       "cat": 1,
       "room": 1,
       "play": 1,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956803,
+      "probe": "ok",
+      "chk": 1796973611,
       "adp": 1
     },
     {
@@ -58,8 +58,8 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956803,
+      "probe": "ok",
+      "chk": 1796973614,
       "adp": 0
     },
     {
@@ -70,68 +70,68 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956804,
+      "probe": "ok",
+      "chk": 1796973616,
       "adp": 0
     },
     {
       "id": "cc",
       "name": "网易CC",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956806,
-      "adp": 0
+      "chk": 1796973618,
+      "adp": 1
     },
     {
       "id": "acfun",
       "name": "AcFun",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "en": 1,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956806,
-      "adp": 0
+      "probe": "ok",
+      "chk": 1796973620,
+      "adp": 1
     },
     {
       "id": "missevan",
       "name": "猫耳FM",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956807,
-      "adp": 0
+      "chk": 1796973621,
+      "adp": 1
     },
     {
       "id": "inke",
       "name": "映客",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956807,
-      "adp": 0
+      "chk": 1796973622,
+      "adp": 1
     },
     {
       "id": "kilakila",
       "name": "克拉克拉",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956808,
+      "chk": 1796973624,
       "adp": 0
     },
     {
@@ -142,56 +142,56 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956809,
+      "probe": "ok",
+      "chk": 1796973625,
       "adp": 0
     },
     {
       "id": "weibo",
       "name": "微博直播",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956810,
+      "chk": 1796973627,
       "adp": 0
     },
     {
       "id": "jdlive",
       "name": "京东直播",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956812,
+      "chk": 1796973629,
       "adp": 0
     },
     {
       "id": "kugoulive",
       "name": "酷狗直播",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956820,
+      "chk": 1796973631,
       "adp": 0
     },
     {
       "id": "baidulive",
       "name": "百度直播",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956822,
+      "chk": 1796973633,
       "adp": 0
     },
     {
@@ -202,20 +202,20 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956822,
+      "probe": "ok",
+      "chk": 1796973634,
       "adp": 0
     },
     {
       "id": "looklive",
       "name": "LOOK直播",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956824,
+      "chk": 1796973635,
       "adp": 0
     },
     {
@@ -226,8 +226,8 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956829,
+      "probe": "ok",
+      "chk": 1796973635,
       "adp": 0
     },
     {
@@ -238,8 +238,8 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956836,
+      "probe": "ok",
+      "chk": 1796973636,
       "adp": 0
     },
     {
@@ -250,8 +250,8 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956836,
+      "probe": "ok",
+      "chk": 1796973636,
       "adp": 0
     },
     {
@@ -262,33 +262,33 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956836,
+      "probe": "ok",
+      "chk": 1796973636,
       "adp": 0
     },
     {
       "id": "kick",
       "name": "Kick",
-      "en": 1,
+      "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956843,
+      "chk": 1796973637,
       "adp": 0
     },
     {
       "id": "chzzk",
       "name": "CHZZK",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956845,
-      "adp": 0
+      "chk": 1796973638,
+      "adp": 1
     },
     {
       "id": "bigo",
@@ -298,8 +298,8 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956847,
+      "probe": "ok",
+      "chk": 1796973638,
       "adp": 0
     },
     {
@@ -311,32 +311,32 @@
       "play": 0,
       "adult": 0,
       "probe": "fail",
-      "chk": 1796956852,
+      "chk": 1796973638,
       "adp": 0
     },
     {
       "id": "liveme",
       "name": "LiveMe",
-      "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1796956858,
-      "adp": 0
-    },
-    {
-      "id": "showroom",
-      "name": "SHOWROOM",
       "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "empty",
-      "chk": 1796956859,
+      "probe": "ok",
+      "chk": 1796973640,
       "adp": 0
+    },
+    {
+      "id": "showroom",
+      "name": "SHOWROOM",
+      "en": 1,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
+      "adult": 0,
+      "probe": "ok",
+      "chk": 1796973640,
+      "adp": 1
     },
     {
       "id": "niconico",
@@ -346,33 +346,33 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956863,
+      "probe": "ok",
+      "chk": 1796973641,
       "adp": 0
     },
     {
       "id": "picarto",
       "name": "Picarto",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956864,
-      "adp": 0
+      "chk": 1796973641,
+      "adp": 1
     },
     {
       "id": "twitcasting",
       "name": "TwitCasting",
       "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
       "adult": 0,
       "probe": "ok",
-      "chk": 1796956880,
-      "adp": 0
+      "chk": 1796973642,
+      "adp": 1
     },
     {
       "id": "fc2live",
@@ -382,38 +382,38 @@
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956884,
+      "probe": "ok",
+      "chk": 1796973642,
       "adp": 0
     },
     {
       "id": "steambroadcast",
       "name": "Steam直播",
+      "en": 1,
+      "cat": 1,
+      "room": 1,
+      "play": 1,
+      "adult": 0,
+      "probe": "ok",
+      "chk": 1796973643,
+      "adp": 1
+    },
+    {
+      "id": "pandalive",
+      "name": "PandaTV",
       "en": 0,
       "cat": 0,
       "room": 0,
       "play": 0,
       "adult": 0,
-      "probe": "fail",
-      "chk": 1796956888,
-      "adp": 0
-    },
-    {
-      "id": "pandalive",
-      "name": "PandaTV",
-      "en": 1,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
       "probe": "ok",
-      "chk": 1796956890,
+      "chk": 1796973644,
       "adp": 0
     }
   ],
   "stat": {
     "total": 34,
-    "ok": 15,
-    "failed": 19
+    "ok": 33,
+    "failed": 1
   }
 }
