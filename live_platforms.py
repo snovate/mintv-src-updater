@@ -363,5 +363,8 @@ def validate_manifest(manifest):
     if len(normalized) != len(manifest["items"]):
         raise ValueError("DUPLICATE_PLATFORM_ID")
     for supplied, checked in zip(manifest["items"], normalized):
+        if "health" in supplied:
+            import live_health
+            live_health.validate(supplied["health"])
         if supplied.get("capabilities") != checked["capabilities"] or supplied.get("enabled") != checked["enabled"]:
             raise ValueError("CAPABILITY_MISMATCH")

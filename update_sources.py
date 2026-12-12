@@ -1773,10 +1773,14 @@ def collect_platforms(config: dict) -> tuple[list[dict], dict]:
                                                          item.get("sampleRoom", ""))
                 row["ruleProbe"] = {"state": "ok", "counts": counts}
             except Exception as error:
-                row["enabled"] = False
                 row["ruleProbe"] = {"state": "fail", "reason": type(error).__name__}
         rows.append(row)
-    return rows, stats
+    import live_health
+    try:
+        previous = json.loads((OUTPUT / "platforms.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous = None
+    return live_health.attach(rows, previous=previous), stats
 
 
 def platform_rule_request(url, method, body, headers):
