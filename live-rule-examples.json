@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "missevan",
+      "name": "猫耳 FM",
+      "entryUrl": "https://fm.missevan.com",
+      "enabled": false,
+      "connector": {
+        "type": "rules",
+        "rule": {
+          "hosts": ["fm.missevan.com"],
+          "rooms": {
+            "steps": [{
+              "url": "https://fm.missevan.com/api/v2/chatroom/open/list?p=${page}",
+              "checks": {"code": "0", "info.pagination.p": "${page}"},
+              "headers": {"Referer": "https://fm.missevan.com/"}
+            }],
+            "list": "info.Datas",
+            "fields": {
+              "id": "room_id",
+              "title": "name",
+              "owner": "creator_username",
+              "cover": {"path": "cover_url", "transform": "url"},
+              "status": {"path": "status.open", "values": {"0": "offline", "1": "live"}}
+            },
+            "pagination": {"mode": "page", "size": 20}
+          },
+          "play": {
+            "steps": [{
+              "url": "https://fm.missevan.com/api/v2/live/${room}",
+              "checks": {"code": "0", "info.room.room_id": "${room}", "info.room.status.open": "1"}
+            }],
+            "list": "info.room.channel",
+            "singleton": true,
+            "fields": {"url": {"path": "hls_pull_url", "transform": "url"}, "name": {"default": "HLS"}},
+            "streamHeaders": {"Referer": "https://fm.missevan.com/"}
+          }
+        }
+      }
+    }
+  ]
+}

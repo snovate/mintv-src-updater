@@ -1,419 +1,885 @@
 {
-  "ver": 1,
-  "at": 1797001180,
+  "generatedAt": 1797050118,
   "items": [
     {
       "id": "bilibili",
       "name": "哔哩哔哩",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001181,
-      "adp": 1
+      "entryUrl": "https://live.bilibili.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.bilibili.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.bilibili.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050051
     },
     {
       "id": "douyu",
       "name": "斗鱼",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001182,
-      "adp": 1
+      "entryUrl": "https://www.douyu.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.douyu.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.douyu.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050051
     },
     {
       "id": "huya",
       "name": "虎牙",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001182,
-      "adp": 1
+      "entryUrl": "https://www.huya.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.huya.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.huya.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050051
     },
     {
       "id": "douyin",
       "name": "抖音",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001185,
-      "adp": 1
+      "entryUrl": "https://live.douyin.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.douyin.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.douyin.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050052
     },
     {
       "id": "kuaishou",
       "name": "快手",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001189,
-      "adp": 0
+      "entryUrl": "https://live.kuaishou.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.kuaishou.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.kuaishou.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050052
     },
     {
       "id": "yy",
       "name": "YY直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001190,
-      "adp": 0
+      "entryUrl": "https://www.yy.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.yy.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.yy.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050053
     },
     {
       "id": "cc",
       "name": "网易CC",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://cc.163.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://cc.163.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://cc.163.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001192,
-      "adp": 1
+      "checkedAt": 1797050054
     },
     {
       "id": "acfun",
       "name": "AcFun",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001195,
-      "adp": 1
+      "entryUrl": "https://live.acfun.cn/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.acfun.cn/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.acfun.cn/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050054
     },
     {
       "id": "missevan",
       "name": "猫耳FM",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://fm.missevan.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://fm.missevan.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://fm.missevan.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001196,
-      "adp": 1
+      "checkedAt": 1797050054
     },
     {
       "id": "inke",
       "name": "映客",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://www.inke.cn/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.inke.cn/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.inke.cn/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001198,
-      "adp": 1
+      "checkedAt": 1797050055
     },
     {
       "id": "kilakila",
       "name": "克拉克拉",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://www.kilakila.cn/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.kilakila.cn/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.kilakila.cn/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001200,
-      "adp": 0
+      "checkedAt": 1797050055
     },
     {
       "id": "xiaohongshu",
       "name": "小红书",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001202,
-      "adp": 0
+      "entryUrl": "https://www.xiaohongshu.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.xiaohongshu.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.xiaohongshu.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050056
     },
     {
       "id": "weibo",
       "name": "微博直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://weibo.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://weibo.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://weibo.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001205,
-      "adp": 0
+      "checkedAt": 1797050057
     },
     {
       "id": "jdlive",
       "name": "京东直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://lives.jd.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://lives.jd.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://lives.jd.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001207,
-      "adp": 0
+      "checkedAt": 1797050057
     },
     {
       "id": "kugoulive",
       "name": "酷狗直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://fanxing.kugou.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://fanxing.kugou.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://fanxing.kugou.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001210,
-      "adp": 0
+      "checkedAt": 1797050059
     },
     {
       "id": "baidulive",
       "name": "百度直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://live.baidu.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.baidu.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.baidu.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001212,
-      "adp": 0
+      "checkedAt": 1797050059
     },
     {
       "id": "sixroom",
       "name": "六间房",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001213,
-      "adp": 0
+      "entryUrl": "https://v.6.cn/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://v.6.cn/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://v.6.cn/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050060
     },
     {
       "id": "looklive",
       "name": "LOOK直播",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://look.163.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://look.163.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://look.163.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001215,
-      "adp": 0
+      "checkedAt": 1797050061
     },
     {
       "id": "twitch",
       "name": "Twitch",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001215,
-      "adp": 0
+      "entryUrl": "https://www.twitch.tv/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.twitch.tv/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.twitch.tv/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050065
     },
     {
       "id": "soop",
       "name": "SOOP Live",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://www.sooplive.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.sooplive.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.sooplive.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001215,
-      "adp": 0
+      "checkedAt": 1797050067
     },
     {
       "id": "youtube",
       "name": "YouTube Live",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001216,
-      "adp": 0
+      "entryUrl": "https://www.youtube.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.youtube.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.youtube.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050068
     },
     {
       "id": "tiktok",
       "name": "TikTok LIVE",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001217,
-      "adp": 0
+      "entryUrl": "https://www.tiktok.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.tiktok.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.tiktok.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050072
     },
     {
       "id": "kick",
       "name": "Kick",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://kick.com/",
+      "enabled": false,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [],
+      "adult": false,
+      "entries": [
+        "https://kick.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://kick.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001217,
-      "adp": 0
+      "checkedAt": 1797050078
     },
     {
       "id": "chzzk",
       "name": "CHZZK",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://chzzk.naver.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://chzzk.naver.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://chzzk.naver.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001218,
-      "adp": 1
+      "checkedAt": 1797050079
     },
     {
       "id": "bigo",
       "name": "Bigo Live",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001219,
-      "adp": 0
+      "entryUrl": "https://www.bigo.tv/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.bigo.tv/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.bigo.tv/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050083
     },
     {
       "id": "seventeenlive",
       "name": "17LIVE",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://17.live/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://17.live/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://17.live/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "fail",
-      "chk": 1797001219,
-      "adp": 0
+      "checkedAt": 1797050087
     },
     {
       "id": "liveme",
       "name": "LiveMe",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://liveme.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://liveme.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://liveme.com/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001221,
-      "adp": 0
+      "checkedAt": 1797050092
     },
     {
       "id": "showroom",
       "name": "SHOWROOM",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001222,
-      "adp": 1
+      "entryUrl": "https://www.showroom-live.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.showroom-live.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.showroom-live.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "empty",
+      "checkedAt": 1797050094
     },
     {
       "id": "niconico",
       "name": "niconico",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001223,
-      "adp": 0
+      "entryUrl": "https://live.nicovideo.jp/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.nicovideo.jp/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.nicovideo.jp/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050098
     },
     {
       "id": "picarto",
       "name": "Picarto",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://picarto.tv/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://picarto.tv/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://picarto.tv/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001223,
-      "adp": 1
+      "checkedAt": 1797050100
     },
     {
       "id": "twitcasting",
       "name": "TwitCasting",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
+      "entryUrl": "https://twitcasting.tv/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://twitcasting.tv/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://twitcasting.tv/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001225,
-      "adp": 1
+      "checkedAt": 1797050109
     },
     {
       "id": "fc2live",
       "name": "FC2 Live",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001226,
-      "adp": 0
+      "entryUrl": "https://live.fc2.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://live.fc2.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://live.fc2.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050113
     },
     {
       "id": "steambroadcast",
       "name": "Steam直播",
-      "en": 1,
-      "cat": 1,
-      "room": 1,
-      "play": 1,
-      "adult": 0,
-      "probe": "ok",
-      "chk": 1797001226,
-      "adp": 1
+      "entryUrl": "https://steamcommunity.com/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://steamcommunity.com/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://steamcommunity.com/",
+          "kind": "homepage"
+        }
+      ],
+      "probe": "fail",
+      "checkedAt": 1797050117
     },
     {
       "id": "pandalive",
       "name": "PandaTV",
-      "en": 0,
-      "cat": 0,
-      "room": 0,
-      "play": 0,
-      "adult": 0,
+      "entryUrl": "https://www.pandalive.co.kr/",
+      "enabled": true,
+      "connector": {
+        "type": "native"
+      },
+      "capabilities": [
+        "categories",
+        "rooms",
+        "play"
+      ],
+      "adult": false,
+      "entries": [
+        "https://www.pandalive.co.kr/"
+      ],
+      "entryTypes": [
+        {
+          "url": "https://www.pandalive.co.kr/",
+          "kind": "homepage"
+        }
+      ],
       "probe": "ok",
-      "chk": 1797001228,
-      "adp": 0
+      "checkedAt": 1797050118
     }
   ],
-  "stat": {
+  "stats": {
     "total": 34,
-    "ok": 33,
-    "failed": 1
+    "ok": 16,
+    "failed": 18,
+    "excludedMediaOrPlaylists": 0
   }
 }

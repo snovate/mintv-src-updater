@@ -17,6 +17,7 @@ on:
     paths:
       - "sources.json"
       - "update_sources.py"
+      - "live_platforms.py"
       - "vod_categories.py"
       - "vod_wire.py"
       - "content_policy.py"
@@ -72,9 +73,8 @@ jobs:
           limits = json.loads(Path("sources.json").read_text(encoding="utf-8"))["limits"]
           if (root / "platforms.json").is_file():
               platforms = json.loads((root / "platforms.json").read_text(encoding="utf-8"))
-              assert platforms.get("ver") == 1
-              assert isinstance(platforms.get("items"), list)
-              assert all(all(len(str(key)) <= 12 for key in row) for row in platforms["items"])
+              import live_platforms
+              live_platforms.validate_manifest(platforms)
               assert all(row.get("probe") in ("ok", "fail", "empty", "disabled")
                          for row in platforms["items"])
           if (root / "vod.json").is_file():

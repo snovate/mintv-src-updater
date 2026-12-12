@@ -30,6 +30,7 @@ from contextvars import ContextVar
 from content_policy import classify, feed_hint, allocate, counts
 import catalog_crypto
 import television_quality
+import live_platforms
 TELEVISION_METRICS = {}
 
 ACTIVE_RATING = ContextVar("active_rating", default=None)
@@ -1636,6 +1637,8 @@ def validate_output(name: str, data: bytes) -> None:
                 raise ValueError("vod.json: refusing empty catalog")
         finally:
             ACTIVE_RATING.reset(token)
+    elif name == "platforms.json":
+        live_platforms.validate_manifest(json.loads(data))
     elif name in ("television.m3u", "live.m3u"):
         if not parse_playlist(data.decode("utf-8-sig"), name, True):
             raise ValueError(f"{name}: refusing empty playlist")
@@ -1734,14 +1737,21 @@ def collect_platforms(config: dict) -> tuple[list[dict], dict]:
     """
     rows: list[dict] = []
     stats = {"total": 0, "ok": 0, "failed": 0}
-    for item in config.get("platforms", []):
-        if not isinstance(item, dict):
-            continue
-        pid = str(item.get("id", "")).strip()
-        name = str(item.get("name", "")).strip()
-        url = str(item.get("url", "")).strip()
-        if not pid or not name:
-            continue
+    expanded = dict(config)
+    discoveries = list(config.get("platformDiscoveries", []))
+    for address in config.get("platformFeeds", []):
+        if not public_http_url(address):
+            raise ValueError("INVALID_PLATFORM_FEED")
+        body, _ = fetch(address, 2 * 1024 * 1024)
+        feed = json.loads(body)
+        if not isinstance(feed, dict) or not isinstance(feed.get("items"), list):
+            raise ValueError("INVALID_PLATFORM_FEED")
+        discoveries.extend(feed["items"])
+    expanded["platformDiscoveries"] = discoveries
+    expanded, excluded = live_platforms.prepare_discoveries(expanded)
+    stats["excludedMediaOrPlaylists"] = len(excluded)
+    for item in live_platforms.normalize(expanded):
+        pid, url = item["id"], item["entryUrl"]
         stats["total"] += 1
         state = "disabled"
         if url and public_http_url(url):
@@ -1755,16 +1765,35 @@ def collect_platforms(config: dict) -> tuple[list[dict], dict]:
             stats["ok"] += 1
         else:
             stats["failed"] += 1
-        # Keep every key <= 12 chars; clients must not infer playability from
-        # endpoint reachability alone.
-        has_adapter = bool(item.get("adapter", False))
-        rows.append({
-            "id": pid, "name": name, "en": int(bool(item.get("enabled", True) and state == "ok" and has_adapter)),
-            "cat": int(bool(item.get("catalog", False))), "room": int(bool(item.get("rooms", False))),
-            "play": int(bool(item.get("play", False))), "adult": int(bool(item.get("adult", False))),
-            "probe": state, "chk": int(time.time()), "adp": int(has_adapter),
-        })
+        # Homepage reachability is diagnostic; it must not disable a working native API.
+        row = item | {"probe": state, "checkedAt": int(time.time())}
+        if item["connector"]["type"] == "rules" and item["enabled"]:
+            try:
+                counts = live_platforms.inspect_directory(item["connector"]["rule"], platform_rule_request,
+                                                         item.get("sampleRoom", ""))
+                row["ruleProbe"] = {"state": "ok", "counts": counts}
+            except Exception as error:
+                row["enabled"] = False
+                row["ruleProbe"] = {"state": "fail", "reason": type(error).__name__}
+        rows.append(row)
     return rows, stats
+
+
+def platform_rule_request(url, method, body, headers):
+    if not public_http_url(url):
+        raise ValueError("INVALID_RULE_REQUEST")
+    validate_public_resolution(url)
+    request = urllib.request.Request(request_url(url), data=body, method=method,
+                                     headers={"User-Agent": UA} | headers)
+    # Rule requests do not follow redirects outside the rule's declared host set.
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *args, **kwargs):
+            return None
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=8) as response:
+        payload = response.read(2 * 1024 * 1024 + 1)
+        if len(payload) > 2 * 1024 * 1024:
+            raise ValueError("RULE_RESPONSE_TOO_LARGE")
+        return json.loads(payload)
 
 
 def main() -> int:
@@ -1805,10 +1834,11 @@ def main() -> int:
                for kind, floor in (("vod", vod_min), ("television", tv_min), ("live", live_min))}
     # Platform entry-point health is independent from IPTV and VOD refreshes.
     try:
-        platforms, platform_status = collect_platforms(config)
-        if platforms:
-            publish("platforms.json", {"ver": 1, "at": int(now.timestamp()),
-                                       "items": platforms, "stat": platform_status})
+        if any(key in config for key in ("platforms", "platformDiscoveries", "platformFeeds")):
+            platforms, platform_status = collect_platforms(config)
+            manifest = {"generatedAt": int(now.timestamp()), "items": platforms, "stats": platform_status}
+            live_platforms.validate_manifest(manifest)
+            publish("platforms.json", manifest)
             results["platforms"] = platform_status | {"outcome": "complete"}
             errors.pop("platforms", None)
     except Exception as error:
