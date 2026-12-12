@@ -62,7 +62,8 @@ def attach(rows, report=None, previous=None, now=None):
             # Re-publishing one report is not a second failure/success round.
             if checked > health["checkedAt"]:
                 same_adapter = health["adapterVersion"] == sample.get("adapterVersion", "")
-                recent = health["expiresAt"] >= checked and same_adapter
+                recent = (health["expiresAt"] >= checked and same_adapter
+                          and health["region"] == sample.get("region", ""))
                 failed = (caps["rooms"] in ("fail", "empty") or caps["playResolve"] == "fail"
                           or caps["media"] == "fail")
                 complete = caps["media"] == "ok" and all(

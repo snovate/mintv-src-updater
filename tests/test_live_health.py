@@ -51,6 +51,13 @@ class LiveHealthTests(unittest.TestCase):
         next_row = self.round(200, previous={"items": first}, adapter="new")[0]
         self.assertEqual(1, next_row["health"]["consecutiveFailures"])
 
+    def test_region_change_resets_failures(self):
+        first = self.round(100)
+        report = self.sample(200)
+        report["platforms"][0]["region"] = "other-region"
+        next_row = health.attach(self.rows, report, {"items": first}, now=200)[0]
+        self.assertEqual(1, next_row["health"]["consecutiveFailures"])
+
     def test_missing_sample_runtime_and_region_remain_unknown(self):
         for result in ("sample_required", "runtime_limited", "region_required", "login_required"):
             row = self.round(100, result)[0]
