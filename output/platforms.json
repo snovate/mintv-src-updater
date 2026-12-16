@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797408154,
+  "generatedAt": 1797435489,
   "items": [
     {
       "id": "bilibili",
@@ -28,8 +28,8 @@
       "checkedAt": 1797408155,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393345,
-        "expiresAt": 1797422145,
+        "checkedAt": 1797435452,
+        "expiresAt": 1797464252,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -72,8 +72,8 @@
       "checkedAt": 1797408156,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393345,
-        "expiresAt": 1797422145,
+        "checkedAt": 1797435452,
+        "expiresAt": 1797464252,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -115,18 +115,18 @@
       "probe": "ok",
       "checkedAt": 1797408156,
       "health": {
-        "state": "partial",
-        "checkedAt": 1797393345,
-        "expiresAt": 1797422145,
+        "state": "available",
+        "checkedAt": 1797435452,
+        "expiresAt": 1797464252,
         "capabilities": {
-          "categories": "empty",
+          "categories": "ok",
           "rooms": "ok",
           "pagination": "ok",
           "playResolve": "ok",
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 0,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
@@ -160,8 +160,8 @@
       "checkedAt": 1797408158,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393345,
-        "expiresAt": 1797422145,
+        "checkedAt": 1797435452,
+        "expiresAt": 1797464252,
         "capabilities": {
           "categories": "fail",
           "rooms": "ok",
@@ -204,8 +204,8 @@
       "checkedAt": 1797408161,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393348,
-        "expiresAt": 1797422148,
+        "checkedAt": 1797435455,
+        "expiresAt": 1797464255,
         "capabilities": {
           "categories": "ok",
           "rooms": "empty",
@@ -248,8 +248,8 @@
       "checkedAt": 1797408164,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393349,
-        "expiresAt": 1797422149,
+        "checkedAt": 1797435456,
+        "expiresAt": 1797464256,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -292,8 +292,8 @@
       "checkedAt": 1797408166,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393352,
-        "expiresAt": 1797422152,
+        "checkedAt": 1797435460,
+        "expiresAt": 1797464260,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -335,22 +335,22 @@
       "probe": "ok",
       "checkedAt": 1797408169,
       "health": {
-        "state": "partial",
-        "checkedAt": 1797393352,
-        "expiresAt": 1797422152,
+        "state": "available",
+        "checkedAt": 1797435461,
+        "expiresAt": 1797464261,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
-          "pagination": "not_applicable",
+          "pagination": "ok",
           "playResolve": "ok",
-          "media": "fail"
+          "media": "ok"
         },
-        "consecutiveFailures": 1,
-        "consecutiveSuccesses": 0,
+        "consecutiveFailures": 0,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PLAYBACK_NOT_VERIFIED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -380,8 +380,8 @@
       "checkedAt": 1797408170,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393353,
-        "expiresAt": 1797422153,
+        "checkedAt": 1797435462,
+        "expiresAt": 1797464262,
         "capabilities": {
           "categories": "fail",
           "rooms": "ok",
@@ -424,8 +424,8 @@
       "checkedAt": 1797408171,
       "health": {
         "state": "available",
-        "checkedAt": 1797393354,
-        "expiresAt": 1797422154,
+        "checkedAt": 1797435463,
+        "expiresAt": 1797464263,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -468,8 +468,8 @@
       "checkedAt": 1797408172,
       "health": {
         "state": "available",
-        "checkedAt": 1797393357,
-        "expiresAt": 1797422157,
+        "checkedAt": 1797435465,
+        "expiresAt": 1797464265,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -510,8 +510,8 @@
       "checkedAt": 1797408174,
       "health": {
         "state": "unverified",
-        "checkedAt": 1797393358,
-        "expiresAt": 1797422158,
+        "checkedAt": 1797435466,
+        "expiresAt": 1797464266,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -554,8 +554,8 @@
       "checkedAt": 1797408177,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393358,
-        "expiresAt": 1797422158,
+        "checkedAt": 1797435466,
+        "expiresAt": 1797464266,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -597,22 +597,22 @@
       "probe": "ok",
       "checkedAt": 1797408178,
       "health": {
-        "state": "partial",
-        "checkedAt": 1797393358,
-        "expiresAt": 1797422158,
+        "state": "available",
+        "checkedAt": 1797435468,
+        "expiresAt": 1797464268,
         "capabilities": {
           "categories": "ok",
-          "rooms": "empty",
-          "pagination": "not_applicable",
-          "playResolve": "not_run",
-          "media": "not_run"
+          "rooms": "ok",
+          "pagination": "ok",
+          "playResolve": "ok",
+          "media": "ok"
         },
-        "consecutiveFailures": 1,
-        "consecutiveSuccesses": 0,
+        "consecutiveFailures": 0,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "NO_LIVE_SAMPLE"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -642,8 +642,8 @@
       "checkedAt": 1797408179,
       "health": {
         "state": "available",
-        "checkedAt": 1797393359,
-        "expiresAt": 1797422159,
+        "checkedAt": 1797435469,
+        "expiresAt": 1797464269,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -686,8 +686,8 @@
       "checkedAt": 1797408181,
       "health": {
         "state": "available",
-        "checkedAt": 1797393360,
-        "expiresAt": 1797422160,
+        "checkedAt": 1797435471,
+        "expiresAt": 1797464271,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -730,8 +730,8 @@
       "checkedAt": 1797408181,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393362,
-        "expiresAt": 1797422162,
+        "checkedAt": 1797435471,
+        "expiresAt": 1797464271,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -774,8 +774,8 @@
       "checkedAt": 1797408183,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393363,
-        "expiresAt": 1797422163,
+        "checkedAt": 1797435472,
+        "expiresAt": 1797464272,
         "capabilities": {
           "categories": "ok",
           "rooms": "empty",
@@ -818,8 +818,8 @@
       "checkedAt": 1797408184,
       "health": {
         "state": "unverified",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435474,
+        "expiresAt": 1797464274,
         "capabilities": {
           "categories": "fail",
           "rooms": "fail",
@@ -862,8 +862,8 @@
       "checkedAt": 1797408184,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435475,
+        "expiresAt": 1797464275,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -904,8 +904,8 @@
       "checkedAt": 1797408184,
       "health": {
         "state": "unverified",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435475,
+        "expiresAt": 1797464275,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -946,8 +946,8 @@
       "checkedAt": 1797408185,
       "health": {
         "state": "unverified",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435475,
+        "expiresAt": 1797464275,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -986,8 +986,8 @@
       "checkedAt": 1797408186,
       "health": {
         "state": "disabled",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435475,
+        "expiresAt": 1797464275,
         "capabilities": {
           "categories": "not_run",
           "rooms": "not_run",
@@ -1030,8 +1030,8 @@
       "checkedAt": 1797408187,
       "health": {
         "state": "available",
-        "checkedAt": 1797393364,
-        "expiresAt": 1797422164,
+        "checkedAt": 1797435475,
+        "expiresAt": 1797464275,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1074,8 +1074,8 @@
       "checkedAt": 1797408187,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393368,
-        "expiresAt": 1797422168,
+        "checkedAt": 1797435477,
+        "expiresAt": 1797464277,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1118,8 +1118,8 @@
       "checkedAt": 1797408187,
       "health": {
         "state": "available",
-        "checkedAt": 1797393369,
-        "expiresAt": 1797422169,
+        "checkedAt": 1797435478,
+        "expiresAt": 1797464278,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1162,8 +1162,8 @@
       "checkedAt": 1797408189,
       "health": {
         "state": "available",
-        "checkedAt": 1797393369,
-        "expiresAt": 1797422169,
+        "checkedAt": 1797435480,
+        "expiresAt": 1797464280,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1206,8 +1206,8 @@
       "checkedAt": 1797408190,
       "health": {
         "state": "available",
-        "checkedAt": 1797393370,
-        "expiresAt": 1797422170,
+        "checkedAt": 1797435480,
+        "expiresAt": 1797464280,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1250,8 +1250,8 @@
       "checkedAt": 1797408191,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393371,
-        "expiresAt": 1797422171,
+        "checkedAt": 1797435480,
+        "expiresAt": 1797464280,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -1294,8 +1294,8 @@
       "checkedAt": 1797408191,
       "health": {
         "state": "available",
-        "checkedAt": 1797393371,
-        "expiresAt": 1797422171,
+        "checkedAt": 1797435481,
+        "expiresAt": 1797464281,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1338,8 +1338,8 @@
       "checkedAt": 1797408193,
       "health": {
         "state": "available",
-        "checkedAt": 1797393372,
-        "expiresAt": 1797422172,
+        "checkedAt": 1797435481,
+        "expiresAt": 1797464281,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1382,8 +1382,8 @@
       "checkedAt": 1797408194,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393373,
-        "expiresAt": 1797422173,
+        "checkedAt": 1797435482,
+        "expiresAt": 1797464282,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1425,18 +1425,18 @@
       "probe": "ok",
       "checkedAt": 1797408194,
       "health": {
-        "state": "available",
-        "checkedAt": 1797393373,
-        "expiresAt": 1797422173,
+        "state": "partial",
+        "checkedAt": 1797435484,
+        "expiresAt": 1797464284,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
-          "pagination": "ok",
+          "pagination": "fail",
           "playResolve": "ok",
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 1,
+        "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
@@ -1470,8 +1470,8 @@
       "checkedAt": 1797408195,
       "health": {
         "state": "partial",
-        "checkedAt": 1797393374,
-        "expiresAt": 1797422174,
+        "checkedAt": 1797435484,
+        "expiresAt": 1797464284,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1490,8 +1490,12 @@
   ],
   "stats": {
     "total": 34,
-    "ok": 33,
-    "failed": 1,
-    "excludedMediaOrPlaylists": 0
+    "healthStates": {
+      "available": 13,
+      "disabled": 1,
+      "partial": 16,
+      "temporarily_unavailable": 0,
+      "unverified": 4
+    }
   }
 }
