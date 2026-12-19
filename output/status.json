@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:20:25.542010+00:00",
+  "updatedAt": "2026-12-19T12:16:10.836636+00:00",
   "results": {
     "vod": {
       "updatedAt": "2026-12-18T17:44:02.920934+00:00",
@@ -49,42 +49,42 @@
       "ratingErrors": {}
     },
     "live": {
-      "updatedAt": "2026-12-19T06:20:25.005461+00:00",
-      "candidateRoutes": 3450,
+      "updatedAt": "2026-12-19T12:16:10.432311+00:00",
+      "candidateRoutes": 4077,
       "previousRoutes": 3000,
-      "previousAvailableRoutes": 2998,
+      "previousAvailableRoutes": 2919,
       "recentlyVerifiedRoutesReused": 0,
       "historicalRoutesRechecked": 3000,
       "historicalRoutesDeferredByCooldown": 0,
-      "freshCandidates": 450,
-      "freshProbedRoutes": 450,
-      "freshActuallyProbedRoutes": 450,
+      "freshCandidates": 1077,
+      "freshProbedRoutes": 1077,
+      "freshActuallyProbedRoutes": 1077,
       "freshProbeSkippedByCooldown": 0,
-      "freshAvailableRoutes": 149,
+      "freshAvailableRoutes": 233,
       "freshProbeSkippedByBudget": 0,
       "channelRoutes": 3000,
-      "channels": 1919,
+      "channels": 1944,
       "requiredChannelCoverage": null,
       "routeCoverage": null,
       "videoFrameDecodePassedRoutes": null,
       "availableCount": 3000,
       "pendingCount": 0,
       "belowMinimum": false,
-      "addedCount": 123,
-      "retiredOrReplacedCount": 123,
+      "addedCount": 199,
+      "retiredOrReplacedCount": 199,
       "outcome": "partial",
       "qualityLimits": null,
       "verificationScope": "transport-sample",
       "retainedLastGoodCandidates": 3000,
-      "retiredOrReplacedPreviousRoutes": 2,
+      "retiredOrReplacedPreviousRoutes": 81,
       "minimumRequired": 1000,
       "maximumAllowed": 3000,
       "maximumRoutesPerChannel": 5,
       "feedCount": 2,
       "failedFeeds": 0,
-      "elapsedMs": 186049,
-      "version": "54e17ac2e5955469",
-      "contentSha256": "54e17ac2e5955469bb1735dc692a5b8e456a4d00aa157f9b4143a96716fe0529",
+      "elapsedMs": 258070,
+      "version": "4869d16e91b6eb08",
+      "contentSha256": "4869d16e91b6eb08ce13b0c12b34aea088ad6c40671ff39bc8b4b93fc94b8619",
       "ratingCounts": {
         "noadult": {
           "count": 3000,
@@ -114,61 +114,61 @@
       },
       "ratingReports": {
         "noadult": {
-          "updatedAt": "2026-12-19T06:20:22.475555+00:00",
-          "candidateRoutes": 3450,
+          "updatedAt": "2026-12-19T12:16:08.134682+00:00",
+          "candidateRoutes": 4077,
           "previousRoutes": 3000,
-          "previousAvailableRoutes": 2998,
+          "previousAvailableRoutes": 2919,
           "recentlyVerifiedRoutesReused": 0,
           "historicalRoutesRechecked": 3000,
           "historicalRoutesDeferredByCooldown": 0,
-          "freshCandidates": 450,
-          "freshProbedRoutes": 450,
-          "freshActuallyProbedRoutes": 450,
+          "freshCandidates": 1077,
+          "freshProbedRoutes": 1077,
+          "freshActuallyProbedRoutes": 1077,
           "freshProbeSkippedByCooldown": 0,
-          "freshAvailableRoutes": 149,
+          "freshAvailableRoutes": 233,
           "freshProbeSkippedByBudget": 0,
           "channelRoutes": 3000,
-          "channels": 1919,
+          "channels": 1944,
           "requiredChannelCoverage": null,
           "routeCoverage": null,
           "videoFrameDecodePassedRoutes": null,
           "availableCount": 3000,
           "pendingCount": 0,
           "belowMinimum": false,
-          "addedCount": 123,
-          "retiredOrReplacedCount": 123,
+          "addedCount": 199,
+          "retiredOrReplacedCount": 199,
           "outcome": "partial",
           "qualityLimits": null,
           "verificationScope": "transport-sample",
           "retainedLastGoodCandidates": 3000,
-          "retiredOrReplacedPreviousRoutes": 2,
+          "retiredOrReplacedPreviousRoutes": 81,
           "minimumRequired": 1000,
           "maximumAllowed": 3000,
           "maximumRoutesPerChannel": 5,
           "feedCount": 2,
           "failedFeeds": 0,
-          "elapsedMs": 186049,
-          "version": "7a11a4d9a7decc78",
-          "contentSha256": "7a11a4d9a7decc7896830ca3628e8aed9f8b2bf8180115b0afa6c12c99132abe"
+          "elapsedMs": 258070,
+          "version": "ae8f5fcfbdc4cda5",
+          "contentSha256": "ae8f5fcfbdc4cda5a4ff62de4e93ee5d8d2aef1e1672f97ed0113b355a9c01c5"
         }
       }
     },
     "television": {
-      "updatedAt": "2026-12-19T06:17:16.370004+00:00",
-      "candidateRoutes": 3814,
-      "previousRoutes": 101,
-      "previousAvailableRoutes": 64,
-      "recentlyVerifiedRoutesReused": 38,
-      "historicalRoutesRechecked": 57,
+      "updatedAt": "2026-12-19T12:11:50.029672+00:00",
+      "candidateRoutes": 3813,
+      "previousRoutes": 96,
+      "previousAvailableRoutes": 63,
+      "recentlyVerifiedRoutesReused": 50,
+      "historicalRoutesRechecked": 39,
       "historicalRoutesDeferredByCooldown": 0,
-      "freshCandidates": 3713,
-      "freshProbedRoutes": 3713,
-      "freshActuallyProbedRoutes": 18,
-      "freshProbeSkippedByCooldown": 3643,
-      "freshAvailableRoutes": 4,
+      "freshCandidates": 3717,
+      "freshProbedRoutes": 3717,
+      "freshActuallyProbedRoutes": 24,
+      "freshProbeSkippedByCooldown": 3642,
+      "freshAvailableRoutes": 5,
       "freshProbeSkippedByBudget": 0,
-      "channelRoutes": 77,
-      "channels": 71,
+      "channelRoutes": 78,
+      "channels": 73,
       "requiredChannelCoverage": {
         "required": [
           "cctv1",
@@ -214,24 +214,12 @@
         "targetPerChannel": 5,
         "channelsWithTarget": 0,
         "channelsBelowTarget": {
-          "东南卫视": {
-            "playable": 0,
-            "candidates": 11
-          },
-          "东方卫视4k": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "东森美洲卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
           "海峡卫视": {
             "playable": 1,
             "candidates": 3
           },
           "baichengtv": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "brtvkakuchildrenschannel": {
@@ -263,7 +251,7 @@
             "candidates": 1
           },
           "harbincomprehensivenewschannel": {
-            "playable": 1,
+            "playable": 2,
             "candidates": 2
           },
           "harbinmoviechannel": {
@@ -273,10 +261,6 @@
           "jiangsupublicnewschannel": {
             "playable": 1,
             "candidates": 2
-          },
-          "lanzhoucomprehensivenewschannel": {
-            "playable": 0,
-            "candidates": 1
           },
           "lanzhouculturetourismchannel": {
             "playable": 1,
@@ -291,6 +275,10 @@
             "candidates": 2
           },
           "sipingtv": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "tvbsasia": {
             "playable": 1,
             "candidates": 1
           },
@@ -310,14 +298,6 @@
             "playable": 1,
             "candidates": 1
           },
-          "xizangtvtibetan": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "yichangsanxiageneralchannel": {
-            "playable": 0,
-            "candidates": 1
-          },
           "东丰综合": {
             "playable": 1,
             "candidates": 1
@@ -327,15 +307,11 @@
             "candidates": 1
           },
           "亚洲新闻": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "伊拉克sharqiyanews": {
             "playable": 1,
-            "candidates": 1
-          },
-          "兵团五师双河影": {
-            "playable": 0,
             "candidates": 1
           },
           "农安新闻综合": {
@@ -382,36 +358,28 @@
             "playable": 1,
             "candidates": 1
           },
-          "嵊州新闻综合": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "平湖新闻综合": {
+          "嵊州综合": {
             "playable": 1,
             "candidates": 1
           },
-          "延边新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "延边新闻综合geoblocked": {
+          "平湖新闻综合": {
             "playable": 0,
             "candidates": 1
           },
           "敦化一套": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
+          },
+          "新加坡中文台": {
+            "playable": 1,
+            "candidates": 1
           },
           "有線新聞": {
-            "playable": 2,
-            "candidates": 2
-          },
-          "東森美洲": {
             "playable": 0,
             "candidates": 2
           },
-          "東森超視345": {
-            "playable": 0,
+          "有线新闻台": {
+            "playable": 1,
             "candidates": 1
           },
           "松原新闻综合": {
@@ -442,6 +410,10 @@
             "playable": 1,
             "candidates": 2
           },
+          "民视新闻台": {
+            "playable": 1,
+            "candidates": 2
+          },
           "汪清综合": {
             "playable": 1,
             "candidates": 1
@@ -450,12 +422,8 @@
             "playable": 1,
             "candidates": 1
           },
-          "泰国astvnews1": {
-            "playable": 0,
-            "candidates": 1
-          },
           "浙江青田": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "珲春新闻综合": {
@@ -478,16 +446,8 @@
             "playable": 1,
             "candidates": 1
           },
-          "福州广播电视台都市生活频道fztv3": {
-            "playable": 0,
-            "candidates": 1
-          },
           "福州电视台少儿频道fztv少儿": {
             "playable": 1,
-            "candidates": 1
-          },
-          "舒兰新闻综合": {
-            "playable": 0,
             "candidates": 1
           },
           "荣昌综合": {
@@ -506,15 +466,99 @@
             "playable": 1,
             "candidates": 1
           },
-          "通化县综合": {
-            "playable": 0,
-            "candidates": 1
-          },
           "通化新闻": {
             "playable": 1,
             "candidates": 1
           },
           "通化新闻geoblocked": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "长白山电视台": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "集安综合": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "集安综合geoblocked": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "靖宇综合": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "香港佛陀": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "龙井综合": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "东南卫视": {
+            "playable": 1,
+            "candidates": 11
+          },
+          "东方卫视4k": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "东森美洲卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "lanzhoucomprehensivenewschannel": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "xizangtvtibetan": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "yichangsanxiageneralchannel": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "兵团五师双河影": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "嵊州新闻综合": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "延边新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "延边新闻综合geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "東森美洲": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "東森超視345": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "泰国astvnews1": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "福州广播电视台都市生活频道fztv3": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "舒兰新闻综合": {
+            "playable": 1,
+            "candidates": 1
+          },
+          "通化县综合": {
             "playable": 1,
             "candidates": 1
           },
@@ -528,58 +572,6 @@
           },
           "长春综合geoblocked": {
             "playable": 0,
-            "candidates": 1
-          },
-          "集安综合": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "集安综合geoblocked": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "香港佛陀": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "龙井综合": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "tw台视新闻": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "台視新聞": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "哈尔滨娱乐": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "哈尔滨新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "武进新闻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "民视新闻台": {
-            "playable": 1,
-            "candidates": 2
-          },
-          "福州广播电视台新闻综合频道fztv1": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "长白山电视台": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "靖宇综合": {
-            "playable": 1,
             "candidates": 1
           },
           "cctv1": {
@@ -636,7 +628,7 @@
           },
           "cctv14": {
             "playable": 0,
-            "candidates": 32
+            "candidates": 31
           },
           "cctv15": {
             "playable": 0,
@@ -650,45 +642,57 @@
             "playable": 0,
             "candidates": 25
           },
-          "cetv3": {
+          "cctv女性时尚": {
             "playable": 0,
             "candidates": 2
           },
-          "cetv4": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "风云剧场": {
+          "cctv20": {
             "playable": 0,
             "candidates": 1
           },
-          "女性时尚": {
+          "安多卫视": {
             "playable": 0,
-            "candidates": 1
-          },
-          "发现之旅": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "老故事": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "安徽卫视": {
-            "playable": 0,
-            "candidates": 11
+            "candidates": 5
           },
           "北京卫视": {
             "playable": 0,
             "candidates": 17
           },
+          "北京卫视4k超高清": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "重庆卫视": {
+            "playable": 0,
+            "candidates": 12
+          },
+          "大湾区卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
           "东方卫视": {
             "playable": 0,
             "candidates": 21
           },
+          "东森亚洲卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "甘肃卫视": {
+            "playable": 0,
+            "candidates": 9
+          },
           "广东卫视": {
             "playable": 0,
             "candidates": 14
+          },
+          "广西卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "贵州卫视": {
+            "playable": 0,
+            "candidates": 10
           },
           "海南卫视": {
             "playable": 0,
@@ -726,55 +730,103 @@
             "playable": 0,
             "candidates": 10
           },
+          "辽宁卫视": {
+            "playable": 0,
+            "candidates": 13
+          },
+          "内蒙古卫视": {
+            "playable": 0,
+            "candidates": 9
+          },
+          "宁夏卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "青海卫视": {
+            "playable": 0,
+            "candidates": 10
+          },
           "山东卫视": {
             "playable": 0,
             "candidates": 12
+          },
+          "山西卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "陕西卫视": {
+            "playable": 0,
+            "candidates": 9
           },
           "深圳卫视": {
             "playable": 0,
             "candidates": 15
           },
-          "四川卫视": {
+          "四川卫视4k": {
             "playable": 0,
-            "candidates": 6
+            "candidates": 3
           },
           "天津卫视": {
             "playable": 0,
             "candidates": 15
           },
+          "西藏卫视": {
+            "playable": 0,
+            "candidates": 8
+          },
+          "新疆卫视": {
+            "playable": 0,
+            "candidates": 11
+          },
+          "延边卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "云南卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
           "浙江卫视": {
             "playable": 0,
             "candidates": 24
           },
-          "重庆卫视": {
+          "cetv3": {
             "playable": 0,
-            "candidates": 12
+            "candidates": 2
           },
-          "贵州卫视": {
+          "cetv4": {
             "playable": 0,
-            "candidates": 10
+            "candidates": 4
           },
-          "辽宁卫视": {
+          "风云剧场": {
             "playable": 0,
-            "candidates": 13
+            "candidates": 1
           },
-          "西藏卫视": {
+          "女性时尚": {
             "playable": 0,
-            "candidates": 8
+            "candidates": 1
+          },
+          "发现之旅": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "老故事": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "安徽卫视": {
+            "playable": 0,
+            "candidates": 11
+          },
+          "四川卫视": {
+            "playable": 0,
+            "candidates": 6
           },
           "兵团卫视": {
             "playable": 0,
             "candidates": 3
           },
-          "大湾区卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
           "厦门卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "延边卫视": {
             "playable": 0,
             "candidates": 3
           },
@@ -785,10 +837,6 @@
           "康巴卫视": {
             "playable": 0,
             "candidates": 2
-          },
-          "安多卫视": {
-            "playable": 0,
-            "candidates": 5
           },
           "斗鱼搞笑hd1": {
             "playable": 0,
@@ -1918,9 +1966,17 @@
             "playable": 0,
             "candidates": 1
           },
+          "tw台视新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
           "番薯": {
             "playable": 0,
             "candidates": 1
+          },
+          "台視新聞": {
+            "playable": 1,
+            "candidates": 2
           },
           "tvbs新聞": {
             "playable": 0,
@@ -1936,10 +1992,6 @@
           },
           "耀才財經台": {
             "playable": 0,
-            "candidates": 1
-          },
-          "有线新闻台": {
-            "playable": 1,
             "candidates": 1
           },
           "耀才财经新闻": {
@@ -1969,10 +2021,6 @@
           "人間衛視": {
             "playable": 0,
             "candidates": 3
-          },
-          "tvbsasia": {
-            "playable": 1,
-            "candidates": 1
           },
           "创世电视": {
             "playable": 0,
@@ -2138,10 +2186,6 @@
             "playable": 0,
             "candidates": 1
           },
-          "新加坡中文台": {
-            "playable": 1,
-            "candidates": 1
-          },
           "好消息综合台": {
             "playable": 0,
             "candidates": 1
@@ -2225,62 +2269,6 @@
           "朝鲜中央台": {
             "playable": 0,
             "candidates": 1
-          },
-          "cctv女性时尚": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "cctv20": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "北京卫视4k超高清": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东森亚洲卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "甘肃卫视": {
-            "playable": 0,
-            "candidates": 9
-          },
-          "广西卫视": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "内蒙古卫视": {
-            "playable": 0,
-            "candidates": 9
-          },
-          "宁夏卫视": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "青海卫视": {
-            "playable": 0,
-            "candidates": 10
-          },
-          "山西卫视": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "陕西卫视": {
-            "playable": 0,
-            "candidates": 9
-          },
-          "四川卫视4k": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "新疆卫视": {
-            "playable": 0,
-            "candidates": 11
-          },
-          "云南卫视": {
-            "playable": 0,
-            "candidates": 6
           },
           "cgtn纪录": {
             "playable": 0,
@@ -4506,7 +4494,15 @@
             "playable": 0,
             "candidates": 1
           },
+          "哈尔滨新闻综合": {
+            "playable": 1,
+            "candidates": 1
+          },
           "哈尔滨影": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "哈尔滨娱乐": {
             "playable": 0,
             "candidates": 1
           },
@@ -5334,290 +5330,6 @@
             "playable": 0,
             "candidates": 1
           },
-          "cgtn记录": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "北京卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "纪实科教hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "安徽卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "安徽卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东南卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "广东卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "广东卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "黑龙江卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "黑龙江卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "湖北卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "湖北卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "湖南卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "湖南卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "金鹰纪实": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "快乐垂钓": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "茶友频道": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "江苏卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "江苏卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "江西卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "辽宁卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "山东卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "山东卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东方卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东方卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "上海ics外语": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "第一财经": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东方财经": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "上海都市": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "法治天地": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "纪实人文50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "纪实人文hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "五星体育": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "深圳卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "深圳卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "天津卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "天津卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "浙江卫视50fps": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "浙江卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "重庆卫视hevc": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "华数4k": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "咪咕4k1": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "咪咕4k2": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "newtv精品综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "newtv魅力潇湘": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "newtv武博世界": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "欢笑剧场": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "金色学堂": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "劲爆体育": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "乐游": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "魅力足球": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "七彩戏剧": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱电竞": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱谍战": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱都市": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱怀旧": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱经典": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱科幻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱科学": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱浪漫": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱历史": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱旅行": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱奇谈": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱青春": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱赛车": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱体育": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱玩具": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱喜剧": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱悬疑": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱幼教": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "ihot爱院线": {
-            "playable": 0,
-            "candidates": 1
-          },
           "andotv": {
             "playable": 0,
             "candidates": 1
@@ -5837,6 +5549,10 @@
           "yunnansatellitetv": {
             "playable": 0,
             "candidates": 7
+          },
+          "五星体育": {
+            "playable": 0,
+            "candidates": 2
           },
           "交城电视台": {
             "playable": 0,
@@ -6114,10 +5830,6 @@
             "playable": 0,
             "candidates": 1
           },
-          "嵊州综合": {
-            "playable": 1,
-            "candidates": 1
-          },
           "广东ⅰ韶关公共台": {
             "playable": 0,
             "candidates": 1
@@ -6224,6 +5936,10 @@
           },
           "智慧教育": {
             "playable": 0,
+            "candidates": 1
+          },
+          "武进新闻": {
+            "playable": 1,
             "candidates": 1
           },
           "江津经济生活": {
@@ -6384,6 +6100,10 @@
           },
           "福山生活": {
             "playable": 0,
+            "candidates": 1
+          },
+          "福州广播电视台新闻综合频道fztv1": {
+            "playable": 1,
             "candidates": 1
           },
           "万州科教频道": {
@@ -6618,6 +6338,1306 @@
             "playable": 0,
             "candidates": 1
           },
+          "cgtn记录": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "北京卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "纪实科教hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "安徽卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "安徽卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "东南卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "广东卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "广东卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "黑龙江卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "黑龙江卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "湖北卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "湖北卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "湖南卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "湖南卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "金鹰纪实": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "快乐垂钓": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "茶友频道": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "江苏卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "江苏卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "江西卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "辽宁卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "山东卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "山东卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "东方卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "东方卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "上海ics外语": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "第一财经": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "东方财经": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "上海都市": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "法治天地": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "纪实人文50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "纪实人文hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "深圳卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "深圳卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "天津卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "天津卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "浙江卫视50fps": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "浙江卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "重庆卫视hevc": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "华数4k": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "咪咕4k1": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "咪咕4k2": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "newtv精品综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "newtv魅力潇湘": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "newtv武博世界": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "欢笑剧场": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "金色学堂": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "劲爆体育": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "乐游": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "魅力足球": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "七彩戏剧": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱电竞": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱谍战": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱都市": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱怀旧": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱经典": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱科幻": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱科学": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱浪漫": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱历史": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱旅行": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱奇谈": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱青春": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱赛车": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱体育": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱玩具": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱喜剧": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱悬疑": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱幼教": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "ihot爱院线": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcctv第一剧场geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcctv第一剧场": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bdcctv风云足球": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hdcctv风云足球geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcctv风云足球geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hdcctv风云足球": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcetv1": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcetv1geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sdcetv1geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vgacgtndocumentary": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bdrtdocumentary": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sdrtdocumentary": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdcgtndocumentary": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdrtenfrançais": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bdchc家庭影院": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd三沙卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd三沙卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd东莞新闻综合": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd珲春新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd优漫卡通geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd优漫卡通": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd内江科教生活": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga内江综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd内蒙古卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd内蒙古卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd内蒙古卫视geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd内蒙古卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd兵团卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd兵团卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd兵团卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd兵团卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd北京卫视": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd北京卫视geoblocked": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "hd北京卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd北京卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd南京教科": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd南京新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga辉南新闻综合": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd辉南新闻综合": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广州南国都市": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd南国都市": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd南国都市geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd南宁新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd吉林生活geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd吉林综艺文化geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd吉林综艺文化": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd吉林卫视": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd吉林卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd吉林卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd吉林卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd吉林都市geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd吉林都市": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd咪咕体育": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd哈哈炫动geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd哈哈炫动": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd哈哈炫动": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga哈尔滨娱乐": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga哈尔滨新闻综合": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "sd哈尔滨综合": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd嘉佳卡通geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd嘉兴新闻综合": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd四川卫视geoblocked": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "sd四川卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd四川卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd四川卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd大湾区卫视高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd大湾区卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd大湾区卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd天津卫视geoblocked": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "bd天津卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd太谷新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga东莞新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd安徽卫视geoblocked": {
+            "playable": 0,
+            "candidates": 9
+          },
+          "bd安徽卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd安徽卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga衡阳新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga涡阳新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd大安新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd宁夏卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd宁夏卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd宁夏卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd宁夏卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd山东卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd山东卫视geoblocked": {
+            "playable": 0,
+            "candidates": 8
+          },
+          "bd山东齐鲁卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd山西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd山西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd山西卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd厦门卫视geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd厦门卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd厦门卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广州新闻": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd广州新闻geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd经济科教": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd经济科教": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "hd广州综合": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd广东少儿高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东少儿": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广东少儿": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东少儿geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd广东影视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "hd广东影视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd广东影视高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东新闻geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd广东新闻高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东民生": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd广东民生": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广东民生高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广东珠江geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd广东珠江": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd广东珠江高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广东科教geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd广东卫视geoblocked": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd广东卫视": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "hd广东卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd广东卫视高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广东体育": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd广东体育": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd广东体育高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广西综艺旅游geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd广西综艺旅游": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd广西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd广西卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd广西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd延边卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd揭阳综合高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd新疆卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd新疆卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd新疆卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd新疆卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd晋城公共": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd晋城新闻": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd东南卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd东南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd东南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd东方卫视": {
+            "playable": 0,
+            "candidates": 8
+          },
+          "bd东方卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "hd东方卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd东莞综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd武义新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd汕尾综合高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd汕头生活高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd汕头综合高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd浙江公共新闻": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd江苏卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd江苏卫视geoblocked": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "hd江苏卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd江苏卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd江西少儿家庭geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd江西少儿家庭": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd江西新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd江西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "bd江西卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd江西卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd江西卫视咪咕": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd河北卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd河北卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd河北卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd河北卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd河北卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd河北卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd河南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd河南卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "hd河南卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd河南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd浙江国际": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga浙江国际": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江国际geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江国际": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江少儿": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd浙江新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd浙江新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "vga浙江新闻": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江民生休闲": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga浙江民生休闲": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江民生": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd浙江经济生活": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "vga浙江经济生活": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江经济": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江卫视": {
+            "playable": 0,
+            "candidates": 16
+          },
+          "bd浙江卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "hd浙江卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga浙江卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd浙江钱江都市": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd海南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd海南卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd海南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd乌海新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd海峡卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd海峡卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd深圳卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd深圳卫视geoblocked": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "bd湖北卫视": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd湖北卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "vga湖南国际": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd湖南娱乐geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "vga湖南娱乐": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd湖南教育geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd湖南教育": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga湖南经视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "hd湖南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd湖南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd湖南卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "vga湖南都市": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd湖州公共": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd赣州新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd重庆江津新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd江夏新闻综合": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd江津新闻综合": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "bd经济科教高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd潮州综合高清": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd现代教育": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "sd甘肃卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd甘肃卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd甘肃卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd甘肃卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd荆门新闻综合": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "sd西藏卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd西藏卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd西藏卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd贵州卫视geoblocked": {
+            "playable": 0,
+            "candidates": 6
+          },
+          "bd贵州卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "sd贵州卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd农林卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd辽宁卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd辽宁卫视geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd辽宁卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd邢台综合": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd重庆卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd重庆卫视geoblocked": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "hd重庆卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd重庆卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd金鹰卡通": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "vga金鹰卡通": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd金鹰卡通geoblocked": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd金鹰纪实geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga江夏新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd镇江新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga江津新闻综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd长春双阳综合": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga长沙新闻": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "bd陕西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "bd陕西卫视": {
+            "playable": 0,
+            "candidates": 3
+          },
+          "vga陕西卫视": {
+            "playable": 0,
+            "candidates": 2
+          },
+          "sd陕西卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd云南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd云南卫视": {
+            "playable": 0,
+            "candidates": 7
+          },
+          "bd云南卫视geoblocked": {
+            "playable": 0,
+            "candidates": 5
+          },
+          "hd云南卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "sd云南卫视": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hd云南都市": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "vga云南都市": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "bd黑龙江卫视": {
+            "playable": 0,
+            "candidates": 4
+          },
+          "bd黑龙江卫视geoblocked": {
+            "playable": 0,
+            "candidates": 4
+          },
           "cctvplus1": {
             "playable": 0,
             "candidates": 1
@@ -6669,1050 +7689,6 @@
           "tvbricschinese": {
             "playable": 0,
             "candidates": 1
-          },
-          "bdcctv第一剧场geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hdcctv第一剧场": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bdcctv风云足球": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hdcctv风云足球geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bdcetv1": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bdcetv1geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sdcetv1geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vgacgtndocumentary": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "bdrtdocumentary": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sdrtdocumentary": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bdcgtndocumentary": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bdrtenfrançais": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bdchc家庭影院": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bdchc家庭影院geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd三沙卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd东莞新闻综合": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd珲春新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd优漫卡通": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd优漫卡通": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd优漫卡通geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd内江科教生活": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga内江综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd内蒙古卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "sd内蒙古卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd内蒙古卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd内蒙古卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd内蒙古卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd兵团卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd兵团卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd兵团卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd兵团卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd兵团卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd北京卫视": {
-            "playable": 0,
-            "candidates": 8
-          },
-          "bd北京卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd北京卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd南京教科": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd南京新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga辉南新闻综合": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd辉南新闻综合": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广州南国都市": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd南国都市": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd南国都市geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd南宁新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd吉林生活": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd吉林生活geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd吉林综艺文化geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd吉林卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "hd吉林卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd吉林卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd吉林卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd吉林都市": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd吉林都市geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd咪咕体育": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd哈哈炫动geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd哈哈炫动": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd哈哈炫动": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga哈尔滨娱乐": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga哈尔滨新闻综合": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "sd哈尔滨综合": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd嘉佳卡通geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "sd嘉佳卡通": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd嘉兴新闻综合": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd四川卫视geoblocked": {
-            "playable": 0,
-            "candidates": 8
-          },
-          "sd四川卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd四川卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd四川卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd大湾区卫视高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd大湾区卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd大湾区卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd大湾区卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd天津卫视geoblocked": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "bd天津卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd天津卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd太谷新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga东莞新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd安徽卫视geoblocked": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd安徽卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd安徽卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd安徽卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga衡阳新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga涡阳新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd大安新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd宁夏卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd宁夏卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd宁夏卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd宁夏卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd宁夏卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd山东卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd山东卫视geoblocked": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd山东卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd山东齐鲁卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd山西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd山西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd山西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd山西卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd厦门卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd厦门卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd厦门卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd厦门卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd广州新闻": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd广州新闻geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd经济科教": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd经济科教": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd广州综合": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd广东少儿高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd广东少儿geoblocked": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd广东少儿": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广东影视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd广东影视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd广东影视高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd广东新闻geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd广东新闻": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广东新闻高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd广东民生": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd广东民生": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广东民生高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广东珠江geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd广东珠江": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd广东珠江高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd广东科教geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd广东卫视geoblocked": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "bd广东卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "hd广东卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd广东卫视高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd广东体育": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd广东体育高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd广西综艺旅游": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd广西综艺旅游geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd广西卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "sd广西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd广西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd延边卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd揭阳综合高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd新疆卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd新疆卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd新疆卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "sd新疆卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd晋城公共": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd晋城新闻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd东南卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "sd东南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd东南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd东南卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd东方卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd东方卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "hd东方卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd东方卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd东莞综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd武义新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd汕尾综合高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd汕头生活高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd汕头综合高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd浙江公共新闻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd江苏卫视": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd江苏卫视geoblocked": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "hd江西少儿家庭": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd江西新闻geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd江西新闻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd江西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd江西卫视": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd江西卫视咪咕": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd河北卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "sd河北卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd河北卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd河北卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd河南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd河南卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd河南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd河南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd浙江国际": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga浙江国际": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江国际": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd浙江少儿": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd浙江新闻": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd浙江新闻": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga浙江新闻": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江民生休闲": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga浙江民生休闲": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江民生": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd浙江经济生活": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "vga浙江经济生活": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江经济": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江卫视": {
-            "playable": 0,
-            "candidates": 16
-          },
-          "bd浙江卫视geoblocked": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "vga浙江卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd浙江钱江都市": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd海南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd海南卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd海南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd乌海新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd海峡卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd海峡卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "bd深圳卫视": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd深圳卫视geoblocked": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "hd深圳卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd湖北卫视": {
-            "playable": 0,
-            "candidates": 6
-          },
-          "bd湖北卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd湖北卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga湖南国际": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd湖南娱乐geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga湖南娱乐": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd湖南娱乐": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd湖南教育geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd湖南教育": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga湖南经视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd湖南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd湖南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd湖南卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga湖南都市": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "hd湖州公共": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd赣州新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd重庆江津新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd江夏新闻综合": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd江津新闻综合": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd经济科教高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd潮州综合高清": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd现代教育": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "sd甘肃卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd甘肃卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd甘肃卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd甘肃卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd荆门新闻综合": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "sd西藏卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd西藏卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd西藏卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd贵州卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "bd贵州卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "sd贵州卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd贵州卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd农林卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd辽宁卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "bd辽宁卫视geoblocked": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "hd邢台综合": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd重庆卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "bd重庆卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "hd重庆卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd重庆卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd金鹰卡通": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "sd金鹰卡通geoblocked": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga金鹰卡通": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "vga金鹰纪实": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd金鹰纪实geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga江夏新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd镇江新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga江津新闻综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd长春双阳综合": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga长沙新闻": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "bd陕西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 3
-          },
-          "bd陕西卫视": {
-            "playable": 0,
-            "candidates": 5
-          },
-          "vga陕西卫视": {
-            "playable": 0,
-            "candidates": 2
-          },
-          "sd陕西卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd云南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd云南卫视": {
-            "playable": 0,
-            "candidates": 7
-          },
-          "bd云南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "hd云南卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "sd云南卫视": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd云南卫视geoblocked": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "hd云南都市": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "vga云南都市": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "bd黑龙江卫视": {
-            "playable": 0,
-            "candidates": 4
-          },
-          "bd黑龙江卫视geoblocked": {
-            "playable": 0,
-            "candidates": 4
           },
           "beijingtrafficradiotvgeoblocked": {
             "playable": 0,
@@ -8708,40 +8684,40 @@
           }
         }
       },
-      "videoFrameDecodePassedRoutes": 77,
-      "availableCount": 77,
+      "videoFrameDecodePassedRoutes": 78,
+      "availableCount": 78,
       "pendingCount": 0,
       "belowMinimum": true,
-      "addedCount": 4,
-      "retiredOrReplacedCount": 28,
+      "addedCount": 5,
+      "retiredOrReplacedCount": 23,
       "outcome": "partial",
       "qualityLimits": {
         "continuousDecode": "sampled-only",
         "interpretation": "only routes that passed the bounded video-frame decode are published; continuous playback is not guaranteed"
       },
       "verificationScope": "playable-video-frame-and-bounded-hls-quality",
-      "retainedLastGoodCandidates": 101,
-      "retiredOrReplacedPreviousRoutes": 37,
+      "retainedLastGoodCandidates": 96,
+      "retiredOrReplacedPreviousRoutes": 33,
       "minimumRequired": 1000,
       "maximumAllowed": 3000,
       "maximumRoutesPerChannel": 5,
       "feedCount": 13,
       "failedFeeds": 0,
-      "elapsedMs": 106610,
+      "elapsedMs": 152063,
       "qualitySummary": {
         "measuredRoutes": 68,
-        "adaptiveRoutes": 3,
-        "lowRateFallbackRoutes": 9,
+        "adaptiveRoutes": 0,
+        "lowRateFallbackRoutes": 1,
         "bandwidthLimitedRoutes": 0,
-        "averageResponseMs": 580
+        "averageResponseMs": 390
       },
       "coverageState": "partial",
-      "version": "a672eb700b8df77b",
-      "contentSha256": "a672eb700b8df77bc71ebb4638ed42b63ef9b75fffc4a442ceb84620f05d778f",
+      "version": "fc90c86e643f65ba",
+      "contentSha256": "fc90c86e643f65ba2f0d781a76e3512c02bac4748258a68484c6304937409780",
       "ratingCounts": {
         "noadult": {
-          "count": 77,
-          "available": 77,
+          "count": 78,
+          "available": 78,
           "pending": 0,
           "minimum": 1000,
           "belowMinimum": true
@@ -8767,21 +8743,21 @@
       },
       "ratingReports": {
         "noadult": {
-          "updatedAt": "2026-12-19T06:17:08.290555+00:00",
-          "candidateRoutes": 3814,
-          "previousRoutes": 101,
-          "previousAvailableRoutes": 64,
-          "recentlyVerifiedRoutesReused": 38,
-          "historicalRoutesRechecked": 57,
+          "updatedAt": "2026-12-19T12:11:43.586912+00:00",
+          "candidateRoutes": 3813,
+          "previousRoutes": 96,
+          "previousAvailableRoutes": 63,
+          "recentlyVerifiedRoutesReused": 50,
+          "historicalRoutesRechecked": 39,
           "historicalRoutesDeferredByCooldown": 0,
-          "freshCandidates": 3713,
-          "freshProbedRoutes": 3713,
-          "freshActuallyProbedRoutes": 18,
-          "freshProbeSkippedByCooldown": 3643,
-          "freshAvailableRoutes": 4,
+          "freshCandidates": 3717,
+          "freshProbedRoutes": 3717,
+          "freshActuallyProbedRoutes": 24,
+          "freshProbeSkippedByCooldown": 3642,
+          "freshAvailableRoutes": 5,
           "freshProbeSkippedByBudget": 0,
-          "channelRoutes": 77,
-          "channels": 71,
+          "channelRoutes": 78,
+          "channels": 73,
           "requiredChannelCoverage": {
             "required": [
               "cctv1",
@@ -8827,24 +8803,12 @@
             "targetPerChannel": 5,
             "channelsWithTarget": 0,
             "channelsBelowTarget": {
-              "东南卫视": {
-                "playable": 0,
-                "candidates": 11
-              },
-              "东方卫视4k": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "东森美洲卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
               "海峡卫视": {
                 "playable": 1,
                 "candidates": 3
               },
               "baichengtv": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "brtvkakuchildrenschannel": {
@@ -8876,7 +8840,7 @@
                 "candidates": 1
               },
               "harbincomprehensivenewschannel": {
-                "playable": 1,
+                "playable": 2,
                 "candidates": 2
               },
               "harbinmoviechannel": {
@@ -8886,10 +8850,6 @@
               "jiangsupublicnewschannel": {
                 "playable": 1,
                 "candidates": 2
-              },
-              "lanzhoucomprehensivenewschannel": {
-                "playable": 0,
-                "candidates": 1
               },
               "lanzhouculturetourismchannel": {
                 "playable": 1,
@@ -8904,6 +8864,10 @@
                 "candidates": 2
               },
               "sipingtv": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "tvbsasia": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -8923,14 +8887,6 @@
                 "playable": 1,
                 "candidates": 1
               },
-              "xizangtvtibetan": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "yichangsanxiageneralchannel": {
-                "playable": 0,
-                "candidates": 1
-              },
               "东丰综合": {
                 "playable": 1,
                 "candidates": 1
@@ -8940,15 +8896,11 @@
                 "candidates": 1
               },
               "亚洲新闻": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "伊拉克sharqiyanews": {
                 "playable": 1,
-                "candidates": 1
-              },
-              "兵团五师双河影": {
-                "playable": 0,
                 "candidates": 1
               },
               "农安新闻综合": {
@@ -8995,36 +8947,28 @@
                 "playable": 1,
                 "candidates": 1
               },
-              "嵊州新闻综合": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "平湖新闻综合": {
+              "嵊州综合": {
                 "playable": 1,
                 "candidates": 1
               },
-              "延边新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "延边新闻综合geoblocked": {
+              "平湖新闻综合": {
                 "playable": 0,
                 "candidates": 1
               },
               "敦化一套": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
+              },
+              "新加坡中文台": {
+                "playable": 1,
+                "candidates": 1
               },
               "有線新聞": {
-                "playable": 2,
-                "candidates": 2
-              },
-              "東森美洲": {
                 "playable": 0,
                 "candidates": 2
               },
-              "東森超視345": {
-                "playable": 0,
+              "有线新闻台": {
+                "playable": 1,
                 "candidates": 1
               },
               "松原新闻综合": {
@@ -9055,6 +8999,10 @@
                 "playable": 1,
                 "candidates": 2
               },
+              "民视新闻台": {
+                "playable": 1,
+                "candidates": 2
+              },
               "汪清综合": {
                 "playable": 1,
                 "candidates": 1
@@ -9063,12 +9011,8 @@
                 "playable": 1,
                 "candidates": 1
               },
-              "泰国astvnews1": {
-                "playable": 0,
-                "candidates": 1
-              },
               "浙江青田": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "珲春新闻综合": {
@@ -9091,16 +9035,8 @@
                 "playable": 1,
                 "candidates": 1
               },
-              "福州广播电视台都市生活频道fztv3": {
-                "playable": 0,
-                "candidates": 1
-              },
               "福州电视台少儿频道fztv少儿": {
                 "playable": 1,
-                "candidates": 1
-              },
-              "舒兰新闻综合": {
-                "playable": 0,
                 "candidates": 1
               },
               "荣昌综合": {
@@ -9119,15 +9055,99 @@
                 "playable": 1,
                 "candidates": 1
               },
-              "通化县综合": {
-                "playable": 0,
-                "candidates": 1
-              },
               "通化新闻": {
                 "playable": 1,
                 "candidates": 1
               },
               "通化新闻geoblocked": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "长白山电视台": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "集安综合": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "集安综合geoblocked": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "靖宇综合": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "香港佛陀": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "龙井综合": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "东南卫视": {
+                "playable": 1,
+                "candidates": 11
+              },
+              "东方卫视4k": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "东森美洲卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "lanzhoucomprehensivenewschannel": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "xizangtvtibetan": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "yichangsanxiageneralchannel": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "兵团五师双河影": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "嵊州新闻综合": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "延边新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "延边新闻综合geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "東森美洲": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "東森超視345": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "泰国astvnews1": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "福州广播电视台都市生活频道fztv3": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "舒兰新闻综合": {
+                "playable": 1,
+                "candidates": 1
+              },
+              "通化县综合": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -9141,58 +9161,6 @@
               },
               "长春综合geoblocked": {
                 "playable": 0,
-                "candidates": 1
-              },
-              "集安综合": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "集安综合geoblocked": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "香港佛陀": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "龙井综合": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "tw台视新闻": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "台視新聞": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "哈尔滨娱乐": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "哈尔滨新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "武进新闻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "民视新闻台": {
-                "playable": 1,
-                "candidates": 2
-              },
-              "福州广播电视台新闻综合频道fztv1": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "长白山电视台": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "靖宇综合": {
-                "playable": 1,
                 "candidates": 1
               },
               "cctv1": {
@@ -9249,7 +9217,7 @@
               },
               "cctv14": {
                 "playable": 0,
-                "candidates": 32
+                "candidates": 31
               },
               "cctv15": {
                 "playable": 0,
@@ -9263,45 +9231,57 @@
                 "playable": 0,
                 "candidates": 25
               },
-              "cetv3": {
+              "cctv女性时尚": {
                 "playable": 0,
                 "candidates": 2
               },
-              "cetv4": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "风云剧场": {
+              "cctv20": {
                 "playable": 0,
                 "candidates": 1
               },
-              "女性时尚": {
+              "安多卫视": {
                 "playable": 0,
-                "candidates": 1
-              },
-              "发现之旅": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "老故事": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "安徽卫视": {
-                "playable": 0,
-                "candidates": 11
+                "candidates": 5
               },
               "北京卫视": {
                 "playable": 0,
                 "candidates": 17
               },
+              "北京卫视4k超高清": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "重庆卫视": {
+                "playable": 0,
+                "candidates": 12
+              },
+              "大湾区卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
               "东方卫视": {
                 "playable": 0,
                 "candidates": 21
               },
+              "东森亚洲卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "甘肃卫视": {
+                "playable": 0,
+                "candidates": 9
+              },
               "广东卫视": {
                 "playable": 0,
                 "candidates": 14
+              },
+              "广西卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "贵州卫视": {
+                "playable": 0,
+                "candidates": 10
               },
               "海南卫视": {
                 "playable": 0,
@@ -9339,55 +9319,103 @@
                 "playable": 0,
                 "candidates": 10
               },
+              "辽宁卫视": {
+                "playable": 0,
+                "candidates": 13
+              },
+              "内蒙古卫视": {
+                "playable": 0,
+                "candidates": 9
+              },
+              "宁夏卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "青海卫视": {
+                "playable": 0,
+                "candidates": 10
+              },
               "山东卫视": {
                 "playable": 0,
                 "candidates": 12
+              },
+              "山西卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "陕西卫视": {
+                "playable": 0,
+                "candidates": 9
               },
               "深圳卫视": {
                 "playable": 0,
                 "candidates": 15
               },
-              "四川卫视": {
+              "四川卫视4k": {
                 "playable": 0,
-                "candidates": 6
+                "candidates": 3
               },
               "天津卫视": {
                 "playable": 0,
                 "candidates": 15
               },
+              "西藏卫视": {
+                "playable": 0,
+                "candidates": 8
+              },
+              "新疆卫视": {
+                "playable": 0,
+                "candidates": 11
+              },
+              "延边卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "云南卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
               "浙江卫视": {
                 "playable": 0,
                 "candidates": 24
               },
-              "重庆卫视": {
+              "cetv3": {
                 "playable": 0,
-                "candidates": 12
+                "candidates": 2
               },
-              "贵州卫视": {
+              "cetv4": {
                 "playable": 0,
-                "candidates": 10
+                "candidates": 4
               },
-              "辽宁卫视": {
+              "风云剧场": {
                 "playable": 0,
-                "candidates": 13
+                "candidates": 1
               },
-              "西藏卫视": {
+              "女性时尚": {
                 "playable": 0,
-                "candidates": 8
+                "candidates": 1
+              },
+              "发现之旅": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "老故事": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "安徽卫视": {
+                "playable": 0,
+                "candidates": 11
+              },
+              "四川卫视": {
+                "playable": 0,
+                "candidates": 6
               },
               "兵团卫视": {
                 "playable": 0,
                 "candidates": 3
               },
-              "大湾区卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
               "厦门卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "延边卫视": {
                 "playable": 0,
                 "candidates": 3
               },
@@ -9398,10 +9426,6 @@
               "康巴卫视": {
                 "playable": 0,
                 "candidates": 2
-              },
-              "安多卫视": {
-                "playable": 0,
-                "candidates": 5
               },
               "斗鱼搞笑hd1": {
                 "playable": 0,
@@ -10531,9 +10555,17 @@
                 "playable": 0,
                 "candidates": 1
               },
+              "tw台视新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
               "番薯": {
                 "playable": 0,
                 "candidates": 1
+              },
+              "台視新聞": {
+                "playable": 1,
+                "candidates": 2
               },
               "tvbs新聞": {
                 "playable": 0,
@@ -10549,10 +10581,6 @@
               },
               "耀才財經台": {
                 "playable": 0,
-                "candidates": 1
-              },
-              "有线新闻台": {
-                "playable": 1,
                 "candidates": 1
               },
               "耀才财经新闻": {
@@ -10582,10 +10610,6 @@
               "人間衛視": {
                 "playable": 0,
                 "candidates": 3
-              },
-              "tvbsasia": {
-                "playable": 1,
-                "candidates": 1
               },
               "创世电视": {
                 "playable": 0,
@@ -10751,10 +10775,6 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "新加坡中文台": {
-                "playable": 1,
-                "candidates": 1
-              },
               "好消息综合台": {
                 "playable": 0,
                 "candidates": 1
@@ -10838,62 +10858,6 @@
               "朝鲜中央台": {
                 "playable": 0,
                 "candidates": 1
-              },
-              "cctv女性时尚": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "cctv20": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "北京卫视4k超高清": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东森亚洲卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "甘肃卫视": {
-                "playable": 0,
-                "candidates": 9
-              },
-              "广西卫视": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "内蒙古卫视": {
-                "playable": 0,
-                "candidates": 9
-              },
-              "宁夏卫视": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "青海卫视": {
-                "playable": 0,
-                "candidates": 10
-              },
-              "山西卫视": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "陕西卫视": {
-                "playable": 0,
-                "candidates": 9
-              },
-              "四川卫视4k": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "新疆卫视": {
-                "playable": 0,
-                "candidates": 11
-              },
-              "云南卫视": {
-                "playable": 0,
-                "candidates": 6
               },
               "cgtn纪录": {
                 "playable": 0,
@@ -13119,7 +13083,15 @@
                 "playable": 0,
                 "candidates": 1
               },
+              "哈尔滨新闻综合": {
+                "playable": 1,
+                "candidates": 1
+              },
               "哈尔滨影": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "哈尔滨娱乐": {
                 "playable": 0,
                 "candidates": 1
               },
@@ -13947,290 +13919,6 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "cgtn记录": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "北京卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "纪实科教hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "安徽卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "安徽卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东南卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "广东卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "广东卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "黑龙江卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "黑龙江卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "湖北卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "湖北卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "湖南卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "湖南卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "金鹰纪实": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "快乐垂钓": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "茶友频道": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "江苏卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "江苏卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "江西卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "辽宁卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "山东卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "山东卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东方卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东方卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "上海ics外语": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "第一财经": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东方财经": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "上海都市": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "法治天地": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "纪实人文50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "纪实人文hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "五星体育": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "深圳卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "深圳卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "天津卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "天津卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "浙江卫视50fps": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "浙江卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "重庆卫视hevc": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "华数4k": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "咪咕4k1": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "咪咕4k2": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "newtv精品综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "newtv魅力潇湘": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "newtv武博世界": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "欢笑剧场": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "金色学堂": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "劲爆体育": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "乐游": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "魅力足球": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "七彩戏剧": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱电竞": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱谍战": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱都市": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱怀旧": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱经典": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱科幻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱科学": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱浪漫": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱历史": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱旅行": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱奇谈": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱青春": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱赛车": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱体育": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱玩具": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱喜剧": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱悬疑": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱幼教": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "ihot爱院线": {
-                "playable": 0,
-                "candidates": 1
-              },
               "andotv": {
                 "playable": 0,
                 "candidates": 1
@@ -14450,6 +14138,10 @@
               "yunnansatellitetv": {
                 "playable": 0,
                 "candidates": 7
+              },
+              "五星体育": {
+                "playable": 0,
+                "candidates": 2
               },
               "交城电视台": {
                 "playable": 0,
@@ -14727,10 +14419,6 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "嵊州综合": {
-                "playable": 1,
-                "candidates": 1
-              },
               "广东ⅰ韶关公共台": {
                 "playable": 0,
                 "candidates": 1
@@ -14837,6 +14525,10 @@
               },
               "智慧教育": {
                 "playable": 0,
+                "candidates": 1
+              },
+              "武进新闻": {
+                "playable": 1,
                 "candidates": 1
               },
               "江津经济生活": {
@@ -14997,6 +14689,10 @@
               },
               "福山生活": {
                 "playable": 0,
+                "candidates": 1
+              },
+              "福州广播电视台新闻综合频道fztv1": {
+                "playable": 1,
                 "candidates": 1
               },
               "万州科教频道": {
@@ -15231,6 +14927,1306 @@
                 "playable": 0,
                 "candidates": 1
               },
+              "cgtn记录": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "北京卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "纪实科教hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "安徽卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "安徽卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "东南卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "广东卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "广东卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "黑龙江卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "黑龙江卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "湖北卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "湖北卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "湖南卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "湖南卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "金鹰纪实": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "快乐垂钓": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "茶友频道": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "江苏卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "江苏卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "江西卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "辽宁卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "山东卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "山东卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "东方卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "东方卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "上海ics外语": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "第一财经": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "东方财经": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "上海都市": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "法治天地": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "纪实人文50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "纪实人文hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "深圳卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "深圳卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "天津卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "天津卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "浙江卫视50fps": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "浙江卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "重庆卫视hevc": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "华数4k": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "咪咕4k1": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "咪咕4k2": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "newtv精品综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "newtv魅力潇湘": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "newtv武博世界": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "欢笑剧场": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "金色学堂": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "劲爆体育": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "乐游": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "魅力足球": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "七彩戏剧": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱电竞": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱谍战": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱都市": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱怀旧": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱经典": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱科幻": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱科学": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱浪漫": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱历史": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱旅行": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱奇谈": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱青春": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱赛车": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱体育": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱玩具": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱喜剧": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱悬疑": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱幼教": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "ihot爱院线": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcctv第一剧场geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcctv第一剧场": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bdcctv风云足球": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hdcctv风云足球geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcctv风云足球geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hdcctv风云足球": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcetv1": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcetv1geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sdcetv1geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vgacgtndocumentary": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bdrtdocumentary": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sdrtdocumentary": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdcgtndocumentary": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdrtenfrançais": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bdchc家庭影院": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd三沙卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd三沙卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd东莞新闻综合": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd珲春新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd优漫卡通geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd优漫卡通": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd内江科教生活": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga内江综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd内蒙古卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd内蒙古卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd内蒙古卫视geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd内蒙古卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd兵团卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd兵团卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd兵团卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd兵团卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd北京卫视": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd北京卫视geoblocked": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "hd北京卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd北京卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd南京教科": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd南京新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga辉南新闻综合": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd辉南新闻综合": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广州南国都市": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd南国都市": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd南国都市geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd南宁新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd吉林生活geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd吉林综艺文化geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd吉林综艺文化": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd吉林卫视": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd吉林卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd吉林卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd吉林卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd吉林都市geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd吉林都市": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd咪咕体育": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd哈哈炫动geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd哈哈炫动": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd哈哈炫动": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga哈尔滨娱乐": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga哈尔滨新闻综合": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "sd哈尔滨综合": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd嘉佳卡通geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd嘉兴新闻综合": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd四川卫视geoblocked": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "sd四川卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd四川卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd四川卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd大湾区卫视高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd大湾区卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd大湾区卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd天津卫视geoblocked": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "bd天津卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd太谷新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga东莞新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd安徽卫视geoblocked": {
+                "playable": 0,
+                "candidates": 9
+              },
+              "bd安徽卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd安徽卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga衡阳新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga涡阳新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd大安新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd宁夏卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd宁夏卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd宁夏卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd宁夏卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd山东卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd山东卫视geoblocked": {
+                "playable": 0,
+                "candidates": 8
+              },
+              "bd山东齐鲁卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd山西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd山西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd山西卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd厦门卫视geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd厦门卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd厦门卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广州新闻": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd广州新闻geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd经济科教": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd经济科教": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "hd广州综合": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd广东少儿高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东少儿": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广东少儿": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东少儿geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd广东影视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "hd广东影视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd广东影视高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东新闻geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd广东新闻高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东民生": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd广东民生": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广东民生高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广东珠江geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd广东珠江": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd广东珠江高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广东科教geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd广东卫视geoblocked": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd广东卫视": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "hd广东卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd广东卫视高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广东体育": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd广东体育": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd广东体育高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广西综艺旅游geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd广西综艺旅游": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd广西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd广西卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd广西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd延边卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd揭阳综合高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd新疆卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd新疆卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd新疆卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd新疆卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd晋城公共": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd晋城新闻": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd东南卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd东南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd东南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd东方卫视": {
+                "playable": 0,
+                "candidates": 8
+              },
+              "bd东方卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "hd东方卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd东莞综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd武义新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd汕尾综合高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd汕头生活高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd汕头综合高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd浙江公共新闻": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd江苏卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd江苏卫视geoblocked": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "hd江苏卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd江苏卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd江西少儿家庭geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd江西少儿家庭": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd江西新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd江西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "bd江西卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd江西卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd江西卫视咪咕": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd河北卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd河北卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd河北卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd河北卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd河北卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd河北卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd河南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd河南卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "hd河南卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd河南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd浙江国际": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga浙江国际": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江国际geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江国际": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江少儿": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd浙江新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd浙江新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "vga浙江新闻": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江民生休闲": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga浙江民生休闲": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江民生": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd浙江经济生活": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "vga浙江经济生活": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江经济": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江卫视": {
+                "playable": 0,
+                "candidates": 16
+              },
+              "bd浙江卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "hd浙江卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga浙江卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd浙江钱江都市": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd海南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd海南卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd海南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd乌海新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd海峡卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd海峡卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd深圳卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd深圳卫视geoblocked": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "bd湖北卫视": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd湖北卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "vga湖南国际": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd湖南娱乐geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "vga湖南娱乐": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd湖南教育geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd湖南教育": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga湖南经视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "hd湖南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd湖南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd湖南卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "vga湖南都市": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd湖州公共": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd赣州新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd重庆江津新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd江夏新闻综合": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd江津新闻综合": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "bd经济科教高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd潮州综合高清": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd现代教育": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "sd甘肃卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd甘肃卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd甘肃卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd甘肃卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd荆门新闻综合": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "sd西藏卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd西藏卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd西藏卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd贵州卫视geoblocked": {
+                "playable": 0,
+                "candidates": 6
+              },
+              "bd贵州卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "sd贵州卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd农林卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd辽宁卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd辽宁卫视geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd辽宁卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd邢台综合": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd重庆卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd重庆卫视geoblocked": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "hd重庆卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd重庆卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd金鹰卡通": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "vga金鹰卡通": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd金鹰卡通geoblocked": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd金鹰纪实geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga江夏新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd镇江新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga江津新闻综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd长春双阳综合": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga长沙新闻": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "bd陕西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "bd陕西卫视": {
+                "playable": 0,
+                "candidates": 3
+              },
+              "vga陕西卫视": {
+                "playable": 0,
+                "candidates": 2
+              },
+              "sd陕西卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd云南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd云南卫视": {
+                "playable": 0,
+                "candidates": 7
+              },
+              "bd云南卫视geoblocked": {
+                "playable": 0,
+                "candidates": 5
+              },
+              "hd云南卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "sd云南卫视": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hd云南都市": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "vga云南都市": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "bd黑龙江卫视": {
+                "playable": 0,
+                "candidates": 4
+              },
+              "bd黑龙江卫视geoblocked": {
+                "playable": 0,
+                "candidates": 4
+              },
               "cctvplus1": {
                 "playable": 0,
                 "candidates": 1
@@ -15282,1050 +16278,6 @@
               "tvbricschinese": {
                 "playable": 0,
                 "candidates": 1
-              },
-              "bdcctv第一剧场geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hdcctv第一剧场": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bdcctv风云足球": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hdcctv风云足球geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bdcetv1": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bdcetv1geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sdcetv1geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vgacgtndocumentary": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "bdrtdocumentary": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sdrtdocumentary": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bdcgtndocumentary": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bdrtenfrançais": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bdchc家庭影院": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bdchc家庭影院geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd三沙卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd东莞新闻综合": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd珲春新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd优漫卡通": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd优漫卡通": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd优漫卡通geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd内江科教生活": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga内江综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd内蒙古卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "sd内蒙古卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd内蒙古卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd内蒙古卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd内蒙古卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd兵团卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd兵团卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd兵团卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd兵团卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd兵团卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd北京卫视": {
-                "playable": 0,
-                "candidates": 8
-              },
-              "bd北京卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd北京卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd南京教科": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd南京新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga辉南新闻综合": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd辉南新闻综合": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广州南国都市": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd南国都市": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd南国都市geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd南宁新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd吉林生活": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd吉林生活geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd吉林综艺文化geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd吉林卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "hd吉林卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd吉林卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd吉林卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd吉林都市": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd吉林都市geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd咪咕体育": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd哈哈炫动geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd哈哈炫动": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd哈哈炫动": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga哈尔滨娱乐": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga哈尔滨新闻综合": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "sd哈尔滨综合": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd嘉佳卡通geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "sd嘉佳卡通": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd嘉兴新闻综合": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd四川卫视geoblocked": {
-                "playable": 0,
-                "candidates": 8
-              },
-              "sd四川卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd四川卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd四川卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd大湾区卫视高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd大湾区卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd大湾区卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd大湾区卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd天津卫视geoblocked": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "bd天津卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd天津卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd太谷新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga东莞新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd安徽卫视geoblocked": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd安徽卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd安徽卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd安徽卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga衡阳新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga涡阳新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd大安新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd宁夏卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd宁夏卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd宁夏卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd宁夏卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd宁夏卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd山东卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd山东卫视geoblocked": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd山东卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd山东齐鲁卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd山西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd山西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd山西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd山西卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd厦门卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd厦门卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd厦门卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd厦门卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd广州新闻": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd广州新闻geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd经济科教": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd经济科教": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd广州综合": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd广东少儿高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd广东少儿geoblocked": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd广东少儿": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广东影视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd广东影视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd广东影视高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd广东新闻geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd广东新闻": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广东新闻高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd广东民生": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd广东民生": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广东民生高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广东珠江geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd广东珠江": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd广东珠江高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd广东科教geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd广东卫视geoblocked": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "bd广东卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "hd广东卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd广东卫视高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd广东体育": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd广东体育高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd广西综艺旅游": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd广西综艺旅游geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd广西卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "sd广西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd广西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd延边卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd揭阳综合高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd新疆卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd新疆卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd新疆卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "sd新疆卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd晋城公共": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd晋城新闻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd东南卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "sd东南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd东南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd东南卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd东方卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd东方卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "hd东方卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd东方卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd东莞综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd武义新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd汕尾综合高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd汕头生活高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd汕头综合高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd浙江公共新闻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd江苏卫视": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd江苏卫视geoblocked": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "hd江西少儿家庭": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd江西新闻geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd江西新闻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd江西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd江西卫视": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd江西卫视咪咕": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd河北卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "sd河北卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd河北卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd河北卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd河南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd河南卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd河南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd河南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd浙江国际": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga浙江国际": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江国际": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd浙江少儿": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd浙江新闻": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd浙江新闻": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga浙江新闻": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江民生休闲": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga浙江民生休闲": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江民生": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd浙江经济生活": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "vga浙江经济生活": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江经济": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江卫视": {
-                "playable": 0,
-                "candidates": 16
-              },
-              "bd浙江卫视geoblocked": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "vga浙江卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd浙江钱江都市": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd海南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd海南卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd海南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd乌海新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd海峡卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd海峡卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "bd深圳卫视": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd深圳卫视geoblocked": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "hd深圳卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd湖北卫视": {
-                "playable": 0,
-                "candidates": 6
-              },
-              "bd湖北卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd湖北卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga湖南国际": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd湖南娱乐geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga湖南娱乐": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd湖南娱乐": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd湖南教育geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd湖南教育": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga湖南经视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd湖南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd湖南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd湖南卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga湖南都市": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "hd湖州公共": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd赣州新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd重庆江津新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd江夏新闻综合": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd江津新闻综合": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd经济科教高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd潮州综合高清": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd现代教育": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "sd甘肃卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd甘肃卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd甘肃卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd甘肃卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd荆门新闻综合": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "sd西藏卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd西藏卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd西藏卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd贵州卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "bd贵州卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "sd贵州卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd贵州卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd农林卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd辽宁卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "bd辽宁卫视geoblocked": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "hd邢台综合": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd重庆卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "bd重庆卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "hd重庆卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd重庆卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd金鹰卡通": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "sd金鹰卡通geoblocked": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga金鹰卡通": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "vga金鹰纪实": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd金鹰纪实geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga江夏新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd镇江新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga江津新闻综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd长春双阳综合": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga长沙新闻": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "bd陕西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 3
-              },
-              "bd陕西卫视": {
-                "playable": 0,
-                "candidates": 5
-              },
-              "vga陕西卫视": {
-                "playable": 0,
-                "candidates": 2
-              },
-              "sd陕西卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd云南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd云南卫视": {
-                "playable": 0,
-                "candidates": 7
-              },
-              "bd云南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "hd云南卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "sd云南卫视": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd云南卫视geoblocked": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "hd云南都市": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "vga云南都市": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "bd黑龙江卫视": {
-                "playable": 0,
-                "candidates": 4
-              },
-              "bd黑龙江卫视geoblocked": {
-                "playable": 0,
-                "candidates": 4
               },
               "beijingtrafficradiotvgeoblocked": {
                 "playable": 0,
@@ -17321,36 +17273,36 @@
               }
             }
           },
-          "videoFrameDecodePassedRoutes": 77,
-          "availableCount": 77,
+          "videoFrameDecodePassedRoutes": 78,
+          "availableCount": 78,
           "pendingCount": 0,
           "belowMinimum": true,
-          "addedCount": 4,
-          "retiredOrReplacedCount": 28,
+          "addedCount": 5,
+          "retiredOrReplacedCount": 23,
           "outcome": "partial",
           "qualityLimits": {
             "continuousDecode": "sampled-only",
             "interpretation": "only routes that passed the bounded video-frame decode are published; continuous playback is not guaranteed"
           },
           "verificationScope": "playable-video-frame-and-bounded-hls-quality",
-          "retainedLastGoodCandidates": 101,
-          "retiredOrReplacedPreviousRoutes": 37,
+          "retainedLastGoodCandidates": 96,
+          "retiredOrReplacedPreviousRoutes": 33,
           "minimumRequired": 1000,
           "maximumAllowed": 3000,
           "maximumRoutesPerChannel": 5,
           "feedCount": 13,
           "failedFeeds": 0,
-          "elapsedMs": 106610,
+          "elapsedMs": 152063,
           "qualitySummary": {
             "measuredRoutes": 68,
-            "adaptiveRoutes": 3,
-            "lowRateFallbackRoutes": 9,
+            "adaptiveRoutes": 0,
+            "lowRateFallbackRoutes": 1,
             "bandwidthLimitedRoutes": 0,
-            "averageResponseMs": 580
+            "averageResponseMs": 390
           },
           "coverageState": "partial",
-          "version": "c2e9f583c2b3694b",
-          "contentSha256": "c2e9f583c2b3694bd05de6f303d21117e3bad38581e922b5b5cc6442d725e545"
+          "version": "6110208ca63c03ad",
+          "contentSha256": "6110208ca63c03ad5349b87ba7ff41bb3931b06fdcb5baef2bb78781bca2b79e"
         }
       }
     },
@@ -17372,15 +17324,15 @@
       "outcome": "complete"
     },
     "television": {
-      "at": "2026-12-19T06:20:25.541976+00:00",
-      "startedAt": "2026-12-19T06:14:47.672752+00:00",
+      "at": "2026-12-19T12:16:10.836602+00:00",
+      "startedAt": "2026-12-19T12:08:29.349448+00:00",
       "trigger": "below-minimum",
       "failures": 0,
       "outcome": "partial"
     },
     "live": {
-      "at": "2026-12-19T06:20:25.542004+00:00",
-      "startedAt": "2026-12-19T06:14:47.672752+00:00",
+      "at": "2026-12-19T12:16:10.836630+00:00",
+      "startedAt": "2026-12-19T12:08:29.349448+00:00",
       "trigger": "below-minimum",
       "failures": 0,
       "outcome": "partial"
