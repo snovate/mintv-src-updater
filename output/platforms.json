@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797745100,
+  "generatedAt": 1797753889,
   "items": [
     {
       "id": "bilibili",
@@ -25,7 +25,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731652,
+      "checkedAt": 1797753889,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745057,
@@ -69,7 +69,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731652,
+      "checkedAt": 1797753891,
       "health": {
         "state": "partial",
         "checkedAt": 1797745057,
@@ -113,7 +113,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731653,
+      "checkedAt": 1797753891,
       "health": {
         "state": "partial",
         "checkedAt": 1797745057,
@@ -156,8 +156,8 @@
           "kind": "homepage"
         }
       ],
-      "probe": "fail",
-      "checkedAt": 1797731659,
+      "probe": "ok",
+      "checkedAt": 1797753893,
       "health": {
         "state": "partial",
         "checkedAt": 1797745057,
@@ -201,7 +201,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731662,
+      "checkedAt": 1797753896,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745060,
@@ -245,7 +245,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731664,
+      "checkedAt": 1797753898,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745064,
@@ -289,7 +289,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731666,
+      "checkedAt": 1797753900,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745065,
@@ -333,7 +333,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731668,
+      "checkedAt": 1797753901,
       "health": {
         "state": "partial",
         "checkedAt": 1797745067,
@@ -377,7 +377,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731669,
+      "checkedAt": 1797753903,
       "health": {
         "state": "partial",
         "checkedAt": 1797745067,
@@ -421,7 +421,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731671,
+      "checkedAt": 1797753905,
       "health": {
         "state": "available",
         "checkedAt": 1797745071,
@@ -465,7 +465,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731673,
+      "checkedAt": 1797753906,
       "health": {
         "state": "available",
         "checkedAt": 1797745071,
@@ -507,7 +507,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731675,
+      "checkedAt": 1797753908,
       "health": {
         "state": "unverified",
         "checkedAt": 1797745073,
@@ -551,7 +551,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731679,
+      "checkedAt": 1797753911,
       "health": {
         "state": "partial",
         "checkedAt": 1797745073,
@@ -595,7 +595,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731680,
+      "checkedAt": 1797753912,
       "health": {
         "state": "available",
         "checkedAt": 1797745075,
@@ -639,7 +639,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731682,
+      "checkedAt": 1797753916,
       "health": {
         "state": "available",
         "checkedAt": 1797745076,
@@ -683,7 +683,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731684,
+      "checkedAt": 1797753918,
       "health": {
         "state": "available",
         "checkedAt": 1797745077,
@@ -727,7 +727,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731684,
+      "checkedAt": 1797753919,
       "health": {
         "state": "partial",
         "checkedAt": 1797745080,
@@ -771,7 +771,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731686,
+      "checkedAt": 1797753921,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745081,
@@ -815,7 +815,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731686,
+      "checkedAt": 1797753921,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745081,
@@ -859,7 +859,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731687,
+      "checkedAt": 1797753922,
       "health": {
         "state": "partial",
         "checkedAt": 1797745082,
@@ -901,7 +901,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731687,
+      "checkedAt": 1797753922,
       "health": {
         "state": "unverified",
         "checkedAt": 1797745082,
@@ -943,7 +943,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731688,
+      "checkedAt": 1797753922,
       "health": {
         "state": "unverified",
         "checkedAt": 1797745082,
@@ -983,7 +983,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731688,
+      "checkedAt": 1797753922,
       "health": {
         "state": "disabled",
         "checkedAt": 1797745082,
@@ -1027,7 +1027,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731689,
+      "checkedAt": 1797753923,
       "health": {
         "state": "available",
         "checkedAt": 1797745082,
@@ -1071,7 +1071,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731689,
+      "checkedAt": 1797753924,
       "health": {
         "state": "partial",
         "checkedAt": 1797745085,
@@ -1115,7 +1115,7 @@
         }
       ],
       "probe": "fail",
-      "checkedAt": 1797731689,
+      "checkedAt": 1797753924,
       "health": {
         "state": "available",
         "checkedAt": 1797745086,
@@ -1159,7 +1159,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731692,
+      "checkedAt": 1797753926,
       "health": {
         "state": "available",
         "checkedAt": 1797745087,
@@ -1203,7 +1203,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731692,
+      "checkedAt": 1797753927,
       "health": {
         "state": "available",
         "checkedAt": 1797745088,
@@ -1247,7 +1247,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731693,
+      "checkedAt": 1797753927,
       "health": {
         "state": "temporarily_unavailable",
         "checkedAt": 1797745089,
@@ -1291,7 +1291,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731693,
+      "checkedAt": 1797753928,
       "health": {
         "state": "available",
         "checkedAt": 1797745089,
@@ -1335,7 +1335,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731695,
+      "checkedAt": 1797753929,
       "health": {
         "state": "available",
         "checkedAt": 1797745089,
@@ -1379,7 +1379,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731695,
+      "checkedAt": 1797753930,
       "health": {
         "state": "partial",
         "checkedAt": 1797745090,
@@ -1423,7 +1423,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731696,
+      "checkedAt": 1797753930,
       "health": {
         "state": "available",
         "checkedAt": 1797745091,
@@ -1467,7 +1467,7 @@
         }
       ],
       "probe": "ok",
-      "checkedAt": 1797731698,
+      "checkedAt": 1797753932,
       "health": {
         "state": "partial",
         "checkedAt": 1797745092,
@@ -1490,12 +1490,8 @@
   ],
   "stats": {
     "total": 34,
-    "healthStates": {
-      "available": 12,
-      "disabled": 1,
-      "partial": 11,
-      "temporarily_unavailable": 7,
-      "unverified": 3
-    }
+    "ok": 33,
+    "failed": 1,
+    "excludedMediaOrPlaylists": 0
   }
 }
