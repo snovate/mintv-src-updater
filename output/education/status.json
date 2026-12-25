@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-25T14:30:57.044239+00:00",
+  "courses": 96,
+  "failures": [],
+  "discovery": {
+    "moduleVersion": 57461745,
+    "eligible": 2832,
+    "selected": 96,
+    "collected": 96,
+    "remaining": 2736,
+    "errors": [],
+    "scope": "Public metadata, not verified provincial textbook assignments"
+  },
+  "playableLessons": 0,
+  "publication": "ready-no-playable",
+  "playableRequirement": "media is verified when present; metadata remains publishable"
+}
