@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-25T14:33:24.554155+00:00",
-  "courses": 96,
+  "checkedAt": "2026-12-25T20:11:11.338293+00:00",
+  "courses": 192,
   "failures": [],
   "discovery": {
     "moduleVersion": 57461745,
     "eligible": 2832,
     "selected": 96,
     "collected": 96,
-    "remaining": 2736,
+    "remaining": 2640,
     "errors": [],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
