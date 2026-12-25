@@ -149,6 +149,60 @@ def atomic(path, value):
         temporary.unlink(missing_ok=True)
 
 
+def build_directory(courses, output, generated_at):
+    """Build a browseable region-to-unit tree beside the flat client index."""
+    root = {}
+
+    def node(parent, name):
+        return parent.setdefault(name or "未标注", {"name": name or "未标注", "children": {}, "courses": []})
+
+    for course in courses:
+        cursor = root
+        for field in ("province", "city", "district", "schoolYear", "grade", "subject", "edition", "term"):
+            current = node(cursor, course.get(field, ""))
+            cursor = current["children"]
+        course_node = node(cursor, course.get("title", "未命名课程"))
+        course_node["courses"].append({
+            "id": course["id"],
+            "title": course["title"],
+            "lessonsUrl": course["lessonsUrl"],
+            "lessonCount": course["lessonCount"],
+            "playableCount": course["playableCount"],
+        })
+        try:
+            lessons = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8")).get("lessons", [])
+        except (OSError, ValueError, TypeError):
+            lessons = []
+        for lesson in lessons:
+            unit = node(course_node["children"], lesson.get("unit", "未标注单元"))
+            unit.setdefault("lessons", []).append({
+                "id": lesson.get("id", ""),
+                "title": lesson.get("title", ""),
+                "status": lesson.get("status", "unavailable"),
+            })
+
+    def flatten(values):
+        result = []
+        for value in values.values():
+            children = flatten(value["children"])
+            row = {"name": value["name"]}
+            if value["courses"]:
+                row["courses"] = value["courses"]
+            if value.get("lessons"):
+                row["lessons"] = value["lessons"]
+            if children:
+                row["children"] = children
+            result.append(row)
+        return result
+
+    return {
+        "kind": "education-directory",
+        "generatedAt": generated_at,
+        "levels": ["province", "city", "district", "schoolYear", "grade", "subject", "edition", "term", "course", "unit"],
+        "groups": flatten(root),
+    }
+
+
 def publish(config, output):
     with publisher_lock(output):
         return publish_locked(config, output)
@@ -256,7 +310,8 @@ def publish_locked(config, output):
         row["courses"] += 1
         row["lessons"] += course["lessonCount"]
         row["playableLessons"] += course["playableCount"]
-    atomic(output / "coverage.json", {"generatedAt": now().isoformat(), "groups": coverage})
+    generated_at = now().isoformat()
+    atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
     blocked = bool(config.get("requirePlayable") and not any(c["playableCount"] for c in courses))
     atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,
                                    "discovery": discovery, "playableLessons": sum(c["playableCount"] for c in courses),
@@ -266,7 +321,14 @@ def publish_locked(config, output):
     if index.exists():
         atomic(output / "index.previous.json", old)
     courses.sort(key=lambda c: (-c["playableCount"], c["title"]))
-    atomic(index, {"kind": "education-index", "generatedAt": now().isoformat(), "courses": courses})
+    atomic(output / "directory.json", build_directory(courses, output, generated_at))
+    atomic(index, {
+        "kind": "education-index",
+        "generatedAt": generated_at,
+        "directory": "directory.json",
+        "levels": ["province", "city", "district", "schoolYear", "grade", "subject", "edition", "term"],
+        "courses": courses,
+    })
     retained = {course["lessonsUrl"] for course in accumulated.values()}
     if (output / "index.previous.json").exists():
         retained.update(c["lessonsUrl"] for c in json.loads((output / "index.previous.json").read_text(encoding="utf-8"))["courses"])

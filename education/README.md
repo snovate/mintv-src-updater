@@ -20,7 +20,8 @@ Region assignments require mappingEvidence. Explicit academic years require
 yearEvidence. Never infer these values from collection time.
 
 Output:
-- index.json: education-index and course rows with lessonsUrl/counts.
+- index.json: flat education-index and course rows with lessonsUrl/counts.
+- directory.json: server-built province/city/district/year/grade/subject/term/course/unit tree.
 - lessons/*.json: education-lessons and lesson rows with media/status/reason.
 - status.json and coverage.json: collection outcome and real coverage.
 - catalog-state.json/discovery-state.json: accumulated batches and revisions.

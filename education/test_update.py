@@ -25,6 +25,9 @@ class EducationTests(unittest.TestCase):
             index = json.loads((Path(root) / "index.json").read_text())
             self.assertEqual(index["courses"][0]["playableCount"], 1)
             self.assertTrue((Path(root) / index["courses"][0]["lessonsUrl"]).exists())
+            directory = json.loads((Path(root) / "directory.json").read_text(encoding="utf-8"))
+            self.assertEqual(directory["kind"], "education-directory")
+            self.assertEqual(directory["levels"][0], "province")
 
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:
