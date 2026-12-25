@@ -1,0 +1,104 @@
+"""Read advertised public course metadata; never synthesize protected media URLs."""
+import concurrent.futures
+import json
+import urllib.parse
+
+BASE = "https://s-file-1.ykt.cbern.com.cn/zxx"
+PUBLIC = "https://basic.smartedu.cn"
+
+
+def collect(options, fetch, checkpoint=None):
+    def read(url):
+        body, _, _ = fetch(url)
+        return json.loads(body)
+
+    def official(url):
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme != "https" or parsed.hostname not in ("s-file-1.ykt.cbern.com.cn", "s-file-2.ykt.cbern.com.cn"):
+            raise ValueError("Unexpected public course shard")
+        return read(url)
+
+    version = read(BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json")
+    urls = version["urls"]
+    if isinstance(urls, str):
+        urls = urls.split(",")
+    raw_courses = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for chunk in pool.map(official, urls):
+            raw_courses.extend(chunk)
+    eligible = []
+    for raw in raw_courses:
+        tags = {t.get("tag_dimension_id"): t.get("tag_name", "") for t in raw.get("tag_list", [])}
+        if raw.get("status") != "ONLINE" or tags.get("zxxxd") not in ("小学", "初中", "高中"):
+            continue
+        if options.get("ids") and raw["id"] not in options["ids"]:
+            continue
+        if options.get("grades") and tags.get("zxxnj") not in options["grades"]:
+            continue
+        eligible.append((raw, tags))
+    eligible.sort(key=lambda pair: (pair[0].get("update_time", ""), pair[0]["id"]), reverse=True)
+    limit = int(options.get("maxCourses", 0))
+    if limit <= 0:
+        limit = len(eligible)
+    batch = max(1, int(options.get("batchSize", 96)))
+    checkpoint = checkpoint if checkpoint is not None else {}
+    remaining = [pair for pair in eligible[:limit]
+                 if checkpoint.get(pair[0]["id"]) != str(pair[0].get("update_time", ""))]
+    if not remaining:
+        checkpoint.clear()
+        remaining = eligible[:limit]
+    selected, errors = remaining[:batch], []
+
+    def course(pair):
+        raw, tags = pair
+        ident = raw["id"]
+        shards = official(BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json")
+        units = {}
+        def walk(nodes, parents=()):
+            for node in nodes:
+                names = (*parents, node.get("title", ""))
+                units[node["id"]] = " / ".join(n for n in names if n)
+                walk(node.get("child_nodes") or [], names)
+        walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
+        lessons = []
+        for shard in shards:
+            for lesson in official(shard):
+                if lesson.get("status") != "ONLINE":
+                    continue
+                relations = lesson.get("relations") or {}
+                related = (relations.get("course_resource") or []) + (relations.get("national_course_resource") or [])
+                videos = [r for r in related if r.get("resource_type_code") == "micro_lesson_video"]
+                if not videos:
+                    continue
+                candidates = []
+                # Only explicit, publicly advertised URL fields qualify. Empty ti_items do not
+                # license guessing a CDN path from a thumbnail or bypassing a media-detail 403.
+                for video in videos:
+                    for item in video.get("ti_items") or []:
+                        for url in item.get("ti_storages") or []:
+                            if isinstance(url, str) and urllib.parse.urlsplit(url).path.lower().endswith((".mp4", ".m3u8", ".webm")):
+                                candidates.append({"url": url, "label": item.get("ti_format", "")})
+                chapters = lesson.get("chapter_ids", [])
+                lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
+                                "unit": units.get(chapters[-1], "") if chapters else "", "candidates": candidates})
+        thumbs = raw.get("custom_properties", {}).get("thumbnails", [])
+        return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
+                "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
+                "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
+                "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
+                "source": "国家中小学智慧教育平台", "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
+                "lessons": lessons}
+
+    result = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(course, pair): pair[0]["id"] for pair in selected}
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                result.append(future.result())
+                raw = next(pair[0] for pair in selected if pair[0]["id"] == futures[future])
+                checkpoint[raw["id"]] = str(raw.get("update_time", ""))
+            except Exception as error:
+                errors.append({"course": futures[future], "error": str(error)})
+    return result, {"moduleVersion": version.get("module_version"), "eligible": len(eligible),
+                    "selected": len(selected), "collected": len(result), "remaining": len(remaining) - len(result), "errors": errors,
+                    "scope": "Public metadata, not verified provincial textbook assignments"}

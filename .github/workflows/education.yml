@@ -1,0 +1,51 @@
+name: Update education catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 */2 * * *"
+  push:
+    paths:
+      - "education/**"
+      - ".github/workflows/education.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mintv-src-update
+  cancel-in-progress: false
+
+jobs:
+  education:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test education publisher
+        run: python -m unittest discover -s education -p "test_*.py" -v
+      - name: Install media inspection tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+      - name: Collect and verify courses
+        id: collect
+        continue-on-error: true
+        run: python education/update.py
+      - name: Publish independent education output
+        run: |
+          git config user.name "mintv-source-bot"
+          git config user.email "mintv-source-bot@users.noreply.github.com"
+          git add output/education/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update education catalog and coverage"
+            git push origin HEAD:main
+          fi
+      - name: Report incomplete publication
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::Education publication blocked. Inspect output/education/status.json and coverage.json."
+          exit 1

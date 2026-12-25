@@ -1,0 +1,38 @@
+# Education catalog
+
+Independent of VOD, television and live collection.
+
+Run `python education/update.py` from the repository root. Python >=3.9 and
+ffmpeg/ffprobe on PATH are required for video verification.
+On Windows `education/run-update.bat` checks these prerequisites.
+
+The `education.yml` workflow performs tests, installs media tools, collects every
+two hours and commits only `output/education/`.
+
+`sources.json` accepts explicit course records, public JSON course feeds and the
+advertised Smart Education metadata. The metadata endpoint is not itself a video
+service: unavailable or absent media is never fabricated or marked playable.
+
+Each course requires id/title/grade/subject/edition/term and a lessons array or
+lessonsSource. Each lesson requires id/title; candidates contain public HTTP(S)
+url, optional label, allowed request headers and expiresAt.
+Region assignments require mappingEvidence. Explicit academic years require
+yearEvidence. Never infer these values from collection time.
+
+Output:
+- index.json: education-index and course rows with lessonsUrl/counts.
+- lessons/*.json: education-lessons and lesson rows with media/status/reason.
+- status.json and coverage.json: collection outcome and real coverage.
+- catalog-state.json/discovery-state.json: accumulated batches and revisions.
+- index.previous.json: previous published snapshot.
+
+A failed or zero-playable batch cannot replace the published index. Reports and
+checkpoints still persist. A missing first index means no playable catalog has
+been published yet, not that course metadata implies working videos.
+
+Public media undergoes bounded Range/HLS inspection and local short-frame decode.
+This is not a sustained playback or device codec guarantee. No login, access
+restriction or protected-media decryption is bypassed. Expiring media still
+requires timely refresh; the static catalog is not an online signature resolver.
+
+Tests: `python -m unittest discover -s education -p "test_*.py" -v`.

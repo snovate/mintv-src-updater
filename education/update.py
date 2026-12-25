@@ -1,0 +1,290 @@
+"""Independent education catalog publisher. No imports from the VOD/live pipeline."""
+import argparse
+import concurrent.futures
+import datetime as dt
+import hashlib
+import ipaddress
+import json
+import os
+from contextlib import contextmanager
+from pathlib import Path
+import socket
+import shutil
+import subprocess
+import time
+import urllib.parse
+import urllib.request
+
+MAX_BYTES = 8 * 1024 * 1024
+
+
+@contextmanager
+def publisher_lock(output):
+    output.mkdir(parents=True, exist_ok=True)
+    lock = output / ".publish.lock"
+    stream = lock.open("a+b")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            stream.seek(0)
+            if not stream.read(1):
+                stream.write(b"0")
+                stream.flush()
+            stream.seek(0)
+            msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(stream, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        yield
+    finally:
+        stream.close()
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def validate_url(url):
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme not in ("https", "http") or not parsed.hostname or parsed.username or parsed.password:
+        raise ValueError("Public HTTP(S) URL required")
+    addresses = socket.getaddrinfo(parsed.hostname, parsed.port or (443 if parsed.scheme == "https" else 80))
+    if not addresses or any(not ipaddress.ip_address(a[4][0]).is_global for a in addresses):
+        raise ValueError("Non-public destination")
+    return url
+
+
+class Redirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch(url, limit=MAX_BYTES, headers=None, partial=False):
+    validate_url(url)
+    fields = {"User-Agent": "MinTV-Education/1.0"}
+    fields.update(headers or {})
+    if partial:
+        fields["Range"] = f"bytes=0-{limit - 1}"
+    request = urllib.request.Request(url, headers=fields)
+    started = time.monotonic()
+    with urllib.request.build_opener(Redirect()).open(request, timeout=6) as response:
+        body = response.read(limit if partial else limit + 1)
+        if len(body) > limit:
+            raise ValueError("Response too large")
+        return body, response.geturl(), int((time.monotonic() - started) * 1000)
+
+
+def video_sample(url, headers, depth=0):
+    if depth > 3:
+        raise ValueError("HLS nesting exceeds limit")
+    body, final, latency = fetch(url, 2 * 1024 * 1024, headers, True)
+    if not body.lstrip().startswith(b"#EXTM3U"):
+        return body, latency
+    text = body.decode("utf-8-sig")
+    if any(line.startswith("#EXT-X-KEY:") and "METHOD=NONE" not in line for line in text.splitlines()):
+        raise ValueError("Encrypted media requires authorized playback support")
+    lines = [line.strip() for line in text.splitlines() if line.strip() and not line.strip().startswith("#")]
+    if not lines:
+        raise ValueError("Empty HLS playlist")
+    body, elapsed = video_sample(urllib.parse.urljoin(final, lines[0]), headers, depth + 1)
+    latency += elapsed
+    import re
+    initialization = re.search(r'#EXT-X-MAP:[^\r\n]*URI="([^"]+)"', text)
+    if initialization:
+        prefix, _, elapsed = fetch(urllib.parse.urljoin(final, initialization.group(1)), 262144, headers, True)
+        body = prefix + body
+        latency += elapsed
+    return body, latency
+
+
+def decode_sample(body):
+    ffmpeg, ffprobe = shutil.which("ffmpeg"), shutil.which("ffprobe")
+    if not ffmpeg or not ffprobe:
+        raise ValueError("ffmpeg and ffprobe are required for verified video publication")
+    fields = subprocess.run([ffprobe, "-v", "error", "-protocol_whitelist", "pipe",
+                             "-select_streams", "v:0", "-show_entries", "stream=codec_name,width,height",
+                             "-of", "json", "pipe:0"], input=body, capture_output=True, timeout=8, check=True)
+    streams = json.loads(fields.stdout).get("streams", [])
+    if not streams or not streams[0].get("width") or not streams[0].get("height"):
+        raise ValueError("No video stream in media sample")
+    decoded = subprocess.run([ffmpeg, "-v", "error", "-protocol_whitelist", "pipe", "-i", "pipe:0",
+                              "-map", "0:v:0", "-frames:v", "1", "-f", "image2pipe", "-c:v", "mjpeg", "pipe:1"],
+                             input=body, capture_output=True, timeout=8)
+    if not decoded.stdout.startswith(b"\xff\xd8"):
+        raise ValueError("Video frame decode failed")
+    return streams[0]
+
+
+def probe(candidate):
+    """Bounded video sample decode; not a sustained playback guarantee."""
+    url = candidate["url"]
+    headers = candidate.get("headers", {})
+    if not isinstance(headers, dict) or any(
+            k.lower() not in ("user-agent", "referer", "origin", "accept")
+            or not isinstance(v, str) or "\r" in v or "\n" in v for k, v in headers.items()):
+        raise ValueError("Unsupported public media header")
+    body, latency = video_sample(url, headers)
+    if not (b"ftyp" in body[:64] or body[:1] == b"\x47" or body.startswith(b"\x1a\x45\xdf\xa3")):
+        raise ValueError("Not recognized video media; HTML pages are not playback URLs")
+    properties = decode_sample(body)
+    valid_until = now() + dt.timedelta(hours=12)
+    if candidate.get("expiresAt"):
+        valid_until = min(valid_until, dt.datetime.fromisoformat(candidate["expiresAt"].replace("Z", "+00:00")))
+    if valid_until <= now() + dt.timedelta(minutes=5):
+        raise ValueError("Media expires too soon")
+    return {"url": url, "label": candidate.get("label", ""), "headers": headers,
+            "latencyMs": latency, "checkedAt": now().isoformat(), "validUntil": valid_until.isoformat(),
+            "width": properties["width"], "height": properties["height"], "codec": properties.get("codec_name", ""),
+            "verification": "bounded-video-frame"}
+
+
+def atomic(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    try:
+        temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def publish(config, output):
+    with publisher_lock(output):
+        return publish_locked(config, output)
+
+
+def publish_locked(config, output):
+    courses, failures = [], []
+    discovery = {}
+    inputs = list(config.get("courses", []))
+    checkpoint = None
+    if config.get("smartedu", {}).get("enabled"):
+        from smartedu import collect
+        try:
+            state_path = output / "discovery-state.json"
+            checkpoint = (json.loads(state_path.read_text(encoding="utf-8"))
+                          if state_path.exists() and (output / "catalog-state.json").exists() else {})
+            found, discovery = collect(config["smartedu"], fetch, checkpoint)
+            inputs.extend(found)
+            failures.extend(discovery["errors"])
+        except Exception as error:
+            failures.append({"catalog": "smartedu", "error": str(error)})
+    for url in config.get("catalogs", []):
+        try:
+            body, _, _ = fetch(url)
+            catalog = json.loads(body)
+            inputs.extend(catalog["courses"])
+        except Exception as error:
+            failures.append({"catalog": url, "error": str(error)})
+    identities = set()
+    for course in inputs:
+        try:
+            if not all(isinstance(course.get(k), str) and course[k].strip() for k in ("id", "title", "grade", "subject", "edition", "term")):
+                raise ValueError("Required course metadata missing")
+            if course["id"] in identities:
+                raise ValueError("Duplicate course id")
+            identities.add(course["id"])
+            # Never infer a school year or a district textbook assignment from fetch time.
+            if (course.get("province") not in (None, "", "全国通用教材") or course.get("city") or course.get("district")) and not course.get("mappingEvidence"):
+                raise ValueError("Regional assignment needs evidence")
+            if course.get("schoolYear") not in (None, "", "未标注学年") and not course.get("yearEvidence"):
+                raise ValueError("Academic year needs evidence")
+            lessons = course.get("lessons", [])
+            if course.get("lessonsSource"):
+                body, _, _ = fetch(course["lessonsSource"])
+                lessons = json.loads(body)["lessons"]
+            normalized = []
+            for lesson in lessons:
+                if not lesson.get("id") or not lesson.get("title"):
+                    raise ValueError("Lesson id/title missing")
+                media, errors = [], []
+                with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                    candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
+                    for future in [pool.submit(probe, c) for c in candidates]:
+                        try:
+                            media.append(future.result())
+                        except Exception as error:
+                            errors.append(str(error))
+                media.sort(key=lambda m: m["latencyMs"])
+                normalized.append({"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
+                                   "media": media, "status": "available" if media else "unavailable",
+                                   "reason": "" if media else "; ".join(errors) or "No verified public media"})
+            payload = {"kind": "education-lessons", "lessons": normalized}
+            encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()
+            filename = "lessons/" + hashlib.sha256(encoded).hexdigest() + ".json"
+            atomic(output / filename, payload)
+            row = {k: course.get(k, "") for k in (
+                "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
+                "edition", "term", "cover", "source", "sourceUrl", "mappingEvidence", "yearEvidence")}
+            row.update(lessonsUrl=filename, lessonCount=len(normalized),
+                       playableCount=sum(bool(l["media"]) for l in normalized))
+            courses.append(row)
+        except Exception as error:
+            failures.append({"course": course.get("id", ""), "error": str(error)})
+    if not courses:
+        atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": 0, "failures": failures,
+                                       "discovery": discovery, "playableLessons": 0, "publication": "blocked"})
+        raise ValueError("No valid courses: previous catalog retained")
+    # A failed source must not erase previously published courses.
+    index = output / "index.json"
+    staged = output / "catalog-state.json"
+    accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
+    if index.exists():
+        old = json.loads(index.read_text(encoding="utf-8"))
+        previous = {c["id"]: c for c in old["courses"]}
+        if failures or config.get("smartedu", {}).get("enabled"):
+            previous.update({c["id"]: c for c in courses})
+            courses = list(previous.values())
+    accumulated.update({c["id"]: c for c in courses})
+    atomic(staged, accumulated)
+    if checkpoint is not None:
+        failed_ids = {entry.get("course", "").removeprefix("smartedu:") for entry in failures}
+        atomic(output / "discovery-state.json", {key: value for key, value in checkpoint.items() if key not in failed_ids})
+    if config.get("smartedu", {}).get("enabled"):
+        courses = list(accumulated.values())
+    # Recompute availability: yesterday's successful probe is not today's usable route.
+    for course in courses:
+        document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+        course["playableCount"] = sum(any(dt.datetime.fromisoformat(m["validUntil"].replace("Z", "+00:00")) > now()
+                                        for m in lesson.get("media", []) if m.get("validUntil"))
+                                    for lesson in document["lessons"])
+    coverage = {}
+    for course in courses:
+        key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject"))
+        row = coverage.setdefault(key, {"courses": 0, "lessons": 0, "playableLessons": 0})
+        row["courses"] += 1
+        row["lessons"] += course["lessonCount"]
+        row["playableLessons"] += course["playableCount"]
+    atomic(output / "coverage.json", {"generatedAt": now().isoformat(), "groups": coverage})
+    blocked = bool(config.get("requirePlayable") and not any(c["playableCount"] for c in courses))
+    atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,
+                                   "discovery": discovery, "playableLessons": sum(c["playableCount"] for c in courses),
+                                   "publication": "blocked" if blocked else "ready"})
+    if blocked:
+        raise ValueError("No playable lessons: publication blocked; see status.json and coverage.json")
+    if index.exists():
+        atomic(output / "index.previous.json", old)
+    courses.sort(key=lambda c: (-c["playableCount"], c["title"]))
+    atomic(index, {"kind": "education-index", "generatedAt": now().isoformat(), "courses": courses})
+    retained = {course["lessonsUrl"] for course in accumulated.values()}
+    if (output / "index.previous.json").exists():
+        retained.update(c["lessonsUrl"] for c in json.loads((output / "index.previous.json").read_text(encoding="utf-8"))["courses"])
+    cutoff = time.time() - max(1, int(config.get("retainDays", 7))) * 86400
+    for path in (output / "lessons").glob("*.json"):
+        if path.relative_to(output).as_posix() not in retained and path.stat().st_mtime < cutoff:
+            path.unlink()
+    return len(courses)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", type=Path, default=Path(__file__).with_name("sources.json"))
+    parser.add_argument("--output", type=Path, default=Path(__file__).parent.parent / "output" / "education")
+    args = parser.parse_args()
+    count = publish(json.loads(args.config.read_text(encoding="utf-8-sig")), args.output)
+    print(f"Published {count} education courses")
+
+
+if __name__ == "__main__":
+    main()
