@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:30:57.043911+00:00",
+  "generatedAt": "2026-12-25T14:33:24.553942+00:00",
   "groups": {
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 五年级 / 数学": {
       "courses": 4,
@@ -46,18 +46,18 @@
       "lessons": 4,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 四年级 / 科学": {
-      "courses": 3,
-      "lessons": 4,
-      "playableLessons": 0
-    },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 科学": {
       "courses": 3,
       "lessons": 9,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 艺术·美术": {
-      "courses": 4,
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 四年级 / 科学": {
+      "courses": 3,
+      "lessons": 4,
+      "playableLessons": 0
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 艺术·美术": {
+      "courses": 1,
       "lessons": 0,
       "playableLessons": 0
     },
@@ -66,8 +66,8 @@
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 艺术·美术": {
-      "courses": 1,
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 艺术·美术": {
+      "courses": 4,
       "lessons": 0,
       "playableLessons": 0
     },
@@ -86,12 +86,12 @@
       "lessons": 3,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 艺术·音乐": {
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 艺术·音乐": {
       "courses": 4,
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 艺术·音乐": {
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 艺术·音乐": {
       "courses": 4,
       "lessons": 0,
       "playableLessons": 0
@@ -116,14 +116,14 @@
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 三年级 / 英语": {
-      "courses": 2,
-      "lessons": 19,
-      "playableLessons": 0
-    },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 英语": {
       "courses": 1,
       "lessons": 0,
+      "playableLessons": 0
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 三年级 / 英语": {
+      "courses": 2,
+      "lessons": 19,
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 七年级 / 体育与健康": {
@@ -131,14 +131,19 @@
       "lessons": 4,
       "playableLessons": 0
     },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 四年级 / 英语": {
+      "courses": 2,
+      "lessons": 2,
+      "playableLessons": 0
+    },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 一年级 / 数学": {
       "courses": 1,
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 四年级 / 英语": {
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 三年级 / 艺术·音乐": {
       "courses": 2,
-      "lessons": 2,
+      "lessons": 0,
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 二年级 / 数学": {
@@ -148,11 +153,6 @@
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 二年级 / 艺术·音乐": {
       "courses": 1,
-      "lessons": 0,
-      "playableLessons": 0
-    },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 三年级 / 艺术·音乐": {
-      "courses": 2,
       "lessons": 0,
       "playableLessons": 0
     },
@@ -171,13 +171,13 @@
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 八年级 / 艺术·舞蹈/影视/戏剧": {
-      "courses": 4,
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 一年级 / 体育与健康": {
+      "courses": 1,
       "lessons": 0,
       "playableLessons": 0
     },
-    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 一年级 / 体育与健康": {
-      "courses": 1,
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 八年级 / 艺术·舞蹈/影视/戏剧": {
+      "courses": 4,
       "lessons": 0,
       "playableLessons": 0
     },
