@@ -20,16 +20,16 @@ Region assignments require mappingEvidence. Explicit academic years require
 yearEvidence. Never infer these values from collection time.
 
 Output:
-- index.json: flat education-index and course rows with lessonsUrl/counts.
+- education.json: flat education-index and course rows with lessonsUrl/counts.
 - directory.json: server-built province/city/district/year/grade/subject/term/course/unit tree.
 - lessons/*.json: education-lessons and lesson rows with media/status/reason.
 - status.json and coverage.json: collection outcome and real coverage.
 - catalog-state.json/discovery-state.json: accumulated batches and revisions.
-- index.previous.json: previous published snapshot.
+- education.previous.json: previous published snapshot.
 
-A failed or zero-playable batch cannot replace the published index. Reports and
-checkpoints still persist. A missing first index means no playable catalog has
-been published yet, not that course metadata implies working videos.
+A failed source batch cannot replace the published catalog. A zero-playable
+batch can publish verified course metadata and unavailable lesson reasons with
+`status.json` set to `ready-no-playable`; it never publishes an unverified URL.
 
 Public media undergoes bounded Range/HLS inspection and local short-frame decode.
 This is not a sustained playback or device codec guarantee. No login, access

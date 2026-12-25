@@ -281,7 +281,7 @@ def publish_locked(config, output):
                                        "discovery": discovery, "playableLessons": 0, "publication": "blocked"})
         raise ValueError("No valid courses: previous catalog retained")
     # A failed source must not erase previously published courses.
-    index = output / "index.json"
+    index = output / "education.json"
     staged = output / "catalog-state.json"
     accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
     if index.exists():
@@ -312,14 +312,14 @@ def publish_locked(config, output):
         row["playableLessons"] += course["playableCount"]
     generated_at = now().isoformat()
     atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
-    blocked = bool(config.get("requirePlayable") and not any(c["playableCount"] for c in courses))
+    playable_lessons = sum(c["playableCount"] for c in courses)
+    publication = "ready" if playable_lessons else "ready-no-playable"
     atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,
-                                   "discovery": discovery, "playableLessons": sum(c["playableCount"] for c in courses),
-                                   "publication": "blocked" if blocked else "ready"})
-    if blocked:
-        raise ValueError("No playable lessons: publication blocked; see status.json and coverage.json")
+                                   "discovery": discovery, "playableLessons": playable_lessons,
+                                   "publication": publication,
+                                   "playableRequirement": "media is verified when present; metadata remains publishable"})
     if index.exists():
-        atomic(output / "index.previous.json", old)
+        atomic(output / "education.previous.json", old)
     courses.sort(key=lambda c: (-c["playableCount"], c["title"]))
     atomic(output / "directory.json", build_directory(courses, output, generated_at))
     atomic(index, {
@@ -330,8 +330,8 @@ def publish_locked(config, output):
         "courses": courses,
     })
     retained = {course["lessonsUrl"] for course in accumulated.values()}
-    if (output / "index.previous.json").exists():
-        retained.update(c["lessonsUrl"] for c in json.loads((output / "index.previous.json").read_text(encoding="utf-8"))["courses"])
+    if (output / "education.previous.json").exists():
+        retained.update(c["lessonsUrl"] for c in json.loads((output / "education.previous.json").read_text(encoding="utf-8"))["courses"])
     cutoff = time.time() - max(1, int(config.get("retainDays", 7))) * 86400
     for path in (output / "lessons").glob("*.json"):
         if path.relative_to(output).as_posix() not in retained and path.stat().st_mtime < cutoff:

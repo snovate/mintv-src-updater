@@ -1,6 +1,6 @@
 {
   "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 96},
-  "requirePlayable": true,
+  "requirePlayable": false,
   "retainDays": 7,
   "catalogs": [],
   "courses": []

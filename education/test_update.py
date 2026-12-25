@@ -22,7 +22,7 @@ class EducationTests(unittest.TestCase):
                 "url": "https://example.org/a.mp4", "latencyMs": 5,
                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
             module.publish({"courses": [self.course()]}, Path(root))
-            index = json.loads((Path(root) / "index.json").read_text())
+            index = json.loads((Path(root) / "education.json").read_text())
             self.assertEqual(index["courses"][0]["playableCount"], 1)
             self.assertTrue((Path(root) / index["courses"][0]["lessonsUrl"]).exists())
             directory = json.loads((Path(root) / "directory.json").read_text(encoding="utf-8"))
@@ -31,7 +31,7 @@ class EducationTests(unittest.TestCase):
 
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:
-            target = Path(root) / "index.json"
+            target = Path(root) / "education.json"
             target.write_text('{"courses":[]}')
             with self.assertRaises(ValueError):
                 module.publish({}, Path(root))
@@ -53,15 +53,14 @@ class EducationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             module.validate_url("http://127.0.0.1/a")
 
-    def test_zero_playable_blocks_replacement(self):
+    def test_zero_playable_publishes_metadata_without_media(self):
         with tempfile.TemporaryDirectory() as root:
             path = Path(root)
             with patch.object(module, "probe", side_effect=ValueError("unavailable")):
-                with self.assertRaises(ValueError):
-                    module.publish({"courses": [self.course()], "requirePlayable": True}, path)
-            self.assertFalse((path / "index.json").exists())
+                module.publish({"courses": [self.course()], "requirePlayable": True}, path)
+            self.assertTrue((path / "education.json").exists())
             self.assertTrue((path / "catalog-state.json").exists())
-            self.assertEqual(json.loads((path / "status.json").read_text())["publication"], "blocked")
+            self.assertEqual(json.loads((path / "status.json").read_text())["publication"], "ready-no-playable")
 
     def test_year_needs_evidence(self):
         with tempfile.TemporaryDirectory() as root:
@@ -79,7 +78,7 @@ class EducationTests(unittest.TestCase):
     def test_failed_probe_not_playable(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=ValueError("HTTP 403")):
             module.publish({"courses": [self.course()]}, Path(root))
-            index = json.loads((Path(root) / "index.json").read_text())
+            index = json.loads((Path(root) / "education.json").read_text())
             self.assertEqual(index["courses"][0]["playableCount"], 0)
 
     def test_hls_key_cannot_be_hidden_by_later_none(self):
