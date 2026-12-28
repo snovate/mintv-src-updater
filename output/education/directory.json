@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-28T03:34:51.755206+00:00",
+  "generatedAt": "2026-12-28T05:44:38.253366+00:00",
   "levels": [
     "province",
     "city",
@@ -10352,7 +10352,7 @@
                                         {
                                           "id": "smartedu:2e614cb1-c5fc-4003-9958-6295759d6bfb",
                                           "title": "新教材-初中历史统编版七年级上册",
-                                          "lessonsUrl": "lessons/4292dd20c41554c4615b283d2ce7d3a97f5cfc0d11d37c9db6db4c4d2a5e0476.json",
+                                          "lessonsUrl": "lessons/85106dbf2ab8d5513e9b6d677879578f6aedb713224987b948aa1179be3b36f2.json",
                                           "lessonCount": 23,
                                           "playableCount": 0
                                         }
@@ -10389,6 +10389,26 @@
                                           ]
                                         },
                                         {
+                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第4课 夏商西周王朝的更替",
+                                          "lessons": [
+                                            {
+                                              "id": "cddb85b8-09e9-682b-dae2-73d3843da6f6",
+                                              "title": "夏商西周王朝的更替",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第5课 动荡变化中的春秋时期",
+                                          "lessons": [
+                                            {
+                                              "id": "9a6619c1-c36b-f35f-f3a8-c93fd65275ca",
+                                              "title": "动荡变化中的春秋时期",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第6课 战国时期的社会变革",
                                           "lessons": [
                                             {
@@ -10399,21 +10419,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第12课 大一统王朝的巩固",
+                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第7课 百家争鸣",
                                           "lessons": [
                                             {
-                                              "id": "3c21699c-a445-6521-243c-3676ffae9ede",
-                                              "title": "大一统王朝的巩固",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第14课 丝绸之路的开通与经营西域",
-                                          "lessons": [
-                                            {
-                                              "id": "4891c23d-89ea-96c7-7cd9-35748f9c7d04",
-                                              "title": "丝绸之路的开通与经营西域",
+                                              "id": "53af357d-fa5b-b3b5-8a02-d3d3aca73e60",
+                                              "title": "百家争鸣",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -10439,26 +10449,6 @@
                                           ]
                                         },
                                         {
-                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第4课 夏商西周王朝的更替",
-                                          "lessons": [
-                                            {
-                                              "id": "cddb85b8-09e9-682b-dae2-73d3843da6f6",
-                                              "title": "夏商西周王朝的更替",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第5课 动荡变化中的春秋时期",
-                                          "lessons": [
-                                            {
-                                              "id": "9a6619c1-c36b-f35f-f3a8-c93fd65275ca",
-                                              "title": "动荡变化中的春秋时期",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第10课 秦末农民大起义",
                                           "lessons": [
                                             {
@@ -10479,11 +10469,41 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第12课 大一统王朝的巩固",
+                                          "lessons": [
+                                            {
+                                              "id": "3c21699c-a445-6521-243c-3676ffae9ede",
+                                              "title": "大一统王朝的巩固",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第13课 东汉的兴衰",
                                           "lessons": [
                                             {
                                               "id": "6749bd42-924f-86ff-3f7a-7675bcc0be76",
                                               "title": "东汉的兴衰",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第14课 丝绸之路的开通与经营西域",
+                                          "lessons": [
+                                            {
+                                              "id": "4891c23d-89ea-96c7-7cd9-35748f9c7d04",
+                                              "title": "丝绸之路的开通与经营西域",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第15课 秦汉时期的科技与文化",
+                                          "lessons": [
+                                            {
+                                              "id": "05dcc8a2-1d43-2062-1e98-55183ded5596",
+                                              "title": "秦汉时期的科技与文化",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -10524,26 +10544,6 @@
                                             {
                                               "id": "d04d133c-d03f-e939-5149-3c35f4c30f83",
                                               "title": "北朝政治和北方民族大交融",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 夏商周时期：奴隶制王朝的更替和向封建社会的过渡 / 第7课 百家争鸣",
-                                          "lessons": [
-                                            {
-                                              "id": "53af357d-fa5b-b3b5-8a02-d3d3aca73e60",
-                                              "title": "百家争鸣",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 秦汉时期：统一多民族封建国家的建立和巩固 / 第15课 秦汉时期的科技与文化",
-                                          "lessons": [
-                                            {
-                                              "id": "05dcc8a2-1d43-2062-1e98-55183ded5596",
-                                              "title": "秦汉时期的科技与文化",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -63479,7 +63479,7 @@
                                         {
                                           "id": "smartedu:31b6e70f-46d8-43b2-8ca6-2ebb6f010cbc",
                                           "title": "新教材-人教版小学数学六年级上册目录",
-                                          "lessonsUrl": "lessons/361ad0cda87e174e05b0403e606357b7f49646df981f7b30b181a9f91b970fe2.json",
+                                          "lessonsUrl": "lessons/f3407796cb29ec1deabdec2bf3b3c0ff0b9e20ac1bd6aae2ca509acbccd7cdb0.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -63576,6 +63576,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "三 分数除法 / 倒数的认识",
+                                          "lessons": [
+                                            {
+                                              "id": "4edce90f-3a63-a1c1-4ea3-ae22c66a829f",
+                                              "title": "倒数的认识",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "三 分数除法 / 分数除以整数",
                                           "lessons": [
                                             {
@@ -63631,16 +63641,6 @@
                                             {
                                               "id": "764c9b88-5421-09ff-5f55-1f8907108f7a",
                                               "title": "应用负数",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "三 分数除法 / 倒数的认识",
-                                          "lessons": [
-                                            {
-                                              "id": "4edce90f-3a63-a1c1-4ea3-ae22c66a829f",
-                                              "title": "倒数的认识",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -64664,7 +64664,7 @@
                                         {
                                           "id": "smartedu:ce032a22-7d96-4c36-b19c-f5cb8548a10e",
                                           "title": "新教材-人教版小学数学四年级上册",
-                                          "lessonsUrl": "lessons/013ca00733023fcd5ba9b756b055d42bd084c3f32a99bf6f27d6c5584e7164ca.json",
+                                          "lessonsUrl": "lessons/56a40395f63c51f7a4a3e75742c47012340a6e1a39a7787e3c2cfed3e5016e15.json",
                                           "lessonCount": 35,
                                           "playableCount": 0
                                         }
@@ -110770,18 +110770,18 @@
                                         {
                                           "id": "smartedu:8ae7e58b-6f18-3fe2-016f-643bc0250010",
                                           "title": "高中数学人教版（B版）（主编：高存明）必修 第三册",
-                                          "lessonsUrl": "lessons/917acb384cc59399dc84c02f7d21d25d4eb0ada83c47390c1ef6aefd0b694efd.json",
+                                          "lessonsUrl": "lessons/4a2bcd815c1c5d2dac0540ed8cddd17a17de2414e9521847b6e37796ffbacedb.json",
                                           "lessonCount": 12,
                                           "playableCount": 0
                                         }
                                       ],
                                       "children": [
                                         {
-                                          "name": "第七章 三角函数 / 7.3 三角函数的性质与图象 / 7.3.1 正弦函数的性质与图象",
+                                          "name": "第七章 三角函数 / 7.2 任意角的三角函数 / 7.2.1 三角函数的定义",
                                           "lessons": [
                                             {
-                                              "id": "1317898a-d7ef-0533-5c5e-1683d195cf38",
-                                              "title": "7.3.1 正弦函数的性质与图像",
+                                              "id": "68d07b9d-eb6b-c0c5-8a9d-5b16da20a773",
+                                              "title": "7.2.1 三角函数的定义",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -110807,36 +110807,6 @@
                                           ]
                                         },
                                         {
-                                          "name": "第七章 三角函数 / 7.2 任意角的三角函数 / 7.2.1 三角函数的定义",
-                                          "lessons": [
-                                            {
-                                              "id": "68d07b9d-eb6b-c0c5-8a9d-5b16da20a773",
-                                              "title": "7.2.1 三角函数的定义",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.3 倍角公式",
-                                          "lessons": [
-                                            {
-                                              "id": "c9e30dda-c3c3-2bdf-b9f8-173af0724d82",
-                                              "title": "8.2.3 倍角公式",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.1 两角和与差的余弦",
-                                          "lessons": [
-                                            {
-                                              "id": "7eb774cf-d358-875a-7a7b-27c29b625fae",
-                                              "title": "8.2.1 两角和与差的余弦",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第七章 三角函数 / 7.2 任意角的三角函数 / 7.2.1 三角函数的定",
                                           "lessons": [
                                             {
@@ -110847,31 +110817,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.1 向量的数量积 / 8.1.3 向量数量积的坐标运算",
+                                          "name": "第七章 三角函数 / 7.3 三角函数的性质与图象 / 7.3.1 正弦函数的性质与图象",
                                           "lessons": [
                                             {
-                                              "id": "722544a9-0e0e-59c8-37d6-1058047b4167",
-                                              "title": "8.1.3 向量数量积的坐标运算",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.1 向量的数量积 / 8.1.2 向量数量积的运算律",
-                                          "lessons": [
-                                            {
-                                              "id": "a54117fd-680d-5728-e161-433c2e68806d",
-                                              "title": "8.1.2 向量数量积的运算律",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.2 两角和与差的正弦、正切",
-                                          "lessons": [
-                                            {
-                                              "id": "34cd12c8-b543-3cdc-a8db-7c5f6a348f90",
-                                              "title": "8.2.2 两角和与差的正弦、正切",
+                                              "id": "1317898a-d7ef-0533-5c5e-1683d195cf38",
+                                              "title": "7.3.1 正弦函数的性质与图像",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -110892,6 +110842,56 @@
                                             {
                                               "id": "05624b2b-b3e6-d5a7-98d0-933312bf5851",
                                               "title": "本章小结",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.1 向量的数量积 / 8.1.2 向量数量积的运算律",
+                                          "lessons": [
+                                            {
+                                              "id": "a54117fd-680d-5728-e161-433c2e68806d",
+                                              "title": "8.1.2 向量数量积的运算律",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.1 向量的数量积 / 8.1.3 向量数量积的坐标运算",
+                                          "lessons": [
+                                            {
+                                              "id": "722544a9-0e0e-59c8-37d6-1058047b4167",
+                                              "title": "8.1.3 向量数量积的坐标运算",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.1 两角和与差的余弦",
+                                          "lessons": [
+                                            {
+                                              "id": "7eb774cf-d358-875a-7a7b-27c29b625fae",
+                                              "title": "8.2.1 两角和与差的余弦",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.2 两角和与差的正弦、正切",
+                                          "lessons": [
+                                            {
+                                              "id": "34cd12c8-b543-3cdc-a8db-7c5f6a348f90",
+                                              "title": "8.2.2 两角和与差的正弦、正切",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第八章 向量的数量积与三角恒等变换 / 8.2 三角恒等变换 / 8.2.3 倍角公式",
+                                          "lessons": [
+                                            {
+                                              "id": "c9e30dda-c3c3-2bdf-b9f8-173af0724d82",
+                                              "title": "8.2.3 倍角公式",
                                               "status": "unavailable"
                                             }
                                           ]
