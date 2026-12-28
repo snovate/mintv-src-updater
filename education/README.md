@@ -37,3 +37,24 @@ restriction or protected-media decryption is bypassed. Expiring media still
 requires timely refresh; the static catalog is not an online signature resolver.
 
 Tests: `python -m unittest discover -s education -p "test_*.py" -v`.
+
+Restricted candidate failures are retained for 24 hours in rejected-media.json.
+Only access-restricted/protected failures receive this backoff; transient
+network errors remain eligible for retry. A changed source revision or candidate
+invalidates the matching rejection. Rejection entries store a digest and a
+generic reason rather than the candidate URL or request headers. Explicitly
+protected or authorization-required candidates never reach the media probe.
+
+The Android education poster list excludes courses without verified playable
+lessons. Geographic and academic filter options still use the full framework
+and catalog. An empty playable list reports the matching metadata count rather
+than presenting metadata-only records as playable courses.
+
+`cctvEducation` enables an independent public teaching-video collector for the
+CCTV education "同上一堂课" albums. It reads album/lesson metadata and the
+explicit public HLS field, skips VIP lessons and applies the same publication
+probe as other sources. Limits: maxAlbums (default 8), lessonPages (default 2,
+20 lessons per page). These are historical teaching broadcasts; original
+publication dates are preserved in publishedAt. No current academic year,
+textbook edition, regional assignment or comprehensive syllabus coverage is
+inferred. This collector does not import or modify the television pipeline.

@@ -122,7 +122,8 @@ def collect(options, fetch, checkpoint=None):
                 "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
                 "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
                 "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
-                "source": "国家中小学智慧教育平台", "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
+                "source": "国家中小学智慧教育平台", "sourceRevision": fingerprint(raw),
+                "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
                 "lessons": lessons, "scope": "全国教材参考，地区教材采用关系待核验"}
 
     result = []

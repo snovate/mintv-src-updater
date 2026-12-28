@@ -12,6 +12,45 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_public_teaching_catalog_keeps_upstream_grades_and_skips_vip(self):
+        import cctv_education
+        guid = "a" * 32
+
+        def fetch(url):
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                result = {"data": {"list": [{"id": "VIDAone", "title": "同上一堂课初中数学"}]}}
+            elif url.startswith(cctv_education.LESSONS + "?"):
+                result = {"data": {"total": 2, "list": [
+                    {"guid": guid, "title": "初中数学 八年级下 二次根式"},
+                    {"guid": "b" * 32, "title": "付费课", "vip_flag": "1"}]}}
+            else:
+                result = {"hls_url": "https://example.org/teaching.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = cctv_education.collect({}, fetch)
+        self.assertEqual(report["lessons"], 1)
+        self.assertEqual(courses[0]["grade"], "八年级")
+        self.assertEqual(courses[0]["term"], "下学期")
+        self.assertEqual(courses[0]["schoolYear"], "未标注学年")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/teaching.m3u8")
+
+    def test_restricted_candidate_backoff_and_revision(self):
+        rejected = {}
+        candidate = {"url": "https://example.org/lesson.mp4"}
+        with patch.object(module, "probe", side_effect=ValueError("HTTP 401")) as probe:
+            for _ in range(2):
+                with self.assertRaises(ValueError):
+                    module.verified_candidate(candidate, rejected, "one")
+            self.assertEqual(probe.call_count, 1)
+            with self.assertRaises(ValueError):
+                module.verified_candidate(candidate, rejected, "two")
+            self.assertEqual(probe.call_count, 2)
+        with patch.object(module, "probe") as probe:
+            with self.assertRaises(ValueError):
+                module.verified_candidate({**candidate, "requiresLogin": True}, {})
+            probe.assert_not_called()
+
     def course(self):
         return dict(id="math1", title="Math", grade="1", subject="Math", edition="Edition",
                     term="First", lessons=[dict(id="one", title="Lesson 1",

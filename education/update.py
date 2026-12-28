@@ -11,11 +11,40 @@ from pathlib import Path
 import socket
 import shutil
 import subprocess
+import threading
 import time
 import urllib.parse
 import urllib.request
 
 MAX_BYTES = 8 * 1024 * 1024
+REJECTION_LOCK = threading.Lock()
+
+
+def verified_candidate(candidate, rejected, revision=""):
+    from media import protected
+    if protected(candidate):
+        raise ValueError("Protected media requires supported authorized playback")
+    if candidate.get("requiresLogin") or candidate.get("requiresAuthorization"):
+        raise ValueError("HTTP 401: media requires authorization")
+    identity = json.dumps([revision, candidate], sort_keys=True)
+    key = hashlib.sha256(identity.encode()).hexdigest()
+    with REJECTION_LOCK:
+        entry = rejected.get(key, {})
+    if entry.get("until", 0) > time.time():
+        raise ValueError(entry["reason"])
+    try:
+        result = probe(candidate)
+        with REJECTION_LOCK:
+            rejected.pop(key, None)
+        return result
+    except Exception as error:
+        code = failure_code([str(error)], 1)
+        if code in ("access-restricted", "protected-media"):
+            with REJECTION_LOCK:
+                rejected[key] = {"until": time.time() + 86400, "reason":
+                                 "Protected media requires supported authorized playback"
+                                 if code == "protected-media" else "HTTP 403: media access restricted"}
+        raise
 
 
 @contextmanager
@@ -256,8 +285,20 @@ def publish(config, output):
 
 def publish_locked(config, output):
     courses, failures = [], []
+    rejection_path = output / "rejected-media.json"
+    rejected = json.loads(rejection_path.read_text(encoding="utf-8")) if rejection_path.exists() else {}
+    rejected = {key: entry for key, entry in rejected.items() if entry.get("until", 0) > time.time()}
     discovery = {}
     inputs = list(config.get("courses", []))
+    if config.get("cctvEducation", {}).get("enabled"):
+        from cctv_education import collect as collect_public_lessons
+        try:
+            found, report = collect_public_lessons(config["cctvEducation"], fetch)
+            inputs.extend(found)
+            discovery["cctvEducation"] = report
+            failures.extend(report["errors"])
+        except Exception as error:
+            failures.append({"catalog": "cctvEducation", "error": str(error)})
     checkpoint = None
     if config.get("smartedu", {}).get("enabled"):
         from smartedu import collect
@@ -265,7 +306,8 @@ def publish_locked(config, output):
             state_path = output / "discovery-state.json"
             checkpoint = (json.loads(state_path.read_text(encoding="utf-8"))
                           if state_path.exists() and (output / "catalog-state.json").exists() else {})
-            found, discovery = collect(config["smartedu"], fetch, checkpoint)
+            found, smartedu_report = collect(config["smartedu"], fetch, checkpoint)
+            discovery.update(smartedu_report)
             inputs.extend(found)
             failures.extend(discovery["errors"])
         except Exception as error:
@@ -301,7 +343,8 @@ def publish_locked(config, output):
                 media, errors = [], list(lesson.get("discoveryErrors") or [])
                 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                     candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
-                    for future in [pool.submit(probe, c) for c in candidates]:
+                    for future in [pool.submit(verified_candidate, c, rejected,
+                                              course.get("sourceRevision", "")) for c in candidates]:
                         try:
                             media.append(future.result())
                         except Exception as error:
@@ -328,6 +371,7 @@ def publish_locked(config, output):
             courses.append(row)
         except Exception as error:
             failures.append({"course": course.get("id", ""), "error": str(error)})
+    atomic(rejection_path, rejected)
     if not courses:
         atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": 0, "failures": failures,
                                        "discovery": discovery, "playableLessons": 0, "publication": "blocked"})
