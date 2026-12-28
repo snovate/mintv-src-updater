@@ -163,10 +163,15 @@ def probe(candidate):
         valid_until = min(valid_until, dt.datetime.fromisoformat(candidate["expiresAt"].replace("Z", "+00:00")))
     if valid_until <= now() + dt.timedelta(minutes=5):
         raise ValueError("Media expires too soon")
-    return {"url": url, "label": candidate.get("label", ""), "headers": headers,
+    result = {"url": url, "label": candidate.get("label", ""), "headers": headers,
             "latencyMs": latency, "checkedAt": now().isoformat(), "validUntil": valid_until.isoformat(),
             "width": properties["width"], "height": properties["height"], "codec": properties.get("codec_name", ""),
             "verification": "bounded-video-frame", "validityBasis": "probe-freshness-upper-bound"}
+    if candidate.get("resolver") == "cctv-public":
+        if not re.fullmatch(r"[a-fA-F0-9]{32}", candidate.get("resourceId", "")):
+            raise ValueError("Invalid public education resource id")
+        result.update(resolver="cctv-public", resourceId=candidate["resourceId"])
+    return result
 
 
 def failure_code(errors, candidate_count):

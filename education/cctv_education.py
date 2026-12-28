@@ -72,7 +72,8 @@ def collect(options, fetch):
                     media = read(VIDEO, pid=guid)
                     url = media.get("hls_url")
                     if isinstance(url, str) and urllib.parse.urlsplit(url).scheme == "https":
-                        lesson["candidates"].append({"url": url, "label": "公开教学视频"})
+                        lesson["candidates"].append({"url": url, "label": "公开教学视频",
+                                                     "resolver": "cctv-public", "resourceId": guid})
                 except Exception as error:
                     lesson["discoveryErrors"] = [str(error)]
                 groups[key]["lessons"].append(lesson)

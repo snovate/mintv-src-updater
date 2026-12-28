@@ -34,6 +34,19 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["schoolYear"], "未标注学年")
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
                          "https://example.org/teaching.m3u8")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["resourceId"], guid)
+
+    def test_public_resolver_retained_only_after_media_verification(self):
+        candidate = {"url": "https://example.org/lesson.m3u8",
+                     "resolver": "cctv-public", "resourceId": "a" * 32}
+        with patch.object(module, "video_sample", return_value=(b"\x47video", 12)), \
+                patch.object(module, "decode_sample", return_value={"width": 480, "height": 270}):
+            result = module.probe(candidate)
+            self.assertEqual(result["resolver"], "cctv-public")
+            self.assertEqual(result["resourceId"], "a" * 32)
+            self.assertEqual(result["verification"], "bounded-video-frame")
+            with self.assertRaises(ValueError):
+                module.probe({**candidate, "resourceId": "../arbitrary"})
 
     def test_restricted_candidate_backoff_and_revision(self):
         rejected = {}
