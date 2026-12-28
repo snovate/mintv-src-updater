@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "id": "cctvEducation",
+      "name": "央视网同上一堂课",
+      "homepage": "https://edu.cctv.com",
+      "metadata": true,
+      "media": "explicit-public-fields-only",
+      "regionalAssignments": false,
+      "access": "public-only",
+      "verification": "bounded-video-frame"
+    },
+    {
+      "id": "smartedu",
+      "name": "国家中小学智慧教育平台",
+      "homepage": "https://basic.smartedu.cn",
+      "metadata": true,
+      "media": "explicit-public-fields-only",
+      "regionalAssignments": false,
+      "access": "public-only",
+      "verification": "bounded-video-frame"
+    }
+  ],
+  "mappingPolicy": "地区教材采用关系必须附公开依据；未核验不得推定为当地采用",
+  "expiryPolicy": "validUntil为探测有效期上限，不保证链接持续可用；已知地址过期时间取更早值"
+}

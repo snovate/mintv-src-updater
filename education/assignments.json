@@ -1,0 +1,6 @@
+{
+  "assignments": [],
+  "status": "尚未获得经核验的湖北市县区教材采用表，不推定全国教材为当地采用",
+  "requiredFields": ["courseId", "province", "evidenceUrl", "evidenceNote"],
+  "optionalFields": ["city", "district", "schoolYear", "yearEvidence"]
+}

@@ -1,0 +1,147 @@
+"""Read advertised public course metadata; never synthesize protected media URLs."""
+import concurrent.futures
+import json
+import time
+import urllib.parse
+from media import candidates as extract_candidates
+from media import protected
+
+BASE = "https://s-file-1.ykt.cbern.com.cn/zxx"
+PUBLIC = "https://basic.smartedu.cn"
+PARSER_REVISION = "public-detail-2"
+
+
+def collect(options, fetch, checkpoint=None):
+    def read(url):
+        body, _, _ = fetch(url)
+        return json.loads(body)
+
+    def official(url):
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme != "https" or parsed.hostname not in ("s-file-1.ykt.cbern.com.cn", "s-file-2.ykt.cbern.com.cn"):
+            raise ValueError("Unexpected public course shard")
+        return read(url)
+
+    version = read(BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json")
+    urls = version["urls"]
+    if isinstance(urls, str):
+        urls = urls.split(",")
+    raw_courses = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for chunk in pool.map(official, urls):
+            raw_courses.extend(chunk)
+    eligible = []
+    for raw in raw_courses:
+        tags = {t.get("tag_dimension_id"): t.get("tag_name", "") for t in (raw.get("tag_list") or [])}
+        if raw.get("status") != "ONLINE" or tags.get("zxxxd") not in ("小学", "初中", "高中"):
+            continue
+        if options.get("ids") and raw["id"] not in options["ids"]:
+            continue
+        if options.get("grades") and tags.get("zxxnj") not in options["grades"]:
+            continue
+        eligible.append((raw, tags))
+    eligible.sort(key=lambda pair: (pair[0].get("update_time", ""), pair[0]["id"]), reverse=True)
+    limit = int(options.get("maxCourses", 0))
+    if limit <= 0:
+        limit = len(eligible)
+    batch = max(1, int(options.get("batchSize", 96)))
+    checkpoint = checkpoint if checkpoint is not None else {}
+    def fingerprint(raw):
+        return PARSER_REVISION + ":" + str(raw.get("update_time", ""))
+
+    remaining = [pair for pair in eligible[:limit]
+                 if checkpoint.get(pair[0]["id"]) != fingerprint(pair[0])]
+    if not remaining:
+        checkpoint.clear()
+        remaining = eligible[:limit]
+    # Failed detail requests remain retryable without starving untouched courses.
+    attempts = checkpoint.setdefault("_attempts", {})
+    remaining.sort(key=lambda pair: attempts.get(pair[0]["id"], 0))
+    selected, errors = remaining[:batch], []
+    for raw, _ in selected:
+        attempts[raw["id"]] = time.time_ns()
+
+    def course(pair):
+        raw, tags = pair
+        ident = raw["id"]
+        shards = official(BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json")
+        units, order = {}, {}
+        def walk(nodes, parents=()):
+            for node in nodes or []:
+                names = (*parents, node.get("title", ""))
+                units[node["id"]] = " / ".join(n for n in names if n)
+                order[node["id"]] = len(order)
+                walk(node.get("child_nodes") or [], names)
+        walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
+        lessons = []
+        detail_budget = max(0, min(512, int(options.get("detailRequestsPerCourse", 512))))
+        for shard in shards or []:
+            for lesson in official(shard) or []:
+                if lesson.get("status") != "ONLINE":
+                    continue
+                relations = lesson.get("relations") or {}
+                related = (relations.get("course_resource") or []) + (relations.get("national_course_resource") or [])
+                videos = [r for r in related if r.get("resource_type_code") == "micro_lesson_video"]
+                if not videos:
+                    continue
+                candidates = []
+                # Only explicit, publicly advertised URL fields qualify. Empty ti_items do not
+                # license guessing a CDN path from a thumbnail or bypassing a media-detail 403.
+                for video in videos:
+                    candidates.extend(extract_candidates(video))
+                discovery_errors = []
+                restricted = any(protected(video) for video in videos)
+                if not candidates and not detail_budget:
+                    discovery_errors.append("Public lesson detail deferred by request budget")
+                if not candidates and detail_budget:
+                    detail_budget -= 1
+                    # Public lesson detail only; no token acquisition or storage-path guessing.
+                    section = "national_lesson/resources/details" if relations.get("national_course_resource") else "resources"
+                    detail_url = BASE + f"/ndrv2/{section}/{urllib.parse.quote(lesson['id'], safe='')}.json"
+                    try:
+                        detail = official(detail_url)
+                        detail_relations = detail.get("relations") or {}
+                        for key in ("course_resource", "national_course_resource"):
+                            for video in detail_relations.get(key) or []:
+                                if video.get("resource_type_code") == "micro_lesson_video":
+                                    restricted |= protected(video)
+                                    candidates.extend(extract_candidates(video))
+                    except Exception as error:
+                        discovery_errors.append("Public lesson detail: " + str(error))
+                if restricted and not candidates:
+                    discovery_errors.append("Protected media requires supported authorized playback")
+                chapters = lesson.get("chapter_ids", [])
+                chapter = chapters[-1] if chapters else ""
+                lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
+                                "unit": units.get(chapter, ""), "unitOrder": order.get(chapter, len(order)),
+                                "lessonOrder": len(lessons), "candidates": candidates,
+                                "discoveryErrors": discovery_errors})
+        lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
+        thumbs = (raw.get("custom_properties") or {}).get("thumbnails") or []
+        return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
+                "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
+                "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
+                "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
+                "source": "国家中小学智慧教育平台", "sourceRevision": fingerprint(raw),
+                "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
+                "lessons": lessons, "scope": "全国教材参考，地区教材采用关系待核验"}
+
+    result = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(course, pair): pair[0]["id"] for pair in selected}
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                result.append(future.result())
+                raw = next(pair[0] for pair in selected if pair[0]["id"] == futures[future])
+                if not any("deferred by request budget" in error
+                           or error.startswith("Public lesson detail: ")
+                           for lesson in result[-1]["lessons"]
+                           for error in lesson.get("discoveryErrors", [])):
+                    checkpoint[raw["id"]] = fingerprint(raw)
+                    attempts.pop(raw["id"], None)
+            except Exception as error:
+                errors.append({"course": futures[future], "error": str(error)})
+    return result, {"moduleVersion": version.get("module_version"), "parserRevision": PARSER_REVISION,
+                    "eligible": len(eligible),
+                    "selected": len(selected), "collected": len(result), "remaining": len(remaining) - len(result), "errors": errors,
+                    "scope": "Public metadata, not verified provincial textbook assignments"}

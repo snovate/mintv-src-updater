@@ -1,0 +1,75 @@
+name: Update education catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 */2 * * *"
+  push:
+    paths:
+      - "education/**"
+      - ".github/workflows/education.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mintv-src-update
+  cancel-in-progress: false
+
+jobs:
+  education:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test education publisher
+        run: python -m unittest discover -s education -p "test_*.py" -v
+      - name: Install media inspection tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+      - name: Collect and verify courses
+        id: collect
+        continue-on-error: true
+        run: python education/update.py
+      - name: Publish independent education output
+        if: steps.collect.outcome == 'success'
+        run: |
+          git config user.name "mintv-source-bot"
+          git config user.email "mintv-source-bot@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main:refs/remotes/origin/main
+            git reset --soft origin/main
+            # Preserve only the education output produced by this run.
+            git restore --source=origin/main --staged --worktree -- . ':!output/education'
+            git add output/education/
+            if git diff --cached --quiet; then
+              echo "Education output already matches the latest main branch."
+              exit 0
+            fi
+            git commit -m "chore: update education catalog and coverage"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another update; retrying ($attempt/3)."
+          done
+          echo "Could not publish education output after three attempts."
+          exit 1
+      - name: Report incomplete publication
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::Education publication blocked. Inspect output/education/status.json and coverage.json."
+          exit 1
+      - name: Retain education diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: education-diagnostics
+          path: |
+            output/education/status.json
+            output/education/coverage.json
+          if-no-files-found: ignore
+          retention-days: 7

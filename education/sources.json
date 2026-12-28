@@ -1,0 +1,8 @@
+{
+  "cctvEducation": {"enabled": true, "maxAlbums": 8, "lessonPages": 2},
+  "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 8, "detailRequestsPerCourse": 512},
+  "requirePlayable": false,
+  "retainDays": 7,
+  "catalogs": [],
+  "courses": []
+}

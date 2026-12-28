@@ -1,0 +1,314 @@
+import importlib.util
+import json
+import datetime as dt
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+spec = importlib.util.spec_from_file_location("education_update", Path(__file__).with_name("update.py"))
+module = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+
+
+class EducationTests(unittest.TestCase):
+    def test_public_teaching_catalog_keeps_upstream_grades_and_skips_vip(self):
+        import cctv_education
+        guid = "a" * 32
+
+        def fetch(url):
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                result = {"data": {"list": [{"id": "VIDAone", "title": "同上一堂课初中数学"}]}}
+            elif url.startswith(cctv_education.LESSONS + "?"):
+                result = {"data": {"total": 2, "list": [
+                    {"guid": guid, "title": "初中数学 八年级下 二次根式"},
+                    {"guid": "b" * 32, "title": "付费课", "vip_flag": "1"}]}}
+            else:
+                result = {"hls_url": "https://example.org/teaching.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = cctv_education.collect({}, fetch)
+        self.assertEqual(report["lessons"], 1)
+        self.assertEqual(courses[0]["grade"], "八年级")
+        self.assertEqual(courses[0]["term"], "下学期")
+        self.assertEqual(courses[0]["schoolYear"], "未标注学年")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/teaching.m3u8")
+
+    def test_restricted_candidate_backoff_and_revision(self):
+        rejected = {}
+        candidate = {"url": "https://example.org/lesson.mp4"}
+        with patch.object(module, "probe", side_effect=ValueError("HTTP 401")) as probe:
+            for _ in range(2):
+                with self.assertRaises(ValueError):
+                    module.verified_candidate(candidate, rejected, "one")
+            self.assertEqual(probe.call_count, 1)
+            with self.assertRaises(ValueError):
+                module.verified_candidate(candidate, rejected, "two")
+            self.assertEqual(probe.call_count, 2)
+        with patch.object(module, "probe") as probe:
+            with self.assertRaises(ValueError):
+                module.verified_candidate({**candidate, "requiresLogin": True}, {})
+            probe.assert_not_called()
+
+    def course(self):
+        return dict(id="math1", title="Math", grade="1", subject="Math", edition="Edition",
+                    term="First", lessons=[dict(id="one", title="Lesson 1",
+                    candidates=[dict(url="https://example.org/a.mp4")])])
+
+    def test_publish_and_sort(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+            module.publish({"courses": [self.course()]}, Path(root))
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["courses"][0]["playableCount"], 1)
+            self.assertTrue((Path(root) / index["courses"][0]["lessonsUrl"]).exists())
+            directory = json.loads((Path(root) / "directory.json").read_text(encoding="utf-8"))
+            self.assertEqual(directory["kind"], "education-directory")
+            self.assertEqual(directory["levels"][0], "province")
+            start = module.now().year - (module.now().month < 9)
+            self.assertEqual(index["schoolYears"][0], f"{start}-{start + 1}")
+            self.assertEqual(index["courses"][0]["schoolYear"], "")
+            state = json.loads((Path(root) / "catalog-state.json").read_text(encoding="utf-8"))
+            self.assertEqual(state["math1"]["applicability"], [])
+
+    def test_nested_login_candidates_excluded_without_losing_public_alternative(self):
+        from media import candidates
+        resources = {"items": [
+            {"requiresLogin": True, "playUrl": "https://example.org/login.mp4"},
+            {"requiresAuthorization": "true", "playUrl": "https://example.org/token.mp4"},
+            {"playUrl": "https://example.org/public.mp4"}]}
+        self.assertEqual([row["url"] for row in candidates(resources)],
+                         ["https://example.org/public.mp4"])
+
+    def test_expired_media_removed_from_retained_lesson_document(self):
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root)
+            with patch.object(module, "probe", return_value={
+                    "url": "https://example.org/a.mp4", "latencyMs": 5,
+                    "verification": "bounded-video-frame",
+                    "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+                module.publish({"courses": [self.course()]}, output)
+            future = module.now() + dt.timedelta(hours=2)
+            other = self.course()
+            other["id"] = "other"
+            other["lessons"] = []
+            with patch.object(module, "now", return_value=future):
+                # Retained entries are merged when an independent catalog fails.
+                with patch.object(module, "fetch", side_effect=TimeoutError("timeout")):
+                    module.publish({"courses": [other], "catalogs": ["https://example.org/offline"]}, output)
+            index = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            course = next(row for row in index["courses"] if row["id"] == "math1")
+            self.assertEqual(course["playableCount"], 0)
+            lesson = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))["lessons"][0]
+            self.assertEqual(lesson["media"], [])
+            self.assertEqual(lesson["diagnosticCode"], "verification-expired")
+
+    def test_empty_preserves_index(self):
+        with tempfile.TemporaryDirectory() as root:
+            target = Path(root) / "education.json"
+            target.write_text('{"courses":[]}')
+            with self.assertRaises(ValueError):
+                module.publish({}, Path(root))
+            self.assertEqual(target.read_text(), '{"courses":[]}')
+
+    def test_page_not_media(self):
+        with patch.object(module, "fetch", return_value=(b"<html>Login</html>", "https://example.org/", 1)):
+            with self.assertRaises(ValueError):
+                module.probe({"url": "https://example.org/"})
+
+    def test_region_needs_evidence(self):
+        with tempfile.TemporaryDirectory() as root:
+            course = self.course()
+            course["city"] = "Wuhan"
+            with self.assertRaises(ValueError):
+                module.publish({"courses": [course]}, Path(root))
+
+    def test_localhost_rejected(self):
+        with self.assertRaises(ValueError):
+            module.validate_url("http://127.0.0.1/a")
+
+    def test_zero_playable_publishes_metadata_without_media(self):
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root)
+            with patch.object(module, "probe", side_effect=ValueError("unavailable")):
+                module.publish({"courses": [self.course()], "requirePlayable": True}, path)
+            self.assertTrue((path / "education.json").exists())
+            self.assertTrue((path / "catalog-state.json").exists())
+            self.assertEqual(json.loads((path / "status.json").read_text())["publication"], "ready-no-playable")
+
+    def test_year_needs_evidence(self):
+        with tempfile.TemporaryDirectory() as root:
+            course = self.course()
+            course["schoolYear"] = "2026-2027"
+            with self.assertRaises(ValueError):
+                module.publish({"courses": [course]}, Path(root))
+
+    def test_concurrent_publisher_rejected(self):
+        with tempfile.TemporaryDirectory() as root:
+            with module.publisher_lock(Path(root)):
+                with self.assertRaises(OSError):
+                    module.publish({}, Path(root))
+
+    def test_failed_probe_not_playable(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=ValueError("HTTP 403")):
+            module.publish({"courses": [self.course()]}, Path(root))
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["courses"][0]["playableCount"], 0)
+
+    def test_hls_key_cannot_be_hidden_by_later_none(self):
+        text = b'#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="key"\n#EXT-X-KEY:METHOD=NONE\nseg.ts'
+        with patch.object(module, "fetch", return_value=(text, "https://example.org/a.m3u8", 1)):
+            with self.assertRaises(ValueError):
+                module.probe({"url": "https://example.org/a.m3u8"})
+
+    def test_framework_independent_of_courses(self):
+        data = json.loads(Path(__file__).with_name("framework.json").read_text(encoding="utf-8"))
+        regions = data["regions"]
+        self.assertTrue(any(r["name"] == "湖北省" and not r["parent"] for r in regions))
+        self.assertEqual(sum(r["parent"] == "420000" for r in regions), 17)
+        self.assertEqual(data["grades"][0], "一年级")
+        self.assertEqual(data["grades"][-1], "高三")
+        self.assertEqual(data["textbookAssignments"], [])
+        codes = {r["code"] for r in regions}
+        self.assertEqual(len(codes), len(regions))
+        self.assertTrue(all(not r["parent"] or r["parent"] in codes for r in regions))
+        self.assertTrue(any(r["name"] == "广东省" and not r["parent"] for r in regions))
+
+    def test_explicit_media_objects_and_extensionless_urls(self):
+        from media import candidates
+        result = candidates({"ti_items": [{"ti_storages": [
+            {"url": "https://example.org/stream?token=abc"}]}],
+            "preview": {"url": "https://example.org/preview.mp4"},
+            "other": "https://example.org/video.mp4?signature=abc"})
+        self.assertEqual({r["url"] for r in result}, {
+            "https://example.org/stream?token=abc",
+            "https://example.org/video.mp4?signature=abc"})
+
+    def test_images_and_arbitrary_webpages_not_media_candidates(self):
+        from media import candidates
+        self.assertEqual(candidates({"url": "https://example.org/lesson",
+                                     "ti_storages": ["https://example.org/cover.jpg"]}), [])
+
+    def test_null_course_tree_and_optional_properties(self):
+        from smartedu import collect, BASE
+        ident = "null-tree"
+        shard = BASE + "/catalog.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE",
+               "custom_properties": None,
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": None,
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": None,
+        }
+        def fetch(url):
+            return json.dumps(documents[url]).encode(), url, 1
+        courses, status = collect({"batchSize": 1}, fetch)
+        self.assertEqual(status["errors"], [])
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(courses[0]["lessons"], [])
+        self.assertEqual(courses[0]["cover"], "")
+
+    def test_restricted_discovery_is_not_reported_as_missing_media(self):
+        self.assertEqual(module.failure_code(["Public lesson detail: HTTP Error 403"], 0),
+                         "access-restricted")
+        self.assertEqual(module.failure_code([], 0), "no-public-media")
+
+    def test_protected_media_not_published_as_public_candidate(self):
+        from media import candidates, protected
+        video = {"ti_items": [{"custom_properties": {"encryption": "drm"},
+                              "ti_storages": ["https://example.org/protected.m3u8"]},
+                             {"ti_storages": ["https://example.org/public.mp4"]}]}
+        self.assertTrue(protected(video))
+        self.assertEqual([item["url"] for item in candidates(video)],
+                         ["https://example.org/public.mp4"])
+        self.assertEqual(module.failure_code(["Protected media requires authorization"], 0),
+                         "protected-media")
+
+    def test_parser_revision_recollects_unchanged_course(self):
+        from smartedu import collect, BASE, PARSER_REVISION
+        ident = "revision"
+        shard = BASE + "/catalog.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE", "update_time": "same",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": [],
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": [],
+        }
+        checkpoint = {ident: "same"}
+        courses, status = collect({"batchSize": 1}, lambda url: (
+            json.dumps(documents[url]).encode(), url, 1), checkpoint)
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(checkpoint[ident], PARSER_REVISION + ":same")
+        self.assertEqual(status["parserRevision"], PARSER_REVISION)
+
+    def test_public_lesson_detail_supplies_explicit_media(self):
+        from smartedu import collect, BASE
+        ident, lesson_id = "detail-course", "detail-lesson"
+        shard = BASE + "/catalog.json"
+        lesson_shard = BASE + "/lessons.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        video = {"resource_type_code": "micro_lesson_video", "ti_items": []}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": [lesson_shard],
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": [],
+            lesson_shard: [{"id": lesson_id, "title": "Lesson", "status": "ONLINE",
+                            "relations": {"national_course_resource": [video]}}],
+            BASE + f"/ndrv2/national_lesson/resources/details/{lesson_id}.json": {
+                "relations": {"national_course_resource": [{
+                    **video, "ti_items": [{"ti_storages": ["https://example.org/public.mp4"]}]}]}},
+        }
+        fetch = lambda url: (json.dumps(documents[url]).encode(), url, 1)
+        courses, _ = collect({"batchSize": 1}, fetch)
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/public.mp4")
+        checkpoint = {}
+        courses, _ = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
+        self.assertNotIn(ident, checkpoint)
+        self.assertIn(ident, checkpoint["_attempts"])
+        self.assertIn("deferred", courses[0]["lessons"][0]["discoveryErrors"][0])
+        checkpoint = {}
+        def unavailable_detail(url):
+            if "/resources/details/" in url:
+                raise TimeoutError("detail timed out")
+            return fetch(url)
+        courses, _ = collect({"batchSize": 1}, unavailable_detail, checkpoint)
+        self.assertNotIn(ident, checkpoint)
+        self.assertIn("detail timed out", courses[0]["lessons"][0]["discoveryErrors"][0])
+        self.assertEqual(module.failure_code(["Public lesson detail: timed out"], 0),
+                         "detail-timeout")
+
+    def test_failed_course_does_not_starve_untouched_course(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        rows = [{"id": ident, "title": ident, "status": "ONLINE",
+                 "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+                for ident in ("a", "b")]
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: rows,
+        }
+        requested = []
+        def fetch(url):
+            if url not in documents:
+                requested.append(url)
+                raise TimeoutError("unavailable")
+            return json.dumps(documents[url]).encode(), url, 1
+        checkpoint = {}
+        collect({"batchSize": 1}, fetch, checkpoint)
+        collect({"batchSize": 1}, fetch, checkpoint)
+        self.assertIn("/b/", requested[0])
+        self.assertIn("/a/", requested[1])
+
+
+if __name__ == "__main__":
+    unittest.main()

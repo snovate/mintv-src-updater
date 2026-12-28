@@ -1,0 +1,60 @@
+# Education catalog
+
+Independent of VOD, television and live collection.
+
+Run `python education/update.py` from the repository root. Python >=3.9 and
+ffmpeg/ffprobe on PATH are required for video verification.
+On Windows `education/run-update.bat` checks these prerequisites.
+
+The `education.yml` workflow performs tests, installs media tools, collects every
+two hours and commits only `output/education/`.
+
+`sources.json` accepts explicit course records, public JSON course feeds and the
+advertised Smart Education metadata. The metadata endpoint is not itself a video
+service: unavailable or absent media is never fabricated or marked playable.
+
+Each course requires id/title/grade/subject/edition/term and a lessons array or
+lessonsSource. Each lesson requires id/title; candidates contain public HTTP(S)
+url, optional label, allowed request headers and expiresAt.
+Region assignments require mappingEvidence. Explicit academic years require
+yearEvidence. Never infer these values from collection time.
+
+Output:
+- education.json: flat education-index and course rows with lessonsUrl/counts.
+- directory.json: server-built province/city/district/year/grade/subject/term/course/unit tree.
+- lessons/*.json: education-lessons and lesson rows with media/status/reason.
+- status.json and coverage.json: collection outcome and real coverage.
+- catalog-state.json/discovery-state.json: accumulated batches and revisions.
+- education.previous.json: previous published snapshot.
+
+A failed source batch cannot replace the published catalog. A zero-playable
+batch can publish verified course metadata and unavailable lesson reasons with
+`status.json` set to `ready-no-playable`; it never publishes an unverified URL.
+
+Public media undergoes bounded Range/HLS inspection and local short-frame decode.
+This is not a sustained playback or device codec guarantee. No login, access
+restriction or protected-media decryption is bypassed. Expiring media still
+requires timely refresh; the static catalog is not an online signature resolver.
+
+Tests: `python -m unittest discover -s education -p "test_*.py" -v`.
+
+Restricted candidate failures are retained for 24 hours in rejected-media.json.
+Only access-restricted/protected failures receive this backoff; transient
+network errors remain eligible for retry. A changed source revision or candidate
+invalidates the matching rejection. Rejection entries store a digest and a
+generic reason rather than the candidate URL or request headers. Explicitly
+protected or authorization-required candidates never reach the media probe.
+
+The Android education poster list excludes courses without verified playable
+lessons. Geographic and academic filter options still use the full framework
+and catalog. An empty playable list reports the matching metadata count rather
+than presenting metadata-only records as playable courses.
+
+`cctvEducation` enables an independent public teaching-video collector for the
+CCTV education "同上一堂课" albums. It reads album/lesson metadata and the
+explicit public HLS field, skips VIP lessons and applies the same publication
+probe as other sources. Limits: maxAlbums (default 8), lessonPages (default 2,
+20 lessons per page). These are historical teaching broadcasts; original
+publication dates are preserved in publishedAt. No current academic year,
+textbook edition, regional assignment or comprehensive syllabus coverage is
+inferred. This collector does not import or modify the television pipeline.
