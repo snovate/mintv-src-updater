@@ -29,7 +29,7 @@ def collect(options, fetch, checkpoint=None):
             raw_courses.extend(chunk)
     eligible = []
     for raw in raw_courses:
-        tags = {t.get("tag_dimension_id"): t.get("tag_name", "") for t in raw.get("tag_list", [])}
+        tags = {t.get("tag_dimension_id"): t.get("tag_name", "") for t in (raw.get("tag_list") or [])}
         if raw.get("status") != "ONLINE" or tags.get("zxxxd") not in ("小学", "初中", "高中"):
             continue
         if options.get("ids") and raw["id"] not in options["ids"]:
@@ -56,15 +56,15 @@ def collect(options, fetch, checkpoint=None):
         shards = official(BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json")
         units, order = {}, {}
         def walk(nodes, parents=()):
-            for node in nodes:
+            for node in nodes or []:
                 names = (*parents, node.get("title", ""))
                 units[node["id"]] = " / ".join(n for n in names if n)
                 order[node["id"]] = len(order)
                 walk(node.get("child_nodes") or [], names)
         walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
         lessons = []
-        for shard in shards:
-            for lesson in official(shard):
+        for shard in shards or []:
+            for lesson in official(shard) or []:
                 if lesson.get("status") != "ONLINE":
                     continue
                 relations = lesson.get("relations") or {}
@@ -83,7 +83,7 @@ def collect(options, fetch, checkpoint=None):
                                 "unit": units.get(chapter, ""), "unitOrder": order.get(chapter, len(order)),
                                 "lessonOrder": len(lessons), "candidates": candidates})
         lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
-        thumbs = raw.get("custom_properties", {}).get("thumbnails", [])
+        thumbs = (raw.get("custom_properties") or {}).get("thumbnails") or []
         return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
                 "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
                 "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),

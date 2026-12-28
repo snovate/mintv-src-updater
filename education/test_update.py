@@ -120,6 +120,27 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(candidates({"url": "https://example.org/lesson",
                                      "ti_storages": ["https://example.org/cover.jpg"]}), [])
 
+    def test_null_course_tree_and_optional_properties(self):
+        from smartedu import collect, BASE
+        ident = "null-tree"
+        shard = BASE + "/catalog.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE",
+               "custom_properties": None,
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": None,
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": None,
+        }
+        def fetch(url):
+            return json.dumps(documents[url]).encode(), url, 1
+        courses, status = collect({"batchSize": 1}, fetch)
+        self.assertEqual(status["errors"], [])
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(courses[0]["lessons"], [])
+        self.assertEqual(courses[0]["cover"], "")
+
 
 if __name__ == "__main__":
     unittest.main()
