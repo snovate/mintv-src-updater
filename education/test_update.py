@@ -141,6 +141,11 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["lessons"], [])
         self.assertEqual(courses[0]["cover"], "")
 
+    def test_restricted_discovery_is_not_reported_as_missing_media(self):
+        self.assertEqual(module.failure_code(["Public lesson detail: HTTP Error 403"], 0),
+                         "access-restricted")
+        self.assertEqual(module.failure_code([], 0), "no-public-media")
+
 
 if __name__ == "__main__":
     unittest.main()

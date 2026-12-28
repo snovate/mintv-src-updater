@@ -141,10 +141,10 @@ def probe(candidate):
 
 def failure_code(errors, candidate_count):
     text = " ".join(errors).lower()
-    if not candidate_count:
-        return "no-public-media"
     if "403" in text or "401" in text:
         return "access-restricted"
+    if not candidate_count:
+        return "no-public-media"
     if "timed out" in text or "timeout" in text:
         return "probe-timeout"
     return "probe-inconclusive"
@@ -294,7 +294,7 @@ def publish_locked(config, output):
             for lesson in lessons:
                 if not lesson.get("id") or not lesson.get("title"):
                     raise ValueError("Lesson id/title missing")
-                media, errors = [], []
+                media, errors = [], list(lesson.get("discoveryErrors") or [])
                 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                     candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
                     for future in [pool.submit(probe, c) for c in candidates]:

@@ -63,6 +63,7 @@ def collect(options, fetch, checkpoint=None):
                 walk(node.get("child_nodes") or [], names)
         walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
         lessons = []
+        detail_budget = max(0, min(8, int(options.get("detailRequestsPerCourse", 2))))
         for shard in shards or []:
             for lesson in official(shard) or []:
                 if lesson.get("status") != "ONLINE":
@@ -77,11 +78,27 @@ def collect(options, fetch, checkpoint=None):
                 # license guessing a CDN path from a thumbnail or bypassing a media-detail 403.
                 for video in videos:
                     candidates.extend(extract_candidates(video))
+                discovery_errors = []
+                if not candidates and detail_budget:
+                    detail_budget -= 1
+                    # Public lesson detail only; no token acquisition or storage-path guessing.
+                    section = "national_lesson/resources/details" if relations.get("national_course_resource") else "resources"
+                    detail_url = BASE + f"/ndrv2/{section}/{urllib.parse.quote(lesson['id'], safe='')}.json"
+                    try:
+                        detail = official(detail_url)
+                        detail_relations = detail.get("relations") or {}
+                        for key in ("course_resource", "national_course_resource"):
+                            for video in detail_relations.get(key) or []:
+                                if video.get("resource_type_code") == "micro_lesson_video":
+                                    candidates.extend(extract_candidates(video))
+                    except Exception as error:
+                        discovery_errors.append("Public lesson detail: " + str(error))
                 chapters = lesson.get("chapter_ids", [])
                 chapter = chapters[-1] if chapters else ""
                 lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
                                 "unit": units.get(chapter, ""), "unitOrder": order.get(chapter, len(order)),
-                                "lessonOrder": len(lessons), "candidates": candidates})
+                                "lessonOrder": len(lessons), "candidates": candidates,
+                                "discoveryErrors": discovery_errors})
         lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
         thumbs = (raw.get("custom_properties") or {}).get("thumbnails") or []
         return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
