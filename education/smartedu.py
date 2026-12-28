@@ -127,6 +127,7 @@ def collect(options, fetch, checkpoint=None):
                 result.append(future.result())
                 raw = next(pair[0] for pair in selected if pair[0]["id"] == futures[future])
                 if not any("deferred by request budget" in error
+                           or error.startswith("Public lesson detail: ")
                            for lesson in result[-1]["lessons"]
                            for error in lesson.get("discoveryErrors", [])):
                     checkpoint[raw["id"]] = fingerprint(raw)

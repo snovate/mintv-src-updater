@@ -203,6 +203,14 @@ class EducationTests(unittest.TestCase):
         courses, _ = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
         self.assertEqual(checkpoint, {})
         self.assertIn("deferred", courses[0]["lessons"][0]["discoveryErrors"][0])
+        checkpoint = {}
+        def unavailable_detail(url):
+            if "/resources/details/" in url:
+                raise TimeoutError("detail timed out")
+            return fetch(url)
+        courses, _ = collect({"batchSize": 1}, unavailable_detail, checkpoint)
+        self.assertEqual(checkpoint, {})
+        self.assertIn("detail timed out", courses[0]["lessons"][0]["discoveryErrors"][0])
 
 
 if __name__ == "__main__":
