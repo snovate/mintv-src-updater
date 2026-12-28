@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798438748,
+  "generatedAt": 1798442485,
   "items": [
     {
       "id": "bilibili",
@@ -27,9 +27,9 @@
       "probe": "ok",
       "checkedAt": 1798438749,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405114,
-        "expiresAt": 1798433914,
+        "state": "partial",
+        "checkedAt": 1798442441,
+        "expiresAt": 1798471241,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -37,12 +37,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -71,9 +71,9 @@
       "probe": "ok",
       "checkedAt": 1798438750,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405114,
-        "expiresAt": 1798433914,
+        "state": "partial",
+        "checkedAt": 1798442441,
+        "expiresAt": 1798471241,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -86,7 +86,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "RUNTIME_LIMITED_WEBVIEW"
       }
     },
     {
@@ -115,22 +115,22 @@
       "probe": "ok",
       "checkedAt": 1798438750,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405114,
-        "expiresAt": 1798433914,
+        "state": "partial",
+        "checkedAt": 1798442441,
+        "expiresAt": 1798471241,
         "capabilities": {
-          "categories": "ok",
+          "categories": "fail",
           "rooms": "ok",
           "pagination": "ok",
           "playResolve": "ok",
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -159,9 +159,9 @@
       "probe": "ok",
       "checkedAt": 1798438752,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405114,
-        "expiresAt": 1798433914,
+        "state": "partial",
+        "checkedAt": 1798442441,
+        "expiresAt": 1798471241,
         "capabilities": {
           "categories": "fail",
           "rooms": "ok",
@@ -174,7 +174,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -203,9 +203,9 @@
       "probe": "fail",
       "checkedAt": 1798438756,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405117,
-        "expiresAt": 1798433917,
+        "state": "partial",
+        "checkedAt": 1798442444,
+        "expiresAt": 1798471244,
         "capabilities": {
           "categories": "ok",
           "rooms": "empty",
@@ -213,12 +213,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -247,9 +247,9 @@
       "probe": "ok",
       "checkedAt": 1798438759,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405118,
-        "expiresAt": 1798433918,
+        "state": "partial",
+        "checkedAt": 1798442445,
+        "expiresAt": 1798471245,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -257,12 +257,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -291,9 +291,9 @@
       "probe": "ok",
       "checkedAt": 1798438760,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405120,
-        "expiresAt": 1798433920,
+        "state": "partial",
+        "checkedAt": 1798442448,
+        "expiresAt": 1798471248,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -301,12 +301,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -335,22 +335,22 @@
       "probe": "ok",
       "checkedAt": 1798438762,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405121,
-        "expiresAt": 1798433921,
+        "state": "partial",
+        "checkedAt": 1798442450,
+        "expiresAt": 1798471250,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
           "pagination": "not_applicable",
           "playResolve": "ok",
-          "media": "ok"
+          "media": "fail"
         },
-        "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveFailures": 1,
+        "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -379,9 +379,9 @@
       "probe": "ok",
       "checkedAt": 1798438763,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405122,
-        "expiresAt": 1798433922,
+        "state": "partial",
+        "checkedAt": 1798442451,
+        "expiresAt": 1798471251,
         "capabilities": {
           "categories": "fail",
           "rooms": "ok",
@@ -394,7 +394,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -423,9 +423,9 @@
       "probe": "ok",
       "checkedAt": 1798438765,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405123,
-        "expiresAt": 1798433923,
+        "state": "available",
+        "checkedAt": 1798442453,
+        "expiresAt": 1798471253,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -434,11 +434,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -467,9 +467,9 @@
       "probe": "ok",
       "checkedAt": 1798438766,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405124,
-        "expiresAt": 1798433924,
+        "state": "available",
+        "checkedAt": 1798442454,
+        "expiresAt": 1798471254,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -478,11 +478,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -510,8 +510,8 @@
       "checkedAt": 1798438768,
       "health": {
         "state": "unverified",
-        "checkedAt": 1798405126,
-        "expiresAt": 1798433926,
+        "checkedAt": 1798442455,
+        "expiresAt": 1798471255,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -524,7 +524,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "LIVE_SAMPLE_REQUIRED"
       }
     },
     {
@@ -553,9 +553,9 @@
       "probe": "ok",
       "checkedAt": 1798438770,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405126,
-        "expiresAt": 1798433926,
+        "state": "partial",
+        "checkedAt": 1798442455,
+        "expiresAt": 1798471255,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -563,12 +563,12 @@
           "playResolve": "fail",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -597,9 +597,9 @@
       "probe": "ok",
       "checkedAt": 1798438772,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405127,
-        "expiresAt": 1798433927,
+        "state": "available",
+        "checkedAt": 1798442457,
+        "expiresAt": 1798471257,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -608,11 +608,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -641,9 +641,9 @@
       "probe": "ok",
       "checkedAt": 1798438773,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405128,
-        "expiresAt": 1798433928,
+        "state": "available",
+        "checkedAt": 1798442458,
+        "expiresAt": 1798471258,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -652,11 +652,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -685,9 +685,9 @@
       "probe": "ok",
       "checkedAt": 1798438775,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405129,
-        "expiresAt": 1798433929,
+        "state": "available",
+        "checkedAt": 1798442459,
+        "expiresAt": 1798471259,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -696,11 +696,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -729,9 +729,9 @@
       "probe": "ok",
       "checkedAt": 1798438776,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405130,
-        "expiresAt": 1798433930,
+        "state": "partial",
+        "checkedAt": 1798442463,
+        "expiresAt": 1798471263,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -739,12 +739,12 @@
           "playResolve": "fail",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -773,9 +773,9 @@
       "probe": "ok",
       "checkedAt": 1798438778,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405131,
-        "expiresAt": 1798433931,
+        "state": "partial",
+        "checkedAt": 1798442465,
+        "expiresAt": 1798471265,
         "capabilities": {
           "categories": "ok",
           "rooms": "empty",
@@ -783,12 +783,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -818,8 +818,8 @@
       "checkedAt": 1798438778,
       "health": {
         "state": "unverified",
-        "checkedAt": 1798405131,
-        "expiresAt": 1798433931,
+        "checkedAt": 1798442466,
+        "expiresAt": 1798471266,
         "capabilities": {
           "categories": "fail",
           "rooms": "fail",
@@ -827,12 +827,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -861,9 +861,9 @@
       "probe": "ok",
       "checkedAt": 1798438778,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405132,
-        "expiresAt": 1798433932,
+        "state": "partial",
+        "checkedAt": 1798442467,
+        "expiresAt": 1798471267,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -871,12 +871,12 @@
           "playResolve": "fail",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -904,8 +904,8 @@
       "checkedAt": 1798438778,
       "health": {
         "state": "unverified",
-        "checkedAt": 1798405132,
-        "expiresAt": 1798433932,
+        "checkedAt": 1798442467,
+        "expiresAt": 1798471267,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -918,7 +918,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "LIVE_SAMPLE_REQUIRED"
       }
     },
     {
@@ -946,8 +946,8 @@
       "checkedAt": 1798438779,
       "health": {
         "state": "unverified",
-        "checkedAt": 1798405132,
-        "expiresAt": 1798433932,
+        "checkedAt": 1798442467,
+        "expiresAt": 1798471267,
         "capabilities": {
           "categories": "not_applicable",
           "rooms": "not_applicable",
@@ -960,7 +960,7 @@
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "LIVE_SAMPLE_REQUIRED"
       }
     },
     {
@@ -986,8 +986,8 @@
       "checkedAt": 1798438779,
       "health": {
         "state": "disabled",
-        "checkedAt": 1798405132,
-        "expiresAt": 1798433932,
+        "checkedAt": 1798442467,
+        "expiresAt": 1798471267,
         "capabilities": {
           "categories": "not_run",
           "rooms": "not_run",
@@ -1029,9 +1029,9 @@
       "probe": "ok",
       "checkedAt": 1798438780,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405132,
-        "expiresAt": 1798433932,
+        "state": "available",
+        "checkedAt": 1798442467,
+        "expiresAt": 1798471267,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1040,11 +1040,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1073,9 +1073,9 @@
       "probe": "ok",
       "checkedAt": 1798438780,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405133,
-        "expiresAt": 1798433933,
+        "state": "partial",
+        "checkedAt": 1798442468,
+        "expiresAt": 1798471268,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1083,12 +1083,12 @@
           "playResolve": "fail",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -1117,9 +1117,9 @@
       "probe": "fail",
       "checkedAt": 1798438781,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405133,
-        "expiresAt": 1798433933,
+        "state": "available",
+        "checkedAt": 1798442469,
+        "expiresAt": 1798471269,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1128,11 +1128,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1161,9 +1161,9 @@
       "probe": "ok",
       "checkedAt": 1798438782,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405135,
-        "expiresAt": 1798433935,
+        "state": "available",
+        "checkedAt": 1798442470,
+        "expiresAt": 1798471270,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1172,11 +1172,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1205,9 +1205,9 @@
       "probe": "ok",
       "checkedAt": 1798438782,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405136,
-        "expiresAt": 1798433936,
+        "state": "available",
+        "checkedAt": 1798442472,
+        "expiresAt": 1798471272,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1216,11 +1216,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1249,9 +1249,9 @@
       "probe": "ok",
       "checkedAt": 1798438783,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405137,
-        "expiresAt": 1798433937,
+        "state": "partial",
+        "checkedAt": 1798442472,
+        "expiresAt": 1798471272,
         "capabilities": {
           "categories": "ok",
           "rooms": "fail",
@@ -1259,12 +1259,12 @@
           "playResolve": "not_run",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "NO_LIVE_SAMPLE"
       }
     },
     {
@@ -1293,9 +1293,9 @@
       "probe": "ok",
       "checkedAt": 1798438783,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405137,
-        "expiresAt": 1798433937,
+        "state": "available",
+        "checkedAt": 1798442473,
+        "expiresAt": 1798471273,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1304,11 +1304,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1337,9 +1337,9 @@
       "probe": "ok",
       "checkedAt": 1798438785,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405137,
-        "expiresAt": 1798433937,
+        "state": "available",
+        "checkedAt": 1798442473,
+        "expiresAt": 1798471273,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1348,11 +1348,11 @@
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 2,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1381,9 +1381,9 @@
       "probe": "ok",
       "checkedAt": 1798438785,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405138,
-        "expiresAt": 1798433938,
+        "state": "partial",
+        "checkedAt": 1798442474,
+        "expiresAt": 1798471274,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1391,12 +1391,12 @@
           "playResolve": "ok",
           "media": "fail"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     },
     {
@@ -1425,22 +1425,22 @@
       "probe": "ok",
       "checkedAt": 1798438785,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405139,
-        "expiresAt": 1798433939,
+        "state": "available",
+        "checkedAt": 1798442477,
+        "expiresAt": 1798471277,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
-          "pagination": "fail",
+          "pagination": "ok",
           "playResolve": "ok",
           "media": "ok"
         },
         "consecutiveFailures": 0,
-        "consecutiveSuccesses": 0,
+        "consecutiveSuccesses": 1,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "MEDIA_BYTES_OK_DECODER_NOT_RUN"
       }
     },
     {
@@ -1469,9 +1469,9 @@
       "probe": "ok",
       "checkedAt": 1798438786,
       "health": {
-        "state": "unverified",
-        "checkedAt": 1798405140,
-        "expiresAt": 1798433940,
+        "state": "partial",
+        "checkedAt": 1798442477,
+        "expiresAt": 1798471277,
         "capabilities": {
           "categories": "ok",
           "rooms": "ok",
@@ -1479,19 +1479,23 @@
           "playResolve": "fail",
           "media": "not_run"
         },
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 1,
         "consecutiveSuccesses": 0,
         "region": "github-ubuntu",
         "adapterVersion": "901f81e5221bb4ec664f9e02b53c2cf78ec577db389baa65ad091577b088732c",
         "detectorVersion": "live-health-20261212",
-        "reason": "PROBE_EXPIRED"
+        "reason": "PLAYBACK_NOT_VERIFIED"
       }
     }
   ],
   "stats": {
     "total": 34,
-    "ok": 32,
-    "failed": 2,
-    "excludedMediaOrPlaylists": 0
+    "healthStates": {
+      "available": 12,
+      "disabled": 1,
+      "partial": 17,
+      "temporarily_unavailable": 0,
+      "unverified": 4
+    }
   }
 }
