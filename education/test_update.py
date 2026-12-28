@@ -106,6 +106,18 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(lesson["media"], [])
             self.assertEqual(lesson["diagnosticCode"], "verification-expired")
 
+    def test_expiring_success_is_prioritized_for_refresh(self):
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root)
+            module.atomic(output / "education.json", {"courses": [
+                {"id": "smartedu:one", "playableCount": 1, "lessonsUrl": "one.json"}]})
+            module.atomic(output / "one.json", {"lessons": [{"media": [
+                {"validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}]}]})
+            checkpoint = {"one": "same", "_attempts": {"one": 123}}
+            module.refresh_due(checkpoint, output)
+            self.assertNotIn("one", checkpoint)
+            self.assertEqual(checkpoint["_attempts"]["one"], -1)
+
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:
             target = Path(root) / "education.json"

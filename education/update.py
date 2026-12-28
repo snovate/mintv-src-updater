@@ -207,7 +207,7 @@ def refresh_due(checkpoint, output):
             pass
         ident = course["id"].removeprefix("smartedu:")
         checkpoint.pop(ident, None)
-        checkpoint.setdefault("_attempts", {}).pop(ident, None)
+        checkpoint.setdefault("_attempts", {})[ident] = -1
 
 
 def atomic(path, value):
