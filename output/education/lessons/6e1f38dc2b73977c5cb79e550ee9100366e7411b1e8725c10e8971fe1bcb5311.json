@@ -1,0 +1,27 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b3edac96-8d3d-a7dd-5d98-5970a3e8a46f",
+      "title": "演唱 送别",
+      "unit": "第3课 / 演唱 送别",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

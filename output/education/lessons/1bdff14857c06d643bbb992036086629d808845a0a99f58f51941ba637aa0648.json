@@ -1,0 +1,27 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2fc6ad36-9684-2017-92bf-4417ed876b15",
+      "title": "2.2.2　利用基本几何体建模的方法构建模型",
+      "unit": "第2章　构建三维模型 / 2.2　设计和新建三维模型 / 2.2.2　利用基本几何体建模的方法构建模型",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

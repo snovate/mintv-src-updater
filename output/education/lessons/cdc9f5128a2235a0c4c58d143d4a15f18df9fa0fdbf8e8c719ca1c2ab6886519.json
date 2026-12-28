@@ -1,0 +1,27 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "f6950139-9bf1-2275-ed79-09eb0f855eb4",
+      "title": "2.2 木工技术",
+      "unit": "第三章 工艺及方案实现 / 第2节 工艺技术基础 / 2.2 木工技术",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 36,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

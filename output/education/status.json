@@ -1,20 +1,64 @@
 {
-  "checkedAt": "2026-12-28T02:58:25.815406+00:00",
-  "courses": 1193,
-  "failures": [],
+  "checkedAt": "2026-12-28T03:10:38.038851+00:00",
+  "courses": 1284,
+  "failures": [
+    {
+      "course": "ff808081-8214-b259-0182-5c64c09263f7",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "course": "ff808081-8214-b259-0182-5c898c7964ca",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "course": "ff808081-8214-b259-0182-43cda5b55f2c",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "course": "ff808081-8214-b259-0182-3e4c5d783f89",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "course": "ff808081-8214-b259-0182-1aa8954d256d",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "discovery": {
     "moduleVersion": 57461745,
     "eligible": 2832,
     "selected": 96,
-    "collected": 96,
-    "remaining": 1639,
-    "errors": [],
+    "collected": 91,
+    "remaining": 1548,
+    "errors": [
+      {
+        "course": "ff808081-8214-b259-0182-5c64c09263f7",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
+        "course": "ff808081-8214-b259-0182-5c898c7964ca",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
+        "course": "ff808081-8214-b259-0182-43cda5b55f2c",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
+        "course": "ff808081-8214-b259-0182-3e4c5d783f89",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
+        "course": "ff808081-8214-b259-0182-1aa8954d256d",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      }
+    ],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
   "playableLessons": 0,
   "mediaDiagnostics": {
     "legacy-unclassified": 7285,
-    "no-public-media": 1880
+    "no-public-media": 2856,
+    "access-restricted": 109,
+    "probe-inconclusive": 2
   },
   "publication": "ready-no-playable",
   "playableRequirement": "media is verified when present; metadata remains publishable"

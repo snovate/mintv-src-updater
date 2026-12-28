@@ -1,0 +1,140 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7922ab7d-c556-9145-6cf0-bb7498dc0788",
+      "title": "1 齐白石 徐悲鸿",
+      "unit": "第一单元 走进美术家 / 1 齐白石 徐悲鸿",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "414ceb96-1598-d55c-049e-194a38e8adc5",
+      "title": "2 达·芬奇 毕加索",
+      "unit": "第一单元 走进美术家 / 2 达·芬奇 毕加索",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "f4b0a5e4-3fe5-116b-b1ce-b2751a05c356",
+      "title": "3 名画中的人像",
+      "unit": "第二单元 有性格的形象 / 3 名画中的人像",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "88d703c3-b46f-9764-666e-a405be9e2469",
+      "title": "4 独具魅力的面具",
+      "unit": "第二单元 有性格的形象 / 4 独具魅力的面具",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "8ec34c9f-f36d-c0a2-a643-557e0116fd38",
+      "title": "5 魅力无穷的传统陶瓷",
+      "unit": "第三单元 泥痕火迹的艺术 / 5 魅力无穷的传统陶瓷",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "31a03080-0684-f790-7320-ac2ae622cbab",
+      "title": "6 个性张扬的现代陶艺",
+      "unit": "第三单元 泥痕火迹的艺术 / 6 个性张扬的现代陶艺",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 5,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "1c2f1fd6-1853-1a76-ecb2-2b7d35e5cb49",
+      "title": "7 装饰与生活",
+      "unit": "第四单元 装饰与应用 / 7 装饰与生活",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 6,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "2f37420d-f57d-62c3-d638-0b8f958410c9",
+      "title": "8 剪纸与应用",
+      "unit": "第四单元 装饰与应用 / 8 剪纸与应用",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 7,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "4cf68b77-677f-8eeb-fcab-5bbab2d08be1",
+      "title": "9 镂空的魅力",
+      "unit": "第四单元 装饰与应用 / 9 镂空的魅力",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 8,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    }
+  ]
+}
