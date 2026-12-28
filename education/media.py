@@ -2,6 +2,19 @@
 import urllib.parse
 
 
+def protected(resource):
+    if isinstance(resource, list):
+        return any(protected(item) for item in resource)
+    if not isinstance(resource, dict):
+        return False
+    properties = resource.get("custom_properties") or {}
+    if isinstance(properties, dict) and (
+            str(properties.get("encryption", "")).lower() in ("drm", "true")
+            or properties.get("identification") is True):
+        return True
+    return any(protected(item) for item in resource.values() if isinstance(item, (dict, list)))
+
+
 def candidates(resource):
     found = {}
 
@@ -11,6 +24,11 @@ def candidates(resource):
             for item in value:
                 walk(item, media_context, metadata)
         elif isinstance(value, dict):
+            protection = value.get("custom_properties") or {}
+            if isinstance(protection, dict) and (
+                    str(protection.get("encryption", "")).lower() in ("drm", "true")
+                    or protection.get("identification") is True):
+                return
             if isinstance(value.get("headers"), dict):
                 metadata["headers"] = value["headers"]
             if isinstance(value.get("expiresAt"), str):

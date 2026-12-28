@@ -3,9 +3,11 @@ import concurrent.futures
 import json
 import urllib.parse
 from media import candidates as extract_candidates
+from media import protected
 
 BASE = "https://s-file-1.ykt.cbern.com.cn/zxx"
 PUBLIC = "https://basic.smartedu.cn"
+PARSER_REVISION = "public-detail-2"
 
 
 def collect(options, fetch, checkpoint=None):
@@ -43,8 +45,11 @@ def collect(options, fetch, checkpoint=None):
         limit = len(eligible)
     batch = max(1, int(options.get("batchSize", 96)))
     checkpoint = checkpoint if checkpoint is not None else {}
+    def fingerprint(raw):
+        return PARSER_REVISION + ":" + str(raw.get("update_time", ""))
+
     remaining = [pair for pair in eligible[:limit]
-                 if checkpoint.get(pair[0]["id"]) != str(pair[0].get("update_time", ""))]
+                 if checkpoint.get(pair[0]["id"]) != fingerprint(pair[0])]
     if not remaining:
         checkpoint.clear()
         remaining = eligible[:limit]
@@ -63,7 +68,7 @@ def collect(options, fetch, checkpoint=None):
                 walk(node.get("child_nodes") or [], names)
         walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
         lessons = []
-        detail_budget = max(0, min(8, int(options.get("detailRequestsPerCourse", 2))))
+        detail_budget = max(0, min(512, int(options.get("detailRequestsPerCourse", 512))))
         for shard in shards or []:
             for lesson in official(shard) or []:
                 if lesson.get("status") != "ONLINE":
@@ -79,6 +84,9 @@ def collect(options, fetch, checkpoint=None):
                 for video in videos:
                     candidates.extend(extract_candidates(video))
                 discovery_errors = []
+                restricted = any(protected(video) for video in videos)
+                if not candidates and not detail_budget:
+                    discovery_errors.append("Public lesson detail deferred by request budget")
                 if not candidates and detail_budget:
                     detail_budget -= 1
                     # Public lesson detail only; no token acquisition or storage-path guessing.
@@ -90,9 +98,12 @@ def collect(options, fetch, checkpoint=None):
                         for key in ("course_resource", "national_course_resource"):
                             for video in detail_relations.get(key) or []:
                                 if video.get("resource_type_code") == "micro_lesson_video":
+                                    restricted |= protected(video)
                                     candidates.extend(extract_candidates(video))
                     except Exception as error:
                         discovery_errors.append("Public lesson detail: " + str(error))
+                if restricted and not candidates:
+                    discovery_errors.append("Protected media requires supported authorized playback")
                 chapters = lesson.get("chapter_ids", [])
                 chapter = chapters[-1] if chapters else ""
                 lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
@@ -115,9 +126,13 @@ def collect(options, fetch, checkpoint=None):
             try:
                 result.append(future.result())
                 raw = next(pair[0] for pair in selected if pair[0]["id"] == futures[future])
-                checkpoint[raw["id"]] = str(raw.get("update_time", ""))
+                if not any("deferred by request budget" in error
+                           for lesson in result[-1]["lessons"]
+                           for error in lesson.get("discoveryErrors", [])):
+                    checkpoint[raw["id"]] = fingerprint(raw)
             except Exception as error:
                 errors.append({"course": futures[future], "error": str(error)})
-    return result, {"moduleVersion": version.get("module_version"), "eligible": len(eligible),
+    return result, {"moduleVersion": version.get("module_version"), "parserRevision": PARSER_REVISION,
+                    "eligible": len(eligible),
                     "selected": len(selected), "collected": len(result), "remaining": len(remaining) - len(result), "errors": errors,
                     "scope": "Public metadata, not verified provincial textbook assignments"}

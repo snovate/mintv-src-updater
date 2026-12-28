@@ -146,6 +146,64 @@ class EducationTests(unittest.TestCase):
                          "access-restricted")
         self.assertEqual(module.failure_code([], 0), "no-public-media")
 
+    def test_protected_media_not_published_as_public_candidate(self):
+        from media import candidates, protected
+        video = {"ti_items": [{"custom_properties": {"encryption": "drm"},
+                              "ti_storages": ["https://example.org/protected.m3u8"]},
+                             {"ti_storages": ["https://example.org/public.mp4"]}]}
+        self.assertTrue(protected(video))
+        self.assertEqual([item["url"] for item in candidates(video)],
+                         ["https://example.org/public.mp4"])
+        self.assertEqual(module.failure_code(["Protected media requires authorization"], 0),
+                         "protected-media")
+
+    def test_parser_revision_recollects_unchanged_course(self):
+        from smartedu import collect, BASE, PARSER_REVISION
+        ident = "revision"
+        shard = BASE + "/catalog.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE", "update_time": "same",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": [],
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": [],
+        }
+        checkpoint = {ident: "same"}
+        courses, status = collect({"batchSize": 1}, lambda url: (
+            json.dumps(documents[url]).encode(), url, 1), checkpoint)
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(checkpoint[ident], PARSER_REVISION + ":same")
+        self.assertEqual(status["parserRevision"], PARSER_REVISION)
+
+    def test_public_lesson_detail_supplies_explicit_media(self):
+        from smartedu import collect, BASE
+        ident, lesson_id = "detail-course", "detail-lesson"
+        shard = BASE + "/catalog.json"
+        lesson_shard = BASE + "/lessons.json"
+        raw = {"id": ident, "title": "Catalog", "status": "ONLINE",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        video = {"resource_type_code": "micro_lesson_video", "ti_items": []}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": [lesson_shard],
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": [],
+            lesson_shard: [{"id": lesson_id, "title": "Lesson", "status": "ONLINE",
+                            "relations": {"national_course_resource": [video]}}],
+            BASE + f"/ndrv2/national_lesson/resources/details/{lesson_id}.json": {
+                "relations": {"national_course_resource": [{
+                    **video, "ti_items": [{"ti_storages": ["https://example.org/public.mp4"]}]}]}},
+        }
+        fetch = lambda url: (json.dumps(documents[url]).encode(), url, 1)
+        courses, _ = collect({"batchSize": 1}, fetch)
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/public.mp4")
+        checkpoint = {}
+        courses, _ = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
+        self.assertEqual(checkpoint, {})
+        self.assertIn("deferred", courses[0]["lessons"][0]["discoveryErrors"][0])
+
 
 if __name__ == "__main__":
     unittest.main()

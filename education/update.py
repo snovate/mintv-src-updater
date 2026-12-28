@@ -141,6 +141,10 @@ def probe(candidate):
 
 def failure_code(errors, candidate_count):
     text = " ".join(errors).lower()
+    if "protected media" in text or "encrypted media" in text:
+        return "protected-media"
+    if "deferred by request budget" in text:
+        return "detail-pending"
     if "403" in text or "401" in text:
         return "access-restricted"
     if not candidate_count:
