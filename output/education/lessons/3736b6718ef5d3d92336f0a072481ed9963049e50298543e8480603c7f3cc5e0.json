@@ -1,0 +1,275 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "8a10a23a775a48e8b881984645aebfd0",
+      "title": "《同上一堂课》 20200211 初中英语2 范振欢（北京市中关村中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8a10a23a775a48e8b881984645aebfd0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3167,
+          "checkedAt": "2026-12-28T08:04:38.117712+00:00",
+          "validUntil": "2026-12-28T20:04:38.117699+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4255599ab50b4293bef06403866f3ff7",
+      "title": "《同上一堂课》 20200212 初中英语 章帆（北京科技大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4255599ab50b4293bef06403866f3ff7/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3327,
+          "checkedAt": "2026-12-28T08:04:41.539536+00:00",
+          "validUntil": "2026-12-28T20:04:41.539523+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09e5fbeb62d9494699be86eeb28be734",
+      "title": "《同上一堂课》 20200213 初中英语 章帆（北京科技大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09e5fbeb62d9494699be86eeb28be734/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3924,
+          "checkedAt": "2026-12-28T08:04:45.558545+00:00",
+          "validUntil": "2026-12-28T20:04:45.558510+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "50fbadaa912f40b6a85a5217874df0f9",
+      "title": "《同上一堂课》 20200219 初中英语 范振欢（北京市中关村中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/50fbadaa912f40b6a85a5217874df0f9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3204,
+          "checkedAt": "2026-12-28T08:04:48.857635+00:00",
+          "validUntil": "2026-12-28T20:04:48.857601+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2a6f02e9828d410980463bab7f1f0ed5",
+      "title": "《同上一堂课》 20200226 初中英语时态和语态专题 章帆（北京科技大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2a6f02e9828d410980463bab7f1f0ed5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4219,
+          "checkedAt": "2026-12-28T08:04:53.171378+00:00",
+          "validUntil": "2026-12-28T20:04:53.171364+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "307e556b5d004032ae97772e19bfab22",
+      "title": "《同上一堂课》 20200309 初中英语语法 刘雅萌",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/307e556b5d004032ae97772e19bfab22/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3960,
+          "checkedAt": "2026-12-28T08:04:57.225327+00:00",
+          "validUntil": "2026-12-28T20:04:57.225313+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f1b964fc62474f5a9bf2e12667df5de8",
+      "title": "《同上一堂课》 20200310 初中英语语法 刘雅萌",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f1b964fc62474f5a9bf2e12667df5de8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3221,
+          "checkedAt": "2026-12-28T08:05:00.540955+00:00",
+          "validUntil": "2026-12-28T20:05:00.540941+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e61d846f87b441b6a8496fede30f9785",
+      "title": "《同上一堂课》 20200311 初中英语语法 刘雅萌",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e61d846f87b441b6a8496fede30f9785/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3114,
+          "checkedAt": "2026-12-28T08:05:03.749179+00:00",
+          "validUntil": "2026-12-28T20:05:03.749166+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "80ea732fba4f427fa0ad00a796643305",
+      "title": "《同上一堂课》 20200312 初中英语语法 刘雅萌",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/80ea732fba4f427fa0ad00a796643305/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4048,
+          "checkedAt": "2026-12-28T08:05:07.890896+00:00",
+          "validUntil": "2026-12-28T20:05:07.890883+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5a99c22c22844708890156eaa7dc093e",
+      "title": "《同上一堂课》 20200313 初中英语语法 刘雅萌",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5a99c22c22844708890156eaa7dc093e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3212,
+          "checkedAt": "2026-12-28T08:05:11.200292+00:00",
+          "validUntil": "2026-12-28T20:05:11.200278+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

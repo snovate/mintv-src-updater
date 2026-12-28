@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:27:07.321434+00:00",
+  "generatedAt": "2026-12-28T08:05:14.673348+00:00",
   "groups": {
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 五年级 / 数学": {
       "courses": 8,
@@ -37,9 +37,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 高中 / 数学": {
-      "courses": 8,
-      "lessons": 278,
-      "playableLessons": 0
+      "courses": 9,
+      "lessons": 280,
+      "playableLessons": 2
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 五年级 / 科学": {
       "courses": 8,
@@ -62,9 +62,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 数学": {
-      "courses": 10,
-      "lessons": 93,
-      "playableLessons": 0
+      "courses": 11,
+      "lessons": 94,
+      "playableLessons": 1
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 六年级 / 艺术·美术": {
       "courses": 6,
@@ -222,9 +222,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 八年级 / 数学": {
-      "courses": 24,
-      "lessons": 215,
-      "playableLessons": 0
+      "courses": 25,
+      "lessons": 216,
+      "playableLessons": 1
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 体育与健康": {
       "courses": 2,
@@ -252,9 +252,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 语文": {
-      "courses": 1,
-      "lessons": 15,
-      "playableLessons": 0
+      "courses": 2,
+      "lessons": 16,
+      "playableLessons": 1
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 九年级 / 历史": {
       "courses": 1,
@@ -407,9 +407,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 八年级 / 语文": {
-      "courses": 2,
-      "lessons": 70,
-      "playableLessons": 0
+      "courses": 3,
+      "lessons": 71,
+      "playableLessons": 1
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 三年级 / 语文": {
       "courses": 2,
@@ -597,9 +597,9 @@
       "playableLessons": 0
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 高中 / 英语": {
-      "courses": 6,
-      "lessons": 127,
-      "playableLessons": 0
+      "courses": 7,
+      "lessons": 128,
+      "playableLessons": 1
     },
     "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 高中 / 艺术": {
       "courses": 9,
@@ -645,6 +645,31 @@
       "courses": 1,
       "lessons": 30,
       "playableLessons": 0
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 初中 / 物理": {
+      "courses": 1,
+      "lessons": 2,
+      "playableLessons": 2
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 高中 / 语文": {
+      "courses": 2,
+      "lessons": 12,
+      "playableLessons": 12
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 初中 / 语文": {
+      "courses": 2,
+      "lessons": 12,
+      "playableLessons": 12
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 初中 / 数学": {
+      "courses": 1,
+      "lessons": 2,
+      "playableLessons": 2
+    },
+    "全国通用教材 / 未标注 / 未标注 / 未标注学年 / 初中 / 英语": {
+      "courses": 1,
+      "lessons": 10,
+      "playableLessons": 10
     }
   }
 }

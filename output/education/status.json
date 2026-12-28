@@ -1,25 +1,32 @@
 {
-  "checkedAt": "2026-12-28T07:27:07.322782+00:00",
-  "courses": 1284,
+  "checkedAt": "2026-12-28T08:05:14.674529+00:00",
+  "courses": 1297,
   "failures": [],
   "discovery": {
+    "cctvEducation": {
+      "selected": 6,
+      "collected": 6,
+      "lessons": 45,
+      "errors": []
+    },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-2",
     "eligible": 2832,
     "selected": 8,
     "collected": 8,
-    "remaining": 2808,
+    "remaining": 2800,
     "errors": [],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
-  "playableLessons": 0,
+  "playableLessons": 45,
   "mediaDiagnostics": {
     "protected-media": 135,
     "legacy-unclassified": 7150,
     "no-public-media": 2856,
     "access-restricted": 109,
-    "probe-inconclusive": 2
+    "probe-inconclusive": 2,
+    "verified": 45
   },
-  "publication": "ready-no-playable",
+  "publication": "ready",
   "playableRequirement": "media is verified when present; metadata remains publishable"
 }
