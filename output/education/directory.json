@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-28T03:10:38.037487+00:00",
+  "generatedAt": "2026-12-28T03:34:51.755206+00:00",
   "levels": [
     "province",
     "city",
@@ -15702,22 +15702,12 @@
                                         {
                                           "id": "smartedu:975d26c0-1a1d-49bd-976a-a7af2f349d01",
                                           "title": "新教材-初中英语科普版七年级下册",
-                                          "lessonsUrl": "lessons/e12dbfcd9bdab953844b3145dffba9d8ab07033b5f4ecaf5e1b1c3cbd68c9d4d.json",
+                                          "lessonsUrl": "lessons/7b256ed6e065a28cbeaebc260bb3334ab029b6e24e14ad08a9ea38a5a3e178c4.json",
                                           "lessonCount": 3,
                                           "playableCount": 0
                                         }
                                       ],
                                       "children": [
-                                        {
-                                          "name": "Better Together / Theme Reading",
-                                          "lessons": [
-                                            {
-                                              "id": "c95ba980-f2b1-05be-06bb-a47ef753df64",
-                                              "title": "Theme Reading",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
                                         {
                                           "name": "Our Blue Planet / Reading for Writing",
                                           "lessons": [
@@ -15734,6 +15724,16 @@
                                             {
                                               "id": "b7d55067-a2a8-6694-b218-bad100e40ada",
                                               "title": "Reading for Writing",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "Better Together / Theme Reading",
+                                          "lessons": [
+                                            {
+                                              "id": "c95ba980-f2b1-05be-06bb-a47ef753df64",
+                                              "title": "Theme Reading",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -54594,7 +54594,7 @@
                                         {
                                           "id": "smartedu:513c534a-9f5d-4880-8a6b-2bbb069040fe",
                                           "title": "新教材-人教版小学数学五年级上册",
-                                          "lessonsUrl": "lessons/e80ff73db59f7df2fcc2ea420da4e1831801d58621e761ec370ae93b31f934d9.json",
+                                          "lessonsUrl": "lessons/e6388ec7786a315ca1bbf9762f61e5edcc50dcea1851f1e72f663980fd4deece.json",
                                           "lessonCount": 17,
                                           "playableCount": 0
                                         }

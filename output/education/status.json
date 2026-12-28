@@ -1,61 +1,21 @@
 {
-  "checkedAt": "2026-12-28T03:10:38.038851+00:00",
+  "checkedAt": "2026-12-28T03:34:51.756206+00:00",
   "courses": 1284,
-  "failures": [
-    {
-      "course": "ff808081-8214-b259-0182-5c64c09263f7",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "course": "ff808081-8214-b259-0182-5c898c7964ca",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "course": "ff808081-8214-b259-0182-43cda5b55f2c",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "course": "ff808081-8214-b259-0182-3e4c5d783f89",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "course": "ff808081-8214-b259-0182-1aa8954d256d",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    }
-  ],
+  "failures": [],
   "discovery": {
     "moduleVersion": 57461745,
+    "parserRevision": "public-detail-2",
     "eligible": 2832,
-    "selected": 96,
-    "collected": 91,
-    "remaining": 1548,
-    "errors": [
-      {
-        "course": "ff808081-8214-b259-0182-5c64c09263f7",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
-      {
-        "course": "ff808081-8214-b259-0182-5c898c7964ca",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
-      {
-        "course": "ff808081-8214-b259-0182-43cda5b55f2c",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
-      {
-        "course": "ff808081-8214-b259-0182-3e4c5d783f89",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
-      {
-        "course": "ff808081-8214-b259-0182-1aa8954d256d",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      }
-    ],
+    "selected": 8,
+    "collected": 8,
+    "remaining": 2824,
+    "errors": [],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
   "playableLessons": 0,
   "mediaDiagnostics": {
-    "legacy-unclassified": 7285,
+    "protected-media": 20,
+    "legacy-unclassified": 7265,
     "no-public-media": 2856,
     "access-restricted": 109,
     "probe-inconclusive": 2
