@@ -63,3 +63,13 @@ jobs:
         run: |
           echo "::error::Education publication blocked. Inspect output/education/status.json and coverage.json."
           exit 1
+      - name: Retain education diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: education-diagnostics
+          path: |
+            output/education/status.json
+            output/education/coverage.json
+          if-no-files-found: ignore
+          retention-days: 7

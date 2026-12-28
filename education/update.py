@@ -136,7 +136,18 @@ def probe(candidate):
     return {"url": url, "label": candidate.get("label", ""), "headers": headers,
             "latencyMs": latency, "checkedAt": now().isoformat(), "validUntil": valid_until.isoformat(),
             "width": properties["width"], "height": properties["height"], "codec": properties.get("codec_name", ""),
-            "verification": "bounded-video-frame"}
+            "verification": "bounded-video-frame", "validityBasis": "probe-freshness-upper-bound"}
+
+
+def failure_code(errors, candidate_count):
+    text = " ".join(errors).lower()
+    if not candidate_count:
+        return "no-public-media"
+    if "403" in text or "401" in text:
+        return "access-restricted"
+    if "timed out" in text or "timeout" in text:
+        return "probe-timeout"
+    return "probe-inconclusive"
 
 
 def atomic(path, value):
@@ -203,6 +214,37 @@ def build_directory(courses, output, generated_at):
     }
 
 
+def apply_assignments(courses, framework):
+    """Attach reviewed documentary assignments without relabeling national catalogs."""
+    records = json.loads(Path(__file__).with_name("assignments.json").read_text(encoding="utf-8"))
+    identities = {course["id"]: course for course in courses}
+    for course in courses:
+        course["applicability"] = []
+    for assignment in records["assignments"]:
+        if not all(isinstance(assignment.get(key), str) and assignment[key].strip()
+                   for key in ("courseId", "province", "evidenceUrl", "evidenceNote")):
+            raise ValueError("Textbook assignment evidence is incomplete")
+        parsed = urllib.parse.urlsplit(assignment["evidenceUrl"])
+        if parsed.scheme != "https" or not parsed.hostname:
+            raise ValueError("Textbook assignment evidence URL must be HTTPS")
+        parent = ""
+        if assignment.get("district") and not assignment.get("city"):
+            raise ValueError("District assignment requires a city")
+        for field in ("province", "city", "district"):
+            name = assignment.get(field, "")
+            if not name:
+                break
+            row = next((r for r in framework["regions"] if r["parent"] == parent and r["name"] == name), None)
+            if row is None:
+                raise ValueError("Unknown textbook assignment region")
+            parent = row["code"]
+        if assignment.get("schoolYear") and not assignment.get("yearEvidence"):
+            raise ValueError("Textbook assignment academic year needs evidence")
+        if assignment["courseId"] in identities:
+            identities[assignment["courseId"]]["applicability"].append(assignment)
+    return records
+
+
 def publish(config, output):
     with publisher_lock(output):
         return publish_locked(config, output)
@@ -260,10 +302,15 @@ def publish_locked(config, output):
                             media.append(future.result())
                         except Exception as error:
                             errors.append(str(error))
-                media.sort(key=lambda m: m["latencyMs"])
+                media.sort(key=lambda m: (m["latencyMs"], m.get("width", 0) * m.get("height", 0) * -1))
                 normalized.append({"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
                                    "media": media, "status": "available" if media else "unavailable",
+                                   "unitOrder": lesson.get("unitOrder", 0),
+                                   "lessonOrder": lesson.get("lessonOrder", len(normalized)),
+                                   "diagnosticCode": "verified" if media else failure_code(errors, len(candidates)),
+                                   "candidateCount": len(candidates), "probeErrors": errors,
                                    "reason": "" if media else "; ".join(errors) or "No verified public media"})
+            normalized.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
             payload = {"kind": "education-lessons", "lessons": normalized}
             encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()
             filename = "lessons/" + hashlib.sha256(encoded).hexdigest() + ".json"
@@ -271,6 +318,7 @@ def publish_locked(config, output):
             row = {k: course.get(k, "") for k in (
                 "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
                 "edition", "term", "cover", "source", "sourceUrl", "mappingEvidence", "yearEvidence")}
+            row["scope"] = course.get("scope", "地区教材采用关系待核验")
             row.update(lessonsUrl=filename, lessonCount=len(normalized),
                        playableCount=sum(bool(l["media"]) for l in normalized))
             courses.append(row)
@@ -291,7 +339,6 @@ def publish_locked(config, output):
             previous.update({c["id"]: c for c in courses})
             courses = list(previous.values())
     accumulated.update({c["id"]: c for c in courses})
-    atomic(staged, accumulated)
     if checkpoint is not None:
         failed_ids = {entry.get("course", "").removeprefix("smartedu:") for entry in failures}
         atomic(output / "discovery-state.json", {key: value for key, value in checkpoint.items() if key not in failed_ids})
@@ -303,26 +350,44 @@ def publish_locked(config, output):
         course["playableCount"] = sum(any(dt.datetime.fromisoformat(m["validUntil"].replace("Z", "+00:00")) > now()
                                         for m in lesson.get("media", []) if m.get("validUntil"))
                                     for lesson in document["lessons"])
-    coverage = {}
+    framework = json.loads(Path(__file__).with_name("framework.json").read_text(encoding="utf-8"))
+    assignments = apply_assignments(courses, framework)
+    framework["textbookAssignments"] = assignments["assignments"]
+    today = now().date()
+    start = today.year - (today.month < 9)
+    # Selectable years are a browsing framework, not claims about course applicability.
+    framework["schoolYears"] = [f"{year}-{year + 1}" for year in range(start, start - 5, -1)]
+    framework["schoolYears"].append("未标注学年")
+    accumulated.update({c["id"]: c for c in courses})
+    atomic(staged, accumulated)
+    coverage, diagnostics = {}, {}
     for course in courses:
         key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject"))
         row = coverage.setdefault(key, {"courses": 0, "lessons": 0, "playableLessons": 0})
         row["courses"] += 1
         row["lessons"] += course["lessonCount"]
         row["playableLessons"] += course["playableCount"]
+        lesson_document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+        for lesson in lesson_document["lessons"]:
+            code = lesson.get("diagnosticCode", "legacy-unclassified")
+            diagnostics[code] = diagnostics.get(code, 0) + 1
     generated_at = now().isoformat()
     atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
     playable_lessons = sum(c["playableCount"] for c in courses)
     publication = "ready" if playable_lessons else "ready-no-playable"
     atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,
                                    "discovery": discovery, "playableLessons": playable_lessons,
+                                   "mediaDiagnostics": diagnostics,
                                    "publication": publication,
                                    "playableRequirement": "media is verified when present; metadata remains publishable"})
     if index.exists():
         atomic(output / "education.previous.json", old)
     courses.sort(key=lambda c: (-c["playableCount"], c["title"]))
     atomic(output / "directory.json", build_directory(courses, output, generated_at))
+    registry = json.loads(Path(__file__).with_name("registry.json").read_text(encoding="utf-8"))
     atomic(index, {
+        **framework,
+        "sourceRegistry": registry,
         "kind": "education-index",
         "generatedAt": generated_at,
         "directory": "directory.json",

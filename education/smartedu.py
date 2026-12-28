@@ -2,6 +2,7 @@
 import concurrent.futures
 import json
 import urllib.parse
+from media import candidates as extract_candidates
 
 BASE = "https://s-file-1.ykt.cbern.com.cn/zxx"
 PUBLIC = "https://basic.smartedu.cn"
@@ -53,11 +54,12 @@ def collect(options, fetch, checkpoint=None):
         raw, tags = pair
         ident = raw["id"]
         shards = official(BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json")
-        units = {}
+        units, order = {}, {}
         def walk(nodes, parents=()):
             for node in nodes:
                 names = (*parents, node.get("title", ""))
                 units[node["id"]] = " / ".join(n for n in names if n)
+                order[node["id"]] = len(order)
                 walk(node.get("child_nodes") or [], names)
         walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
         lessons = []
@@ -74,20 +76,20 @@ def collect(options, fetch, checkpoint=None):
                 # Only explicit, publicly advertised URL fields qualify. Empty ti_items do not
                 # license guessing a CDN path from a thumbnail or bypassing a media-detail 403.
                 for video in videos:
-                    for item in video.get("ti_items") or []:
-                        for url in item.get("ti_storages") or []:
-                            if isinstance(url, str) and urllib.parse.urlsplit(url).path.lower().endswith((".mp4", ".m3u8", ".webm")):
-                                candidates.append({"url": url, "label": item.get("ti_format", "")})
+                    candidates.extend(extract_candidates(video))
                 chapters = lesson.get("chapter_ids", [])
+                chapter = chapters[-1] if chapters else ""
                 lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
-                                "unit": units.get(chapters[-1], "") if chapters else "", "candidates": candidates})
+                                "unit": units.get(chapter, ""), "unitOrder": order.get(chapter, len(order)),
+                                "lessonOrder": len(lessons), "candidates": candidates})
+        lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
         thumbs = raw.get("custom_properties", {}).get("thumbnails", [])
         return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
                 "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
                 "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
                 "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
                 "source": "国家中小学智慧教育平台", "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
-                "lessons": lessons}
+                "lessons": lessons, "scope": "全国教材参考，地区教材采用关系待核验"}
 
     result = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:

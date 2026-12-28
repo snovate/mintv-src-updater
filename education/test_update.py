@@ -22,12 +22,17 @@ class EducationTests(unittest.TestCase):
                 "url": "https://example.org/a.mp4", "latencyMs": 5,
                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
             module.publish({"courses": [self.course()]}, Path(root))
-            index = json.loads((Path(root) / "education.json").read_text())
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
             self.assertEqual(index["courses"][0]["playableCount"], 1)
             self.assertTrue((Path(root) / index["courses"][0]["lessonsUrl"]).exists())
             directory = json.loads((Path(root) / "directory.json").read_text(encoding="utf-8"))
             self.assertEqual(directory["kind"], "education-directory")
             self.assertEqual(directory["levels"][0], "province")
+            start = module.now().year - (module.now().month < 9)
+            self.assertEqual(index["schoolYears"][0], f"{start}-{start + 1}")
+            self.assertEqual(index["courses"][0]["schoolYear"], "")
+            state = json.loads((Path(root) / "catalog-state.json").read_text(encoding="utf-8"))
+            self.assertEqual(state["math1"]["applicability"], [])
 
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:
@@ -78,7 +83,7 @@ class EducationTests(unittest.TestCase):
     def test_failed_probe_not_playable(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=ValueError("HTTP 403")):
             module.publish({"courses": [self.course()]}, Path(root))
-            index = json.loads((Path(root) / "education.json").read_text())
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
             self.assertEqual(index["courses"][0]["playableCount"], 0)
 
     def test_hls_key_cannot_be_hidden_by_later_none(self):
@@ -86,6 +91,34 @@ class EducationTests(unittest.TestCase):
         with patch.object(module, "fetch", return_value=(text, "https://example.org/a.m3u8", 1)):
             with self.assertRaises(ValueError):
                 module.probe({"url": "https://example.org/a.m3u8"})
+
+    def test_framework_independent_of_courses(self):
+        data = json.loads(Path(__file__).with_name("framework.json").read_text(encoding="utf-8"))
+        regions = data["regions"]
+        self.assertTrue(any(r["name"] == "湖北省" and not r["parent"] for r in regions))
+        self.assertEqual(sum(r["parent"] == "420000" for r in regions), 17)
+        self.assertEqual(data["grades"][0], "一年级")
+        self.assertEqual(data["grades"][-1], "高三")
+        self.assertEqual(data["textbookAssignments"], [])
+        codes = {r["code"] for r in regions}
+        self.assertEqual(len(codes), len(regions))
+        self.assertTrue(all(not r["parent"] or r["parent"] in codes for r in regions))
+        self.assertTrue(any(r["name"] == "广东省" and not r["parent"] for r in regions))
+
+    def test_explicit_media_objects_and_extensionless_urls(self):
+        from media import candidates
+        result = candidates({"ti_items": [{"ti_storages": [
+            {"url": "https://example.org/stream?token=abc"}]}],
+            "preview": {"url": "https://example.org/preview.mp4"},
+            "other": "https://example.org/video.mp4?signature=abc"})
+        self.assertEqual({r["url"] for r in result}, {
+            "https://example.org/stream?token=abc",
+            "https://example.org/video.mp4?signature=abc"})
+
+    def test_images_and_arbitrary_webpages_not_media_candidates(self):
+        from media import candidates
+        self.assertEqual(candidates({"url": "https://example.org/lesson",
+                                     "ti_storages": ["https://example.org/cover.jpg"]}), [])
 
 
 if __name__ == "__main__":
