@@ -1,6 +1,7 @@
 """Read advertised public course metadata; never synthesize protected media URLs."""
 import concurrent.futures
 import json
+import time
 import urllib.parse
 from media import candidates as extract_candidates
 from media import protected
@@ -53,7 +54,12 @@ def collect(options, fetch, checkpoint=None):
     if not remaining:
         checkpoint.clear()
         remaining = eligible[:limit]
+    # Failed detail requests remain retryable without starving untouched courses.
+    attempts = checkpoint.setdefault("_attempts", {})
+    remaining.sort(key=lambda pair: attempts.get(pair[0]["id"], 0))
     selected, errors = remaining[:batch], []
+    for raw, _ in selected:
+        attempts[raw["id"]] = time.time_ns()
 
     def course(pair):
         raw, tags = pair
@@ -131,6 +137,7 @@ def collect(options, fetch, checkpoint=None):
                            for lesson in result[-1]["lessons"]
                            for error in lesson.get("discoveryErrors", [])):
                     checkpoint[raw["id"]] = fingerprint(raw)
+                    attempts.pop(raw["id"], None)
             except Exception as error:
                 errors.append({"course": futures[future], "error": str(error)})
     return result, {"moduleVersion": version.get("module_version"), "parserRevision": PARSER_REVISION,

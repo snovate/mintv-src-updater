@@ -201,7 +201,8 @@ class EducationTests(unittest.TestCase):
                          "https://example.org/public.mp4")
         checkpoint = {}
         courses, _ = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
-        self.assertEqual(checkpoint, {})
+        self.assertNotIn(ident, checkpoint)
+        self.assertIn(ident, checkpoint["_attempts"])
         self.assertIn("deferred", courses[0]["lessons"][0]["discoveryErrors"][0])
         checkpoint = {}
         def unavailable_detail(url):
@@ -209,8 +210,32 @@ class EducationTests(unittest.TestCase):
                 raise TimeoutError("detail timed out")
             return fetch(url)
         courses, _ = collect({"batchSize": 1}, unavailable_detail, checkpoint)
-        self.assertEqual(checkpoint, {})
+        self.assertNotIn(ident, checkpoint)
         self.assertIn("detail timed out", courses[0]["lessons"][0]["discoveryErrors"][0])
+        self.assertEqual(module.failure_code(["Public lesson detail: timed out"], 0),
+                         "detail-timeout")
+
+    def test_failed_course_does_not_starve_untouched_course(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        rows = [{"id": ident, "title": ident, "status": "ONLINE",
+                 "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+                for ident in ("a", "b")]
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: rows,
+        }
+        requested = []
+        def fetch(url):
+            if url not in documents:
+                requested.append(url)
+                raise TimeoutError("unavailable")
+            return json.dumps(documents[url]).encode(), url, 1
+        checkpoint = {}
+        collect({"batchSize": 1}, fetch, checkpoint)
+        collect({"batchSize": 1}, fetch, checkpoint)
+        self.assertIn("/b/", requested[0])
+        self.assertIn("/a/", requested[1])
 
 
 if __name__ == "__main__":

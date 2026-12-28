@@ -147,10 +147,10 @@ def failure_code(errors, candidate_count):
         return "detail-pending"
     if "403" in text or "401" in text:
         return "access-restricted"
+    if "timed out" in text or "timeout" in text:
+        return "probe-timeout" if candidate_count else "detail-timeout"
     if not candidate_count:
         return "no-public-media"
-    if "timed out" in text or "timeout" in text:
-        return "probe-timeout"
     return "probe-inconclusive"
 
 
