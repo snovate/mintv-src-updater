@@ -49,7 +49,8 @@ def collect(options, fetch):
                 if not title or not re.fullmatch(r"[a-fA-F0-9]{32}", guid):
                     continue
                 grade_match = re.search(r"([一二三四五六七八九十]+年级|高[一二三])", title)
-                grade = grade_match.group(1) if grade_match else ("初中" if "初中" in title else "高中")
+                grade = grade_match.group(1) if grade_match else next(
+                    (stage for stage in ("小学", "初中", "高中") if stage in title), "未标注年级")
                 term_match = re.search(r"(?:年级|高[一二三])\s*([上下])", title)
                 term = term_match.group(1) + "学期" if term_match else "未标注册次"
                 key = grade + "-" + term

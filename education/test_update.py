@@ -59,6 +59,7 @@ class EducationTests(unittest.TestCase):
     def test_publish_and_sort(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
                 "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
             module.publish({"courses": [self.course()]}, Path(root))
             index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
@@ -72,6 +73,38 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(index["courses"][0]["schoolYear"], "")
             state = json.loads((Path(root) / "catalog-state.json").read_text(encoding="utf-8"))
             self.assertEqual(state["math1"]["applicability"], [])
+
+    def test_nested_login_candidates_excluded_without_losing_public_alternative(self):
+        from media import candidates
+        resources = {"items": [
+            {"requiresLogin": True, "playUrl": "https://example.org/login.mp4"},
+            {"requiresAuthorization": "true", "playUrl": "https://example.org/token.mp4"},
+            {"playUrl": "https://example.org/public.mp4"}]}
+        self.assertEqual([row["url"] for row in candidates(resources)],
+                         ["https://example.org/public.mp4"])
+
+    def test_expired_media_removed_from_retained_lesson_document(self):
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root)
+            with patch.object(module, "probe", return_value={
+                    "url": "https://example.org/a.mp4", "latencyMs": 5,
+                    "verification": "bounded-video-frame",
+                    "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+                module.publish({"courses": [self.course()]}, output)
+            future = module.now() + dt.timedelta(hours=2)
+            other = self.course()
+            other["id"] = "other"
+            other["lessons"] = []
+            with patch.object(module, "now", return_value=future):
+                # Retained entries are merged when an independent catalog fails.
+                with patch.object(module, "fetch", side_effect=TimeoutError("timeout")):
+                    module.publish({"courses": [other], "catalogs": ["https://example.org/offline"]}, output)
+            index = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            course = next(row for row in index["courses"] if row["id"] == "math1")
+            self.assertEqual(course["playableCount"], 0)
+            lesson = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))["lessons"][0]
+            self.assertEqual(lesson["media"], [])
+            self.assertEqual(lesson["diagnosticCode"], "verification-expired")
 
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:

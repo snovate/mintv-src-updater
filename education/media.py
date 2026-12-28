@@ -2,6 +2,14 @@
 import urllib.parse
 
 
+def restricted(resource):
+    """Check access requirements on this object; siblings remain independent."""
+    if not isinstance(resource, dict):
+        return False
+    return any(resource.get(key) is True or str(resource.get(key, "")).lower() in ("true", "1")
+               for key in ("requiresLogin", "requiresAuthorization"))
+
+
 def protected(resource):
     if isinstance(resource, list):
         return any(protected(item) for item in resource)
@@ -24,6 +32,8 @@ def candidates(resource):
             for item in value:
                 walk(item, media_context, metadata)
         elif isinstance(value, dict):
+            if restricted(value):
+                return
             protection = value.get("custom_properties") or {}
             if isinstance(protection, dict) and (
                     str(protection.get("encryption", "")).lower() in ("drm", "true")

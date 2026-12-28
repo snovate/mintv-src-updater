@@ -6,6 +6,7 @@ import hashlib
 import ipaddress
 import json
 import os
+import re
 from contextlib import contextmanager
 from pathlib import Path
 import socket
@@ -21,10 +22,10 @@ REJECTION_LOCK = threading.Lock()
 
 
 def verified_candidate(candidate, rejected, revision=""):
-    from media import protected
+    from media import protected, restricted
     if protected(candidate):
         raise ValueError("Protected media requires supported authorized playback")
-    if candidate.get("requiresLogin") or candidate.get("requiresAuthorization"):
+    if restricted(candidate):
         raise ValueError("HTTP 401: media requires authorization")
     identity = json.dumps([revision, candidate], sort_keys=True)
     key = hashlib.sha256(identity.encode()).hexdigest()
@@ -174,13 +175,39 @@ def failure_code(errors, candidate_count):
         return "protected-media"
     if "deferred by request budget" in text:
         return "detail-pending"
-    if "403" in text or "401" in text:
+    if re.search(r"\b(?:401|403)\b", text):
         return "access-restricted"
     if "timed out" in text or "timeout" in text:
         return "probe-timeout" if candidate_count else "detail-timeout"
     if not candidate_count:
         return "no-public-media"
     return "probe-inconclusive"
+
+
+def public_error(error):
+    # Diagnostics describe failures without publishing signed URL query strings.
+    return re.sub(r"https?://[^\s'\"<>]+", "[media URL]", str(error))[:512]
+
+
+def refresh_due(checkpoint, output):
+    """Revisit previously successful courses before their published probes expire."""
+    index = output / "education.json"
+    if not index.exists():
+        return
+    for course in json.loads(index.read_text(encoding="utf-8")).get("courses", []):
+        if not course.get("id", "").startswith("smartedu:") or not course.get("playableCount"):
+            continue
+        try:
+            document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+            deadlines = [dt.datetime.fromisoformat(media["validUntil"].replace("Z", "+00:00"))
+                         for lesson in document["lessons"] for media in lesson.get("media", [])]
+            if deadlines and min(deadlines) > now() + dt.timedelta(hours=3):
+                continue
+        except (OSError, KeyError, ValueError, TypeError):
+            pass
+        ident = course["id"].removeprefix("smartedu:")
+        checkpoint.pop(ident, None)
+        checkpoint.setdefault("_attempts", {}).pop(ident, None)
 
 
 def atomic(path, value):
@@ -306,6 +333,7 @@ def publish_locked(config, output):
             state_path = output / "discovery-state.json"
             checkpoint = (json.loads(state_path.read_text(encoding="utf-8"))
                           if state_path.exists() and (output / "catalog-state.json").exists() else {})
+            refresh_due(checkpoint, output)
             found, smartedu_report = collect(config["smartedu"], fetch, checkpoint)
             discovery.update(smartedu_report)
             inputs.extend(found)
@@ -340,7 +368,7 @@ def publish_locked(config, output):
             for lesson in lessons:
                 if not lesson.get("id") or not lesson.get("title"):
                     raise ValueError("Lesson id/title missing")
-                media, errors = [], list(lesson.get("discoveryErrors") or [])
+                media, errors = [], [public_error(error) for error in lesson.get("discoveryErrors") or []]
                 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                     candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
                     for future in [pool.submit(verified_candidate, c, rejected,
@@ -348,7 +376,7 @@ def publish_locked(config, output):
                         try:
                             media.append(future.result())
                         except Exception as error:
-                            errors.append(str(error))
+                            errors.append(public_error(error))
                 media.sort(key=lambda m: (m["latencyMs"], m.get("width", 0) * m.get("height", 0) * -1))
                 normalized.append({"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
                                    "media": media, "status": "available" if media else "unavailable",
@@ -364,7 +392,7 @@ def publish_locked(config, output):
             atomic(output / filename, payload)
             row = {k: course.get(k, "") for k in (
                 "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
-                "edition", "term", "cover", "source", "sourceUrl", "mappingEvidence", "yearEvidence")}
+                "edition", "term", "cover", "source", "sourceUrl", "sourceRevision", "mappingEvidence", "yearEvidence")}
             row["scope"] = course.get("scope", "地区教材采用关系待核验")
             row.update(lessonsUrl=filename, lessonCount=len(normalized),
                        playableCount=sum(bool(l["media"]) for l in normalized))
@@ -395,9 +423,30 @@ def publish_locked(config, output):
     # Recompute availability: yesterday's successful probe is not today's usable route.
     for course in courses:
         document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
-        course["playableCount"] = sum(any(dt.datetime.fromisoformat(m["validUntil"].replace("Z", "+00:00")) > now()
-                                        for m in lesson.get("media", []) if m.get("validUntil"))
-                                    for lesson in document["lessons"])
+        changed = False
+        for lesson in document["lessons"]:
+            current = []
+            for media in lesson.get("media", []):
+                try:
+                    if (media.get("verification") == "bounded-video-frame"
+                            and dt.datetime.fromisoformat(media["validUntil"].replace("Z", "+00:00")) > now()):
+                        current.append(media)
+                except (KeyError, ValueError, TypeError):
+                    pass
+            if current != lesson.get("media", []):
+                changed = True
+                lesson["media"] = current
+                lesson["status"] = "available" if current else "unavailable"
+                lesson["diagnosticCode"] = "verified" if current else "verification-expired"
+                lesson["reason"] = "" if current else "Media verification expired; awaiting a new public probe"
+        if changed:
+            encoded = json.dumps(document, ensure_ascii=False, sort_keys=True).encode()
+            course["lessonsUrl"] = "lessons/" + hashlib.sha256(encoded).hexdigest() + ".json"
+            atomic(output / course["lessonsUrl"], document)
+        course["playableCount"] = sum(bool(lesson.get("media")) for lesson in document["lessons"])
+        deadlines = [max(media["validUntil"] for media in lesson["media"])
+                     for lesson in document["lessons"] if lesson.get("media")]
+        course["playableUntil"] = min(deadlines) if deadlines else ""
     framework = json.loads(Path(__file__).with_name("framework.json").read_text(encoding="utf-8"))
     assignments = apply_assignments(courses, framework)
     framework["textbookAssignments"] = assignments["assignments"]
