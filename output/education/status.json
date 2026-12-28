@@ -1,17 +1,9 @@
 {
-  "checkedAt": "2026-12-27T19:12:04.656050+00:00",
-  "courses": 927,
+  "checkedAt": "2026-12-28T00:19:32.293356+00:00",
+  "courses": 1012,
   "failures": [
     {
-      "course": "96d89154-6fd6-4d0f-8d50-25293f6e5f0d",
-      "error": "'NoneType' object is not iterable"
-    },
-    {
       "course": "6d84923b-7290-4fdd-8aef-e91c13a35f2e",
-      "error": "'NoneType' object is not iterable"
-    },
-    {
-      "course": "c24a099b-9061-415f-b493-f784a08463c8",
       "error": "'NoneType' object is not iterable"
     },
     {
@@ -19,15 +11,11 @@
       "error": "'NoneType' object is not iterable"
     },
     {
-      "course": "bf5b8bff-5dea-4de4-8cd9-b3b82167d732",
+      "course": "96d89154-6fd6-4d0f-8d50-25293f6e5f0d",
       "error": "'NoneType' object is not iterable"
     },
     {
-      "course": "62b0b8ae-4681-4386-8893-ebb4f1fbfb0b",
-      "error": "'NoneType' object is not iterable"
-    },
-    {
-      "course": "83c2631c-12cd-4420-a8a2-5f514e149702",
+      "course": "c24a099b-9061-415f-b493-f784a08463c8",
       "error": "'NoneType' object is not iterable"
     },
     {
@@ -35,11 +23,23 @@
       "error": "'NoneType' object is not iterable"
     },
     {
-      "course": "44b88b68-b1c4-42d1-80c4-10843ce711bd",
+      "course": "bf5b8bff-5dea-4de4-8cd9-b3b82167d732",
+      "error": "'NoneType' object is not iterable"
+    },
+    {
+      "course": "83c2631c-12cd-4420-a8a2-5f514e149702",
+      "error": "'NoneType' object is not iterable"
+    },
+    {
+      "course": "62b0b8ae-4681-4386-8893-ebb4f1fbfb0b",
       "error": "'NoneType' object is not iterable"
     },
     {
       "course": "c5336ba1-2c61-4ff9-8a96-b0db63f83f9c",
+      "error": "'NoneType' object is not iterable"
+    },
+    {
+      "course": "44b88b68-b1c4-42d1-80c4-10843ce711bd",
       "error": "'NoneType' object is not iterable"
     },
     {
@@ -52,18 +52,10 @@
     "eligible": 2832,
     "selected": 96,
     "collected": 85,
-    "remaining": 1905,
+    "remaining": 1820,
     "errors": [
       {
-        "course": "96d89154-6fd6-4d0f-8d50-25293f6e5f0d",
-        "error": "'NoneType' object is not iterable"
-      },
-      {
         "course": "6d84923b-7290-4fdd-8aef-e91c13a35f2e",
-        "error": "'NoneType' object is not iterable"
-      },
-      {
-        "course": "c24a099b-9061-415f-b493-f784a08463c8",
         "error": "'NoneType' object is not iterable"
       },
       {
@@ -71,15 +63,11 @@
         "error": "'NoneType' object is not iterable"
       },
       {
-        "course": "bf5b8bff-5dea-4de4-8cd9-b3b82167d732",
+        "course": "96d89154-6fd6-4d0f-8d50-25293f6e5f0d",
         "error": "'NoneType' object is not iterable"
       },
       {
-        "course": "62b0b8ae-4681-4386-8893-ebb4f1fbfb0b",
-        "error": "'NoneType' object is not iterable"
-      },
-      {
-        "course": "83c2631c-12cd-4420-a8a2-5f514e149702",
+        "course": "c24a099b-9061-415f-b493-f784a08463c8",
         "error": "'NoneType' object is not iterable"
       },
       {
@@ -87,11 +75,23 @@
         "error": "'NoneType' object is not iterable"
       },
       {
-        "course": "44b88b68-b1c4-42d1-80c4-10843ce711bd",
+        "course": "bf5b8bff-5dea-4de4-8cd9-b3b82167d732",
+        "error": "'NoneType' object is not iterable"
+      },
+      {
+        "course": "83c2631c-12cd-4420-a8a2-5f514e149702",
+        "error": "'NoneType' object is not iterable"
+      },
+      {
+        "course": "62b0b8ae-4681-4386-8893-ebb4f1fbfb0b",
         "error": "'NoneType' object is not iterable"
       },
       {
         "course": "c5336ba1-2c61-4ff9-8a96-b0db63f83f9c",
+        "error": "'NoneType' object is not iterable"
+      },
+      {
+        "course": "44b88b68-b1c4-42d1-80c4-10843ce711bd",
         "error": "'NoneType' object is not iterable"
       },
       {
