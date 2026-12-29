@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-29T03:07:19.669422+00:00",
+  "generatedAt": "2026-12-29T03:16:56.056980+00:00",
   "levels": [
     "province",
     "city",
@@ -110950,7 +110950,7 @@
                                         {
                                           "id": "smartedu:ffaed2dc-97fc-4172-9a84-6bf2a151d187",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级影视下册",
-                                          "lessonsUrl": "lessons/a2f2ed1bdb22e0c604a9c39e396a50d8116a191c65fa4e07faa62e9bc66339df.json",
+                                          "lessonsUrl": "lessons/c55c6c1911e1e88f68411c739c9682eefac9296144b8689cf6ab3ddb1f5f7968.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -111248,7 +111248,7 @@
                                         {
                                           "id": "smartedu:ddf11153-dea3-4320-8e3f-0b7096a194cb",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级戏剧下册",
-                                          "lessonsUrl": "lessons/bb44c3cae5cf3f5cefc9e42aabb1cf3f546bb39b50488823926a334e6855185f.json",
+                                          "lessonsUrl": "lessons/0f818289fa4ad2f00374512633adea14a9038b0678a132ece786885cf9cd0d3c.json",
                                           "lessonCount": 10,
                                           "playableCount": 0
                                         }
@@ -111285,6 +111285,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第二单元  话剧在中国 / 学习项目一  觉醒与呐喊",
+                                          "lessons": [
+                                            {
+                                              "id": "60bbdf7a-9885-9496-d030-a00f36b02ad6",
+                                              "title": "学习项目一 觉醒与呐喊",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第二单元  话剧在中国 / 学习项目二  探索与发展",
                                           "lessons": [
                                             {
@@ -111300,16 +111310,6 @@
                                             {
                                               "id": "3348d11f-bc22-0ee3-7ac4-bd2b0258ab47",
                                               "title": "学习项目三 时代的声音",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元  话剧在中国 / 学习项目一  觉醒与呐喊",
-                                          "lessons": [
-                                            {
-                                              "id": "60bbdf7a-9885-9496-d030-a00f36b02ad6",
-                                              "title": "学习项目一 觉醒与呐喊",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -111476,7 +111476,7 @@
                                         {
                                           "id": "smartedu:56461635-6209-478c-9ff2-8a68a00c3d60",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级舞蹈下册",
-                                          "lessonsUrl": "lessons/317ceee0729e71cd202a1e0b3f80d3b9a0cdbd8eb68fc8eae6316255c0adfc31.json",
+                                          "lessonsUrl": "lessons/6d1fe87d9d0ecb384f41bf1b139dcfa1f7d72fff030f8fcb330feb28f125ccbd.json",
                                           "lessonCount": 8,
                                           "playableCount": 0
                                         }
@@ -128154,7 +128154,7 @@
                                         {
                                           "id": "smartedu:71c73096-f419-43b8-872b-22a4d80405b5",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧湘美版八年级影视上册",
-                                          "lessonsUrl": "lessons/a921f7f2179972e3814d99f8760462920b4d286660e913dc838815d82bc54b67.json",
+                                          "lessonsUrl": "lessons/5e270e8a293715b1294edcdda150bdd3eca1db636d17b7c53a6b37b2138dffdd.json",
                                           "lessonCount": 15,
                                           "playableCount": 0
                                         }
@@ -128340,7 +128340,7 @@
                                         {
                                           "id": "smartedu:09e226ee-5976-4537-b57c-eef46bd1af00",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧湘美版八年级戏剧上册",
-                                          "lessonsUrl": "lessons/f239759b8c0c41ac0ea3bc3d2eb47f6f58a74454f197169d9e9d7753f13a538d.json",
+                                          "lessonsUrl": "lessons/7b5849b4cbd7216b959baf2a43eafb3b040e803f1ff4c255805b296fdd7fad36.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -128427,6 +128427,26 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 舞台呈现 / 第1课 布景",
+                                          "lessons": [
+                                            {
+                                              "id": "984eea89-c3da-2b84-3c79-c47e77e6429f",
+                                              "title": "第1课 布景",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 舞台呈现 / 第2课 灯光",
+                                          "lessons": [
+                                            {
+                                              "id": "f7c3f8cf-719f-ae04-73e1-dd3d222b389b",
+                                              "title": "第2课 灯光",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第三单元 舞台呈现 / 第3课 道具",
                                           "lessons": [
                                             {
@@ -128485,26 +128505,6 @@
                                               "status": "unavailable"
                                             }
                                           ]
-                                        },
-                                        {
-                                          "name": "第三单元 舞台呈现 / 第1课 布景",
-                                          "lessons": [
-                                            {
-                                              "id": "984eea89-c3da-2b84-3c79-c47e77e6429f",
-                                              "title": "第1课 布景",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 舞台呈现 / 第2课 灯光",
-                                          "lessons": [
-                                            {
-                                              "id": "f7c3f8cf-719f-ae04-73e1-dd3d222b389b",
-                                              "title": "第2课 灯光",
-                                              "status": "unavailable"
-                                            }
-                                          ]
                                         }
                                       ]
                                     }
@@ -128536,7 +128536,7 @@
                                         {
                                           "id": "smartedu:3084d27e-7dc2-4ad8-8890-a985be3762b2",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧湘美版八年级舞蹈上册",
-                                          "lessonsUrl": "lessons/22e3ca0454dde2b9f159696a85986ef4175af8dd4d3d4a352c9d2ed8524971ff.json",
+                                          "lessonsUrl": "lessons/35327eb2e22f198b76f9399987b31c24cdd9b3c334c22b2ce6038e9a4f7df5d2.json",
                                           "lessonCount": 15,
                                           "playableCount": 0
                                         }

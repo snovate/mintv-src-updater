@@ -19540,7 +19540,7 @@
     "expiryPolicy": "validUntil为探测有效期上限，不保证链接持续可用；已知地址过期时间取更早值"
   },
   "kind": "education-index",
-  "generatedAt": "2026-12-29T02:54:48.766152+00:00",
+  "generatedAt": "2026-12-29T03:07:19.669422+00:00",
   "directory": "directory.json",
   "levels": [
     "province",
@@ -60043,13 +60043,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a778c117-b394-49e2-9214-85960ea7f1f1.pkg/人美版 艺术影视 九上.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a778c117-b394-49e2-9214-85960ea7f1f1",
+      "sourceRevision": "public-detail-2:2026-09-07T15:42:18.712+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:e191ca4b-9b3f-4fcc-8cf8-bd1a4d9559be",
@@ -60065,13 +60068,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/e191ca4b-9b3f-4fcc-8cf8-bd1a4d9559be.pkg/人美版 艺术影视 九下.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/e191ca4b-9b3f-4fcc-8cf8-bd1a4d9559be",
+      "sourceRevision": "public-detail-2:2026-09-07T15:43:14.483+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:c7401008-e697-4afd-9ee0-fad826ce2ff4",
@@ -60087,13 +60093,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c7401008-e697-4afd-9ee0-fad826ce2ff4.pkg/人美版 艺术戏剧 九上.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c7401008-e697-4afd-9ee0-fad826ce2ff4",
+      "sourceRevision": "public-detail-2:2026-09-07T15:41:59.405+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:016d0bb3-7ebe-44c0-8a3f-7087e332a44a",
@@ -60109,13 +60118,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/016d0bb3-7ebe-44c0-8a3f-7087e332a44a.pkg/人美版 艺术戏剧 九下.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/016d0bb3-7ebe-44c0-8a3f-7087e332a44a",
+      "sourceRevision": "public-detail-2:2026-09-07T15:42:55.716+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:49b18ed8-3ae5-47fa-b6a0-cbcc879ea593",
@@ -60131,13 +60143,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/49b18ed8-3ae5-47fa-b6a0-cbcc879ea593.pkg/人美版 艺术舞蹈 九上.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/49b18ed8-3ae5-47fa-b6a0-cbcc879ea593",
+      "sourceRevision": "public-detail-2:2026-09-07T15:41:40.627+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:ff4a4ec8-b770-4b7f-892a-0710f7b1b47f",
@@ -60153,13 +60168,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/ff4a4ec8-b770-4b7f-892a-0710f7b1b47f.pkg/人美版 艺术舞蹈 九下.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff4a4ec8-b770-4b7f-892a-0710f7b1b47f",
+      "sourceRevision": "public-detail-2:2026-09-07T15:42:37.400+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:f03522fe-8de9-45c5-b382-9e0e6d9f2c85",
@@ -60219,13 +60237,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/ad915779-7d47-465a-8740-780c558fb91b.pkg/新教材-初中艺术·影视人美版八年级上册.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ad915779-7d47-465a-8740-780c558fb91b",
+      "sourceRevision": "public-detail-2:2026-09-07T15:40:43.472+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
-      "lessonsUrl": "lessons/83306c749eac4a3506ece8da2a646580559b37f1345ff39ac681ef40b022f141.json",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
+      "lessonsUrl": "lessons/2b3927ea02fc0ba00273d972299d7f2e5bb5c6a03cfbf15ecf6886e15ba58ffb.json",
       "lessonCount": 1,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:9da60d9f-445f-4e6c-8cd7-18341b416ee8",
@@ -60241,13 +60262,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/9da60d9f-445f-4e6c-8cd7-18341b416ee8.pkg/新教材-初中艺术·影视人美版八年级下册.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/9da60d9f-445f-4e6c-8cd7-18341b416ee8",
+      "sourceRevision": "public-detail-2:2026-09-07T15:41:18.004+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
-      "lessonsUrl": "lessons/461a2616d31ce0c278dd600e634e392a2dd73cf902a3bb9824fb86717e5c740f.json",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
+      "lessonsUrl": "lessons/d74568cc2bbda86f90f22e477bd1b82b620af6699d4c9a1bcdc04766231dcf78.json",
       "lessonCount": 1,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:458dc498-5922-4992-8fed-114e3656d859",
@@ -60263,13 +60287,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/458dc498-5922-4992-8fed-114e3656d859.pkg/新教材-初中艺术·戏剧人美版八年级上册.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/458dc498-5922-4992-8fed-114e3656d859",
+      "sourceRevision": "public-detail-2:2026-09-07T15:40:22.629+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:8c758c8a-898b-402c-bfe0-e572ef0571e1",
@@ -60285,13 +60312,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/8c758c8a-898b-402c-bfe0-e572ef0571e1.pkg/新教材-初中艺术·戏剧人美版八年级下册.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8c758c8a-898b-402c-bfe0-e572ef0571e1",
+      "sourceRevision": "public-detail-2:2026-09-07T15:41:00.968+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:fa13bc83-e5bb-46e5-9792-a280607fab09",
@@ -61121,13 +61151,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/60c5bcc9-759d-4e47-8984-9df91d5084ef.pkg/图片_017_09.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/60c5bcc9-759d-4e47-8984-9df91d5084ef",
+      "sourceRevision": "public-detail-2:2026-09-07T15:40:58.657+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:4dc40818-bf65-4211-8c71-60773b45f6b5",
@@ -61143,13 +61176,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/4dc40818-bf65-4211-8c71-60773b45f6b5.pkg/图片_018_09.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/4dc40818-bf65-4211-8c71-60773b45f6b5",
+      "sourceRevision": "public-detail-2:2026-09-07T15:41:29.414+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:883eed15-f5c7-4069-81c4-083ab6fadede",
@@ -61187,13 +61223,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/229d583c-34f0-4bcd-8c9d-dd72bd85b5ae.pkg/图片_020_09.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/229d583c-34f0-4bcd-8c9d-dd72bd85b5ae",
+      "sourceRevision": "public-detail-2:2026-09-07T15:40:21.948+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:85b51db2-c0b0-48aa-a816-8b4fdf6b9c99",
@@ -61231,13 +61270,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/d022f3ad-9870-4a22-8ba0-79a7dc7c8fdc.pkg/QQ20260626-095308.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/d022f3ad-9870-4a22-8ba0-79a7dc7c8fdc",
+      "sourceRevision": "public-detail-2:2026-09-07T15:42:12.064+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:7ff811b7-943c-4954-b9c1-5de9699ac8ee",
@@ -61253,13 +61295,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/7ff811b7-943c-4954-b9c1-5de9699ac8ee.pkg/QQ20260626-100315.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/7ff811b7-943c-4954-b9c1-5de9699ac8ee",
+      "sourceRevision": "public-detail-2:2026-09-07T15:42:35.368+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:85c45635-a5a1-4df7-830e-c6eaabe738a7",
@@ -61275,13 +61320,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/85c45635-a5a1-4df7-830e-c6eaabe738a7.pkg/QQ20260626-101416.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/85c45635-a5a1-4df7-830e-c6eaabe738a7",
+      "sourceRevision": "public-detail-2:2026-09-07T15:43:01.436+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:937683be-3da5-4325-83cc-2ad47750f128",
@@ -61297,13 +61345,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/937683be-3da5-4325-83cc-2ad47750f128.pkg/QQ20260626-101213.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/937683be-3da5-4325-83cc-2ad47750f128",
+      "sourceRevision": "public-detail-2:2026-09-07T15:43:23.554+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:e87ad902-1c86-4bef-837f-fa4c8737032b",
@@ -62840,13 +62891,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c507eda8-6260-484d-914d-b3f9b49a9347.pkg/图片_253_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c507eda8-6260-484d-914d-b3f9b49a9347",
+      "sourceRevision": "public-detail-2:2026-09-21T10:14:22.885+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:3d3c0229-ba35-4862-8f36-e6f41c922fda",
@@ -65257,13 +65311,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/fb369a51-8ef9-46c3-8153-7d509c220cc9.pkg/图片_050_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/fb369a51-8ef9-46c3-8153-7d509c220cc9",
+      "sourceRevision": "public-detail-2:2026-09-07T16:48:33.230+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:fc196fbc-b10d-476d-8b2d-a421268f5209",
@@ -65345,13 +65402,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a71e1ddd-b8f1-4707-8450-9a39976d6795.pkg/QQ20260828-141242.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a71e1ddd-b8f1-4707-8450-9a39976d6795",
+      "sourceRevision": "public-detail-2:2026-09-07T16:50:33.439+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:b4d3fa49-0db7-4a24-8a8c-56ab6befb927",
@@ -65367,13 +65427,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/b4d3fa49-0db7-4a24-8a8c-56ab6befb927.pkg/图片_052_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/b4d3fa49-0db7-4a24-8a8c-56ab6befb927",
+      "sourceRevision": "public-detail-2:2026-09-07T16:48:59.427+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:2a82dd94-b113-4784-8be9-998a4f626230",
@@ -65455,13 +65518,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/1e40933a-9f21-4873-9659-7f70312ee5c6.pkg/QQ20260828-141048.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/1e40933a-9f21-4873-9659-7f70312ee5c6",
+      "sourceRevision": "public-detail-2:2026-09-07T16:50:10.536+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:8d3cba14-7501-4fc4-8595-a41b66bddedb",
@@ -65477,13 +65543,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/8d3cba14-7501-4fc4-8595-a41b66bddedb.pkg/图片_051_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8d3cba14-7501-4fc4-8595-a41b66bddedb",
+      "sourceRevision": "public-detail-2:2026-09-07T16:48:46.916+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:20e0654d-1510-4fed-a58e-f2a324be709d",
@@ -67077,13 +67146,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/ef241654-6a46-451c-8bc2-ad07f6de6ff8.pkg/QQ20260623-163323.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ef241654-6a46-451c-8bc2-ad07f6de6ff8",
+      "sourceRevision": "public-detail-2:2026-09-20T09:04:00.796+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:5473cf22-1b37-4f30-8618-edbc7c2510c7",
@@ -70823,13 +70895,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/2ada8b04-d234-49bd-87e6-f38e3d8eb7f4.pkg/thumbnails/义务教育教科书·艺术·唱游·音乐 一年级上册(人音版)_1731294326900.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/2ada8b04-d234-49bd-87e6-f38e3d8eb7f4",
+      "sourceRevision": "public-detail-2:2026-09-09T16:27:16.102+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:24a19d1f-432a-439b-a309-d49cd882d628",
@@ -71052,13 +71127,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/65a32724-4767-499b-959a-02f6be2b54c0.pkg/QQ20260824-144447.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/65a32724-4767-499b-959a-02f6be2b54c0",
+      "sourceRevision": "public-detail-2:2026-09-15T10:53:49.011+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:60f71610-755a-491e-8a70-7206ada47031",
@@ -71074,13 +71152,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/60f71610-755a-491e-8a70-7206ada47031.pkg/QQ20260824-145535.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/60f71610-755a-491e-8a70-7206ada47031",
+      "sourceRevision": "public-detail-2:2026-09-15T15:12:08.398+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:39a95b14-608f-4d15-95e4-d17c2ebd3396",
@@ -71096,13 +71177,16 @@
       "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/39a95b14-608f-4d15-95e4-d17c2ebd3396.pkg/QQ20260824-145757.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/39a95b14-608f-4d15-95e4-d17c2ebd3396",
+      "sourceRevision": "public-detail-2:2026-09-15T15:26:15.789+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:a6b44f12-68ac-4f84-8aec-113f4683643f",
@@ -71118,13 +71202,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a6b44f12-68ac-4f84-8aec-113f4683643f.pkg/QQ20260824-144912.png",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a6b44f12-68ac-4f84-8aec-113f4683643f",
+      "sourceRevision": "public-detail-2:2026-09-15T14:57:10.389+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:7efafbaa-0af1-4fb5-b379-798e0aac117b",
@@ -71162,13 +71249,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/01db4a20-512b-4707-9a2c-b466b0cf5b93.pkg/图片_251_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/01db4a20-512b-4707-9a2c-b466b0cf5b93",
+      "sourceRevision": "public-detail-2:2026-09-21T10:10:36.940+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:e05888f7-5cf3-40ea-8cb0-a51f2aa2b52b",
@@ -71184,13 +71274,16 @@
       "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/e05888f7-5cf3-40ea-8cb0-a51f2aa2b52b.pkg/图片_252_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/e05888f7-5cf3-40ea-8cb0-a51f2aa2b52b",
+      "sourceRevision": "public-detail-2:2026-09-21T10:12:10.945+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:8b3238b0-d6ad-4a8b-92cf-c15f7fedb6f8",
@@ -71206,13 +71299,16 @@
       "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/8b3238b0-d6ad-4a8b-92cf-c15f7fedb6f8.pkg/图片_250_09.jpeg",
       "source": "国家中小学智慧教育平台",
       "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8b3238b0-d6ad-4a8b-92cf-c15f7fedb6f8",
+      "sourceRevision": "public-detail-2:2026-09-21T10:08:54.310+0800",
       "mappingEvidence": "",
       "yearEvidence": "",
+      "scope": "全国教材参考，地区教材采用关系待核验",
+      "discoveryStatus": "details-collected",
       "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
       "lessonCount": 0,
       "playableCount": 0,
-      "applicability": [],
-      "playableUntil": ""
+      "playableUntil": "",
+      "applicability": []
     },
     {
       "id": "smartedu:27bb100b-cd68-4207-bf95-e2d4ef4b238f",
