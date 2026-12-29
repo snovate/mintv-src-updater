@@ -2,6 +2,7 @@
 import concurrent.futures
 import json
 import time
+import urllib.error
 import urllib.parse
 from media import candidates as extract_candidates
 from media import protected
@@ -11,10 +12,24 @@ PUBLIC = "https://basic.smartedu.cn"
 PARSER_REVISION = "public-detail-2"
 
 
+def _retryable(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in (408, 425, 429) or 500 <= error.code < 600
+    if isinstance(error, urllib.error.URLError):
+        return isinstance(error.reason, (TimeoutError, OSError)) or "timed out" in str(error).lower()
+    return isinstance(error, (TimeoutError, OSError))
+
+
 def collect(options, fetch, checkpoint=None):
     def read(url):
-        body, _, _ = fetch(url)
-        return json.loads(body)
+        for attempt in range(3):
+            try:
+                body, _, _ = fetch(url)
+                return json.loads(body)
+            except Exception as error:
+                if attempt == 2 or not _retryable(error):
+                    raise
+                time.sleep(0.25 * (attempt + 1))
 
     def official(url):
         parsed = urllib.parse.urlsplit(url)

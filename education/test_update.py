@@ -286,6 +286,25 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(report["remaining"], 2)
         self.assertEqual(sum("/trees/" in url for url in requested), 1)
 
+    def test_smartedu_retries_transient_fetch_failures(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [],
+        }
+        calls = {}
+        def fetch(url):
+            calls[url] = calls.get(url, 0) + 1
+            if calls[url] == 1:
+                raise TimeoutError("TLS handshake timed out")
+            return json.dumps(documents[url]).encode(), url, 1
+        with patch("smartedu.time.sleep"):
+            courses, status = collect({"batchSize": 1}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(status["errors"], [])
+        self.assertEqual(calls[BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json"], 2)
+
     def test_publish_and_sort(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
                 "url": "https://example.org/a.mp4", "latencyMs": 5,
@@ -549,7 +568,7 @@ class EducationTests(unittest.TestCase):
         collect({"batchSize": 1}, fetch, checkpoint)
         collect({"batchSize": 1}, fetch, checkpoint)
         self.assertIn("/b/", requested[0])
-        self.assertIn("/a/", requested[1])
+        self.assertTrue(any("/a/" in url for url in requested[1:]))
 
 
 if __name__ == "__main__":
