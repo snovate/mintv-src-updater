@@ -1,23 +1,19 @@
 {
-  "checkedAt": "2026-12-29T03:20:47.414754+00:00",
+  "checkedAt": "2026-12-29T03:25:30.110964+00:00",
   "courses": 2896,
-  "failures": [],
+  "failures": [
+    {
+      "catalog": "smartedu",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "discovery": {
     "cctvEducation": {
       "selected": 25,
       "collected": 25,
       "lessons": 766,
       "errors": []
-    },
-    "moduleVersion": 57461745,
-    "parserRevision": "public-detail-2",
-    "eligible": 2832,
-    "selected": 64,
-    "collected": 64,
-    "metadata": 2832,
-    "remaining": 2664,
-    "errors": [],
-    "scope": "Public metadata, not verified provincial textbook assignments"
+    }
   },
   "playableLessons": 766,
   "mediaDiagnostics": {
