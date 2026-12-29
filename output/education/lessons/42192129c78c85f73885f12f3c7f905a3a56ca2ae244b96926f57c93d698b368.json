@@ -1,0 +1,272 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "d4c8ba29-aba0-9c55-d45d-82f978acc345",
+      "title": "第1课 国色之美",
+      "unit": "第一单元  丹青意蕴——中国传统色彩 / 第 1 课 国色之美",
+      "chapterIds": [
+        "86faf97b-6960-4e76-ba97-1f4daa589386",
+        "44a6f797-6f12-43e7-90df-f9ed2160b1d7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c3a7d76e-3c71-520f-04ab-63c36453c8ae",
+      "title": "第2课 国色之韵",
+      "unit": "第一单元  丹青意蕴——中国传统色彩 / 第 2 课 国色之韵",
+      "chapterIds": [
+        "86faf97b-6960-4e76-ba97-1f4daa589386",
+        "2a6b41c5-82e7-4b44-a9b9-fb09cd03fb99"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7a96d8c9-33ed-216c-99e1-848c80122fe3",
+      "title": "第3课 国色新尚",
+      "unit": "第一单元  丹青意蕴——中国传统色彩 / 第 3 课 国色新尚",
+      "chapterIds": [
+        "86faf97b-6960-4e76-ba97-1f4daa589386",
+        "a022b6d4-5e1e-4515-afe0-f54588f41085"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fb8eafa9-b697-cb5c-93a6-465878c2ad78",
+      "title": "第1课 因地制宜",
+      "unit": "第二单元  可游可居——中国园林艺术 / 第 1 课 因地制宜",
+      "chapterIds": [
+        "ae6fd49b-79d6-4c6d-8879-0228c35e4f60",
+        "6ed79655-7e68-40be-9fba-942e78c1826f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "94d84cf4-a106-67f6-e308-cb7260b3d837",
+      "title": "第2课 精心经营",
+      "unit": "第二单元  可游可居——中国园林艺术 / 第 2 课 精心经营",
+      "chapterIds": [
+        "ae6fd49b-79d6-4c6d-8879-0228c35e4f60",
+        "ad06864a-14a9-4eb2-a055-a8201d6a0994"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82188176-cef2-677a-cb8f-7a06a36cc37f",
+      "title": "第3课 叠山理水",
+      "unit": "第二单元  可游可居——中国园林艺术 / 第 3 课 叠山理水",
+      "chapterIds": [
+        "ae6fd49b-79d6-4c6d-8879-0228c35e4f60",
+        "4a8f4789-b0bf-4879-8725-21d569d1482a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a0c8f705-6c32-75bf-6e1f-e733d8a9004a",
+      "title": "第1课 传移模写",
+      "unit": "第三单元  搜尽奇峰——中国山水画艺术 / 第 1 课 传移模写",
+      "chapterIds": [
+        "8c3a1c69-7918-4692-90d6-e7a835f2fdf6",
+        "d56799f9-810b-46b6-a30b-22f0da9b539c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ee2a0c3a-b5ba-a062-3d2d-c4390282a177",
+      "title": "第2课 应物象形",
+      "unit": "第三单元  搜尽奇峰——中国山水画艺术 / 第 2 课 应物象形",
+      "chapterIds": [
+        "8c3a1c69-7918-4692-90d6-e7a835f2fdf6",
+        "ba88ccca-3c51-4258-bdc9-f69e08bdb8e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "04c67b08-3100-0755-4306-4d36e25fad7a",
+      "title": "第3课 气韵生动",
+      "unit": "第三单元  搜尽奇峰——中国山水画艺术 / 第 3 课 气韵生动",
+      "chapterIds": [
+        "8c3a1c69-7918-4692-90d6-e7a835f2fdf6",
+        "927054cb-2300-4dd8-b95e-25b3a35439c5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0605a09a-995d-c1e5-496a-dd7593aa3294",
+      "title": "第 1 课 书林漫步",
+      "unit": "第四单元  守正创新——书籍装帧艺术 / 第 1 课 书林漫步",
+      "chapterIds": [
+        "9513e14f-147b-412d-be10-626ee4cb00e2",
+        "0ca40647-88df-4463-b782-81d4ad2633a8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7f714cc7-08c2-92f6-fdff-3ef6f8ed69f1",
+      "title": "第 2 课 封面设计",
+      "unit": "第四单元  守正创新——书籍装帧艺术 / 第 2 课 封面设计",
+      "chapterIds": [
+        "9513e14f-147b-412d-be10-626ee4cb00e2",
+        "32be5b4d-258e-46eb-8f6b-0f15d6e34d63"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "44a6f797-6f12-43e7-90df-f9ed2160b1d7",
+      "title": "第 1 课 国色之美",
+      "path": "第一单元  丹青意蕴——中国传统色彩 / 第 1 课 国色之美"
+    },
+    {
+      "id": "2a6b41c5-82e7-4b44-a9b9-fb09cd03fb99",
+      "title": "第 2 课 国色之韵",
+      "path": "第一单元  丹青意蕴——中国传统色彩 / 第 2 课 国色之韵"
+    },
+    {
+      "id": "a022b6d4-5e1e-4515-afe0-f54588f41085",
+      "title": "第 3 课 国色新尚",
+      "path": "第一单元  丹青意蕴——中国传统色彩 / 第 3 课 国色新尚"
+    },
+    {
+      "id": "6ed79655-7e68-40be-9fba-942e78c1826f",
+      "title": "第 1 课 因地制宜",
+      "path": "第二单元  可游可居——中国园林艺术 / 第 1 课 因地制宜"
+    },
+    {
+      "id": "ad06864a-14a9-4eb2-a055-a8201d6a0994",
+      "title": "第 2 课 精心经营",
+      "path": "第二单元  可游可居——中国园林艺术 / 第 2 课 精心经营"
+    },
+    {
+      "id": "4a8f4789-b0bf-4879-8725-21d569d1482a",
+      "title": "第 3 课 叠山理水",
+      "path": "第二单元  可游可居——中国园林艺术 / 第 3 课 叠山理水"
+    },
+    {
+      "id": "d56799f9-810b-46b6-a30b-22f0da9b539c",
+      "title": "第 1 课 传移模写",
+      "path": "第三单元  搜尽奇峰——中国山水画艺术 / 第 1 课 传移模写"
+    },
+    {
+      "id": "ba88ccca-3c51-4258-bdc9-f69e08bdb8e0",
+      "title": "第 2 课 应物象形",
+      "path": "第三单元  搜尽奇峰——中国山水画艺术 / 第 2 课 应物象形"
+    },
+    {
+      "id": "927054cb-2300-4dd8-b95e-25b3a35439c5",
+      "title": "第 3 课 气韵生动",
+      "path": "第三单元  搜尽奇峰——中国山水画艺术 / 第 3 课 气韵生动"
+    },
+    {
+      "id": "0ca40647-88df-4463-b782-81d4ad2633a8",
+      "title": "第 1 课 书林漫步",
+      "path": "第四单元  守正创新——书籍装帧艺术 / 第 1 课 书林漫步"
+    },
+    {
+      "id": "32be5b4d-258e-46eb-8f6b-0f15d6e34d63",
+      "title": "第 2 课 封面设计",
+      "path": "第四单元  守正创新——书籍装帧艺术 / 第 2 课 封面设计"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d09c3fe3-058c-41ab-82cf-74365b6f43df.json"
+}

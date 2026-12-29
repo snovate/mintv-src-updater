@@ -1,0 +1,77 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "616cb861-63b4-1630-e613-1531af84e73f",
+      "title": "1 增强自信，勇于挑战",
+      "unit": "第一单元 体育文化与体育精神 / 1 增强自信，勇于挑战",
+      "chapterIds": [
+        "2a8325da-7cc1-48cc-aa89-749d710088e8",
+        "433f1974-a681-4a2b-85fa-0675b527e244"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "433f1974-a681-4a2b-85fa-0675b527e244",
+      "title": "1 增强自信，勇于挑战",
+      "path": "第一单元 体育文化与体育精神 / 1 增强自信，勇于挑战"
+    },
+    {
+      "id": "3800bd75-2eab-439f-bd74-e69421948aea",
+      "title": "2 中华传统养生健身方法",
+      "path": "第一单元 体育文化与体育精神 / 2 中华传统养生健身方法"
+    },
+    {
+      "id": "b30ac701-b7be-4fac-a27a-bea0af412d87",
+      "title": "3 制订计划，科学锻炼",
+      "path": "第二单元 健康行为与生活方式 / 3 制订计划，科学锻炼"
+    },
+    {
+      "id": "e335e06c-0a95-4286-86df-65215e1508a4",
+      "title": "4 营养均衡，饮食多样",
+      "path": "第二单元 健康行为与生活方式 / 4 营养均衡，饮食多样"
+    },
+    {
+      "id": "3a9e5715-9fe5-4633-ba1f-af7032a079dd",
+      "title": "5 关注健康，远离疾病",
+      "path": "第二单元 健康行为与生活方式 / 5 关注健康，远离疾病"
+    },
+    {
+      "id": "a292b316-e53e-4907-91f5-0d1df30c6aa7",
+      "title": "6 视力不良的防控",
+      "path": "第二单元 健康行为与生活方式 / 6 视力不良的防控"
+    },
+    {
+      "id": "a41992b6-3370-4ae3-adec-857bbfe50803",
+      "title": "7 拒绝饮酒",
+      "path": "第二单元 健康行为与生活方式 / 7 拒绝饮酒"
+    },
+    {
+      "id": "b84aa957-dc69-4c0c-844b-e77b07ff89a5",
+      "title": "8 拥抱青春期",
+      "path": "第三单元 生长发育与心理健康 / 8 拥抱青春期"
+    },
+    {
+      "id": "3529a6d6-d8a7-42bb-9b42-aa7d159fd5a5",
+      "title": "9 调节情绪方法多",
+      "path": "第三单元 生长发育与心理健康 / 9 调节情绪方法多"
+    },
+    {
+      "id": "6bc874b6-654b-4d17-b9dd-052c0d0235a0",
+      "title": "10 识别骨折，正确处理",
+      "path": "第四单元 疾病预防与安全应急 / 10 识别骨折，正确处理"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/94b8b87c-35ae-4132-8a4c-71fcde718184.json"
+}
