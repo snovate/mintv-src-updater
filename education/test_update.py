@@ -211,6 +211,30 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(after["playableCount"], 1)
             self.assertEqual(after["lessonCount"], 1)
 
+    def test_fresh_media_is_reused_without_reprobe(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            module.publish({"courses": [self.course()]}, output)
+            self.assertEqual(probe.call_count, 1)
+
+    def test_expired_media_is_reprobed(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=[
+                {"url": "https://example.org/a.mp4", "latencyMs": 5,
+                 "verification": "bounded-video-frame",
+                 "validUntil": (module.now() - dt.timedelta(minutes=1)).isoformat()},
+                {"url": "https://example.org/a.mp4", "latencyMs": 6,
+                 "verification": "bounded-video-frame",
+                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()},
+        ]) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            module.publish({"courses": [self.course()]}, output)
+            self.assertEqual(probe.call_count, 2)
+
     def test_metadata_only_course_is_not_playable(self):
         with tempfile.TemporaryDirectory() as root:
             module.publish({"courses": [{**self.course(), "lessons": [],

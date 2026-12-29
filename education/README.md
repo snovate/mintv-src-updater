@@ -75,8 +75,15 @@ official "少儿美术课堂" album is also enumerated. Unclassified lessons are
 not assigned a guessed subject or grade.
 
 `smartedu.includeMetadata` enumerates all eligible textbook metadata in the
-same run while keeping detail resolution bounded by `batchSize`. Metadata-only
-updates preserve existing resolved lesson documents; newly enumerated metadata
-has zero playable lessons until media verification succeeds. `discoveryStatus`
-distinguishes metadata-only records from collected details. Coverage groups
-include textbook edition and term as well as geography, year, grade and subject.
+same run while keeping detail resolution bounded by `batchSize`. The current
+configuration resolves up to 32 textbook detail records per scheduled run.
+Metadata-only updates preserve existing resolved lesson documents; newly
+enumerated metadata has zero playable lessons until media verification succeeds.
+`discoveryStatus` distinguishes metadata-only records from collected details.
+Coverage groups include textbook edition and term as well as geography, year,
+grade and subject.
+
+Previously verified public media is reused while its published `validUntil`
+deadline remains more than five minutes away. A changed URL or expired media is
+probed again. This avoids repeated probes of unchanged lessons while retaining
+expiry refresh behavior.

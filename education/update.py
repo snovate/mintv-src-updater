@@ -74,6 +74,17 @@ def now():
     return dt.datetime.now(dt.timezone.utc)
 
 
+def _media_is_fresh(media, margin_minutes=5):
+    try:
+        valid_until = dt.datetime.fromisoformat(
+            str(media["validUntil"]).replace("Z", "+00:00"))
+        if valid_until.tzinfo is None:
+            valid_until = valid_until.replace(tzinfo=dt.timezone.utc)
+        return valid_until > now() + dt.timedelta(minutes=margin_minutes)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
 def validate_url(url):
     parsed = urllib.parse.urlsplit(url)
     if parsed.scheme not in ("https", "http") or not parsed.hostname or parsed.username or parsed.password:
@@ -322,6 +333,18 @@ def publish_locked(config, output):
     accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
     old = json.loads(index.read_text(encoding="utf-8")) if index.exists() else {}
     existing = {**accumulated, **{c["id"]: c for c in old.get("courses", [])}}
+
+    def previous_lessons(course_id):
+        row = existing.get(course_id) or {}
+        filename = row.get("lessonsUrl", "")
+        if not isinstance(filename, str) or not filename.startswith("lessons/"):
+            return {}
+        try:
+            document = json.loads((output / filename).read_text(encoding="utf-8"))
+        except (OSError, ValueError, TypeError):
+            return {}
+        return {lesson.get("id"): lesson for lesson in document.get("lessons", [])
+                if isinstance(lesson, dict) and lesson.get("id")}
     rejection_path = output / "rejected-media.json"
     rejected = json.loads(rejection_path.read_text(encoding="utf-8")) if rejection_path.exists() else {}
     rejected = {key: entry for key, entry in rejected.items() if entry.get("until", 0) > time.time()}
@@ -378,6 +401,7 @@ def publish_locked(config, output):
             if course.get("lessonsSource"):
                 body, _, _ = fetch(course["lessonsSource"])
                 lessons = json.loads(body)["lessons"]
+            old_lessons = previous_lessons(course["id"])
             def normalize_lesson(item):
                 position, lesson = item
                 if not lesson.get("id") or not lesson.get("title"):
@@ -385,6 +409,13 @@ def publish_locked(config, output):
                 media, errors = [], [public_error(error) for error in lesson.get("discoveryErrors") or []]
                 candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
                 for candidate in candidates:
+                    old = old_lessons.get(lesson["id"], {})
+                    reusable = next((media for media in old.get("media", [])
+                                     if media.get("url") == candidate.get("url")
+                                     and _media_is_fresh(media)), None)
+                    if reusable is not None:
+                        media.append(reusable)
+                        continue
                     try:
                         media.append(verified_candidate(candidate, rejected, course.get("sourceRevision", "")))
                     except Exception as error:
