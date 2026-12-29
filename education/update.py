@@ -369,27 +369,28 @@ def publish_locked(config, output):
             if course.get("lessonsSource"):
                 body, _, _ = fetch(course["lessonsSource"])
                 lessons = json.loads(body)["lessons"]
-            normalized = []
-            for lesson in lessons:
+            def normalize_lesson(item):
+                position, lesson = item
                 if not lesson.get("id") or not lesson.get("title"):
                     raise ValueError("Lesson id/title missing")
                 media, errors = [], [public_error(error) for error in lesson.get("discoveryErrors") or []]
-                with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-                    candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
-                    for future in [pool.submit(verified_candidate, c, rejected,
-                                              course.get("sourceRevision", "")) for c in candidates]:
-                        try:
-                            media.append(future.result())
-                        except Exception as error:
-                            errors.append(public_error(error))
+                candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
+                for candidate in candidates:
+                    try:
+                        media.append(verified_candidate(candidate, rejected, course.get("sourceRevision", "")))
+                    except Exception as error:
+                        errors.append(public_error(error))
                 media.sort(key=lambda m: (m["latencyMs"], m.get("width", 0) * m.get("height", 0) * -1))
-                normalized.append({"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
+                return {"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
                                    "media": media, "status": "available" if media else "unavailable",
                                    "unitOrder": lesson.get("unitOrder", 0),
-                                   "lessonOrder": lesson.get("lessonOrder", len(normalized)),
+                                   "lessonOrder": lesson.get("lessonOrder", position),
                                    "diagnosticCode": "verified" if media else failure_code(errors, len(candidates)),
                                    "candidateCount": len(candidates), "probeErrors": errors,
-                                   "reason": "" if media else "; ".join(errors) or "No verified public media"})
+                                   "reason": "" if media else "; ".join(errors) or "No verified public media"}
+            # Bound total probes, including single-route lessons, and preserve source order.
+            with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                normalized = list(pool.map(normalize_lesson, enumerate(lessons)))
             normalized.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
             payload = {"kind": "education-lessons", "lessons": normalized}
             encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()

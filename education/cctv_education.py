@@ -82,7 +82,7 @@ def collect(options, fetch):
         album, subject = item
         if not re.fullmatch(r"VIDA[A-Za-z0-9]+", album["id"]):
             raise ValueError("Invalid CCTV education album")
-        groups = {}
+        groups, seen = {}, set()
         lesson_page_limit = max(1, min(int(options.get("lessonPages", 10)), 10))
         for page in range(1, lesson_page_limit + 1):
             data = read(LESSONS, id=album["id"], serviceId="pcedu", p=page,
@@ -95,6 +95,9 @@ def collect(options, fetch):
                 guid = row.get("guid", "")
                 if not title or not re.fullmatch(r"[a-fA-F0-9]{32}", guid):
                     continue
+                if guid in seen:
+                    continue
+                seen.add(guid)
                 grade_match = re.search(r"([一二三四五六七八九十]+年级|高[一二三])", title)
                 grade = grade_match.group(1) if grade_match else next(
                     (stage for stage in ("小学", "初中", "高中") if stage in title), "未标注年级")

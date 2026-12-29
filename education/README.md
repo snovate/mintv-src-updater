@@ -58,6 +58,9 @@ is absent. Transient timeouts, rate limits and server errors receive at most
 two short retries; authorization and other permanent HTTP errors are not
 retried. The collector reads explicit public HLS fields, skips VIP entries and
 applies the same publication probe as other sources.
+Repeated lesson IDs across album pages are deduplicated before publication.
+The publisher verifies at most four lessons concurrently and preserves their
+original ordering; candidates within a lesson share that bounded worker.
 
 Collection is bounded by `maxAlbums` (default 64, hard limit 64),
 `albumPages` (default 10, hard limit 20) and `lessonPages` (default 10, hard

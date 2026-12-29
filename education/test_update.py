@@ -3,6 +3,7 @@ import json
 import datetime as dt
 from pathlib import Path
 import tempfile
+import threading
 import urllib.error
 import urllib.parse
 import unittest
@@ -59,7 +60,8 @@ class EducationTests(unittest.TestCase):
                             for number in range(1, 21)]
                     return json.dumps({"data": {"list": rows}}).encode(), url, 1
                 row = {"guid": f"{21:032x}", "title": "小学一年级下 数学课"}
-                return json.dumps({"data": {"list": [row]}}).encode(), url, 1
+                duplicate = {"guid": f"{1:032x}", "title": "小学一年级下 数学课"}
+                return json.dumps({"data": {"list": [duplicate, row]}}).encode(), url, 1
             return json.dumps({"hls_url": "https://example.org/lesson.m3u8"}).encode(), url, 1
 
         courses, report = cctv_education.collect({
@@ -113,6 +115,38 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(result["verification"], "bounded-video-frame")
             with self.assertRaises(ValueError):
                 module.probe({**candidate, "resourceId": "../arbitrary"})
+
+    def test_lesson_probes_are_bounded_and_preserve_source_order(self):
+        barrier = threading.Barrier(4)
+        lock = threading.Lock()
+        active, maximum = 0, 0
+        course = self.course()
+        course["lessons"] = [
+            {"id": str(number), "title": f"Lesson {number}",
+             "candidates": [{"url": f"https://example.org/{number}.mp4"}]}
+            for number in range(8)]
+
+        def probe(candidate):
+            nonlocal active, maximum
+            with lock:
+                active += 1
+                maximum = max(active, maximum)
+            try:
+                barrier.wait(timeout=5)
+                return {"url": candidate["url"], "latencyMs": 5,
+                        "verification": "bounded-video-frame",
+                        "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+            finally:
+                with lock:
+                    active -= 1
+
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=probe):
+            module.publish({"courses": [course]}, Path(root))
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
+            payload = json.loads((Path(root) / index["courses"][0]["lessonsUrl"]).read_text(encoding="utf-8"))
+        self.assertEqual(maximum, 4)
+        self.assertEqual([row["id"] for row in payload["lessons"]], [str(n) for n in range(8)])
+        self.assertTrue(all(row["media"] for row in payload["lessons"]))
 
     def test_restricted_candidate_backoff_and_revision(self):
         rejected = {}
