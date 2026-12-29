@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-29T03:25:30.102442+00:00",
+  "generatedAt": "2026-12-29T03:32:48.347673+00:00",
   "levels": [
     "province",
     "city",
@@ -111923,7 +111923,7 @@
                                         {
                                           "id": "smartedu:90a2aaec-bd2c-46de-ba33-79340ed56cfd",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版九年级影视上册",
-                                          "lessonsUrl": "lessons/59ac6708a2c68876549baa349a388ebb6f10fe0ce2c41207f006a422ae7d511f.json",
+                                          "lessonsUrl": "lessons/b7cd9067011a3d42b7bf7a9cb525a34512a249b54854746cf97d056417e1aa4a.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -111990,41 +111990,21 @@
                                           ]
                                         },
                                         {
-                                          "name": "第二单元 人类之友 / 第8课 声尽其妙",
-                                          "lessons": [
-                                            {
-                                              "id": "6e4ac499-bffe-9ebf-6cbf-fab3901b634a",
-                                              "title": "第 8 课 声尽其妙",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第四单元 榜样力量 / 第14课 时代摸样",
-                                          "lessons": [
-                                            {
-                                              "id": "fceb9df1-7dde-b6ca-7f7e-25396a3a72e6",
-                                              "title": "第14课 时代模样",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第四单元 榜样力量 / 第15课 路在脚下",
-                                          "lessons": [
-                                            {
-                                              "id": "447a0074-2251-d6ff-8cf2-f0bb0dd334ee",
-                                              "title": "第15课 路在脚下",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第二单元 人类之友 / 第7课 绘形绘影",
                                           "lessons": [
                                             {
                                               "id": "41289ec7-d630-136c-2885-e87e0485ed91",
                                               "title": "第7课 绘形绘影",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 人类之友 / 第8课 声尽其妙",
+                                          "lessons": [
+                                            {
+                                              "id": "6e4ac499-bffe-9ebf-6cbf-fab3901b634a",
+                                              "title": "第 8 课 声尽其妙",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -112080,6 +112060,26 @@
                                           ]
                                         },
                                         {
+                                          "name": "第四单元 榜样力量 / 第14课 时代摸样",
+                                          "lessons": [
+                                            {
+                                              "id": "fceb9df1-7dde-b6ca-7f7e-25396a3a72e6",
+                                              "title": "第14课 时代模样",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第四单元 榜样力量 / 第15课 路在脚下",
+                                          "lessons": [
+                                            {
+                                              "id": "447a0074-2251-d6ff-8cf2-f0bb0dd334ee",
+                                              "title": "第15课 路在脚下",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元 榜样力量 / 第16课 心向远方",
                                           "lessons": [
                                             {
@@ -112119,7 +112119,7 @@
                                         {
                                           "id": "smartedu:d0ffcd0b-384b-4042-8381-b8175aab6158",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版九年级戏剧上册",
-                                          "lessonsUrl": "lessons/18357586d198d9f8e917643fa9f04f61e763a2a91cced7036ddd3d9d73ad34ab.json",
+                                          "lessonsUrl": "lessons/20a8301aa00e7f9114368af6222695568d7401880a868de7fb8a26017e9bd9e9.json",
                                           "lessonCount": 4,
                                           "playableCount": 0
                                         }
@@ -112178,7 +112178,7 @@
                                         {
                                           "id": "smartedu:9b48ceb2-a4b3-4a13-8225-1a0202dc52e4",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版九年级戏剧下册",
-                                          "lessonsUrl": "lessons/f1cbfd9866001cb766d0ffbc20ecf6a9e44cbedeb89093f96e12b8145b727a1f.json",
+                                          "lessonsUrl": "lessons/fdebc0bc3e993b0dd473a563880afe49da77969dad586514e01b1f49585fdc3d.json",
                                           "lessonCount": 3,
                                           "playableCount": 0
                                         }
@@ -112227,7 +112227,7 @@
                                         {
                                           "id": "smartedu:a827b2bd-f11c-4152-9de0-ddb10a05bbcf",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版九年级舞蹈上册",
-                                          "lessonsUrl": "lessons/c128a8bef297bf696bef26c572082715ae7bc55aa571edaf1389901b169a4d27.json",
+                                          "lessonsUrl": "lessons/ce3e14f00259b0cd22dc39d870ab361bf55e67cb906017f4dcb9656687e2d2b5.json",
                                           "lessonCount": 3,
                                           "playableCount": 0
                                         }
@@ -112276,7 +112276,7 @@
                                         {
                                           "id": "smartedu:b49a7844-4532-40ff-80c8-0af73dc64d69",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版九年级舞蹈下册",
-                                          "lessonsUrl": "lessons/c49ae1d0de34934c6abbaabd79a4bc0d099f8f6e1ae64a01221d987aa883a51c.json",
+                                          "lessonsUrl": "lessons/86c04a5bef2a199cd2f5ffe25383f7021fcf0fe10cf2b7cbac1a9f895cd28fc3.json",
                                           "lessonCount": 3,
                                           "playableCount": 0
                                         }
@@ -125767,7 +125767,7 @@
                                         {
                                           "id": "smartedu:f2b076c6-714b-4544-86e5-b0f655ad519b",
                                           "title": "新教材-初中艺术·美术湘美版八年级上册",
-                                          "lessonsUrl": "lessons/693f956c9178986a71b63e9b21e0858a605e5e96f5d8206fe8b7ee9bd8c30ce9.json",
+                                          "lessonsUrl": "lessons/2c20fd2bd01c1ad2ea8f802a2950138aae04f1453a23e4a9e3d660aef5ab7f29.json",
                                           "lessonCount": 3,
                                           "playableCount": 0
                                         }
@@ -125862,7 +125862,7 @@
                                         {
                                           "id": "smartedu:f757a292-374b-4f7b-8315-91a197e69836",
                                           "title": "新教材-初中艺术·美术苏少版八年级上册",
-                                          "lessonsUrl": "lessons/a96913a206ae526863254a49f95fb8d20b7edefbe2f930420c70ea042c464bbd.json",
+                                          "lessonsUrl": "lessons/36480fc437de67c8f81e81d9c36874a7cea015865b6e25640adb178b39a61ac3.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -125899,6 +125899,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第二单元 无处不在的精彩 / 第4课 巧夺天工",
+                                          "lessons": [
+                                            {
+                                              "id": "f00a58f4-fcfc-e823-0648-7a1d38272d1b",
+                                              "title": "第4课 巧夺天工",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第二单元 无处不在的精彩 / 第5课 日常空间",
                                           "lessons": [
                                             {
@@ -125909,6 +125919,31 @@
                                             {
                                               "id": "af1dfb8f-d2b2-f70a-280e-9e9485fdbcae",
                                               "title": "第5课 日常空间",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 跨越时空看古今 / 第6课 园林·探幽",
+                                          "lessons": [
+                                            {
+                                              "id": "7dcd1f56-38d7-3ee2-7822-4a75f10219a0",
+                                              "title": "第6课 园林·探幽",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 跨越时空看古今 / 第7课 桥跃今昔",
+                                          "lessons": [
+                                            {
+                                              "id": "1b8a2410-6798-a3c7-4fb4-1e645906e447",
+                                              "title": "第7课 桥跃今昔",
+                                              "status": "unavailable"
+                                            },
+                                            {
+                                              "id": "23741dd6-7270-467c-9f3a-16d84f1cbe59",
+                                              "title": "第7课 桥跃今昔",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -125959,46 +125994,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第三单元 跨越时空看古今 / 第6课 园林·探幽",
-                                          "lessons": [
-                                            {
-                                              "id": "7dcd1f56-38d7-3ee2-7822-4a75f10219a0",
-                                              "title": "第6课 园林·探幽",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第六单元 凝固的音乐 / 第12课 石头的史书",
                                           "lessons": [
                                             {
                                               "id": "a85e59e4-3ca0-1e44-debe-f39574935ad0",
                                               "title": "第12课 石头的史书",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 无处不在的精彩 / 第4课 巧夺天工",
-                                          "lessons": [
-                                            {
-                                              "id": "f00a58f4-fcfc-e823-0648-7a1d38272d1b",
-                                              "title": "第4课 巧夺天工",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 跨越时空看古今 / 第7课 桥跃今昔",
-                                          "lessons": [
-                                            {
-                                              "id": "1b8a2410-6798-a3c7-4fb4-1e645906e447",
-                                              "title": "第7课 桥跃今昔",
-                                              "status": "unavailable"
-                                            },
-                                            {
-                                              "id": "23741dd6-7270-467c-9f3a-16d84f1cbe59",
-                                              "title": "第7课 桥跃今昔",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -128834,7 +128834,7 @@
                                         {
                                           "id": "smartedu:84d0495d-2c8d-4d49-9308-97bea57764de",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级影视上册",
-                                          "lessonsUrl": "lessons/70e7af46f6496e05daf34911a809dcd2454a6742eaa7a48ff8ae522ed88a270b.json",
+                                          "lessonsUrl": "lessons/50867eb954469a8bc2fb770cd6cc83453b123ad70b19ca1ebb8d3e37abcc216e.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -129013,18 +129013,18 @@
                                         {
                                           "id": "smartedu:5289d4c2-d048-45c5-82c0-5d89037fad4a",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级影视下册",
-                                          "lessonsUrl": "lessons/ab3da5d819d4f592d650febf0348fbb484f905c20b05d3c5b1af60ce746043d1.json",
+                                          "lessonsUrl": "lessons/4b669b4f9ae363ce452d8335dcbe1f83a80f742958df8ceef82c47ac3ce29d8d.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
                                       ],
                                       "children": [
                                         {
-                                          "name": "第二单元 争流之舸 / 第5课 扬帆起航",
+                                          "name": "第一单元 生命之源 / 第1课 临水而居",
                                           "lessons": [
                                             {
-                                              "id": "aa98920e-de22-2859-6216-d5f014c08cff",
-                                              "title": "第5课 扬帆起航",
+                                              "id": "f7a08d82-3844-9439-ea4e-f8d10bf67381",
+                                              "title": "第1课 临水而居",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129035,26 +129035,6 @@
                                             {
                                               "id": "fab96680-307e-dfd2-6561-bd6e89ca8ca7",
                                               "title": "第2课 水利千秋",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 争流之舸 / 第7课 巨轮试水",
-                                          "lessons": [
-                                            {
-                                              "id": "49437c57-911b-d8bb-64d6-8004b70ad293",
-                                              "title": "第7课 巨轮试水",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 争流之舸 / 第8课 船影追梦",
-                                          "lessons": [
-                                            {
-                                              "id": "80efb23b-f1d0-8fec-630f-e1baf9d92191",
-                                              "title": "第8课 船影追梦",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129080,6 +129060,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第二单元 争流之舸 / 第5课 扬帆起航",
+                                          "lessons": [
+                                            {
+                                              "id": "aa98920e-de22-2859-6216-d5f014c08cff",
+                                              "title": "第5课 扬帆起航",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第二单元 争流之舸 / 第6课 红船激浪",
                                           "lessons": [
                                             {
@@ -129090,11 +129080,21 @@
                                           ]
                                         },
                                         {
-                                          "name": "第一单元 生命之源 / 第1课 临水而居",
+                                          "name": "第二单元 争流之舸 / 第7课 巨轮试水",
                                           "lessons": [
                                             {
-                                              "id": "f7a08d82-3844-9439-ea4e-f8d10bf67381",
-                                              "title": "第1课 临水而居",
+                                              "id": "49437c57-911b-d8bb-64d6-8004b70ad293",
+                                              "title": "第7课 巨轮试水",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 争流之舸 / 第8课 船影追梦",
+                                          "lessons": [
+                                            {
+                                              "id": "80efb23b-f1d0-8fec-630f-e1baf9d92191",
+                                              "title": "第8课 船影追梦",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129110,11 +129110,31 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 天堑通途 / 第10课 烽火岁月中的桥",
+                                          "lessons": [
+                                            {
+                                              "id": "7bdbadc7-f5be-bca2-b7fb-1f24f7c4254f",
+                                              "title": "第10课 烽火岁月中的桥",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第三单元 天堑通途 / 第11课 今天的桥",
                                           "lessons": [
                                             {
                                               "id": "f8a45658-ef3f-b6b8-5efe-86ec66c7def7",
                                               "title": "第11课 今天的桥",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 天堑通途 / 第12课 桥梁之美",
+                                          "lessons": [
+                                            {
+                                              "id": "38912781-ea64-e652-968e-286fc960dcbd",
+                                              "title": "第12课 桥梁之美",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129130,21 +129150,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第三单元 天堑通途 / 第10课 烽火岁月中的桥",
+                                          "name": "第四单元 飞天之梦 / 第14课 亮剑长空",
                                           "lessons": [
                                             {
-                                              "id": "7bdbadc7-f5be-bca2-b7fb-1f24f7c4254f",
-                                              "title": "第10课 烽火岁月中的桥",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第四单元 飞天之梦 / 第16课 宇宙畅想",
-                                          "lessons": [
-                                            {
-                                              "id": "c2bc74af-d53d-17e3-99b9-779549686137",
-                                              "title": "第16课 宇宙畅想",
+                                              "id": "4ba40af8-5ab2-0984-72f9-9d3a0ff02280",
+                                              "title": "第14课 亮剑长空",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129160,21 +129170,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第四单元 飞天之梦 / 第14课 亮剑长空",
+                                          "name": "第四单元 飞天之梦 / 第16课 宇宙畅想",
                                           "lessons": [
                                             {
-                                              "id": "4ba40af8-5ab2-0984-72f9-9d3a0ff02280",
-                                              "title": "第14课 亮剑长空",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 天堑通途 / 第12课 桥梁之美",
-                                          "lessons": [
-                                            {
-                                              "id": "38912781-ea64-e652-968e-286fc960dcbd",
-                                              "title": "第12课 桥梁之美",
+                                              "id": "c2bc74af-d53d-17e3-99b9-779549686137",
+                                              "title": "第16课 宇宙畅想",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129192,7 +129192,7 @@
                                         {
                                           "id": "smartedu:b1ce2659-3d30-47e8-89fa-67713a925006",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级戏剧上册",
-                                          "lessonsUrl": "lessons/761c65f9fed9239decde7d541d2fb422550dcc3ad981c6f357b6c1fca7fd1c98.json",
+                                          "lessonsUrl": "lessons/33f4bf975b2286cc665b6fa79759c91d3bd848387f0851efd62fb03eb84b74b1.json",
                                           "lessonCount": 4,
                                           "playableCount": 0
                                         }
@@ -129251,7 +129251,7 @@
                                         {
                                           "id": "smartedu:f18edd04-be83-4d39-a1f3-fca8a90c871a",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级戏剧下册",
-                                          "lessonsUrl": "lessons/2024423471d368e3a290ecd60a505789deb0cd00a7b75b9743b28fcdb019baca.json",
+                                          "lessonsUrl": "lessons/aca4ef86cc4cc9d59f1fac3c289d0e9f3a51f2537f5d2f603fe40b40a2987550.json",
                                           "lessonCount": 8,
                                           "playableCount": 0
                                         }
@@ -129263,21 +129263,6 @@
                                             {
                                               "id": "948709cf-6b1d-4219-d792-e4587f6f63b4",
                                               "title": "朗诵《将进酒》",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 排演你我故事",
-                                          "lessons": [
-                                            {
-                                              "id": "b4ffc81b-8728-e5ed-102f-3112cbb4d37b",
-                                              "title": "我是导演——我赏析《威尼斯商人》《穆桂英挂帅》",
-                                              "status": "unavailable"
-                                            },
-                                            {
-                                              "id": "e10cec0a-e5a8-4ec3-aa8c-f39fc37cff2a",
-                                              "title": "我是导演——我体验",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129308,6 +129293,21 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 排演你我故事",
+                                          "lessons": [
+                                            {
+                                              "id": "b4ffc81b-8728-e5ed-102f-3112cbb4d37b",
+                                              "title": "我是导演——我赏析《威尼斯商人》《穆桂英挂帅》",
+                                              "status": "unavailable"
+                                            },
+                                            {
+                                              "id": "e10cec0a-e5a8-4ec3-aa8c-f39fc37cff2a",
+                                              "title": "我是导演——我体验",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元 丰碑",
                                           "lessons": [
                                             {
@@ -129330,7 +129330,7 @@
                                         {
                                           "id": "smartedu:1b74d0ae-0aa5-4f80-8976-3869d1b04a64",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级舞蹈上册",
-                                          "lessonsUrl": "lessons/f4fd22ed40ed63ab4d17a300bc2a6b51100df97178c26f6934da30ec47cd0a8d.json",
+                                          "lessonsUrl": "lessons/a8926a7a0fe6ffe4ba1f784deb44c9ca02d6754a7997d2ebe4fcf44d3e1c1f10.json",
                                           "lessonCount": 4,
                                           "playableCount": 0
                                         }
@@ -129342,6 +129342,16 @@
                                             {
                                               "id": "6a7fc2b9-b7a3-62ea-8ef8-67248559dfd6",
                                               "title": "春舞",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 张灯结彩",
+                                          "lessons": [
+                                            {
+                                              "id": "838c6550-bd92-8105-41be-3391dde2e57c",
+                                              "title": "狮舞",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -129365,16 +129375,6 @@
                                               "status": "unavailable"
                                             }
                                           ]
-                                        },
-                                        {
-                                          "name": "第二单元 张灯结彩",
-                                          "lessons": [
-                                            {
-                                              "id": "838c6550-bd92-8105-41be-3391dde2e57c",
-                                              "title": "狮舞",
-                                              "status": "unavailable"
-                                            }
-                                          ]
                                         }
                                       ]
                                     }
@@ -129389,7 +129389,7 @@
                                         {
                                           "id": "smartedu:68564828-661e-43ee-b82f-66b265ed9139",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧苏少版八年级舞蹈下册",
-                                          "lessonsUrl": "lessons/c1fdebc17fe85b1ad463fa48214fa1bf7053f6fb904a5a59b47997cb19f07415.json",
+                                          "lessonsUrl": "lessons/bdaa2c0bffbaf76aa267c4c3cc82177ee68b92ad5f86caeb644e46beae4be3d4.json",
                                           "lessonCount": 5,
                                           "playableCount": 0
                                         }
@@ -129411,6 +129411,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第二单元 大地欢歌",
+                                          "lessons": [
+                                            {
+                                              "id": "30dae2c0-d5be-d26b-af6c-e4b3a60c2093",
+                                              "title": "石榴花开",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第三单元 诗词舞赋",
                                           "lessons": [
                                             {
@@ -129426,16 +129436,6 @@
                                             {
                                               "id": "3612f9d3-81e8-6cc8-3e2c-d401360d60e8",
                                               "title": "欣赏与评述《天鹅湖》",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 大地欢歌",
-                                          "lessons": [
-                                            {
-                                              "id": "30dae2c0-d5be-d26b-af6c-e4b3a60c2093",
-                                              "title": "石榴花开",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -149135,12 +149135,22 @@
                                         {
                                           "id": "smartedu:a16cd6b6-e54e-4c2d-9a08-3edf1152cebc",
                                           "title": "新教材-初中艺术·美术赣美版七年级上册",
-                                          "lessonsUrl": "lessons/ea69de94fed3bf245cfb6b85070baaa528883ae9297a33d369eab282c803a4b7.json",
+                                          "lessonsUrl": "lessons/2e5cedb92945273b6a1df92b399565fadfe692b1154ec300b8211d987077abe7.json",
                                           "lessonCount": 5,
                                           "playableCount": 0
                                         }
                                       ],
                                       "children": [
+                                        {
+                                          "name": "领略世界美术的多样性-第一单元 绚丽的美术星空 / 1 多样的美术门类",
+                                          "lessons": [
+                                            {
+                                              "id": "9cceda64-e79a-ad05-d9bb-f903ddf25662",
+                                              "title": "1 多样的美术门类",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
                                         {
                                           "name": "领略世界美术的多样性-第二单元 质朴的民间美术 / 2 概览中外民间美术",
                                           "lessons": [
@@ -149167,16 +149177,6 @@
                                             {
                                               "id": "aac3e8c0-f3db-4073-3ea6-22ca78c0a08e",
                                               "title": "14 传统纹饰的魅力",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "领略世界美术的多样性-第一单元 绚丽的美术星空 / 1 多样的美术门类",
-                                          "lessons": [
-                                            {
-                                              "id": "9cceda64-e79a-ad05-d9bb-f903ddf25662",
-                                              "title": "1 多样的美术门类",
                                               "status": "unavailable"
                                             }
                                           ]

@@ -1,0 +1,65 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6a7fc2b9-b7a3-62ea-8ef8-67248559dfd6",
+      "title": "春舞",
+      "unit": "第一单元 生生之美",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "838c6550-bd92-8105-41be-3391dde2e57c",
+      "title": "狮舞",
+      "unit": "第二单元 张灯结彩",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "74dc86f1-d6b1-995d-367f-464d54d38247",
+      "title": "梨园舞苑",
+      "unit": "第三单元 梨园舞苑",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5dfed132-334d-dcdd-72c2-48ec13c75a65",
+      "title": "芭蕾舞姿初探",
+      "unit": "第四单元 足尖漫步",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ]
+}
