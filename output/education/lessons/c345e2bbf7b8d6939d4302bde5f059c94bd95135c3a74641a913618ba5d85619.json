@@ -1,0 +1,757 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "d092ed4af1944bbcbe07aff23f0dc3d6",
+      "title": "《同上一堂课·直播课堂》 20200219 小学三年级下 数学 吕悦（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d092ed4af1944bbcbe07aff23f0dc3d6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6889,
+          "checkedAt": "2026-12-29T02:45:13.291195+00:00",
+          "validUntil": "2026-12-29T14:45:13.291180+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d092ed4af1944bbcbe07aff23f0dc3d6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "04e5ae34c0a74938b1623f810f01e247",
+      "title": "《同上一堂课·直播课堂》 20200221 小学三年级下 数学 肖新颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04e5ae34c0a74938b1623f810f01e247/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 7110,
+          "checkedAt": "2026-12-29T02:45:13.512153+00:00",
+          "validUntil": "2026-12-29T14:45:13.512136+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04e5ae34c0a74938b1623f810f01e247"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ada395d90121495a9c0736fd0ea020d8",
+      "title": "《同上一堂课·直播课堂》 20200226 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ada395d90121495a9c0736fd0ea020d8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4860,
+          "checkedAt": "2026-12-29T02:45:11.261061+00:00",
+          "validUntil": "2026-12-29T14:45:11.261044+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ada395d90121495a9c0736fd0ea020d8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "db5c6c028fdb4ee292ac52fc9012191b",
+      "title": "《同上一堂课·直播课堂》 20200228 小学三年级下 数学 贺洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/db5c6c028fdb4ee292ac52fc9012191b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6573,
+          "checkedAt": "2026-12-29T02:45:12.974170+00:00",
+          "validUntil": "2026-12-29T14:45:12.974154+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "db5c6c028fdb4ee292ac52fc9012191b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "06a723d79c1b4635afe822e48c46f606",
+      "title": "《同上一堂课·直播课堂》 20200304 小学三年级下 数学 李国庆（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/06a723d79c1b4635afe822e48c46f606/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3431,
+          "checkedAt": "2026-12-29T02:45:14.769053+00:00",
+          "validUntil": "2026-12-29T14:45:14.769036+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "06a723d79c1b4635afe822e48c46f606"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "82746c48f4c5498aa3bc7c579ba7224c",
+      "title": "《同上一堂课·直播课堂》 20200306 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/82746c48f4c5498aa3bc7c579ba7224c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5443,
+          "checkedAt": "2026-12-29T02:45:18.493887+00:00",
+          "validUntil": "2026-12-29T14:45:18.493870+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "82746c48f4c5498aa3bc7c579ba7224c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "14eb003faa9d4e348128e6df93628b65",
+      "title": "《同上一堂课·直播课堂》 20200320 小学三年级下 数学 肖新颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/14eb003faa9d4e348128e6df93628b65/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3180,
+          "checkedAt": "2026-12-29T02:45:16.545299+00:00",
+          "validUntil": "2026-12-29T14:45:16.545283+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "14eb003faa9d4e348128e6df93628b65"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e9f42baa0231475792548f4c2b70dc65",
+      "title": "《同上一堂课·直播课堂》 20200324 小学三年级下 数学 吕亭亭（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e9f42baa0231475792548f4c2b70dc65/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4868,
+          "checkedAt": "2026-12-29T02:45:18.458483+00:00",
+          "validUntil": "2026-12-29T14:45:18.458465+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e9f42baa0231475792548f4c2b70dc65"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b0ced0c8ac654ad3a76e823fca3cf6fa",
+      "title": "《同上一堂课·直播课堂》 20200311 小学三年级下 数学 贺洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b0ced0c8ac654ad3a76e823fca3cf6fa/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3325,
+          "checkedAt": "2026-12-29T02:45:18.169575+00:00",
+          "validUntil": "2026-12-29T14:45:18.169559+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b0ced0c8ac654ad3a76e823fca3cf6fa"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ee7ae198274f442ab35cb8fe2ae1d5b6",
+      "title": "《同上一堂课·直播课堂》 20200326 小学三年级下 数学 李国庆（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ee7ae198274f442ab35cb8fe2ae1d5b6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4263,
+          "checkedAt": "2026-12-29T02:45:20.884362+00:00",
+          "validUntil": "2026-12-29T14:45:20.884347+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ee7ae198274f442ab35cb8fe2ae1d5b6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2e570ad383c8421c9cc9378239f9ca1a",
+      "title": "《同上一堂课·直播课堂》 20200401 小学三年级下 数学 吕悦（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2e570ad383c8421c9cc9378239f9ca1a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4142,
+          "checkedAt": "2026-12-29T02:45:22.391424+00:00",
+          "validUntil": "2026-12-29T14:45:22.391407+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2e570ad383c8421c9cc9378239f9ca1a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3fbb52af88f04fd3bfbf31faae685440",
+      "title": "《同上一堂课·直播课堂》 20200403 小学三年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3fbb52af88f04fd3bfbf31faae685440/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5908,
+          "checkedAt": "2026-12-29T02:45:24.442818+00:00",
+          "validUntil": "2026-12-29T14:45:24.442802+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3fbb52af88f04fd3bfbf31faae685440"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "060b55c77f5445859741fa0ddad3f173",
+      "title": "《同上一堂课·直播课堂》 20200409 小学三年级下 数学 李国庆（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/060b55c77f5445859741fa0ddad3f173/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3245,
+          "checkedAt": "2026-12-29T02:45:21.812896+00:00",
+          "validUntil": "2026-12-29T14:45:21.812880+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "060b55c77f5445859741fa0ddad3f173"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c8703bd006c24afc826eb648df74b638",
+      "title": "《同上一堂课·直播课堂》 20200415 小学三年级下 数学 邢亚男（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c8703bd006c24afc826eb648df74b638/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5266,
+          "checkedAt": "2026-12-29T02:45:26.227586+00:00",
+          "validUntil": "2026-12-29T14:45:26.227569+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c8703bd006c24afc826eb648df74b638"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f79916852cbb473892a0bd37023b5931",
+      "title": "《同上一堂课·直播课堂》 20200422 小学三年级下 数学 崔盼盼（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f79916852cbb473892a0bd37023b5931/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4766,
+          "checkedAt": "2026-12-29T02:45:26.654957+00:00",
+          "validUntil": "2026-12-29T14:45:26.654941+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f79916852cbb473892a0bd37023b5931"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4e809612049c461a9c88e557bb6a4b58",
+      "title": "《同上一堂课·直播课堂》 20200423 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4e809612049c461a9c88e557bb6a4b58/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4228,
+          "checkedAt": "2026-12-29T02:45:26.696442+00:00",
+          "validUntil": "2026-12-29T14:45:26.696425+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4e809612049c461a9c88e557bb6a4b58"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4b611f6525a446a1a0c29a64d7cc7560",
+      "title": "《同上一堂课·直播课堂》 20200429 小学三年级下 数学 陈京芳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4b611f6525a446a1a0c29a64d7cc7560/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6645,
+          "checkedAt": "2026-12-29T02:45:31.167060+00:00",
+          "validUntil": "2026-12-29T14:45:31.167041+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4b611f6525a446a1a0c29a64d7cc7560"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e3eea5adb2ce486ebf26c13077398aff",
+      "title": "《同上一堂课·直播课堂》 20200513 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e3eea5adb2ce486ebf26c13077398aff/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3248,
+          "checkedAt": "2026-12-29T02:45:29.549106+00:00",
+          "validUntil": "2026-12-29T14:45:29.549079+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e3eea5adb2ce486ebf26c13077398aff"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e7df7912c164468a9004dfbc941e1a31",
+      "title": "《同上一堂课·直播课堂》 20200518 小学三年级下 数学 贺洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e7df7912c164468a9004dfbc941e1a31/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6523,
+          "checkedAt": "2026-12-29T02:45:33.253218+00:00",
+          "validUntil": "2026-12-29T14:45:33.253203+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e7df7912c164468a9004dfbc941e1a31"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "584f99a4acd4451cac27d61f34522eb5",
+      "title": "《同上一堂课·直播课堂》 20200527 小学三年级下 数学 吕悦（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/584f99a4acd4451cac27d61f34522eb5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3311,
+          "checkedAt": "2026-12-29T02:45:30.082063+00:00",
+          "validUntil": "2026-12-29T14:45:30.082046+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "584f99a4acd4451cac27d61f34522eb5"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d5d5d392e53c4f1393d5e0225779f27d",
+      "title": "《同上一堂课·直播课堂》 20200529 小学三年级下 数学 肖新颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d5d5d392e53c4f1393d5e0225779f27d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5678,
+          "checkedAt": "2026-12-29T02:45:35.302353+00:00",
+          "validUntil": "2026-12-29T14:45:35.302336+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d5d5d392e53c4f1393d5e0225779f27d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9d113da95b64456a8793c802b58d80d1",
+      "title": "《同上一堂课·直播课堂》 20200603 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9d113da95b64456a8793c802b58d80d1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4103,
+          "checkedAt": "2026-12-29T02:45:34.263971+00:00",
+          "validUntil": "2026-12-29T14:45:34.263954+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9d113da95b64456a8793c802b58d80d1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0a6938f2450f46e9997c61072b97147c",
+      "title": "《同上一堂课·直播课堂》 20200605 小学三年级下 数学 李国庆（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0a6938f2450f46e9997c61072b97147c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3945,
+          "checkedAt": "2026-12-29T02:45:35.191076+00:00",
+          "validUntil": "2026-12-29T14:45:35.191059+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0a6938f2450f46e9997c61072b97147c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "caeca7bb0fc04fc2b4f131debfc54d02",
+      "title": "《同上一堂课·直播课堂》 20200610 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/caeca7bb0fc04fc2b4f131debfc54d02/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3266,
+          "checkedAt": "2026-12-29T02:45:36.595631+00:00",
+          "validUntil": "2026-12-29T14:45:36.595614+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "caeca7bb0fc04fc2b4f131debfc54d02"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f8555ba02abf4641ab63ab84b51feeaa",
+      "title": "《同上一堂课·直播课堂》 20200612 小学三年级下 数学 肖新颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f8555ba02abf4641ab63ab84b51feeaa/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4431,
+          "checkedAt": "2026-12-29T02:45:38.767279+00:00",
+          "validUntil": "2026-12-29T14:45:38.767263+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f8555ba02abf4641ab63ab84b51feeaa"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

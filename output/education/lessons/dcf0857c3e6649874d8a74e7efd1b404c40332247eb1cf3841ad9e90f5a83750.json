@@ -1,0 +1,847 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "381481b3d48040c7bd7247d3571b362c",
+      "title": "《同上一堂课·直播课堂》 20200217 小学六年级下 语文 朱丽玲（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/381481b3d48040c7bd7247d3571b362c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4192,
+          "checkedAt": "2026-12-29T02:48:17.021539+00:00",
+          "validUntil": "2026-12-29T14:48:17.021521+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "381481b3d48040c7bd7247d3571b362c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bea467ef2cdd454da0dad16bf4f13ba3",
+      "title": "《同上一堂课·直播课堂》 20200219 小学六年级下 语文 唐肖肖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bea467ef2cdd454da0dad16bf4f13ba3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3417,
+          "checkedAt": "2026-12-29T02:48:16.251930+00:00",
+          "validUntil": "2026-12-29T14:48:16.251913+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bea467ef2cdd454da0dad16bf4f13ba3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cd6e948207784f289035c6d5b161b080",
+      "title": "《同上一堂课·直播课堂》 20200224 小学六年级下 语文 申旭兵（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cd6e948207784f289035c6d5b161b080/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3166,
+          "checkedAt": "2026-12-29T02:48:15.998656+00:00",
+          "validUntil": "2026-12-29T14:48:15.998640+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cd6e948207784f289035c6d5b161b080"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "49719b8189c444ff80f4a45c6e5dec7a",
+      "title": "《同上一堂课·直播课堂》 20200226 小学六年级下 语文 王小茜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/49719b8189c444ff80f4a45c6e5dec7a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3153,
+          "checkedAt": "2026-12-29T02:48:15.983858+00:00",
+          "validUntil": "2026-12-29T14:48:15.983840+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "49719b8189c444ff80f4a45c6e5dec7a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7235d70684cf41178efd8320f6976592",
+      "title": "《同上一堂课·直播课堂》 20200302 小学六年级下 语文 王峰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7235d70684cf41178efd8320f6976592/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3149,
+          "checkedAt": "2026-12-29T02:48:19.215388+00:00",
+          "validUntil": "2026-12-29T14:48:19.215372+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7235d70684cf41178efd8320f6976592"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f07f17cb84b842c69e60e633703c2d1a",
+      "title": "《同上一堂课·直播课堂》 20200309 小学六年级下 语文 冯军可（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f07f17cb84b842c69e60e633703c2d1a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3239,
+          "checkedAt": "2026-12-29T02:48:19.318005+00:00",
+          "validUntil": "2026-12-29T14:48:19.317987+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f07f17cb84b842c69e60e633703c2d1a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d20a6b226f2140ea867dcb83f8ca6a46",
+      "title": "《同上一堂课·直播课堂》 20200316 小学六年级下 语文 焦玫（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d20a6b226f2140ea867dcb83f8ca6a46/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3221,
+          "checkedAt": "2026-12-29T02:48:19.554078+00:00",
+          "validUntil": "2026-12-29T14:48:19.554060+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d20a6b226f2140ea867dcb83f8ca6a46"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bf0497c8ddfd414ea00a026840b765e4",
+      "title": "《同上一堂课·直播课堂》 20200324 小学六年级下 语文 应云（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bf0497c8ddfd414ea00a026840b765e4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3187,
+          "checkedAt": "2026-12-29T02:48:20.287018+00:00",
+          "validUntil": "2026-12-29T14:48:20.287000+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bf0497c8ddfd414ea00a026840b765e4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c05d547e93f24870a6762ac5107138c4",
+      "title": "《同上一堂课·直播课堂》 20200326 小学六年级下 语文 张志娟（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c05d547e93f24870a6762ac5107138c4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3159,
+          "checkedAt": "2026-12-29T02:48:22.455571+00:00",
+          "validUntil": "2026-12-29T14:48:22.455555+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c05d547e93f24870a6762ac5107138c4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3e12c6a7843441deb464bddd1e154e2f",
+      "title": "《同上一堂课·直播课堂》 20200330 小学六年级下 语文 王蕾（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3e12c6a7843441deb464bddd1e154e2f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4229,
+          "checkedAt": "2026-12-29T02:48:23.629501+00:00",
+          "validUntil": "2026-12-29T14:48:23.629484+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3e12c6a7843441deb464bddd1e154e2f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d121f940f0834b5481447e54c74cc4ad",
+      "title": "《同上一堂课·直播课堂》 20200402 小学六年级下 语文 王小茜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d121f940f0834b5481447e54c74cc4ad/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3113,
+          "checkedAt": "2026-12-29T02:48:22.766198+00:00",
+          "validUntil": "2026-12-29T14:48:22.766179+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d121f940f0834b5481447e54c74cc4ad"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8315426ba15a48a788da7ecd82292534",
+      "title": "《同上一堂课·直播课堂》 20200408 小学六年级下 语文 王峰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8315426ba15a48a788da7ecd82292534/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3159,
+          "checkedAt": "2026-12-29T02:48:23.530187+00:00",
+          "validUntil": "2026-12-29T14:48:23.530170+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8315426ba15a48a788da7ecd82292534"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e5683b4a3c2c4ea0b4cd28d439d10243",
+      "title": "《同上一堂课·直播课堂》 20200413 小学六年级下 语文 柯芳芳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e5683b4a3c2c4ea0b4cd28d439d10243/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3150,
+          "checkedAt": "2026-12-29T02:48:25.686532+00:00",
+          "validUntil": "2026-12-29T14:48:25.686515+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e5683b4a3c2c4ea0b4cd28d439d10243"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9f35a25d0b5f46a5acc8ed4dab546494",
+      "title": "《同上一堂课·直播课堂》 20200416 小学六年级下 语文 邰思铭（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9f35a25d0b5f46a5acc8ed4dab546494/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3158,
+          "checkedAt": "2026-12-29T02:48:26.006679+00:00",
+          "validUntil": "2026-12-29T14:48:26.006662+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9f35a25d0b5f46a5acc8ed4dab546494"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09001fa959af479888393ab5659768cc",
+      "title": "《同上一堂课·直播课堂》 20200420 小学六年级下 语文 黄靖博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09001fa959af479888393ab5659768cc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3252,
+          "checkedAt": "2026-12-29T02:48:26.865290+00:00",
+          "validUntil": "2026-12-29T14:48:26.865271+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "09001fa959af479888393ab5659768cc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "15297ffa74394c7991cb02235b0bf6c5",
+      "title": "《同上一堂课·直播课堂》 20200424 小学六年级下 语文 冯军可（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/15297ffa74394c7991cb02235b0bf6c5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4501,
+          "checkedAt": "2026-12-29T02:48:28.214141+00:00",
+          "validUntil": "2026-12-29T14:48:28.214125+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "15297ffa74394c7991cb02235b0bf6c5"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "08ce137c11eb4b8f9b8eb76d219e70ef",
+      "title": "《同上一堂课·直播课堂》 20200427 小学六年级下 语文 张亚丽（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/08ce137c11eb4b8f9b8eb76d219e70ef/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3145,
+          "checkedAt": "2026-12-29T02:48:28.913528+00:00",
+          "validUntil": "2026-12-29T14:48:28.913511+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "08ce137c11eb4b8f9b8eb76d219e70ef"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "42d4854b7d6747bc83b94ab0362c50a1",
+      "title": "《同上一堂课·直播课堂》 20200429 小学六年级下 语文 王凯欣（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/42d4854b7d6747bc83b94ab0362c50a1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3156,
+          "checkedAt": "2026-12-29T02:48:29.245510+00:00",
+          "validUntil": "2026-12-29T14:48:29.245492+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "42d4854b7d6747bc83b94ab0362c50a1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "55e39f87020742219bc686cd52bd5c61",
+      "title": "《同上一堂课·直播课堂》 20200508 小学六年级下 语文 王宇睿（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/55e39f87020742219bc686cd52bd5c61/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3179,
+          "checkedAt": "2026-12-29T02:48:30.127539+00:00",
+          "validUntil": "2026-12-29T14:48:30.127521+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "55e39f87020742219bc686cd52bd5c61"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "855a9ec8c17a4aef9271f86b1e4e2911",
+      "title": "《同上一堂课·直播课堂》 20200511 小学六年级下 语文 王峰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/855a9ec8c17a4aef9271f86b1e4e2911/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3162,
+          "checkedAt": "2026-12-29T02:48:31.457900+00:00",
+          "validUntil": "2026-12-29T14:48:31.457882+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "855a9ec8c17a4aef9271f86b1e4e2911"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "fb9e27c6a404418baecb2c6228a378ee",
+      "title": "《同上一堂课·直播课堂》 20200514 小学六年级下 语文 杨珖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/fb9e27c6a404418baecb2c6228a378ee/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3179,
+          "checkedAt": "2026-12-29T02:48:32.174297+00:00",
+          "validUntil": "2026-12-29T14:48:32.174281+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "fb9e27c6a404418baecb2c6228a378ee"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7a2f648c25b74863b3143fc24ad96bea",
+      "title": "《同上一堂课·直播课堂》 20200519 小学六年级下 语文 焦玫（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7a2f648c25b74863b3143fc24ad96bea/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4080,
+          "checkedAt": "2026-12-29T02:48:33.413125+00:00",
+          "validUntil": "2026-12-29T14:48:33.413107+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7a2f648c25b74863b3143fc24ad96bea"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "98533370a38c42bb91b4e842e744af8f",
+      "title": "《同上一堂课·直播课堂》 20200525 小学六年级下 语文 朱丽玲（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/98533370a38c42bb91b4e842e744af8f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3155,
+          "checkedAt": "2026-12-29T02:48:33.369429+00:00",
+          "validUntil": "2026-12-29T14:48:33.369412+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "98533370a38c42bb91b4e842e744af8f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "74e72d60353842ce8b21860415e13378",
+      "title": "《同上一堂课·直播课堂》 20200527 小学六年级下 语文 唐肖肖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/74e72d60353842ce8b21860415e13378/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3165,
+          "checkedAt": "2026-12-29T02:48:34.704586+00:00",
+          "validUntil": "2026-12-29T14:48:34.704568+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "74e72d60353842ce8b21860415e13378"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9c2a706a6f2948db8cfb6ac0c42dcf29",
+      "title": "《同上一堂课·直播课堂》 20200601 小学六年级下 语文 申旭兵（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9c2a706a6f2948db8cfb6ac0c42dcf29/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3207,
+          "checkedAt": "2026-12-29T02:48:35.466004+00:00",
+          "validUntil": "2026-12-29T14:48:35.465986+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9c2a706a6f2948db8cfb6ac0c42dcf29"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a60def6d751e469886985868aa421881",
+      "title": "《同上一堂课·直播课堂》 20200603 小学六年级下 语文 王峰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a60def6d751e469886985868aa421881/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3545,
+          "checkedAt": "2026-12-29T02:48:36.999920+00:00",
+          "validUntil": "2026-12-29T14:48:36.999903+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a60def6d751e469886985868aa421881"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6ac40984072744baa8dca5b893395b7c",
+      "title": "《同上一堂课·直播课堂》 20200608 小学六年级下 语文 冯军可（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6ac40984072744baa8dca5b893395b7c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3145,
+          "checkedAt": "2026-12-29T02:48:36.641762+00:00",
+          "validUntil": "2026-12-29T14:48:36.641747+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6ac40984072744baa8dca5b893395b7c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cc809a668b1a4ac3bde63425ad36478c",
+      "title": "《同上一堂课·直播课堂》 20200610 小学六年级下 语文 焦玫（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cc809a668b1a4ac3bde63425ad36478c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3169,
+          "checkedAt": "2026-12-29T02:48:37.979036+00:00",
+          "validUntil": "2026-12-29T14:48:37.979018+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cc809a668b1a4ac3bde63425ad36478c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

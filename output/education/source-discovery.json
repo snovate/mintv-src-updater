@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "cetv-public",
+      "pages": 0,
+      "attempted": 1,
+      "discovered": [],
+      "courses": 0,
+      "errors": [
+        {
+          "host": "www.cetv.cn",
+          "path": "/contents/dxpp/108.html",
+          "type": "HTTPError",
+          "httpStatus": 405
+        }
+      ],
+      "budgetExhausted": false
+    },
+    {
+      "id": "national-portal",
+      "pages": 1,
+      "attempted": 1,
+      "discovered": [],
+      "courses": 0,
+      "errors": [],
+      "budgetExhausted": false
+    }
+  ],
+  "policy": "discovered links are unverified; no playback claim"
+}

@@ -1,13 +1,39 @@
 {
-  "checkedAt": "2026-12-29T03:32:48.352938+00:00",
-  "courses": 2896,
+  "checkedAt": "2026-12-29T07:16:22.564736+00:00",
+  "courses": 2916,
   "failures": [],
   "discovery": {
     "cctvEducation": {
-      "selected": 25,
-      "collected": 25,
-      "lessons": 766,
-      "errors": []
+      "selected": 26,
+      "collected": 26,
+      "lessons": 793,
+      "errors": [],
+      "pageDiscoveryErrors": [],
+      "discoveredPages": [
+        "PAGEhYdXU1ZOG9iGaOzbfhr5201126",
+        "PAGEfpnjs3ulee3yz9opTCq7201126",
+        "PAGEWtC3YrB3qce4s02sdkex201126",
+        "PAGEfy8H6yYtIS8nsmTsDVz1220525",
+        "PAGExhDRZKicZcUDC4Nt21Ry220525",
+        "PAGEYIYBmv7P5UXldKsU2Oen220525",
+        "PAGEJD2ezmDGFVobM4y6lSnD220525",
+        "PAGE8yhzunB05oJqgGw7Zv7o220525",
+        "PAGE7v3iu9fMMpicNbUVsGUW220525",
+        "PAGEp5snGzxx5hXIrGnD0b2B220525",
+        "PAGEIzkdGcMBEmz5CenuVOci201126"
+      ],
+      "albumPaginationTruncated": [],
+      "catalogDiscovery": {
+        "teachingLinks": 26,
+        "attempted": 26,
+        "albums": 25,
+        "truncated": false,
+        "errors": []
+      },
+      "requestedAlbumsNotDiscovered": [],
+      "discoveredAlbums": 26,
+      "albumLimitTruncated": false,
+      "lessonPaginationTruncated": []
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-2",
@@ -15,18 +41,19 @@
     "selected": 64,
     "collected": 64,
     "metadata": 2832,
-    "remaining": 2600,
+    "remaining": 2536,
     "errors": [],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
-  "playableLessons": 766,
+  "playableLessons": 816,
   "mediaDiagnostics": {
-    "protected-media": 510,
-    "legacy-unclassified": 6775,
+    "protected-media": 1248,
+    "legacy-unclassified": 6651,
     "no-public-media": 2856,
     "access-restricted": 109,
     "probe-inconclusive": 2,
-    "verified": 766
+    "verified": 816,
+    "probe-timeout": 2
   },
   "publication": "ready",
   "playableRequirement": "media is verified when present; metadata remains publishable"

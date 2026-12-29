@@ -1,0 +1,135 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "848017ca-ca96-9441-b975-7fc0b6ba5e69",
+      "title": "第三课 我们的微电影",
+      "unit": "第二单元 摄像 / 第三课 我们的微电影",
+      "chapterIds": [
+        "1c488555-3fc7-34cf-b4c8-643bf47c56ca",
+        "7a060c26-fa7d-3559-9744-455c012a6449"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7c2ea0bd-238c-16ff-d643-d9d6a6700c97",
+      "title": "第三课 定制的奇幻梦境",
+      "unit": "第三单元 数码绘画与设计 / 第三课 定制的奇幻梦境",
+      "chapterIds": [
+        "9dc6d054-6e1c-3f3b-bdeb-8b552c3d9094",
+        "d983c27c-cd6f-3c98-a278-db0715240904"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5f6e00ec-94ff-ce22-846f-a29ff4c210c3",
+      "title": "第五课 由静至动 融入其中",
+      "unit": "第三单元 数码绘画与设计 / 第五课 由静至动 融入其中",
+      "chapterIds": [
+        "9dc6d054-6e1c-3f3b-bdeb-8b552c3d9094",
+        "10804f54-9c3a-3583-925b-177914dcdcc1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "9010644c-eca1-3e3c-9691-3d1aadf330b2",
+      "title": "第一课 用图片叙事",
+      "path": "第一单元 摄影 / 第一课 用图片叙事"
+    },
+    {
+      "id": "31ff0be7-4ec7-365e-b4e5-ce34b7d2d4a4",
+      "title": "第二课 好看的照片",
+      "path": "第一单元 摄影 / 第二课 好看的照片"
+    },
+    {
+      "id": "8e1d1e3d-7996-33f9-a91f-30ba47c23816",
+      "title": "第三课 光与色的描绘",
+      "path": "第一单元 摄影 / 第三课 光与色的描绘"
+    },
+    {
+      "id": "8c2a0468-ec74-3e9f-990c-2b07b5fba496",
+      "title": "第四课 摄影好帮手",
+      "path": "第一单元 摄影 / 第四课 摄影好帮手"
+    },
+    {
+      "id": "c43ca4d9-3bb9-39df-afdd-c37bbb94fd91",
+      "title": "第一课 经营画面",
+      "path": "第二单元 摄像 / 第一课 经营画面"
+    },
+    {
+      "id": "14c441fe-2e05-3cab-8ae1-568e325b774a",
+      "title": "第二课 让镜头说话",
+      "path": "第二单元 摄像 / 第二课 让镜头说话"
+    },
+    {
+      "id": "7a060c26-fa7d-3559-9744-455c012a6449",
+      "title": "第三课 我们的微电影",
+      "path": "第二单元 摄像 / 第三课 我们的微电影"
+    },
+    {
+      "id": "a5fcd9dd-a12e-3648-8dcf-4ce7b11d465d",
+      "title": "第一课 “运动”的图形",
+      "path": "第三单元 数码绘画与设计 / 第一课 “运动”的图形"
+    },
+    {
+      "id": "1676a11c-2fb4-3914-8357-f5ebee2029a8",
+      "title": "第二课 制作出来的生命运动",
+      "path": "第三单元 数码绘画与设计 / 第二课 制作出来的生命运动"
+    },
+    {
+      "id": "d983c27c-cd6f-3c98-a278-db0715240904",
+      "title": "第三课 定制的奇幻梦境",
+      "path": "第三单元 数码绘画与设计 / 第三课 定制的奇幻梦境"
+    },
+    {
+      "id": "b229760a-9965-32e8-9634-6c63250a1ab8",
+      "title": "第四课 “看不见” 的引导员",
+      "path": "第三单元 数码绘画与设计 / 第四课 “看不见” 的引导员"
+    },
+    {
+      "id": "10804f54-9c3a-3583-925b-177914dcdcc1",
+      "title": "第五课 由静至动 融入其中",
+      "path": "第三单元 数码绘画与设计 / 第五课 由静至动 融入其中"
+    },
+    {
+      "id": "a7e47a3e-1f6b-3390-aaa7-cc1e680d4d0b",
+      "title": "第六课 把校园搬回家",
+      "path": "第三单元 数码绘画与设计 / 第六课 把校园搬回家"
+    },
+    {
+      "id": "1fd58a69-72ef-3a13-9d8d-613ea30d3667",
+      "title": "相关链接",
+      "path": "相关链接"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-8c12dc802fa7.json"
+}
