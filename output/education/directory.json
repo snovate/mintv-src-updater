@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-29T03:16:56.056980+00:00",
+  "generatedAt": "2026-12-29T03:20:47.408218+00:00",
   "levels": [
     "province",
     "city",
@@ -110771,7 +110771,7 @@
                                         {
                                           "id": "smartedu:c44ca7be-01e1-4619-8938-fc9c7877e60a",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级影视上册",
-                                          "lessonsUrl": "lessons/e9dcf79699a01d806f301abb09a6087fa7354042471fa9d9181537a5d9da7ad5.json",
+                                          "lessonsUrl": "lessons/e3a55ebd69873078930371799a39ee77ce36e56a2c34a9ce82c8ccddca4c58bc.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -110783,6 +110783,36 @@
                                             {
                                               "id": "ddbe2f0c-6e5b-b641-2cce-e7ca436ff6f9",
                                               "title": "第1课 生活剪影",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第一单元  把握真实生活 / 第 2 课 传递关怀",
+                                          "lessons": [
+                                            {
+                                              "id": "cd5fbc30-2c8f-24a2-2c1c-464879fbb52d",
+                                              "title": "第2课 传递关怀",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第一单元  把握真实生活 / 第 3 课 守望变迁",
+                                          "lessons": [
+                                            {
+                                              "id": "d6b4a60b-63f8-d70b-68be-6ef8c7e1d86a",
+                                              "title": "第3课 守望变迁",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第一单元  把握真实生活 / 第 4 课 感受脉搏",
+                                          "lessons": [
+                                            {
+                                              "id": "ca870b40-6905-1cc8-6bc0-f2dc60fd40b5",
+                                              "title": "第4课 感受脉搏",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -110828,36 +110858,6 @@
                                           ]
                                         },
                                         {
-                                          "name": "第一单元  把握真实生活 / 第 2 课 传递关怀",
-                                          "lessons": [
-                                            {
-                                              "id": "cd5fbc30-2c8f-24a2-2c1c-464879fbb52d",
-                                              "title": "第2课 传递关怀",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第一单元  把握真实生活 / 第 3 课 守望变迁",
-                                          "lessons": [
-                                            {
-                                              "id": "d6b4a60b-63f8-d70b-68be-6ef8c7e1d86a",
-                                              "title": "第3课 守望变迁",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第一单元  把握真实生活 / 第 4 课 感受脉搏",
-                                          "lessons": [
-                                            {
-                                              "id": "ca870b40-6905-1cc8-6bc0-f2dc60fd40b5",
-                                              "title": "第4课 感受脉搏",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第三单元  记述友情故事 / 第 1 课 写友情的故事",
                                           "lessons": [
                                             {
@@ -110898,6 +110898,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第四单元  艺术新生 / 第 1 课 点石成金",
+                                          "lessons": [
+                                            {
+                                              "id": "5d5b2f88-0310-a02c-52a6-3f2aa58af74c",
+                                              "title": "第 1 课 点石成金",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元  艺术新生 / 第 2 课 探秘交互",
                                           "lessons": [
                                             {
@@ -110923,16 +110933,6 @@
                                             {
                                               "id": "aec80b49-2881-5ff0-8f55-34612fa73cc6",
                                               "title": "第 4 课 旧物新生",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第四单元  艺术新生 / 第 1 课 点石成金",
-                                          "lessons": [
-                                            {
-                                              "id": "5d5b2f88-0310-a02c-52a6-3f2aa58af74c",
-                                              "title": "第 1 课 点石成金",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -111129,7 +111129,7 @@
                                         {
                                           "id": "smartedu:1210f33f-165a-4e1f-9c63-a0e0b015f6a5",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级戏剧上册",
-                                          "lessonsUrl": "lessons/1c186284797736be27f6129b729d4b27c07ecbd552442a9ba560841cda31e802.json",
+                                          "lessonsUrl": "lessons/0c277bad7fef5f44fd3993a01e0f53534c96e3e11da62fb80d84e0fbde290c06.json",
                                           "lessonCount": 10,
                                           "playableCount": 0
                                         }
@@ -111206,6 +111206,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 舞台的变幻 / 学习项目三 旋律的魅力",
+                                          "lessons": [
+                                            {
+                                              "id": "7000bcc6-7671-0107-c29d-20f10ce16751",
+                                              "title": "学习项目三 旋律的魅力",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元 协作的魅力 / 学习项目一 选出制作人",
                                           "lessons": [
                                             {
@@ -111221,16 +111231,6 @@
                                             {
                                               "id": "f5b2f4bf-4d1b-80b6-7168-94dadfad9096",
                                               "title": "学习项目二 一台好戏",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 舞台的变幻 / 学习项目三 旋律的魅力",
-                                          "lessons": [
-                                            {
-                                              "id": "7000bcc6-7671-0107-c29d-20f10ce16751",
-                                              "title": "学习项目三 旋律的魅力",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -111367,7 +111367,7 @@
                                         {
                                           "id": "smartedu:44392065-7826-42ab-88e5-0f520c2eb37f",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版九年级舞蹈上册",
-                                          "lessonsUrl": "lessons/8f322748ed8a4178b0a86328794c7dc9bcfec004a5a5f5ff9fae929dc0907091.json",
+                                          "lessonsUrl": "lessons/53445d8a84dafc19219730d8a47bbd7778e227bf9dcaeda43ba943c4d47c0b7e.json",
                                           "lessonCount": 9,
                                           "playableCount": 0
                                         }
@@ -111399,6 +111399,16 @@
                                             {
                                               "id": "d2092309-8ad7-de5d-cb4a-2818150bddd5",
                                               "title": "学习项目三 万物皆可舞",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 以舞承志 / 学习项目一 高洁之舞",
+                                          "lessons": [
+                                            {
+                                              "id": "08f5deec-9723-c254-b6b6-303002f7f863",
+                                              "title": "学习项目一 高洁之舞",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -111439,16 +111449,6 @@
                                             {
                                               "id": "960809db-a54a-0cf5-c4aa-858130196c78",
                                               "title": "学习项目二 时代记忆",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 以舞承志 / 学习项目一 高洁之舞",
-                                          "lessons": [
-                                            {
-                                              "id": "08f5deec-9723-c254-b6b6-303002f7f863",
-                                              "title": "学习项目一 高洁之舞",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -126449,7 +126449,7 @@
                                         {
                                           "id": "smartedu:6f99d269-b314-42d4-bf23-966d5eedc386",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级影视上册",
-                                          "lessonsUrl": "lessons/e4ca7469f8ea7fc120d93ae0486814e486a78301401646bdc8012d7a6d89bc09.json",
+                                          "lessonsUrl": "lessons/fa6b6097c6e0efbe3fde5fc1593cced067636e45a57f9e65451ab870304bc007.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -126628,7 +126628,7 @@
                                         {
                                           "id": "smartedu:f283dca0-ff85-47c1-9562-2a9a9b4afdf8",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级影视下册",
-                                          "lessonsUrl": "lessons/e23463faa65ffb5637ce4edc1c3292f8fc32a02a67badfc4c8fa18dbe20b06b4.json",
+                                          "lessonsUrl": "lessons/1e9df23aa555c9da25ba4202794f2b1f5d67eab958a384969a4028985c9e4ae2.json",
                                           "lessonCount": 16,
                                           "playableCount": 0
                                         }
@@ -126755,6 +126755,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第四单元  给运动插上“数字”翅膀 / 第 1 课 科技奥运",
+                                          "lessons": [
+                                            {
+                                              "id": "c1e35616-6e9a-286c-f7b3-ed62f2503e0d",
+                                              "title": "第1课 科技奥运",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元  给运动插上“数字”翅膀 / 第 2 课 未来体育",
                                           "lessons": [
                                             {
@@ -126783,16 +126793,6 @@
                                               "status": "unavailable"
                                             }
                                           ]
-                                        },
-                                        {
-                                          "name": "第四单元  给运动插上“数字”翅膀 / 第 1 课 科技奥运",
-                                          "lessons": [
-                                            {
-                                              "id": "c1e35616-6e9a-286c-f7b3-ed62f2503e0d",
-                                              "title": "第1课 科技奥运",
-                                              "status": "unavailable"
-                                            }
-                                          ]
                                         }
                                       ]
                                     }
@@ -126807,28 +126807,28 @@
                                         {
                                           "id": "smartedu:a6c6b291-2236-41e3-8710-93f885d4ff05",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级戏剧上册",
-                                          "lessonsUrl": "lessons/729a18bd7edb5cb82a99109806af08613e07bb584a01d91ab492312d767e5331.json",
+                                          "lessonsUrl": "lessons/7cac8734a541dda3e21eab7e9051e7a02dfa23989b07a5755ae4d198c1a995a5.json",
                                           "lessonCount": 10,
                                           "playableCount": 0
                                         }
                                       ],
                                       "children": [
                                         {
-                                          "name": "第一单元  走进戏剧 / 学习项目二 从生活入戏",
-                                          "lessons": [
-                                            {
-                                              "id": "5cbd19e2-5d20-9ed3-886d-9f3d494fa383",
-                                              "title": "学习项目二 从生活入戏",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第一单元  走进戏剧 / 学习项目一 教室变剧场",
                                           "lessons": [
                                             {
                                               "id": "37d1833d-b602-bce6-efdf-24cce2389fad",
                                               "title": "学习项目一 教室变剧场",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第一单元  走进戏剧 / 学习项目二 从生活入戏",
+                                          "lessons": [
+                                            {
+                                              "id": "5cbd19e2-5d20-9ed3-886d-9f3d494fa383",
+                                              "title": "学习项目二 从生活入戏",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -126926,7 +126926,7 @@
                                         {
                                           "id": "smartedu:c204b986-e710-49ad-9813-0ecdc3e7fe67",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级戏剧下册",
-                                          "lessonsUrl": "lessons/a01aec60380c097520140581a327319050f9ebd395967fa7efb0a82facc2d837.json",
+                                          "lessonsUrl": "lessons/9d7c65952df502cf0f14e4bf0b520d0195212db78152957897197a206a64873e.json",
                                           "lessonCount": 8,
                                           "playableCount": 0
                                         }
@@ -126983,6 +126983,16 @@
                                           ]
                                         },
                                         {
+                                          "name": "第三单元 怎样讲故事 / 学习项目二 矛盾与冲突",
+                                          "lessons": [
+                                            {
+                                              "id": "be5a4945-0cf2-2041-9311-55c3e917fe80",
+                                              "title": "学习项目二 矛盾与冲突",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "name": "第四单元 成为未来剧作家 / 学习项目一 一起来改编",
                                           "lessons": [
                                             {
@@ -127001,16 +127011,6 @@
                                               "status": "unavailable"
                                             }
                                           ]
-                                        },
-                                        {
-                                          "name": "第三单元 怎样讲故事 / 学习项目二 矛盾与冲突",
-                                          "lessons": [
-                                            {
-                                              "id": "be5a4945-0cf2-2041-9311-55c3e917fe80",
-                                              "title": "学习项目二 矛盾与冲突",
-                                              "status": "unavailable"
-                                            }
-                                          ]
                                         }
                                       ]
                                     }
@@ -127025,7 +127025,7 @@
                                         {
                                           "id": "smartedu:e986bdeb-8e36-478f-8405-cddd4b8bed6f",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级舞蹈上册",
-                                          "lessonsUrl": "lessons/60267674489e5009fd923e6ac36d8b854c40bebec87d98783d85940699706260.json",
+                                          "lessonsUrl": "lessons/44a5118d677c6cdbbe10c1321746bae21c74d106e7795f270e790512384784d3.json",
                                           "lessonCount": 11,
                                           "playableCount": 0
                                         }
@@ -127154,7 +127154,7 @@
                                         {
                                           "id": "smartedu:869bc3e8-1409-4093-8dc0-35e0068508b0",
                                           "title": "新教材-初中艺术·舞蹈/影视/戏剧人教版八年级舞蹈下册",
-                                          "lessonsUrl": "lessons/0e84316d56c4ba804af918042ded23ac26cba01b55ab9f515ceba81b26787d24.json",
+                                          "lessonsUrl": "lessons/d49cd6121caec951a99b02e60ceb71cb4a2b2e75958c1daa0eb572e15baac8c1.json",
                                           "lessonCount": 10,
                                           "playableCount": 0
                                         }
@@ -127176,6 +127176,36 @@
                                             {
                                               "id": "d335d555-72a5-d087-4abf-30b085b544a1",
                                               "title": "学习项目二 流动的画卷",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 以舞象形 / 学习项目一 舞万物之“形”",
+                                          "lessons": [
+                                            {
+                                              "id": "a031a780-ba53-2924-92fa-c159c2518b39",
+                                              "title": "学习项目一 舞万物之“形”",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第二单元 以舞象形 / 学习项目二 舞万物之“意”",
+                                          "lessons": [
+                                            {
+                                              "id": "60d42e8b-9583-8da6-e2dd-da75bf3d4559",
+                                              "title": "学习项目二 舞万物之“意”",
+                                              "status": "unavailable"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "第三单元 礼仪之美 / 学习项目一 探寻中华礼仪文化",
+                                          "lessons": [
+                                            {
+                                              "id": "3f028e07-67bf-0784-01fb-de86cd09847c",
+                                              "title": "学习项目一 探寻中华礼仪文化",
                                               "status": "unavailable"
                                             }
                                           ]
@@ -127211,26 +127241,6 @@
                                           ]
                                         },
                                         {
-                                          "name": "第四单元 与世界共舞 / 学习项目三 欢庆我们的舞蹈日",
-                                          "lessons": [
-                                            {
-                                              "id": "fbdfed14-c2c5-83d8-8807-419f55aba7b8",
-                                              "title": "学习项目三 欢庆我们的舞蹈日",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第三单元 礼仪之美 / 学习项目一 探寻中华礼仪文化",
-                                          "lessons": [
-                                            {
-                                              "id": "3f028e07-67bf-0784-01fb-de86cd09847c",
-                                              "title": "学习项目一 探寻中华礼仪文化",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
                                           "name": "第四单元 与世界共舞 / 学习项目二 舞动的邮票",
                                           "lessons": [
                                             {
@@ -127241,21 +127251,11 @@
                                           ]
                                         },
                                         {
-                                          "name": "第二单元 以舞象形 / 学习项目一 舞万物之“形”",
+                                          "name": "第四单元 与世界共舞 / 学习项目三 欢庆我们的舞蹈日",
                                           "lessons": [
                                             {
-                                              "id": "a031a780-ba53-2924-92fa-c159c2518b39",
-                                              "title": "学习项目一 舞万物之“形”",
-                                              "status": "unavailable"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "name": "第二单元 以舞象形 / 学习项目二 舞万物之“意”",
-                                          "lessons": [
-                                            {
-                                              "id": "60d42e8b-9583-8da6-e2dd-da75bf3d4559",
-                                              "title": "学习项目二 舞万物之“意”",
+                                              "id": "fbdfed14-c2c5-83d8-8807-419f55aba7b8",
+                                              "title": "学习项目三 欢庆我们的舞蹈日",
                                               "status": "unavailable"
                                             }
                                           ]
