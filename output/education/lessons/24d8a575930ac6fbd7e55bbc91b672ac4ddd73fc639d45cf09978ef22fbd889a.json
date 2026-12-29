@@ -1,0 +1,637 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "74ac0295814d4a8f95997a260c819cda",
+      "title": "《同上一堂课》 20200901 小学一年级 语文 窦丽娜（北京市海淀区民族小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/74ac0295814d4a8f95997a260c819cda/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3309,
+          "checkedAt": "2026-12-29T21:52:23.868390+00:00",
+          "validUntil": "2026-12-30T09:52:23.868372+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "74ac0295814d4a8f95997a260c819cda"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b0234ca3871e4be7a8ed2f3b6ef66f13",
+      "title": "《同上一堂课》 20200901 小学一年级 语文 窦丽娜（北京市海淀区民族小学） 13:00",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b0234ca3871e4be7a8ed2f3b6ef66f13/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3387,
+          "checkedAt": "2026-12-29T21:52:23.951337+00:00",
+          "validUntil": "2026-12-30T09:52:23.951319+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b0234ca3871e4be7a8ed2f3b6ef66f13"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bdfebfd9454e46af8254eb953a6377cf",
+      "title": "《同上一堂课》 20200902 小学一年级 语文 窦丽娜（北京市海淀区民族小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bdfebfd9454e46af8254eb953a6377cf/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3448,
+          "checkedAt": "2026-12-29T21:52:24.009706+00:00",
+          "validUntil": "2026-12-30T09:52:24.009691+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bdfebfd9454e46af8254eb953a6377cf"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ad797ba7e1d740be8871912d66c46c12",
+      "title": "《同上一堂课》 20200902 小学一年级 语文 贾雪芳（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ad797ba7e1d740be8871912d66c46c12/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4858,
+          "checkedAt": "2026-12-29T21:52:25.413916+00:00",
+          "validUntil": "2026-12-30T09:52:25.413900+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ad797ba7e1d740be8871912d66c46c12"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e1f7f3a40ce241139d026ead61872244",
+      "title": "《同上一堂课》 20200903 小学一年级 语文 刘安逸（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e1f7f3a40ce241139d026ead61872244/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3620,
+          "checkedAt": "2026-12-29T21:52:27.598161+00:00",
+          "validUntil": "2026-12-30T09:52:27.598147+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e1f7f3a40ce241139d026ead61872244"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7247943fdbab43db9ba76d9cd765a6f3",
+      "title": "《同上一堂课》 20200907 一年级 语文 贾雪芳（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7247943fdbab43db9ba76d9cd765a6f3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3311,
+          "checkedAt": "2026-12-29T21:52:27.371808+00:00",
+          "validUntil": "2026-12-30T09:52:27.371795+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7247943fdbab43db9ba76d9cd765a6f3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cd553d0172014ed28f956a729957f93b",
+      "title": "《同上一堂课》 20200908 一年级 语文 马连红（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cd553d0172014ed28f956a729957f93b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3425,
+          "checkedAt": "2026-12-29T21:52:27.544228+00:00",
+          "validUntil": "2026-12-30T09:52:27.544207+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cd553d0172014ed28f956a729957f93b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2703f1e0f824496abdd383be0a006934",
+      "title": "《同上一堂课》 20200910 统编版一年级语文《语文园地一》 杨乐（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2703f1e0f824496abdd383be0a006934/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3524,
+          "checkedAt": "2026-12-29T21:52:29.044077+00:00",
+          "validUntil": "2026-12-30T09:52:29.044064+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2703f1e0f824496abdd383be0a006934"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "31150cd024dc4cff932f70f5adaf6a90",
+      "title": "《同上一堂课》 20200910 统编版一年级语文《快乐读书吧》 杨乐（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/31150cd024dc4cff932f70f5adaf6a90/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3452,
+          "checkedAt": "2026-12-29T21:52:30.935081+00:00",
+          "validUntil": "2026-12-30T09:52:30.935063+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "31150cd024dc4cff932f70f5adaf6a90"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6b7dee9cfb414020b5cfaa366e7721ee",
+      "title": "《同上一堂课》 20200914 统编版一年级语文《第一单元复习拓展课》 王虹（北京市海淀区翠微小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6b7dee9cfb414020b5cfaa366e7721ee/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3356,
+          "checkedAt": "2026-12-29T21:52:31.018962+00:00",
+          "validUntil": "2026-12-30T09:52:31.018948+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6b7dee9cfb414020b5cfaa366e7721ee"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "859c7833b65c49f5a653f460659cee27",
+      "title": "《同上一堂课》 20200915 统编版一年级语文《a o e》（第二课时） 贾淑英（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/859c7833b65c49f5a653f460659cee27/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3370,
+          "checkedAt": "2026-12-29T21:52:31.077825+00:00",
+          "validUntil": "2026-12-30T09:52:31.077809+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "859c7833b65c49f5a653f460659cee27"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "318085f58bd6401d85039efac8b233ae",
+      "title": "《同上一堂课》 20200915 统编版一年级语文《i u ü y w》（第一课时） 贾淑英（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/318085f58bd6401d85039efac8b233ae/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3415,
+          "checkedAt": "2026-12-29T21:52:32.564370+00:00",
+          "validUntil": "2026-12-30T09:52:32.564356+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "318085f58bd6401d85039efac8b233ae"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1627ae58a524477480a28a47ea76dd99",
+      "title": "《同上一堂课》 20200917 统编版一年级语文《i u ü y w》（第二课时） 贾淑英（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1627ae58a524477480a28a47ea76dd99/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3274,
+          "checkedAt": "2026-12-29T21:52:34.318207+00:00",
+          "validUntil": "2026-12-30T09:52:34.318193+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1627ae58a524477480a28a47ea76dd99"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0eff48a501444ad49e0e9887b3a58e6a",
+      "title": "《同上一堂课》 20200917 统编版一年级语文《b p m f》（第一课时） 王韬（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0eff48a501444ad49e0e9887b3a58e6a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3385,
+          "checkedAt": "2026-12-29T21:52:34.511967+00:00",
+          "validUntil": "2026-12-30T09:52:34.511950+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0eff48a501444ad49e0e9887b3a58e6a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "890c919d228f406283ebf2a766de3c61",
+      "title": "《同上一堂课》 20200921  统编版一年级语文《b p m f》（第二课时） 王韬（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/890c919d228f406283ebf2a766de3c61/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3407,
+          "checkedAt": "2026-12-29T21:52:34.597596+00:00",
+          "validUntil": "2026-12-30T09:52:34.597582+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "890c919d228f406283ebf2a766de3c61"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b2457954ac8a465f9c0970a53acc60f5",
+      "title": "《同上一堂课》 20200921 统编版一年级语文《d t n l》（第一课时） 王韬（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b2457954ac8a465f9c0970a53acc60f5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3470,
+          "checkedAt": "2026-12-29T21:52:36.141732+00:00",
+          "validUntil": "2026-12-30T09:52:36.141713+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b2457954ac8a465f9c0970a53acc60f5"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ab937d8b0ff84369b898615d49f88699",
+      "title": "《同上一堂课》 20200922 统编版一年级语文《d t n l》（第二课时） 王韬（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ab937d8b0ff84369b898615d49f88699/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3449,
+          "checkedAt": "2026-12-29T21:52:37.875224+00:00",
+          "validUntil": "2026-12-30T09:52:37.875210+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ab937d8b0ff84369b898615d49f88699"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a358afd4a3724626a486ea1657ec73f8",
+      "title": "《同上一堂课》 20200922 统编版一年级语文《g k h》（第一课时） 韩雪峰（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a358afd4a3724626a486ea1657ec73f8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3429,
+          "checkedAt": "2026-12-29T21:52:38.050176+00:00",
+          "validUntil": "2026-12-30T09:52:38.050161+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a358afd4a3724626a486ea1657ec73f8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a00bb04383ea40bba4f282cda8107bb4",
+      "title": "《同上一堂课》 20200924 统编版一年级语文《g k h》（第二课时） 韩雪峰（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a00bb04383ea40bba4f282cda8107bb4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3471,
+          "checkedAt": "2026-12-29T21:52:38.173705+00:00",
+          "validUntil": "2026-12-30T09:52:38.173690+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a00bb04383ea40bba4f282cda8107bb4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "afc20133190443aba7e6f87ab85cd9e3",
+      "title": "《同上一堂课》 20200924 统编版一年级语文《j q x》（第一课时） 侯凤超（中关村第二小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/afc20133190443aba7e6f87ab85cd9e3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3372,
+          "checkedAt": "2026-12-29T21:52:39.619908+00:00",
+          "validUntil": "2026-12-30T09:52:39.619889+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "afc20133190443aba7e6f87ab85cd9e3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c39b3081a09d410ba3c3954384fdf16b",
+      "title": "《同上一堂课》 20200914 统编版一年级语文《a o e》（第一课时） 贾淑英（首都师范大学实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c39b3081a09d410ba3c3954384fdf16b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3440,
+          "checkedAt": "2026-12-29T21:52:41.420840+00:00",
+          "validUntil": "2026-12-30T09:52:41.420825+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c39b3081a09d410ba3c3954384fdf16b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

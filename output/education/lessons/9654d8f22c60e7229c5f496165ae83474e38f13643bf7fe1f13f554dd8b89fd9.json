@@ -1,0 +1,149 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "5284d9e3-fc96-5bac-12ea-aea140c0cbd2",
+      "title": "第 1课 开天辟地的大事变",
+      "unit": "第一单元  没有共产党就没有新中国 / 第 1课 开天辟地的大事变",
+      "chapterIds": [
+        "a35ffe39-2c0a-4954-8a0d-ad1e6699b390",
+        "2d826880-ae95-4ca3-b699-b6c0377b349e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "01849167-b81b-a1af-c730-a2e25cdf4d54",
+      "title": "第 2课 探索中国革命道路",
+      "unit": "第一单元  没有共产党就没有新中国 / 第 2课 探索中国革命道路",
+      "chapterIds": [
+        "a35ffe39-2c0a-4954-8a0d-ad1e6699b390",
+        "3f769dcb-e630-415b-966c-8d39ed1f33b7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3b05d808-3371-26e2-e529-06009dc83608",
+      "title": "第 3课 抗日战争的中流砥柱",
+      "unit": "第一单元  没有共产党就没有新中国 / 第 3课 抗日战争的中流砥柱",
+      "chapterIds": [
+        "a35ffe39-2c0a-4954-8a0d-ad1e6699b390",
+        "7db0e1d4-e42a-4aee-8540-d8ed310221b5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a88ceee0-b035-4414-c23c-e7fd962977a2",
+      "title": "第 4课 夺取胜利的解放战争",
+      "unit": "第一单元  没有共产党就没有新中国 / 第 4课 夺取胜利的解放战争",
+      "chapterIds": [
+        "a35ffe39-2c0a-4954-8a0d-ad1e6699b390",
+        "26914c17-adc4-4ae0-831c-4e4ae6e5d3ba"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "2d826880-ae95-4ca3-b699-b6c0377b349e",
+      "title": "第 1课 开天辟地的大事变",
+      "path": "第一单元  没有共产党就没有新中国 / 第 1课 开天辟地的大事变"
+    },
+    {
+      "id": "3f769dcb-e630-415b-966c-8d39ed1f33b7",
+      "title": "第 2课 探索中国革命道路",
+      "path": "第一单元  没有共产党就没有新中国 / 第 2课 探索中国革命道路"
+    },
+    {
+      "id": "7db0e1d4-e42a-4aee-8540-d8ed310221b5",
+      "title": "第 3课 抗日战争的中流砥柱",
+      "path": "第一单元  没有共产党就没有新中国 / 第 3课 抗日战争的中流砥柱"
+    },
+    {
+      "id": "26914c17-adc4-4ae0-831c-4e4ae6e5d3ba",
+      "title": "第 4课 夺取胜利的解放战争",
+      "path": "第一单元  没有共产党就没有新中国 / 第 4课 夺取胜利的解放战争"
+    },
+    {
+      "id": "5ed5e375-542c-4d21-aa02-9e0ca95d2461",
+      "title": "第 5课 中国人民站起来了",
+      "path": "第二单元  建设社会主义新中国 / 第 5课 中国人民站起来了"
+    },
+    {
+      "id": "b42debb9-37a3-4d0a-b255-20996ef572df",
+      "title": "第 6课 人民当家作主",
+      "path": "第二单元  建设社会主义新中国 / 第 6课 人民当家作主"
+    },
+    {
+      "id": "a398aba3-fd8c-4ef7-ac51-9091a4b27812",
+      "title": "第 7课 社会主义好",
+      "path": "第二单元  建设社会主义新中国 / 第 7课 社会主义好"
+    },
+    {
+      "id": "09a1e97c-cdc7-42c4-9a87-f65a7744925c",
+      "title": "第 8课 改革开放展宏图",
+      "path": "第三单元 进行改革开放 / 第 8课 改革开放展宏图"
+    },
+    {
+      "id": "3d6e9648-2d32-4b4a-837d-c7d84545db41",
+      "title": "第 9课 综合国力日益提升",
+      "path": "第三单元 进行改革开放 / 第 9课 综合国力日益提升"
+    },
+    {
+      "id": "e6f1dd0d-7a3d-4071-96e6-60006c75e6e3",
+      "title": "第 10课 祖国统一大业不断推进",
+      "path": "第三单元 进行改革开放 / 第 10课 祖国统一大业不断推进"
+    },
+    {
+      "id": "b24ef7c8-a13e-4bc1-9b91-f854ef42fac6",
+      "title": "第 11课 走进新时代",
+      "path": "第四单元 开创新时代 / 第 11课 走进新时代"
+    },
+    {
+      "id": "814f929b-6d73-487a-852d-460bc6c0b353",
+      "title": "第 12课 历史性成就",
+      "path": "第四单元 开创新时代 / 第 12课 历史性成就"
+    },
+    {
+      "id": "66a02bc5-0f98-471d-9899-4b2a9423eb16",
+      "title": "第 13课 开启新征程",
+      "path": "第四单元 开创新时代 / 第 13课 开启新征程"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/364e8af9-decc-488d-8953-61faedbe21b9.json"
+}

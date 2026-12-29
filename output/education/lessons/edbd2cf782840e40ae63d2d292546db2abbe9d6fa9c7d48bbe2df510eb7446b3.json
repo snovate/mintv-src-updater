@@ -1,0 +1,37 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4e1b7e8f53e748cdbc8dc37ad6767a8e",
+      "title": "《同上一堂课·直播课堂》 20200210 高考数学知识点串讲 苗金利（北京市第四中学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4e1b7e8f53e748cdbc8dc37ad6767a8e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3419,
+          "checkedAt": "2026-12-29T21:55:40.717638+00:00",
+          "validUntil": "2026-12-30T09:55:40.717624+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4e1b7e8f53e748cdbc8dc37ad6767a8e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}
