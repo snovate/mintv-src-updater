@@ -1,0 +1,440 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4c819df6f9fc423d8379d4d34c93226b",
+      "title": "《同上一堂课·名师课堂》 20200820 小学四年级 英语 马莉萍（上海市浦东新区华高小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4c819df6f9fc423d8379d4d34c93226b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2639,
+          "checkedAt": "2026-12-29T02:04:59.061367+00:00",
+          "validUntil": "2026-12-29T14:04:59.061354+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4c819df6f9fc423d8379d4d34c93226b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7379fd590dfa4e6e94d4f4fe1a41d751",
+      "title": "《同上一堂课·名师课堂》 20200825 四年级英语绘本教学《Smart Winter Animals》 王茜（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7379fd590dfa4e6e94d4f4fe1a41d751/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2888,
+          "checkedAt": "2026-12-29T02:04:59.329673+00:00",
+          "validUntil": "2026-12-29T14:04:59.329664+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7379fd590dfa4e6e94d4f4fe1a41d751"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5e801be095ab469692808843d9fc9104",
+      "title": "《同上一堂课》 20200902 小学四年级 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5e801be095ab469692808843d9fc9104/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2869,
+          "checkedAt": "2026-12-29T02:04:59.299372+00:00",
+          "validUntil": "2026-12-29T14:04:59.299354+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5e801be095ab469692808843d9fc9104"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "329a698539ec491e93473ae2a02ad23a",
+      "title": "《同上一堂课》 20200902 小学四年级 英语 赵若冰（清华大学附属小学） 13：48",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/329a698539ec491e93473ae2a02ad23a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2880,
+          "checkedAt": "2026-12-29T02:04:59.321536+00:00",
+          "validUntil": "2026-12-29T14:04:59.321522+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "329a698539ec491e93473ae2a02ad23a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5e23c8b9c50d4a7cba2c286958db08ce",
+      "title": "《同上一堂课》 20200903 小学四年级 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5e23c8b9c50d4a7cba2c286958db08ce/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2884,
+          "checkedAt": "2026-12-29T02:05:02.040434+00:00",
+          "validUntil": "2026-12-29T14:05:02.040420+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5e23c8b9c50d4a7cba2c286958db08ce"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3550b81299fc48929ae31c898a35e95c",
+      "title": "《同上一堂课·名师课堂》 20200904 四年级 英语 马捷（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3550b81299fc48929ae31c898a35e95c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2820,
+          "checkedAt": "2026-12-29T02:05:02.216324+00:00",
+          "validUntil": "2026-12-29T14:05:02.216310+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3550b81299fc48929ae31c898a35e95c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "42b6b201728a482e911aef728e631a99",
+      "title": "《同上一堂课》 20200908 四年级 英语 邓玉娇（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/42b6b201728a482e911aef728e631a99/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3624,
+          "checkedAt": "2026-12-29T02:05:03.048864+00:00",
+          "validUntil": "2026-12-29T14:05:03.048851+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "42b6b201728a482e911aef728e631a99"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "70aff8f22e3d470189af3daac62d7549",
+      "title": "《同上一堂课》 20200908 四年级 英语 邓玉娇（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/70aff8f22e3d470189af3daac62d7549/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2757,
+          "checkedAt": "2026-12-29T02:05:02.182003+00:00",
+          "validUntil": "2026-12-29T14:05:02.181985+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "70aff8f22e3d470189af3daac62d7549"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3a39ec4edb294ec1a48c21ae2ba59524",
+      "title": "《同上一堂课》 20200910 人教版四年级英语《Unit 1 Sports and Games》（第六课时） 邓玉娇（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3a39ec4edb294ec1a48c21ae2ba59524/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2820,
+          "checkedAt": "2026-12-29T02:05:04.956126+00:00",
+          "validUntil": "2026-12-29T14:05:04.956112+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3a39ec4edb294ec1a48c21ae2ba59524"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3a0f125a9c8e40a8b8547c31ce36c073",
+      "title": "《同上一堂课》 20200915 人教版四年级英语《Unit 2 On the Weekend》(第一课时） 王帅（北京市海淀区第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3a0f125a9c8e40a8b8547c31ce36c073/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2820,
+          "checkedAt": "2026-12-29T02:05:05.099636+00:00",
+          "validUntil": "2026-12-29T14:05:05.099622+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3a0f125a9c8e40a8b8547c31ce36c073"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3322319b41524d43a86c40d6223ab501",
+      "title": "《同上一堂课》 20200915 人教版四年级英语《Unit 2 On the Weekend》（第二课时） 王帅（北京市海淀区第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3322319b41524d43a86c40d6223ab501/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2850,
+          "checkedAt": "2026-12-29T02:05:05.163860+00:00",
+          "validUntil": "2026-12-29T14:05:05.163845+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3322319b41524d43a86c40d6223ab501"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "10bfdc50a610414cb0f242a28dd5bb38",
+      "title": "《同上一堂课》 20200917 人教版四年级英语《Unit 2 On the Weekend》（第三课时） 王帅（北京市海淀区第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/10bfdc50a610414cb0f242a28dd5bb38/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2884,
+          "checkedAt": "2026-12-29T02:05:06.026313+00:00",
+          "validUntil": "2026-12-29T14:05:06.026300+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "10bfdc50a610414cb0f242a28dd5bb38"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6558b79033d84a28b77856b8962adb87",
+      "title": "《同上一堂课》 20200922 人教版四年级英语《Unit 2 On The Weekend》（第四课时） 李伟（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6558b79033d84a28b77856b8962adb87/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2725,
+          "checkedAt": "2026-12-29T02:05:07.774246+00:00",
+          "validUntil": "2026-12-29T14:05:07.774232+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6558b79033d84a28b77856b8962adb87"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "986c7b979c994445a685183133df6ca6",
+      "title": "《同上一堂课》 20200922 人教版四年级英语《Unit 2 On the Weekend》（第五课时） 李伟（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/986c7b979c994445a685183133df6ca6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3646,
+          "checkedAt": "2026-12-29T02:05:08.838308+00:00",
+          "validUntil": "2026-12-29T14:05:08.838292+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "986c7b979c994445a685183133df6ca6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a42227924f9f488fb2ce69ae88e80083",
+      "title": "《同上一堂课》 20200924 人教版四年级英语《Unit 2 On the Weekend》（第六课时） 李伟（北京大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a42227924f9f488fb2ce69ae88e80083/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2821,
+          "checkedAt": "2026-12-29T02:05:08.079888+00:00",
+          "validUntil": "2026-12-29T14:05:08.079874+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a42227924f9f488fb2ce69ae88e80083"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ae525fd9a4c64ecc9207c23fb85414da",
+      "title": "《同上一堂课》 20200901 小学三年级 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ae525fd9a4c64ecc9207c23fb85414da/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2708,
+          "checkedAt": "2026-12-29T02:02:13.718105+00:00",
+          "validUntil": "2026-12-29T14:02:13.718091+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ae525fd9a4c64ecc9207c23fb85414da"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "19ab436c9a314568994a8d3d2483709c",
+      "title": "《同上一堂课》 20200902 小学三年级 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/19ab436c9a314568994a8d3d2483709c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2908,
+          "checkedAt": "2026-12-29T02:02:13.917974+00:00",
+          "validUntil": "2026-12-29T14:02:13.917963+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "19ab436c9a314568994a8d3d2483709c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23c4a4d140c145c1b8941581bf22ea51",
+      "title": "《同上一堂课》 20200903 小学三年级 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/23c4a4d140c145c1b8941581bf22ea51/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3863,
+          "checkedAt": "2026-12-29T02:02:14.871988+00:00",
+          "validUntil": "2026-12-29T14:02:14.871976+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "23c4a4d140c145c1b8941581bf22ea51"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ac2bb9ef64ed4f95a8f151866153ffad",
+      "title": "《同上一堂课》 20200907 统编版三年级 语文 胡兰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ac2bb9ef64ed4f95a8f151866153ffad/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2881,
+          "checkedAt": "2026-12-29T02:02:13.890800+00:00",
+          "validUntil": "2026-12-29T14:02:13.890786+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ac2bb9ef64ed4f95a8f151866153ffad"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "af272f833dff4a0189a346ba18a72c6e",
+      "title": "《同上一堂课》 20200908 三年级 语文 胡兰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/af272f833dff4a0189a346ba18a72c6e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2899,
+          "checkedAt": "2026-12-29T02:02:16.710201+00:00",
+          "validUntil": "2026-12-29T14:02:16.710188+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "af272f833dff4a0189a346ba18a72c6e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "fb1710cc58e34af5988b582d1be363cd",
+      "title": "《同上一堂课》 20200909 小学三年级 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/fb1710cc58e34af5988b582d1be363cd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2821,
+          "checkedAt": "2026-12-29T02:02:16.803264+00:00",
+          "validUntil": "2026-12-29T14:02:16.803249+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "fb1710cc58e34af5988b582d1be363cd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9881a9ad306d4edd9319a614dfed9e7f",
+      "title": "《同上一堂课》 20200910 统编版三年级语文《我的暑假生活》 张华夏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9881a9ad306d4edd9319a614dfed9e7f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3735,
+          "checkedAt": "2026-12-29T02:02:17.743098+00:00",
+          "validUntil": "2026-12-29T14:02:17.743085+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9881a9ad306d4edd9319a614dfed9e7f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4edd0d6370d04c159ad29c164af6ffce",
+      "title": "《同上一堂课》 20200911 统编版三年级语文《猜猜他是谁》（第一课时） 韩冬（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4edd0d6370d04c159ad29c164af6ffce/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2929,
+          "checkedAt": "2026-12-29T02:02:17.944954+00:00",
+          "validUntil": "2026-12-29T14:02:17.944941+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4edd0d6370d04c159ad29c164af6ffce"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1f4a2fb8ddbb40898968cbf32b8ad826",
+      "title": "《同上一堂课》 20200914 统编版三年级语文《猜猜他是谁》（第二课时） 韩冬（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1f4a2fb8ddbb40898968cbf32b8ad826/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2818,
+          "checkedAt": "2026-12-29T02:02:19.617121+00:00",
+          "validUntil": "2026-12-29T14:02:19.617093+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1f4a2fb8ddbb40898968cbf32b8ad826"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "04d5d70a7bd9406ba10e91f49e164bfe",
+      "title": "《同上一堂课》 20200915 统编版三年级语文《古诗三首》（第一课时） 陈向伟（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04d5d70a7bd9406ba10e91f49e164bfe/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2835,
+          "checkedAt": "2026-12-29T02:02:19.727003+00:00",
+          "validUntil": "2026-12-29T14:02:19.726990+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04d5d70a7bd9406ba10e91f49e164bfe"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "dfc0ef7b3f904426bf78ac842b1c9044",
+      "title": "《同上一堂课》 20200916 统编版三年级语文《古诗三首》（第二课时） 陈向伟（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/dfc0ef7b3f904426bf78ac842b1c9044/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3653,
+          "checkedAt": "2026-12-29T02:02:21.487953+00:00",
+          "validUntil": "2026-12-29T14:02:21.487940+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "dfc0ef7b3f904426bf78ac842b1c9044"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5ee7c4f0f7404f26b9c578b391b896cb",
+      "title": "《同上一堂课》 20200917 统编版三年级语文《铺满金色巴掌的水泥道》(第一课时） 朱凌燕（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5ee7c4f0f7404f26b9c578b391b896cb/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2748,
+          "checkedAt": "2026-12-29T02:02:20.787416+00:00",
+          "validUntil": "2026-12-29T14:02:20.787402+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5ee7c4f0f7404f26b9c578b391b896cb"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d3a35f24f7af4cf690ecedae630fb8e8",
+      "title": "《同上一堂课》 20200918 统编版三年级语文《铺满金色巴掌的水泥道》(第二课时） 朱凌燕（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d3a35f24f7af4cf690ecedae630fb8e8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2830,
+          "checkedAt": "2026-12-29T02:02:22.536923+00:00",
+          "validUntil": "2026-12-29T14:02:22.536909+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d3a35f24f7af4cf690ecedae630fb8e8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2c10ffaf0d774b6fb061cb9800d7641d",
+      "title": "《同上一堂课》 20200921  统编版三年级语文《秋天的雨》（第一课时） 刘媛（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2c10ffaf0d774b6fb061cb9800d7641d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2989,
+          "checkedAt": "2026-12-29T02:02:22.805577+00:00",
+          "validUntil": "2026-12-29T14:02:22.805564+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2c10ffaf0d774b6fb061cb9800d7641d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ad7e3b46ded44d8da909b187552ca5dc",
+      "title": "《同上一堂课》 20200922 统编版三年级语文《秋天的雨》（第二课时） 刘媛（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ad7e3b46ded44d8da909b187552ca5dc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2847,
+          "checkedAt": "2026-12-29T02:02:23.723554+00:00",
+          "validUntil": "2026-12-29T14:02:23.723538+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ad7e3b46ded44d8da909b187552ca5dc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a457da80ed2248a79a4e42619910e0ba",
+      "title": "《同上一堂课》 20200923  统编版三年级语文《听听，秋的声音》 郭琴（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a457da80ed2248a79a4e42619910e0ba/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2743,
+          "checkedAt": "2026-12-29T02:02:24.322180+00:00",
+          "validUntil": "2026-12-29T14:02:24.322166+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a457da80ed2248a79a4e42619910e0ba"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c3f80299cf5343e4a49ca22940d4d9e9",
+      "title": "《同上一堂课》 20200924 统编版三年级语文《习作：写日记》 郭琴（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c3f80299cf5343e4a49ca22940d4d9e9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2891,
+          "checkedAt": "2026-12-29T02:02:25.523191+00:00",
+          "validUntil": "2026-12-29T14:02:25.523173+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c3f80299cf5343e4a49ca22940d4d9e9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9a314e442a354aa281280cef89fc8d72",
+      "title": "《同上一堂课》 20200925  统编版三年级语文《第二单元语文园地》（第一课时） 朱凌燕（北京师范大学实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9a314e442a354aa281280cef89fc8d72/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2690,
+          "checkedAt": "2026-12-29T02:02:25.594263+00:00",
+          "validUntil": "2026-12-29T14:02:25.594249+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9a314e442a354aa281280cef89fc8d72"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

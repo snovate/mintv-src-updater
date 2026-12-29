@@ -1,0 +1,933 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c1e1710619f34bcb9b548439aaede8eb",
+      "title": "《同上一堂课·直播课堂》 20200218 小学三年级下 语文 胡兰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c1e1710619f34bcb9b548439aaede8eb/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2990,
+          "checkedAt": "2026-12-29T02:01:47.810332+00:00",
+          "validUntil": "2026-12-29T14:01:47.810320+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c1e1710619f34bcb9b548439aaede8eb"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d998a8ff65604c56ae4ac627f8b30faa",
+      "title": "《同上一堂课·直播课堂》 20200220 小学三年级下 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d998a8ff65604c56ae4ac627f8b30faa/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2810,
+          "checkedAt": "2026-12-29T02:01:47.647743+00:00",
+          "validUntil": "2026-12-29T14:01:47.647736+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d998a8ff65604c56ae4ac627f8b30faa"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d9b31057f3bf4e36890895db2154d323",
+      "title": "《同上一堂课·直播课堂》 20200225 小学三年级下 语文 苗育春（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d9b31057f3bf4e36890895db2154d323/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2796,
+          "checkedAt": "2026-12-29T02:01:47.647175+00:00",
+          "validUntil": "2026-12-29T14:01:47.647158+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d9b31057f3bf4e36890895db2154d323"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f8fa8c3d4c4841cf9e194686f70e0287",
+      "title": "《同上一堂课·直播课堂》 20200227 小学三年级下 语文 李宁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f8fa8c3d4c4841cf9e194686f70e0287/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2957,
+          "checkedAt": "2026-12-29T02:01:47.792248+00:00",
+          "validUntil": "2026-12-29T14:01:47.792230+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f8fa8c3d4c4841cf9e194686f70e0287"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9112c92e81b8487cb33b10c3babacfef",
+      "title": "《同上一堂课·直播课堂》 20200303 小学三年级下 语文 王宇睿（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9112c92e81b8487cb33b10c3babacfef/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2834,
+          "checkedAt": "2026-12-29T02:01:50.574388+00:00",
+          "validUntil": "2026-12-29T14:01:50.574380+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9112c92e81b8487cb33b10c3babacfef"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d20c3e37915c46f6b333d551a9030695",
+      "title": "《同上一堂课·直播课堂》 20200305 小学三年级下 语文 陆雨青（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d20c3e37915c46f6b333d551a9030695/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3122,
+          "checkedAt": "2026-12-29T02:01:50.858000+00:00",
+          "validUntil": "2026-12-29T14:01:50.857987+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d20c3e37915c46f6b333d551a9030695"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "19ee49cec7854072ad23e96676b6e911",
+      "title": "《同上一堂课·直播课堂》 20200310 小学三年级下 语文 张华夏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/19ee49cec7854072ad23e96676b6e911/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2847,
+          "checkedAt": "2026-12-29T02:01:50.731995+00:00",
+          "validUntil": "2026-12-29T14:01:50.731980+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "19ee49cec7854072ad23e96676b6e911"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6ee1abfec2064e058c942bdbe23b6d7d",
+      "title": "《同上一堂课·直播课堂》 20200312 小学三年级下 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6ee1abfec2064e058c942bdbe23b6d7d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2668,
+          "checkedAt": "2026-12-29T02:01:50.573183+00:00",
+          "validUntil": "2026-12-29T14:01:50.573169+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6ee1abfec2064e058c942bdbe23b6d7d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "761a39d393c64a9cbbe78e8c4809c974",
+      "title": "《同上一堂课·直播课堂》 20200317 小学三年级下 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/761a39d393c64a9cbbe78e8c4809c974/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3533,
+          "checkedAt": "2026-12-29T02:01:54.194621+00:00",
+          "validUntil": "2026-12-29T14:01:54.194608+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "761a39d393c64a9cbbe78e8c4809c974"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1e55f736ef3243c3b96185e332a9be12",
+      "title": "《同上一堂课·直播课堂》 20200325 小学三年级下 语文 吴虎（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1e55f736ef3243c3b96185e332a9be12/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2798,
+          "checkedAt": "2026-12-29T02:01:53.465113+00:00",
+          "validUntil": "2026-12-29T14:01:53.465098+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1e55f736ef3243c3b96185e332a9be12"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c92ed61ba99d42a3869ab213b7e1f7ac",
+      "title": "《同上一堂课·直播课堂》 20200331 小学三年级下 语文 武琛（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c92ed61ba99d42a3869ab213b7e1f7ac/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2819,
+          "checkedAt": "2026-12-29T02:01:53.641927+00:00",
+          "validUntil": "2026-12-29T14:01:53.641913+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c92ed61ba99d42a3869ab213b7e1f7ac"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "062e0cbfd0b14420b32b416e598b13f9",
+      "title": "《同上一堂课·直播课堂》 20200402 小学三年级下 语文 昌竹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/062e0cbfd0b14420b32b416e598b13f9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2640,
+          "checkedAt": "2026-12-29T02:01:53.590683+00:00",
+          "validUntil": "2026-12-29T14:01:53.590668+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "062e0cbfd0b14420b32b416e598b13f9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "82e4d95bfb3343e99587420ad25b1542",
+      "title": "《同上一堂课·直播课堂》 20200408 小学三年级下 语文 赵雅楠（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/82e4d95bfb3343e99587420ad25b1542/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2879,
+          "checkedAt": "2026-12-29T02:01:56.435346+00:00",
+          "validUntil": "2026-12-29T14:01:56.435328+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "82e4d95bfb3343e99587420ad25b1542"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2c1c680552ed43b49a1cb4b3a07eb069",
+      "title": "《同上一堂课·直播课堂》 20200410 小学三年级下 语文 李逸鸣（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2c1c680552ed43b49a1cb4b3a07eb069/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3660,
+          "checkedAt": "2026-12-29T02:01:57.340247+00:00",
+          "validUntil": "2026-12-29T14:01:57.340233+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2c1c680552ed43b49a1cb4b3a07eb069"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1f93c499d5a0465c875f1710e77a5a95",
+      "title": "《同上一堂课·直播课堂》 20200414 小学三年级下 语文 陆雨青（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1f93c499d5a0465c875f1710e77a5a95/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2764,
+          "checkedAt": "2026-12-29T02:01:56.496778+00:00",
+          "validUntil": "2026-12-29T14:01:56.496763+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1f93c499d5a0465c875f1710e77a5a95"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0e2644c4c8e94872afd0b117a19b0551",
+      "title": "《同上一堂课·直播课堂》 20200417 小学三年级下 语文 李雨洋（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0e2644c4c8e94872afd0b117a19b0551/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2845,
+          "checkedAt": "2026-12-29T02:01:57.130137+00:00",
+          "validUntil": "2026-12-29T14:01:57.130123+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0e2644c4c8e94872afd0b117a19b0551"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0b22878af8514b2e8ca5f61cb083cd70",
+      "title": "《同上一堂课·直播课堂》 20200421 小学三年级下 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0b22878af8514b2e8ca5f61cb083cd70/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2763,
+          "checkedAt": "2026-12-29T02:01:59.288480+00:00",
+          "validUntil": "2026-12-29T14:01:59.288467+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0b22878af8514b2e8ca5f61cb083cd70"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e7b30060092e4a03ade2c0d4f638b261",
+      "title": "《同上一堂课·直播课堂》 20200424 小学三年级下 语文 张华夏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e7b30060092e4a03ade2c0d4f638b261/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2810,
+          "checkedAt": "2026-12-29T02:01:59.396426+00:00",
+          "validUntil": "2026-12-29T14:01:59.396412+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e7b30060092e4a03ade2c0d4f638b261"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09946614971a4abe9cf888f3f30413d9",
+      "title": "《同上一堂课·直播课堂》 20200428 小学三年级下 语文 赵雅楠（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09946614971a4abe9cf888f3f30413d9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2760,
+          "checkedAt": "2026-12-29T02:01:59.982015+00:00",
+          "validUntil": "2026-12-29T14:01:59.982000+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "09946614971a4abe9cf888f3f30413d9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "150faa4ac857446598ff13215d7dde1c",
+      "title": "《同上一堂课·直播课堂》 20200506 小学三年级下 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/150faa4ac857446598ff13215d7dde1c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2742,
+          "checkedAt": "2026-12-29T02:02:00.171677+00:00",
+          "validUntil": "2026-12-29T14:02:00.171663+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "150faa4ac857446598ff13215d7dde1c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7308cd4e27a946b08aa559d823625de4",
+      "title": "《同上一堂课·直播课堂》 20200508 小学三年级下 语文 吴虎（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7308cd4e27a946b08aa559d823625de4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2776,
+          "checkedAt": "2026-12-29T02:02:02.157445+00:00",
+          "validUntil": "2026-12-29T14:02:02.157431+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7308cd4e27a946b08aa559d823625de4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4434889cfb1c49acb16ed1b704314f75",
+      "title": "《同上一堂课·直播课堂》 20200511 小学三年级下 语文 翟芙蓉（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4434889cfb1c49acb16ed1b704314f75/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2791,
+          "checkedAt": "2026-12-29T02:02:02.278608+00:00",
+          "validUntil": "2026-12-29T14:02:02.278593+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4434889cfb1c49acb16ed1b704314f75"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d0a324f28e6a4af089c55591825a3ccc",
+      "title": "《同上一堂课·直播课堂》 20200515 小学三年级下 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d0a324f28e6a4af089c55591825a3ccc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3587,
+          "checkedAt": "2026-12-29T02:02:03.658916+00:00",
+          "validUntil": "2026-12-29T14:02:03.658902+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d0a324f28e6a4af089c55591825a3ccc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "63576ae95c3547cc8e5dc048d8c90992",
+      "title": "《同上一堂课·直播课堂》 20200519 小学三年级下 语文 陆雨青（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/63576ae95c3547cc8e5dc048d8c90992/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2877,
+          "checkedAt": "2026-12-29T02:02:03.142970+00:00",
+          "validUntil": "2026-12-29T14:02:03.142956+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "63576ae95c3547cc8e5dc048d8c90992"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e852d5d93e7e4b13bb6838a934a55e3c",
+      "title": "《同上一堂课·直播课堂》 20200521 小学三年级下 语文 何秀华（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e852d5d93e7e4b13bb6838a934a55e3c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2850,
+          "checkedAt": "2026-12-29T02:02:05.095203+00:00",
+          "validUntil": "2026-12-29T14:02:05.095189+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e852d5d93e7e4b13bb6838a934a55e3c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "dc3f8b6924784836ad5a3dc18bf077dd",
+      "title": "《同上一堂课·直播课堂》 20200522 小学三年级下 语文 张华夏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/dc3f8b6924784836ad5a3dc18bf077dd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6486,
+          "checkedAt": "2026-12-29T02:02:08.856610+00:00",
+          "validUntil": "2026-12-29T14:02:08.856596+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "dc3f8b6924784836ad5a3dc18bf077dd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c9c5cdd9620f47148855e10043df25a6",
+      "title": "《同上一堂课·直播课堂》 20200525 小学三年级下 语文 胡兰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c9c5cdd9620f47148855e10043df25a6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2886,
+          "checkedAt": "2026-12-29T02:02:06.120697+00:00",
+          "validUntil": "2026-12-29T14:02:06.120683+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c9c5cdd9620f47148855e10043df25a6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d25d8660626344cc8e5de0136d92a997",
+      "title": "《同上一堂课·直播课堂》 20200528 小学三年级下 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d25d8660626344cc8e5de0136d92a997/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2814,
+          "checkedAt": "2026-12-29T02:02:06.569452+00:00",
+          "validUntil": "2026-12-29T14:02:06.569439+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d25d8660626344cc8e5de0136d92a997"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "df3c9df5192a41dbad7e13a46b63b448",
+      "title": "《同上一堂课·直播课堂》 20200601 小学三年级下 语文 苗育春（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/df3c9df5192a41dbad7e13a46b63b448/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2799,
+          "checkedAt": "2026-12-29T02:02:07.985890+00:00",
+          "validUntil": "2026-12-29T14:02:07.985876+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "df3c9df5192a41dbad7e13a46b63b448"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 28,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b43146ee865a4d2285ea20eae3513fe3",
+      "title": "《同上一堂课·直播课堂》 20200604 小学三年级下 语文 陆雨青（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b43146ee865a4d2285ea20eae3513fe3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2771,
+          "checkedAt": "2026-12-29T02:02:08.981535+00:00",
+          "validUntil": "2026-12-29T14:02:08.981522+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b43146ee865a4d2285ea20eae3513fe3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "31678f2205ff427cbc4206af3b8515cd",
+      "title": "《同上一堂课·直播课堂》 20200608 小学三年级下 语文 张华夏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/31678f2205ff427cbc4206af3b8515cd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2891,
+          "checkedAt": "2026-12-29T02:02:09.551293+00:00",
+          "validUntil": "2026-12-29T14:02:09.551280+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "31678f2205ff427cbc4206af3b8515cd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a0f35221020649338103c8b19854c66f",
+      "title": "《同上一堂课·直播课堂》 20200611 小学三年级下 语文 昌竹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a0f35221020649338103c8b19854c66f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2841,
+          "checkedAt": "2026-12-29T02:02:10.916176+00:00",
+          "validUntil": "2026-12-29T14:02:10.916162+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a0f35221020649338103c8b19854c66f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}
