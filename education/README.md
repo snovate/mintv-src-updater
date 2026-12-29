@@ -76,7 +76,7 @@ not assigned a guessed subject or grade.
 
 `smartedu.includeMetadata` enumerates all eligible textbook metadata in the
 same run while keeping detail resolution bounded by `batchSize`. The current
-configuration resolves up to 32 textbook detail records per scheduled run.
+configuration resolves up to 64 textbook detail records per scheduled run.
 Metadata-only updates preserve existing resolved lesson documents; newly
 enumerated metadata has zero playable lessons until media verification succeeds.
 `discoveryStatus` distinguishes metadata-only records from collected details.
