@@ -221,6 +221,26 @@ class EducationTests(unittest.TestCase):
             module.publish({"courses": [self.course()]}, output)
             self.assertEqual(probe.call_count, 1)
 
+    def test_changed_headers_require_reprobe(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            changed = self.course()
+            changed["lessons"][0]["candidates"][0]["headers"] = {"Referer": "https://example.org/"}
+            module.publish({"courses": [changed]}, output)
+            self.assertEqual(probe.call_count, 2)
+
+    def test_only_verified_media_is_fresh(self):
+        deadline = (module.now() + dt.timedelta(hours=1)).isoformat()
+        self.assertFalse(module._media_is_fresh({"validUntil": deadline}))
+        self.assertFalse(module._media_is_fresh({
+            "validUntil": deadline, "verification": "metadata-only"}))
+        self.assertTrue(module._media_is_fresh({
+            "validUntil": deadline, "verification": "bounded-video-frame"}))
+
     def test_expired_media_is_reprobed(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=[
                 {"url": "https://example.org/a.mp4", "latencyMs": 5,

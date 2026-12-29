@@ -80,7 +80,8 @@ def _media_is_fresh(media, margin_minutes=5):
             str(media["validUntil"]).replace("Z", "+00:00"))
         if valid_until.tzinfo is None:
             valid_until = valid_until.replace(tzinfo=dt.timezone.utc)
-        return valid_until > now() + dt.timedelta(minutes=margin_minutes)
+        return (media.get("verification") == "bounded-video-frame"
+                and valid_until > now() + dt.timedelta(minutes=margin_minutes))
     except (KeyError, TypeError, ValueError):
         return False
 
@@ -409,9 +410,15 @@ def publish_locked(config, output):
                 media, errors = [], [public_error(error) for error in lesson.get("discoveryErrors") or []]
                 candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
                 for candidate in candidates:
+                    from media import protected, restricted
                     old = old_lessons.get(lesson["id"], {})
                     reusable = next((media for media in old.get("media", [])
                                      if media.get("url") == candidate.get("url")
+                                     and not protected(candidate) and not restricted(candidate)
+                                     and media.get("headers", {}) == candidate.get("headers", {})
+                                     and media.get("resolver", "") == candidate.get("resolver", "")
+                                     and media.get("resourceId", "") == candidate.get("resourceId", "")
+                                     and not candidate.get("expiresAt")
                                      and _media_is_fresh(media)), None)
                     if reusable is not None:
                         media.append(reusable)
