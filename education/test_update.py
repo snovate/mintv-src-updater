@@ -15,6 +15,33 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_cctv_mixed_subject_and_art_albums_are_collected(self):
+        import cctv_education
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                result = {"data": {"list": [
+                    {"id": "VIDAmixed", "title": "同上一堂课高三知识点串讲"},
+                    {"id": "VIDAart", "title": "少儿美术课堂"},
+                    {"id": "VIDAunrelated", "title": "亲子数学游戏"}]}}
+            elif url.startswith(cctv_education.LESSONS + "?"):
+                rows = ([{"guid": "a" * 32, "title": "高三物理 知识点串讲"},
+                         {"guid": "b" * 32, "title": "高三化学 知识点串讲"},
+                         {"guid": "c" * 32, "title": "无学科标注的课程"}]
+                        if query["id"] == "VIDAmixed" else
+                        [{"guid": "d" * 32, "title": "人美版二年级美术 小花猫在睡觉"}])
+                result = {"data": {"list": rows}}
+            else:
+                result = {"hls_url": "https://example.org/lesson.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = cctv_education.collect({"pages": ["PAGEtest"]}, fetch)
+        self.assertEqual(report["selected"], 2)
+        self.assertEqual(report["lessons"], 3)
+        self.assertEqual({c["subject"] for c in courses}, {"物理", "化学", "美术"})
+        self.assertEqual(len({c["id"] for c in courses}), 3)
+        self.assertEqual(next(c for c in courses if c["subject"] == "美术")["grade"], "二年级")
+
     def test_public_teaching_catalog_keeps_upstream_grades_and_skips_vip(self):
         import cctv_education
         guid = "a" * 32
@@ -168,6 +195,52 @@ class EducationTests(unittest.TestCase):
         return dict(id="math1", title="Math", grade="1", subject="Math", edition="Edition",
                     term="First", lessons=[dict(id="one", title="Lesson 1",
                     candidates=[dict(url="https://example.org/a.mp4")])])
+
+    def test_metadata_refresh_preserves_resolved_lessons(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            before = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            metadata = {**self.course(), "lessons": [], "discoveryOnly": True}
+            module.publish({"courses": [metadata]}, output)
+            after = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(after["lessonsUrl"], before["lessonsUrl"])
+            self.assertEqual(after["playableCount"], 1)
+            self.assertEqual(after["lessonCount"], 1)
+
+    def test_metadata_only_course_is_not_playable(self):
+        with tempfile.TemporaryDirectory() as root:
+            module.publish({"courses": [{**self.course(), "lessons": [],
+                                        "discoveryOnly": True}]}, Path(root))
+            row = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(row["discoveryStatus"], "metadata-only")
+            self.assertEqual(row["playableCount"], 0)
+            self.assertEqual(row["lessonCount"], 0)
+
+    def test_smartedu_enumerates_metadata_outside_detail_batch(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        rows = [{"id": ident, "title": ident, "status": "ONLINE",
+                 "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+                for ident in ("a", "b", "c")]
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: rows,
+        }
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            return json.dumps(documents.get(url, [])).encode(), url, 1
+        courses, report = collect({"batchSize": 1, "includeMetadata": True}, fetch)
+        self.assertEqual({row["id"] for row in courses}, {"smartedu:a", "smartedu:b", "smartedu:c"})
+        self.assertEqual(sum(bool(row.get("discoveryOnly")) for row in courses), 2)
+        self.assertEqual(report["collected"], 1)
+        self.assertEqual(report["metadata"], 3)
+        self.assertEqual(report["remaining"], 2)
+        self.assertEqual(sum("/trees/" in url for url in requested), 1)
 
     def test_publish_and_sort(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={

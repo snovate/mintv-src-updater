@@ -61,6 +61,17 @@ def collect(options, fetch, checkpoint=None):
     for raw, _ in selected:
         attempts[raw["id"]] = time.time_ns()
 
+    def metadata(pair):
+        raw, tags = pair
+        thumbs = (raw.get("custom_properties") or {}).get("thumbnails") or []
+        return {"id": "smartedu:" + raw["id"], "title": raw["title"], "province": "全国通用教材",
+                "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
+                "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
+                "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
+                "source": "国家中小学智慧教育平台", "sourceRevision": fingerprint(raw),
+                "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + raw["id"],
+                "lessons": [], "scope": "全国教材参考，地区教材采用关系待核验"}
+
     def course(pair):
         raw, tags = pair
         ident = raw["id"]
@@ -117,14 +128,7 @@ def collect(options, fetch, checkpoint=None):
                                 "lessonOrder": len(lessons), "candidates": candidates,
                                 "discoveryErrors": discovery_errors})
         lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
-        thumbs = (raw.get("custom_properties") or {}).get("thumbnails") or []
-        return {"id": "smartedu:" + ident, "title": raw["title"], "province": "全国通用教材",
-                "schoolYear": "未标注学年", "grade": tags.get("zxxnj") or tags["zxxxd"],
-                "subject": tags.get("zxxxk", "未标注学科"), "edition": tags.get("zxxbb", "未标注版本"),
-                "term": tags.get("zxxcc", "未标注册次"), "cover": thumbs[0] if thumbs else "",
-                "source": "国家中小学智慧教育平台", "sourceRevision": fingerprint(raw),
-                "sourceUrl": PUBLIC + "/syncClassroom/textBook/" + ident,
-                "lessons": lessons, "scope": "全国教材参考，地区教材采用关系待核验"}
+        return {**metadata(pair), "lessons": lessons}
 
     result = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
@@ -141,7 +145,14 @@ def collect(options, fetch, checkpoint=None):
                     attempts.pop(raw["id"], None)
             except Exception as error:
                 errors.append({"course": futures[future], "error": str(error)})
+    collected = len(result)
+    if options.get("includeMetadata"):
+        detailed_ids = {row["id"] for row in result}
+        result.extend({**metadata(pair), "discoveryOnly": True}
+                      for pair in eligible[:limit] if "smartedu:" + pair[0]["id"] not in detailed_ids)
     return result, {"moduleVersion": version.get("module_version"), "parserRevision": PARSER_REVISION,
                     "eligible": len(eligible),
-                    "selected": len(selected), "collected": len(result), "remaining": len(remaining) - len(result), "errors": errors,
+                    "selected": len(selected), "collected": collected,
+                    "metadata": len(result) if options.get("includeMetadata") else collected,
+                    "remaining": len(remaining) - collected, "errors": errors,
                     "scope": "Public metadata, not verified provincial textbook assignments"}

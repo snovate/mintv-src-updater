@@ -69,7 +69,7 @@ def collect(options, fetch):
             for album in rows:
                 title = album.get("title", "")
                 subject = next((s for s in SUBJECTS if s in title), "")
-                if ("同上一堂课" in title and subject
+                if (("同上一堂课" in title or title == "少儿美术课堂")
                         and str(album.get("vip_flag", "0")) == "0"):
                     albums[album["id"]] = (album, subject)
             if not _has_more(data, album_page, ALBUM_PAGE_SIZE, rows):
@@ -95,6 +95,9 @@ def collect(options, fetch):
                 guid = row.get("guid", "")
                 if not title or not re.fullmatch(r"[a-fA-F0-9]{32}", guid):
                     continue
+                lesson_subject = subject or next((s for s in SUBJECTS if s in title), "")
+                if not lesson_subject:
+                    continue
                 if guid in seen:
                     continue
                 seen.add(guid)
@@ -104,12 +107,16 @@ def collect(options, fetch):
                 term_match = re.search(r"(?:年级|高[一二三])\s*([上下])", title)
                 term = term_match.group(1) + "学期" if term_match else "未标注册次"
                 key = grade + "-" + term
+                # Mixed-subject albums need independent groups without changing existing IDs.
+                if not subject:
+                    key += "-" + lesson_subject
                 if key not in groups:
                     groups[key] = {
                         "id": "cctv-" + album["id"] + "-" + key,
-                        "title": album["title"] + " · " + grade + " · " + term,
+                        "title": album["title"] + " · " + grade + " · " + term
+                                 + (" · " + lesson_subject if not subject else ""),
                         "province": "全国通用教材", "city": "", "district": "",
-                        "schoolYear": "未标注学年", "grade": grade, "subject": subject,
+                        "schoolYear": "未标注学年", "grade": grade, "subject": lesson_subject,
                         "edition": "未标注版本", "term": term,
                         "cover": album.get("image", ""), "source": "央视网同上一堂课",
                         "sourceUrl": album.get("url", ""),

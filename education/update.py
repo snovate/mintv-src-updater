@@ -317,6 +317,11 @@ def publish(config, output):
 
 def publish_locked(config, output):
     courses, failures = [], []
+    index = output / "education.json"
+    staged = output / "catalog-state.json"
+    accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
+    old = json.loads(index.read_text(encoding="utf-8")) if index.exists() else {}
+    existing = {**accumulated, **{c["id"]: c for c in old.get("courses", [])}}
     rejection_path = output / "rejected-media.json"
     rejected = json.loads(rejection_path.read_text(encoding="utf-8")) if rejection_path.exists() else {}
     rejected = {key: entry for key, entry in rejected.items() if entry.get("until", 0) > time.time()}
@@ -365,6 +370,10 @@ def publish_locked(config, output):
                 raise ValueError("Regional assignment needs evidence")
             if course.get("schoolYear") not in (None, "", "未标注学年") and not course.get("yearEvidence"):
                 raise ValueError("Academic year needs evidence")
+            if course.get("discoveryOnly") and course["id"] in existing:
+                # Metadata enumeration must not erase previously resolved lesson documents.
+                courses.append(existing[course["id"]])
+                continue
             lessons = course.get("lessons", [])
             if course.get("lessonsSource"):
                 body, _, _ = fetch(course["lessonsSource"])
@@ -400,6 +409,7 @@ def publish_locked(config, output):
                 "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
                 "edition", "term", "cover", "source", "sourceUrl", "sourceRevision", "mappingEvidence", "yearEvidence")}
             row["scope"] = course.get("scope", "地区教材采用关系待核验")
+            row["discoveryStatus"] = "metadata-only" if course.get("discoveryOnly") else "details-collected"
             row.update(lessonsUrl=filename, lessonCount=len(normalized),
                        playableCount=sum(bool(l["media"]) for l in normalized))
             courses.append(row)
@@ -411,11 +421,7 @@ def publish_locked(config, output):
                                        "discovery": discovery, "playableLessons": 0, "publication": "blocked"})
         raise ValueError("No valid courses: previous catalog retained")
     # A failed source must not erase previously published courses.
-    index = output / "education.json"
-    staged = output / "catalog-state.json"
-    accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
     if index.exists():
-        old = json.loads(index.read_text(encoding="utf-8"))
         previous = {c["id"]: c for c in old["courses"]}
         if failures or config.get("smartedu", {}).get("enabled"):
             previous.update({c["id"]: c for c in courses})
@@ -465,7 +471,7 @@ def publish_locked(config, output):
     atomic(staged, accumulated)
     coverage, diagnostics = {}, {}
     for course in courses:
-        key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject"))
+        key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject", "edition", "term"))
         row = coverage.setdefault(key, {"courses": 0, "lessons": 0, "playableLessons": 0})
         row["courses"] += 1
         row["lessons"] += course["lessonCount"]

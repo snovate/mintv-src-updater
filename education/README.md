@@ -68,3 +68,15 @@ limit 10; 20 lessons per page). These are historical teaching broadcasts;
 original publication dates are preserved in `publishedAt`. No current academic
 year, textbook edition, regional assignment or comprehensive syllabus coverage
 is inferred. This collector does not import or modify the television pipeline.
+
+Mixed-subject teaching albums are classified using each lesson's explicit
+subject rather than requiring the album title to contain a subject. The
+official "少儿美术课堂" album is also enumerated. Unclassified lessons are
+not assigned a guessed subject or grade.
+
+`smartedu.includeMetadata` enumerates all eligible textbook metadata in the
+same run while keeping detail resolution bounded by `batchSize`. Metadata-only
+updates preserve existing resolved lesson documents; newly enumerated metadata
+has zero playable lessons until media verification succeeds. `discoveryStatus`
+distinguishes metadata-only records from collected details. Coverage groups
+include textbook edition and term as well as geography, year, grade and subject.

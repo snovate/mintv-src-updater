@@ -6,7 +6,7 @@
     "albumPages": 10,
     "lessonPages": 10
   },
-  "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 8, "detailRequestsPerCourse": 512},
+  "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 8, "detailRequestsPerCourse": 512, "includeMetadata": true},
   "requirePlayable": false,
   "retainDays": 7,
   "catalogs": [],
