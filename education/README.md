@@ -1,5 +1,22 @@
 # Education catalog
 
+Expansion adds `publicDiscovery.sources` for bounded host-scoped public-page
+discovery. `mode=discover` only reports links; opt-in `mode=collect` additionally
+requires explicit course metadata and a lesson title rule. Nothing bypasses
+access requirements. `coverage-audit.json` separates unique video identities,
+lesson associations, official tree-node gaps and evidence-backed textbook
+coverage. `textbook-baseline.json` is empty until reviewed evidence is available;
+an empty baseline must never be presented as complete coverage.
+
+`backfill-jobs.json` lists missing official curriculum nodes with their
+course, grade, subject, edition, volume and public tree evidence URL. It is a
+recollection queue, not a claim that another public source has been found.
+SmartEdu detail batches read the previous coverage audit: expiring routes and
+untouched records precede already attempted failures; within that constraint,
+grades with fewer unique playable videos and courses with more missing nodes
+receive priority. Round-robin allocation retains slots for other grades.
+No new guessed media URL or regional assignment is produced by this scheduling.
+
 Independent of VOD, television and live collection.
 
 Run `python education/update.py` from the repository root. Python >=3.9 and
@@ -62,7 +79,15 @@ Repeated lesson IDs across album pages are deduplicated before publication.
 The publisher verifies at most four lessons concurrently and preserves their
 original ordering; candidates within a lesson share that bounded worker.
 
-Collection is bounded by `maxAlbums` (default 64, hard limit 64),
+`catalogPages` follows explicitly labelled teaching links in official education
+catalog pages and reads their advertised `videotvCodes` album IDs. The configured
+2024 cloud-classroom page supplements the older paginated directory.
+`catalogDetails` bounds detail requests (default 48, maximum 100).
+Optional `albumIds` filters already discovered albums for targeted verification;
+it never creates an undiscovered album. Reports expose missing requested IDs,
+catalog-detail truncation, album-count truncation and pagination truncation.
+
+Collection is bounded by `maxAlbums` (default 64, hard limit 256),
 `albumPages` (default 10, hard limit 20) and `lessonPages` (default 10, hard
 limit 10; 20 lessons per page). These are historical teaching broadcasts;
 original publication dates are preserved in `publishedAt`. No current academic

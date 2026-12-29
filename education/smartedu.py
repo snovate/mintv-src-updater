@@ -20,7 +20,7 @@ def _retryable(error):
     return isinstance(error, (TimeoutError, OSError))
 
 
-def collect(options, fetch, checkpoint=None):
+def collect(options, fetch, checkpoint=None, coverage=None):
     def read(url):
         for attempt in range(3):
             try:
@@ -71,8 +71,9 @@ def collect(options, fetch, checkpoint=None):
         remaining = eligible[:limit]
     # Failed detail requests remain retryable without starving untouched courses.
     attempts = checkpoint.setdefault("_attempts", {})
-    remaining.sort(key=lambda pair: attempts.get(pair[0]["id"], 0))
-    selected, errors = remaining[:batch], []
+    from scheduling import select_batch
+    selected = select_batch(remaining, attempts, batch, coverage)
+    errors = []
     for raw, _ in selected:
         attempts[raw["id"]] = time.time_ns()
 
@@ -91,12 +92,15 @@ def collect(options, fetch, checkpoint=None):
         raw, tags = pair
         ident = raw["id"]
         shards = official(BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json")
-        units, order = {}, {}
+        units, order, curriculum = {}, {}, []
         def walk(nodes, parents=()):
             for node in nodes or []:
                 names = (*parents, node.get("title", ""))
                 units[node["id"]] = " / ".join(n for n in names if n)
                 order[node["id"]] = len(order)
+                if not node.get("child_nodes") and node.get("title"):
+                    curriculum.append({"id": node["id"], "title": node["title"],
+                                       "path": units[node["id"]]})
                 walk(node.get("child_nodes") or [], names)
         walk(official(BASE + f"/ndrv2/national_lesson/trees/{ident}.json"))
         lessons = []
@@ -139,11 +143,13 @@ def collect(options, fetch, checkpoint=None):
                 chapters = lesson.get("chapter_ids", [])
                 chapter = chapters[-1] if chapters else ""
                 lessons.append({"id": lesson["id"], "title": lesson.get("title", ""),
+                                "chapterIds": chapters,
                                 "unit": units.get(chapter, ""), "unitOrder": order.get(chapter, len(order)),
                                 "lessonOrder": len(lessons), "candidates": candidates,
                                 "discoveryErrors": discovery_errors})
         lessons.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
-        return {**metadata(pair), "lessons": lessons}
+        return {**metadata(pair), "lessons": lessons, "curriculum": curriculum,
+                "curriculumEvidence": BASE + f"/ndrv2/national_lesson/trees/{ident}.json"}
 
     result = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:

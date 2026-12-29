@@ -15,6 +15,189 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_album_filter_cannot_synthesize_undiscovered_albums(self):
+        from cctv_education import collect
+        courses, report = collect({"pages": [], "albumIds": ["VIDAmissing"]},
+                                  lambda url: self.fail("No URL may be guessed"))
+        self.assertEqual(courses, [])
+        self.assertEqual(report["requestedAlbumsNotDiscovered"], ["VIDAmissing"])
+        self.assertFalse(report["albumLimitTruncated"])
+
+    def test_catalog_discovery_follows_labelled_official_lessons_only(self):
+        from cctv_education import discover_albums
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if url.endswith("index.shtml"):
+                body = ('<a href="/2020/02/11/VIDEabc.shtml">同上一堂课 初中数学</a>'
+                        '<a href="https://other.org/2020/02/11/VIDEbad.shtml">同上一堂课</a>'
+                        '<a href="/2020/02/11/VIDEother.shtml">无关视频</a>')
+            else:
+                body = 'var videotvCodes = "VIDApublic";'
+            return body.encode(), url, 1
+        albums, report = discover_albums(["https://edu.cctv.com/index.shtml"], fetch)
+        self.assertEqual(set(albums), {"VIDApublic"})
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(report["errors"], [])
+        self.assertFalse(report["truncated"])
+        albums, report = discover_albums(["https://edu.cctv.com/index.shtml"], fetch, 0)
+        self.assertEqual(albums, {})
+        self.assertTrue(report["truncated"])
+
+    def test_gap_scheduler_prioritizes_uncovered_grades_and_missing_nodes(self):
+        from scheduling import select_batch
+        pairs = [({"id": ident}, {"zxxnj": grade}) for ident, grade in
+                 [("one", "一年级"), ("seven-a", "七年级"), ("seven-b", "七年级")]]
+        coverage = {"grades": {"一年级": {"uniquePlayableVideos": 100},
+                               "七年级": {"uniquePlayableVideos": 0}},
+                    "gaps": [{"course": "smartedu:seven-b"}]}
+        self.assertEqual([p[0]["id"] for p in select_batch(pairs, {}, 2, coverage)],
+                         ["seven-b", "one"])
+        self.assertEqual(select_batch(pairs, {"seven-b": 123}, 1, coverage)[0][0]["id"],
+                         "seven-a")
+        self.assertEqual(select_batch(pairs, {"one": -1}, 1, coverage)[0][0]["id"], "one")
+
+    def test_backfill_jobs_keep_official_evidence_and_deduplicate(self):
+        from coverage_audit import backfill_jobs, summarize
+        course = {"id": "smartedu:a", "grade": "七年级", "subject": "数学",
+                  "curriculumEvidence": "https://example.org/tree.json",
+                  "curriculum": [{"id": "one", "title": "One"}]}
+        audit = summarize([course], {}, {"textbooks": []})
+        audit["gaps"].append(audit["gaps"][-1])
+        jobs = backfill_jobs([course], audit)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["evidenceUrl"], course["curriculumEvidence"])
+        self.assertEqual(jobs[0]["action"], "recollect-public-course-detail")
+        self.assertNotIn("media", jobs[0])
+
+    def test_unscoped_resource_ids_do_not_merge_different_media(self):
+        from coverage_audit import summarize
+        course = {"id": "a", "grade": "一年级"}
+        lessons = [{"media": [{"resourceId": "1", "url": "https://example.org/a.mp4"},
+                              {"resourceId": "1", "url": "https://other.org/b.mp4"}]}]
+        self.assertEqual(summarize([course], {"a": lessons}, {})["uniquePlayableVideos"], 2)
+
+    def test_cctv_discovers_advertised_pages_without_adding_non_teaching_albums(self):
+        import cctv_education
+        visited = []
+        def fetch(url):
+            if url == "https://edu.cctv.com/ykt/":
+                return b'<a href="?pagenum=PAGEnew">school</a>', url, 1
+            if url.startswith(cctv_education.ALBUMS):
+                query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+                visited.append(query["id"])
+                return json.dumps({"data": {"list": [
+                    {"id": "VIDAaccounting", "title": "注册会计师"}]}}).encode(), url, 1
+            raise AssertionError(url)
+        courses, report = cctv_education.collect({"pages": ["PAGEold"],
+                    "discoveryPages": ["https://edu.cctv.com/ykt/"]}, fetch)
+        self.assertEqual(visited, ["PAGEold", "PAGEnew"])
+        self.assertEqual(courses, [])
+        self.assertEqual(report["discoveredPages"], visited)
+
+    def test_subject_aliases_preserve_original_classification(self):
+        from classification import normalize
+        row = normalize({"grade": "七年级", "subject": "生物"})
+        self.assertEqual(row["subject"], "生物学")
+        self.assertEqual(row["rawClassification"]["subject"], "生物")
+        self.assertEqual(normalize(row), row)
+
+    def test_discovery_reads_namespaced_sitemap_and_limits_hosts(self):
+        from discovery import collect
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            if url.endswith(".xml"):
+                return (b'<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                        b'<url><loc>https://example.org/lesson</loc></url>'
+                        b'<url><loc>https://external.org/lesson</loc></url></urlset>', url, 1)
+            return b'<title>Lesson</title>', url, 1
+        courses, report = collect({"sources": [{"id": "map",
+            "sitemaps": ["https://example.org/sitemap.xml"], "maxPages": 4,
+            "maxDepth": 1, "followPattern": "/lesson"}]}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(requested, ["https://example.org/sitemap.xml", "https://example.org/lesson"])
+        self.assertEqual(report["sources"][0]["pages"], 2)
+
+    def test_discovery_failed_requests_consume_budget(self):
+        from discovery import collect
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            raise urllib.error.HTTPError(url, 404, "missing", {}, None)
+        _, report = collect({"sources": [{"id": "broken", "maxPages": 1,
+            "seeds": ["https://example.org/a", "https://example.org/b"]}]}, fetch)
+        self.assertEqual(len(requested), 1)
+        row = report["sources"][0]
+        self.assertTrue(row["budgetExhausted"])
+        self.assertEqual(row["errors"][0]["httpStatus"], 404)
+        self.assertEqual(row["errors"][0]["path"], "/a")
+
+    def test_grade_ranges_do_not_invent_stage_assignments(self):
+        from classification import normalize, title_volume
+        self.assertEqual(normalize({"grade": "一至二年级"})["applicableGrades"],
+                         ["一年级", "二年级"])
+        self.assertEqual(normalize({"grade": "初中"})["applicableGrades"], [])
+        self.assertEqual(normalize({"grade": "高一年级"})["grade"], "高一")
+        self.assertEqual(title_volume("七年级 数学 上册 第三课"), "上册")
+        self.assertEqual(title_volume("高一数学 选择性必修 第二章"), "")
+        self.assertEqual(title_volume("数学 选择性必修二"), "选择性必修二")
+
+    def test_discovery_is_bounded_and_does_not_publish_links_as_courses(self):
+        from discovery import collect
+        seen = []
+        def fetch(url):
+            seen.append(url)
+            return (b'<title>Course</title><a href="/lesson?token=private">lesson</a>'
+                    b'<a href="https://other.org/course">external</a>'
+                    b'<source src="/lesson.mp4">', url, 1)
+        courses, report = collect({"sources": [{"id": "test", "seeds": ["https://example.org/"],
+                                  "mode": "discover", "maxPages": 2, "maxDepth": 2,
+                                  "followPattern": "/lesson"}]}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(len(seen), 2)
+        self.assertNotIn("private", json.dumps(report))
+        self.assertTrue(all(url.startswith("https://example.org/") for url in seen))
+
+    def test_public_page_requires_explicit_course_metadata_and_media(self):
+        from discovery import collect
+        def fetch(url):
+            return b'<title>Lesson</title><video src="/teaching.mp4"></video>', url, 1
+        source = {"id": "test", "seeds": ["https://example.org/lesson"],
+                  "mode": "collect", "lessonTitlePattern": "^Lesson$",
+                  "course": {"grade": "高一年级", "subject": "数学",
+                             "edition": "未标注版本", "term": "未标注册次"}}
+        courses, _ = collect({"sources": [source]}, fetch)
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(courses[0]["grade"], "高一")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/teaching.mp4")
+        source["course"].pop("grade")
+        self.assertEqual(collect({"sources": [source]}, fetch)[0], [])
+
+    def test_coverage_counts_unique_media_and_requires_evidenced_baseline(self):
+        from coverage_audit import summarize
+        courses = [{"id": "a", "grade": "一年级", "source": "one"},
+                   {"id": "b", "grade": "一年级", "source": "two"}]
+        lesson = {"id": "l", "media": [{"url": "https://example.org/one.mp4"}]}
+        result = summarize(courses, {"a": [lesson], "b": [lesson]}, {"textbooks": []})
+        self.assertEqual(result["uniquePlayableVideos"], 1)
+        self.assertEqual(result["grades"]["一年级"]["lessonAssociations"], 2)
+        self.assertIsNone(result["coverageRatio"])
+        with self.assertRaises(ValueError):
+            summarize(courses, {}, {"textbooks": [{"id": "book"}]})
+
+    def test_official_curriculum_nodes_are_not_claimed_as_full_textbook_coverage(self):
+        from coverage_audit import summarize
+        course = {"id": "book", "grade": "七年级",
+                  "curriculumEvidence": "https://example.org/tree.json",
+                  "curriculum": [{"id": "one", "title": "One"}, {"id": "two", "title": "Two"}]}
+        result = summarize([course], {"book": [{"id": "lesson", "chapterIds": ["one"],
+                           "media": [{"url": "https://example.org/video.mp4"}]}]}, {"textbooks": []})
+        self.assertEqual(result["advertisedCurriculumNodes"], 2)
+        self.assertEqual(result["matchedCurriculumNodes"], 1)
+        self.assertIsNone(result["coverageRatio"])
+
     def test_cctv_mixed_subject_and_art_albums_are_collected(self):
         import cctv_education
         def fetch(url):

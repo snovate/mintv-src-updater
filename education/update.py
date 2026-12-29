@@ -368,7 +368,12 @@ def publish_locked(config, output):
             checkpoint = (json.loads(state_path.read_text(encoding="utf-8"))
                           if state_path.exists() and (output / "catalog-state.json").exists() else {})
             refresh_due(checkpoint, output)
-            found, smartedu_report = collect(config["smartedu"], fetch, checkpoint)
+            audit_path = output / "coverage-audit.json"
+            try:
+                prior_coverage = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
+            except (OSError, ValueError):
+                prior_coverage = {}
+            found, smartedu_report = collect(config["smartedu"], fetch, checkpoint, prior_coverage)
             discovery.update(smartedu_report)
             inputs.extend(found)
             failures.extend(discovery["errors"])
@@ -381,9 +386,19 @@ def publish_locked(config, output):
             inputs.extend(catalog["courses"])
         except Exception as error:
             failures.append({"catalog": url, "error": str(error)})
+    from discovery import collect as discover
+    try:
+        found, discovery_report = discover(config.get("publicDiscovery", {}), fetch)
+    except Exception as error:
+        found, discovery_report = [], {"sources": [], "error": public_error(error)}
+        failures.append({"catalog": "publicDiscovery", "error": public_error(error)})
+    inputs.extend(found)
+    atomic(output / "source-discovery.json", discovery_report)
+    from classification import normalize
     identities = set()
     for course in inputs:
         try:
+            course = normalize(course)
             if not all(isinstance(course.get(k), str) and course[k].strip() for k in ("id", "title", "grade", "subject", "edition", "term")):
                 raise ValueError("Required course metadata missing")
             if course["id"] in identities:
@@ -429,6 +444,7 @@ def publish_locked(config, output):
                         errors.append(public_error(error))
                 media.sort(key=lambda m: (m["latencyMs"], m.get("width", 0) * m.get("height", 0) * -1))
                 return {"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
+                                   "chapterIds": lesson.get("chapterIds", []),
                                    "media": media, "status": "available" if media else "unavailable",
                                    "unitOrder": lesson.get("unitOrder", 0),
                                    "lessonOrder": lesson.get("lessonOrder", position),
@@ -439,13 +455,18 @@ def publish_locked(config, output):
             with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                 normalized = list(pool.map(normalize_lesson, enumerate(lessons)))
             normalized.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
-            payload = {"kind": "education-lessons", "lessons": normalized}
+            payload = {"kind": "education-lessons", "lessons": normalized,
+                       "curriculum": course.get("curriculum", []),
+                       "curriculumEvidence": course.get("curriculumEvidence", "")}
             encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()
             filename = "lessons/" + hashlib.sha256(encoded).hexdigest() + ".json"
             atomic(output / filename, payload)
             row = {k: course.get(k, "") for k in (
                 "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
-                "edition", "term", "cover", "source", "sourceUrl", "sourceRevision", "mappingEvidence", "yearEvidence")}
+                "edition", "term", "cover", "source", "sourceUrl", "sourceRevision", "mappingEvidence", "yearEvidence",
+                "stage", "resourceType", "courseType", "volume", "semester", "classificationEvidence")}
+            row["applicableGrades"] = course["applicableGrades"]
+            row["rawClassification"] = course["rawClassification"]
             row["scope"] = course.get("scope", "地区教材采用关系待核验")
             row["discoveryStatus"] = "metadata-only" if course.get("discoveryOnly") else "details-collected"
             row.update(lessonsUrl=filename, lessonCount=len(normalized),
@@ -472,6 +493,8 @@ def publish_locked(config, output):
         courses = list(accumulated.values())
     # Recompute availability: yesterday's successful probe is not today's usable route.
     for course in courses:
+        from classification import normalize
+        course.update(normalize(course))
         document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
         changed = False
         for lesson in document["lessons"]:
@@ -496,7 +519,9 @@ def publish_locked(config, output):
         course["playableCount"] = sum(bool(lesson.get("media")) for lesson in document["lessons"])
         deadlines = [max(media["validUntil"] for media in lesson["media"])
                      for lesson in document["lessons"] if lesson.get("media")]
-        course["playableUntil"] = min(deadlines) if deadlines else ""
+        # Course remains visible while at least one lesson is current; the client
+        # independently filters expired media when opening individual lessons.
+        course["playableUntil"] = max(deadlines) if deadlines else ""
     framework = json.loads(Path(__file__).with_name("framework.json").read_text(encoding="utf-8"))
     assignments = apply_assignments(courses, framework)
     framework["textbookAssignments"] = assignments["assignments"]
@@ -520,6 +545,19 @@ def publish_locked(config, output):
             diagnostics[code] = diagnostics.get(code, 0) + 1
     generated_at = now().isoformat()
     atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
+    from coverage_audit import summarize, backfill_jobs
+    baseline_path = Path(__file__).with_name("textbook-baseline.json")
+    baseline = json.loads(baseline_path.read_text(encoding="utf-8"))
+    documents, audit_courses = {}, []
+    for course in courses:
+        document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+        documents[course["id"]] = document["lessons"]
+        audit_courses.append({**course, "curriculum": document.get("curriculum", []),
+                              "curriculumEvidence": document.get("curriculumEvidence", "")})
+    audit = summarize(audit_courses, documents, baseline)
+    atomic(output / "coverage-audit.json", {"generatedAt": generated_at, **audit})
+    atomic(output / "backfill-jobs.json", {"generatedAt": generated_at,
+                                         "jobs": backfill_jobs(audit_courses, audit)})
     playable_lessons = sum(c["playableCount"] for c in courses)
     publication = "ready" if playable_lessons else "ready-no-playable"
     atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,

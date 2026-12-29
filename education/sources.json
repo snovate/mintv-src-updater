@@ -1,14 +1,39 @@
 {
   "cctvEducation": {
     "enabled": true,
+    "discoveryPages": ["https://edu.cctv.com/ykt/"],
+    "catalogPages": ["https://edu.cctv.com/ykt/ykt2024/index.shtml"],
+    "catalogDetails": 48,
     "pages": ["PAGEhYdXU1ZOG9iGaOzbfhr5201126", "PAGEfpnjs3ulee3yz9opTCq7201126"],
-    "maxAlbums": 64,
+    "maxAlbums": 128,
     "albumPages": 10,
     "lessonPages": 10
   },
   "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 64, "detailRequestsPerCourse": 512, "includeMetadata": true},
   "requirePlayable": false,
   "retainDays": 7,
+  "publicDiscovery": {
+    "sources": [
+      {
+        "id": "cetv-public",
+        "name": "中国教育电视台公开栏目",
+        "seeds": ["https://www.cetv.cn/contents/dxpp/108.html"],
+        "allowedHosts": ["www.centv.cn", "www.cetv.cn"],
+        "mode": "discover",
+        "maxPages": 6,
+        "maxDepth": 1,
+        "followPattern": "/(?:z/497626|contents/)"
+      },
+      {
+        "id": "national-portal",
+        "name": "国家智慧教育地方平台发现",
+        "seeds": ["https://www.smartedu.cn/"],
+        "mode": "discover",
+        "maxPages": 1,
+        "maxDepth": 0
+      }
+    ]
+  },
   "catalogs": [],
   "courses": []
 }
