@@ -1,0 +1,411 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7686d80a9c984a3f8fda9afef7b8f677",
+      "title": "《同上一堂课》 20200902 小学五年级 数学 秦历红（北京市西城区皇城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7686d80a9c984a3f8fda9afef7b8f677/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3150,
+          "checkedAt": "2026-12-29T02:52:38.067500+00:00",
+          "validUntil": "2026-12-29T14:52:38.067481+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7686d80a9c984a3f8fda9afef7b8f677"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "28c16917d23d4695a07bb136b3be23a8",
+      "title": "《同上一堂课》 20200904 小学五年级 数学 单薇洁（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/28c16917d23d4695a07bb136b3be23a8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3188,
+          "checkedAt": "2026-12-29T02:52:38.110959+00:00",
+          "validUntil": "2026-12-29T14:52:38.110942+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "28c16917d23d4695a07bb136b3be23a8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "efd71036085f4a12bc683929dce3e466",
+      "title": "《同上一堂课》 20200904 小学五年级 数学 张国庆（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/efd71036085f4a12bc683929dce3e466/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5369,
+          "checkedAt": "2026-12-29T02:52:40.287616+00:00",
+          "validUntil": "2026-12-29T14:52:40.287600+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "efd71036085f4a12bc683929dce3e466"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f6bfa51aef7549a09becfd8d36a15735",
+      "title": "《同上一堂课》 20200908 五年级 数学 沈晶晶（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f6bfa51aef7549a09becfd8d36a15735/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3251,
+          "checkedAt": "2026-12-29T02:52:38.173514+00:00",
+          "validUntil": "2026-12-29T14:52:38.173498+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f6bfa51aef7549a09becfd8d36a15735"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6f03695d97d7420cb17baa053bf7c2f7",
+      "title": "《同上一堂课》 20200909 人教版五年级数学《小数乘小数》 张洪叶（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6f03695d97d7420cb17baa053bf7c2f7/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4101,
+          "checkedAt": "2026-12-29T02:52:42.271524+00:00",
+          "validUntil": "2026-12-29T14:52:42.271509+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6f03695d97d7420cb17baa053bf7c2f7"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "26fcea1977bd49d3832694ec953ee33a",
+      "title": "《同上一堂课》 20200910 人教版五年级数学《小数乘小数》（第3课时） 史冬梅（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/26fcea1977bd49d3832694ec953ee33a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3203,
+          "checkedAt": "2026-12-29T02:52:41.393023+00:00",
+          "validUntil": "2026-12-29T14:52:41.393016+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "26fcea1977bd49d3832694ec953ee33a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4f9cdca1c4dd49b08f9db69ce6349243",
+      "title": "《同上一堂课》 20200911 人教版五年级数学《积的近似数》 苏雪（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4f9cdca1c4dd49b08f9db69ce6349243/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3144,
+          "checkedAt": "2026-12-29T02:52:41.392805+00:00",
+          "validUntil": "2026-12-29T14:52:41.392788+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4f9cdca1c4dd49b08f9db69ce6349243"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f76d3b5782cb43fcac921ec666b050c2",
+      "title": "《同上一堂课》 20200915 人教版五年级数学《整数乘法运算定律推广到小数》 王艳娇（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f76d3b5782cb43fcac921ec666b050c2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3194,
+          "checkedAt": "2026-12-29T02:52:43.556618+00:00",
+          "validUntil": "2026-12-29T14:52:43.556602+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f76d3b5782cb43fcac921ec666b050c2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f9508cd9877041dcb621131c2cb1c294",
+      "title": "《同上一堂课》 20200916 人教版五年级数学《解决问题》（第1课时） 薛铮（北京西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f9508cd9877041dcb621131c2cb1c294/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3136,
+          "checkedAt": "2026-12-29T02:52:44.606147+00:00",
+          "validUntil": "2026-12-29T14:52:44.606132+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f9508cd9877041dcb621131c2cb1c294"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "43699a57d1ca45858637e3e8904da934",
+      "title": "《同上一堂课》 20200918 人教版五年级数学《位置》（第1课时） 王淳（北京市西城区中古友谊小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/43699a57d1ca45858637e3e8904da934/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3166,
+          "checkedAt": "2026-12-29T02:52:44.635896+00:00",
+          "validUntil": "2026-12-29T14:52:44.635881+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "43699a57d1ca45858637e3e8904da934"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09e277b800134b138bc7958ab6003f3c",
+      "title": "《同上一堂课》 20200922 人教版五年级数学《位置》（第2课时） 刘晓丽（北京市西城区中古友谊小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09e277b800134b138bc7958ab6003f3c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3551,
+          "checkedAt": "2026-12-29T02:52:45.894942+00:00",
+          "validUntil": "2026-12-29T14:52:45.894927+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "09e277b800134b138bc7958ab6003f3c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "052ab691e92e428d91a16d9bf7e375a2",
+      "title": "《同上一堂课》 20200923  人教版五年级数学《除数是整数的小数除法》（第1课时） 宋利红（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/052ab691e92e428d91a16d9bf7e375a2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3172,
+          "checkedAt": "2026-12-29T02:52:46.802068+00:00",
+          "validUntil": "2026-12-29T14:52:46.802054+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "052ab691e92e428d91a16d9bf7e375a2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "022260ac6fc449898f10b15b85d8f1a2",
+      "title": "《同上一堂课》 20200924 人教版五年级数学《除数是整数的小数除法》（第2课时） 王丽媛（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/022260ac6fc449898f10b15b85d8f1a2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3144,
+          "checkedAt": "2026-12-29T02:52:47.820496+00:00",
+          "validUntil": "2026-12-29T14:52:47.820480+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "022260ac6fc449898f10b15b85d8f1a2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9ee9bcd96dd748ac918050d65bc0bea7",
+      "title": "《同上一堂课》 20200925 人教版五年级数学《除数是整数的小数除法》（第3课时） 王健伟（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9ee9bcd96dd748ac918050d65bc0bea7/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3259,
+          "checkedAt": "2026-12-29T02:52:47.966914+00:00",
+          "validUntil": "2026-12-29T14:52:47.966899+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9ee9bcd96dd748ac918050d65bc0bea7"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

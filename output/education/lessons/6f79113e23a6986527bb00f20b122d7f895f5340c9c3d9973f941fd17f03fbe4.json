@@ -1,0 +1,295 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c4aa62a885b24c789b1fbe8160b6f0e6",
+      "title": "《同上一堂课》 20200217 高中语文阅读专题 雷雨 关惠文（对外经济贸易大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c4aa62a885b24c789b1fbe8160b6f0e6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3128,
+          "checkedAt": "2026-12-29T02:53:01.278916+00:00",
+          "validUntil": "2026-12-29T14:53:01.278899+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c4aa62a885b24c789b1fbe8160b6f0e6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3a55d735726849e9aa317fdb22fac838",
+      "title": "《同上一堂课》 20200218 高中语文阅读专题 边城 关惠文（对外经济贸易大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3a55d735726849e9aa317fdb22fac838/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3134,
+          "checkedAt": "2026-12-29T02:53:01.285134+00:00",
+          "validUntil": "2026-12-29T14:53:01.285074+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3a55d735726849e9aa317fdb22fac838"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f9dea89931044cdd83c8dd1c4afcfd6d",
+      "title": "《同上一堂课》 20200219 高中语文阅读专题 呐喊（一） 王志彬（北京市第四中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f9dea89931044cdd83c8dd1c4afcfd6d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4172,
+          "checkedAt": "2026-12-29T02:53:02.313431+00:00",
+          "validUntil": "2026-12-29T14:53:02.313416+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f9dea89931044cdd83c8dd1c4afcfd6d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "595df33b7365434bbf97d9a1886c6a9b",
+      "title": "《同上一堂课》 20200220 高中语文阅读专题 呐喊（二） 王志彬（北京市第四中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/595df33b7365434bbf97d9a1886c6a9b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3167,
+          "checkedAt": "2026-12-29T02:53:01.320335+00:00",
+          "validUntil": "2026-12-29T14:53:01.320319+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "595df33b7365434bbf97d9a1886c6a9b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c71e7408ed114c31beb00c6fa9e060ac",
+      "title": "《同上一堂课》 20200221 高中语文阅读专题 老人与海 刘志江（北京景山学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c71e7408ed114c31beb00c6fa9e060ac/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3115,
+          "checkedAt": "2026-12-29T02:53:04.467369+00:00",
+          "validUntil": "2026-12-29T14:53:04.467353+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c71e7408ed114c31beb00c6fa9e060ac"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bd7db56a8b3541879ae6fd9b1c58efc1",
+      "title": "《同上一堂课》 20200224 高中语文阅读专题 老人与海（二） 刘志江（北京景山学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bd7db56a8b3541879ae6fd9b1c58efc1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3199,
+          "checkedAt": "2026-12-29T02:53:04.560150+00:00",
+          "validUntil": "2026-12-29T14:53:04.560136+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bd7db56a8b3541879ae6fd9b1c58efc1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d71da31b936f496bb613f48f03a168f5",
+      "title": "《同上一堂课》 20200225 高中语文阅读专题 老人与海（三） 刘志江（北京景山学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d71da31b936f496bb613f48f03a168f5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3196,
+          "checkedAt": "2026-12-29T02:53:04.591451+00:00",
+          "validUntil": "2026-12-29T14:53:04.591435+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d71da31b936f496bb613f48f03a168f5"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6e3f829fa44d46789f07127a2fee196a",
+      "title": "《同上一堂课》 20200226 高中语文阅读专题 三国演义（一） 周欣（清华大学附属中学朝阳学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6e3f829fa44d46789f07127a2fee196a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3183,
+          "checkedAt": "2026-12-29T02:53:05.571056+00:00",
+          "validUntil": "2026-12-29T14:53:05.571038+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6e3f829fa44d46789f07127a2fee196a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ba0b5af851954bb7b3ae25dee0250483",
+      "title": "《同上一堂课》 20200227 高中语文阅读专题 三国演义（二） 周欣（清华大学附属中学朝阳学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ba0b5af851954bb7b3ae25dee0250483/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3134,
+          "checkedAt": "2026-12-29T02:53:07.675998+00:00",
+          "validUntil": "2026-12-29T14:53:07.675979+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ba0b5af851954bb7b3ae25dee0250483"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "18c455a1ea174881a75bbd3dd87e552b",
+      "title": "《同上一堂课》 20200228 高中语文阅读专题 《欧也妮·葛朗台》 周欣（清华大学附属中学朝阳学校）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/18c455a1ea174881a75bbd3dd87e552b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3250,
+          "checkedAt": "2026-12-29T02:53:07.882750+00:00",
+          "validUntil": "2026-12-29T14:53:07.882733+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "18c455a1ea174881a75bbd3dd87e552b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}
