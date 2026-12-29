@@ -3,6 +3,8 @@ import json
 import datetime as dt
 from pathlib import Path
 import tempfile
+import urllib.error
+import urllib.parse
 import unittest
 from unittest.mock import patch
 
@@ -35,6 +37,70 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
                          "https://example.org/teaching.m3u8")
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["resourceId"], guid)
+
+    def test_cctv_pages_and_lessons_follow_pagination_without_total(self):
+        import cctv_education
+        album = {"id": "VIDAelementary", "title": "同上一堂课小学一年级数学"}
+        requested_pages = []
+
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                requested_pages.append(("album", query["id"], query["p"]))
+                if query["p"] == "1":
+                    rows = [{"id": f"VIDAother{number}", "title": "其他公开专题"}
+                            for number in range(50)]
+                    return json.dumps({"data": {"total": 51, "list": rows}}).encode(), url, 1
+                return json.dumps({"data": {"total": 51, "list": [album]}}).encode(), url, 1
+            if url.startswith(cctv_education.LESSONS + "?"):
+                requested_pages.append(("lesson", query["id"], query["p"]))
+                if query["p"] == "1":
+                    rows = [{"guid": f"{number:032x}", "title": "小学一年级下 数学课"}
+                            for number in range(1, 21)]
+                    return json.dumps({"data": {"list": rows}}).encode(), url, 1
+                row = {"guid": f"{21:032x}", "title": "小学一年级下 数学课"}
+                return json.dumps({"data": {"list": [row]}}).encode(), url, 1
+            return json.dumps({"hls_url": "https://example.org/lesson.m3u8"}).encode(), url, 1
+
+        courses, report = cctv_education.collect({
+            "pages": ["PAGEelementary"], "albumPages": 2, "lessonPages": 3,
+        }, fetch)
+        self.assertIn(("album", "PAGEelementary", "2"), requested_pages)
+        self.assertIn(("lesson", "VIDAelementary", "2"), requested_pages)
+        self.assertEqual(report["lessons"], 21)
+        self.assertEqual(len(courses[0]["lessons"]), 21)
+
+    def test_cctv_retries_transient_but_not_authorization_errors(self):
+        import cctv_education
+        album = {"id": "VIDAelementary", "title": "同上一堂课小学一年级数学"}
+        calls = {}
+
+        def fetch(url):
+            calls[url] = calls.get(url, 0) + 1
+            if url.startswith(cctv_education.ALBUMS + "?") and calls[url] == 1:
+                raise TimeoutError("timed out")
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                return json.dumps({"data": {"total": 1, "list": [album]}}).encode(), url, 1
+            if url.startswith(cctv_education.LESSONS + "?"):
+                return json.dumps({"data": {"total": 0, "list": []}}).encode(), url, 1
+            raise AssertionError("No lesson resolver should be requested")
+
+        with patch.object(cctv_education.time, "sleep"):
+            _, report = cctv_education.collect({"pages": ["PAGEelementary"]}, fetch)
+        album_url = next(url for url in calls if url.startswith(cctv_education.ALBUMS))
+        self.assertEqual(calls[album_url], 2)
+        self.assertEqual(report["errors"], [])
+
+        denied_calls = 0
+        def denied(url):
+            nonlocal denied_calls
+            denied_calls += 1
+            raise urllib.error.HTTPError(url, 403, "forbidden", {}, None)
+
+        with patch.object(cctv_education.time, "sleep"):
+            with self.assertRaises(urllib.error.HTTPError):
+                cctv_education.collect({"pages": ["PAGEelementary"]}, denied)
+        self.assertEqual(denied_calls, 1)
 
     def test_public_resolver_retained_only_after_media_verification(self):
         candidate = {"url": "https://example.org/lesson.m3u8",

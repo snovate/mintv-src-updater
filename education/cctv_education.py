@@ -2,35 +2,80 @@
 import concurrent.futures
 import json
 import re
+import time
+import urllib.error
 import urllib.parse
 
 ALBUMS = "https://api.cntv.cn/newVideoset/getVideoAlbumListByPrimaryPageId"
 LESSONS = "https://api.cntv.cn/NewVideo/getVideoListByAlbumIdNew"
 VIDEO = "https://vdn.apps.cntv.cn/api/getHttpVideoInfo.do"
-DEFAULT_PAGE = "PAGEfpnjs3ulee3yz9opTCq7201126"
-SUBJECTS = ("语文", "数学", "英语", "物理", "化学", "生物", "历史", "地理", "政治")
+DEFAULT_PAGES = (
+    "PAGEhYdXU1ZOG9iGaOzbfhr5201126",
+    "PAGEfpnjs3ulee3yz9opTCq7201126",
+)
+ALBUM_PAGE_SIZE = 50
+LESSON_PAGE_SIZE = 20
+SUBJECTS = ("语文", "数学", "英语", "物理", "化学", "生物", "历史", "地理",
+            "政治", "道德与法治", "科学", "音乐", "美术", "信息科技")
+
+
+def _has_more(data, page, page_size, rows):
+    if not rows:
+        return False
+    try:
+        total = int(data.get("total", 0))
+    except (TypeError, ValueError):
+        total = 0
+    if total > 0:
+        return page * page_size < total
+    return len(rows) >= page_size
+
+
+def _retryable(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in (408, 425, 429) or 500 <= error.code < 600
+    if isinstance(error, urllib.error.URLError):
+        reason = error.reason
+        return isinstance(reason, (TimeoutError, OSError)) or "timed out" in str(reason).lower()
+    return isinstance(error, (TimeoutError, OSError))
 
 
 def collect(options, fetch):
     report = {"selected": 0, "collected": 0, "lessons": 0, "errors": []}
 
     def read(endpoint, **fields):
-        body, _, _ = fetch(endpoint + "?" + urllib.parse.urlencode(fields))
-        return json.loads(body)
+        url = endpoint + "?" + urllib.parse.urlencode(fields)
+        for attempt in range(3):
+            try:
+                body, _, _ = fetch(url)
+                return json.loads(body)
+            except Exception as error:
+                if attempt == 2 or not _retryable(error):
+                    raise
+                time.sleep(0.25 * (attempt + 1))
 
     albums = {}
-    for page in options.get("pages", [DEFAULT_PAGE]):
+    pages = options.get("pages", DEFAULT_PAGES)
+    if not isinstance(pages, (list, tuple)):
+        raise ValueError("CCTV education pages must be a list")
+    album_page_limit = max(1, min(int(options.get("albumPages", 10)), 20))
+    for page in pages:
         if not re.fullmatch(r"PAGE[A-Za-z0-9]+", page):
             raise ValueError("Invalid CCTV education page")
-        data = read(ALBUMS, id=page, keyword="", p=1, topv=2, n=50,
-                    serviceId="pcedu", t="json")["data"]
-        for album in data.get("list", []):
-            title = album.get("title", "")
-            subject = next((s for s in SUBJECTS if s in title), "")
-            if "同上一堂课" in title and subject and str(album.get("vip_flag", "0")) == "0":
-                albums[album["id"]] = (album, subject)
+        for album_page in range(1, album_page_limit + 1):
+            data = read(ALBUMS, id=page, keyword="", p=album_page, topv=2, n=ALBUM_PAGE_SIZE,
+                        serviceId="pcedu", t="json")["data"]
+            rows = data.get("list", [])
+            for album in rows:
+                title = album.get("title", "")
+                subject = next((s for s in SUBJECTS if s in title), "")
+                if ("同上一堂课" in title and subject
+                        and str(album.get("vip_flag", "0")) == "0"):
+                    albums[album["id"]] = (album, subject)
+            if not _has_more(data, album_page, ALBUM_PAGE_SIZE, rows):
+                break
 
-    selected = list(albums.values())[:max(1, min(int(options.get("maxAlbums", 8)), 32))]
+    selected = list(albums.values())[:max(1, min(int(options.get("maxAlbums", 64)), 64))]
     report["selected"] = len(selected)
 
     def album_courses(item):
@@ -38,8 +83,10 @@ def collect(options, fetch):
         if not re.fullmatch(r"VIDA[A-Za-z0-9]+", album["id"]):
             raise ValueError("Invalid CCTV education album")
         groups = {}
-        for page in range(1, max(1, min(int(options.get("lessonPages", 2)), 10)) + 1):
-            data = read(LESSONS, id=album["id"], serviceId="pcedu", p=page, n=20)["data"]
+        lesson_page_limit = max(1, min(int(options.get("lessonPages", 10)), 10))
+        for page in range(1, lesson_page_limit + 1):
+            data = read(LESSONS, id=album["id"], serviceId="pcedu", p=page,
+                        n=LESSON_PAGE_SIZE)["data"]
             rows = data.get("list", [])
             for row in rows:
                 if str(row.get("vip_flag", "0")) != "0":
@@ -77,7 +124,7 @@ def collect(options, fetch):
                 except Exception as error:
                     lesson["discoveryErrors"] = [str(error)]
                 groups[key]["lessons"].append(lesson)
-            if not rows or page * 20 >= int(data.get("total", 0)):
+            if not _has_more(data, page, LESSON_PAGE_SIZE, rows):
                 break
         return list(groups.values())
 

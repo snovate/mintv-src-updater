@@ -51,10 +51,17 @@ and catalog. An empty playable list reports the matching metadata count rather
 than presenting metadata-only records as playable courses.
 
 `cctvEducation` enables an independent public teaching-video collector for the
-CCTV education "同上一堂课" albums. It reads album/lesson metadata and the
-explicit public HLS field, skips VIP lessons and applies the same publication
-probe as other sources. Limits: maxAlbums (default 8), lessonPages (default 2,
-20 lessons per page). These are historical teaching broadcasts; original
-publication dates are preserved in publishedAt. No current academic year,
-textbook edition, regional assignment or comprehensive syllabus coverage is
-inferred. This collector does not import or modify the television pipeline.
+CCTV education "同上一堂课" albums. The configured public pages include the
+primary-school page and the middle/high-school page. Album and lesson lists are
+paginated using their reported totals, with a full-page fallback when a total
+is absent. Transient timeouts, rate limits and server errors receive at most
+two short retries; authorization and other permanent HTTP errors are not
+retried. The collector reads explicit public HLS fields, skips VIP entries and
+applies the same publication probe as other sources.
+
+Collection is bounded by `maxAlbums` (default 64, hard limit 64),
+`albumPages` (default 10, hard limit 20) and `lessonPages` (default 10, hard
+limit 10; 20 lessons per page). These are historical teaching broadcasts;
+original publication dates are preserved in `publishedAt`. No current academic
+year, textbook edition, regional assignment or comprehensive syllabus coverage
+is inferred. This collector does not import or modify the television pipeline.
