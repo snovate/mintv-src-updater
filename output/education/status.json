@@ -1,7 +1,40 @@
 {
-  "checkedAt": "2026-12-30T03:08:17.374528+00:00",
-  "courses": 2916,
-  "failures": [],
+  "checkedAt": "2026-12-30T03:24:39.138554+00:00",
+  "courses": 2934,
+  "failures": [
+    {
+      "catalog": "smartedu-public-index",
+      "error": "Public discovery incomplete",
+      "errorCount": 0,
+      "paginationTruncated": false,
+      "budgetExhausted": false,
+      "linkLimitReached": true
+    },
+    {
+      "catalog": "cetv-public",
+      "error": "Public discovery incomplete",
+      "errorCount": 1,
+      "paginationTruncated": false,
+      "budgetExhausted": false,
+      "linkLimitReached": false
+    },
+    {
+      "catalog": "registry-cetv-public",
+      "error": "Public discovery incomplete",
+      "errorCount": 1,
+      "paginationTruncated": false,
+      "budgetExhausted": false,
+      "linkLimitReached": false
+    },
+    {
+      "catalog": "registry-pep-textbooks",
+      "error": "Public discovery incomplete",
+      "errorCount": 1,
+      "paginationTruncated": false,
+      "budgetExhausted": false,
+      "linkLimitReached": false
+    }
+  ],
   "discovery": {
     "cctvEducation": {
       "selected": 26,
@@ -22,6 +55,9 @@
         "PAGEp5snGzxx5hXIrGnD0b2B220525",
         "PAGEIzkdGcMBEmz5CenuVOci201126"
       ],
+      "discoveredCatalogPages": [
+        "https://edu.cctv.com/ykt/ykt2024/index.shtml"
+      ],
       "albumPaginationTruncated": [],
       "catalogDiscovery": {
         "teachingLinks": 26,
@@ -33,26 +69,75 @@
       "requestedAlbumsNotDiscovered": [],
       "discoveredAlbums": 26,
       "albumLimitTruncated": false,
+      "selectedAlbumIds": [
+        "VIDA0iz1qxJ6UTZNh8s2nqw1200227",
+        "VIDA4DqEdssZBtCbABBm9j9Y200227",
+        "VIDA4KzITQfduw2wlXcULiUm200227",
+        "VIDA7jPxHM4hUvYsKDep0eHf200213",
+        "VIDA8woZNDZGD1Q06LCYzzMr200213",
+        "VIDA9A556noAucUJZjffy2n2200217",
+        "VIDAAn2jnH0qPJMstdFA2TTO200217",
+        "VIDABWEGjCb9mlGLvmUCstdt200227",
+        "VIDAD8ak5f1zHTuTsoIr6X5B200226",
+        "VIDAGX4QuKdiZhZO3b4h4HV2200226",
+        "VIDAGx5LMDX6KgLAM5LTzwOg200227",
+        "VIDAJabA3yBHc9rqDmmRxnJW200213",
+        "VIDAO3vl9ESbQguQWRtX63ob200218",
+        "VIDAOWdINScb60323zQNVPPC200227",
+        "VIDARPhEpDuwEl5dbbENxe4p200227",
+        "VIDAS1ZwHV9RLXmtEZGtkDXa200218",
+        "VIDAW2xqgVUx4jOnfzp4tALB200213",
+        "VIDAXyklzyURzfJiODTYtIB3200227",
+        "VIDAYcClpdCKUQKj60gNShP3200227",
+        "VIDAeCbwtLEFPycS88MUgLUK200226",
+        "VIDAg9seZlaiOYKLtwGfnyP9200209",
+        "VIDAoKaCQWtZLVj7A0oUCzEF200217",
+        "VIDAp45RO4sTfdrQ0lxylWL3200213",
+        "VIDArS3fmq9tMDgtVnsXeQyP200227",
+        "VIDAtruvCgY32krdtQMNWzF9200213",
+        "VIDAu4qg2dLoAFABDKWIl5pe200227"
+      ],
       "lessonPaginationTruncated": []
     },
+    "backfillExecution": {
+      "reopenedCourses": [
+        "smartedu:0116df06-8067-4aea-b891-e900259e2cb1",
+        "smartedu:02cb3780-847c-4663-8035-883ada3bb03b",
+        "smartedu:02fce1e2-7fee-48f6-8a76-307239018dee",
+        "smartedu:05aabc26-38c9-442e-ad54-9ce98032e6d8"
+      ],
+      "unsupportedCourses": [],
+      "remainingCompletedCourses": 188
+    },
     "moduleVersion": 57461745,
-    "parserRevision": "public-detail-2",
+    "parserRevision": "public-detail-4",
     "eligible": 2832,
     "selected": 64,
     "collected": 64,
     "metadata": 2832,
-    "remaining": 2344,
+    "completed": 64,
+    "incomplete": 0,
+    "failed": 0,
+    "remaining": 2768,
     "errors": [],
+    "detailOutcomes": {
+      "catalogCandidates": 0,
+      "publicDetailCandidates": 0,
+      "noExplicitPublicMedia": 0,
+      "protected": 1406,
+      "deferred": 0,
+      "detailFailures": 0
+    },
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
-  "playableLessons": 793,
+  "playableLessons": 795,
   "mediaDiagnostics": {
-    "protected-media": 3305,
-    "legacy-unclassified": 5743,
+    "protected-media": 2585,
+    "legacy-unclassified": 5996,
     "no-public-media": 2828,
     "access-restricted": 107,
     "probe-inconclusive": 2,
-    "verified": 793,
+    "verified": 795,
     "verification-expired": 25
   },
   "publication": "ready",

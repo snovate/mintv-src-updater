@@ -1,0 +1,199 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b099d1fa792b48ab8135fe3292d02c41",
+      "title": "《同上一堂课》 20200901 小学六年级 数学 高辉（北京市西城区奋斗小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDEHtyeIQ2wUEgMpWZ651zI200901.shtml",
+      "publishedAt": "2020-09-01 15:53:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b099d1fa792b48ab8135fe3292d02c41/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3489,
+          "checkedAt": "2026-12-29T21:43:36.385067+00:00",
+          "validUntil": "2026-12-30T09:43:36.385054+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b099d1fa792b48ab8135fe3292d02c41"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "14f1324750234e97b96e4c7152f6e988",
+      "title": "《同上一堂课》 20200902 小学六年级 数学 吴剑（北京小学广内分校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDERXRwatqS9xq40ZJkbkxh200902.shtml",
+      "publishedAt": "2020-09-02 15:00:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/14f1324750234e97b96e4c7152f6e988/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3322,
+          "checkedAt": "2026-12-29T21:43:36.218607+00:00",
+          "validUntil": "2026-12-30T09:43:36.218588+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "14f1324750234e97b96e4c7152f6e988"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23cef0a1a7a2425ab5e39fdb761b0c8c",
+      "title": "《同上一堂课》 20200904 小学六年级 数学 陈珣（湖北省武昌实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDE0p79sMKK2vLdcC4dOYVM200904.shtml",
+      "publishedAt": "2020-09-04 09:49:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/23cef0a1a7a2425ab5e39fdb761b0c8c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3352,
+          "checkedAt": "2026-12-29T21:43:36.253582+00:00",
+          "validUntil": "2026-12-30T09:43:36.253569+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "23cef0a1a7a2425ab5e39fdb761b0c8c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "42cfec23873e460cb21ac2c4057842f8",
+      "title": "《同上一堂课》 20200904 小学六年级 数学 施刘霞（清华大学附属中学上地小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDEB2Gof7APDEFFiJ32WIz5200904.shtml",
+      "publishedAt": "2020-09-04 09:50:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/42cfec23873e460cb21ac2c4057842f8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3576,
+          "checkedAt": "2026-12-29T21:43:36.474423+00:00",
+          "validUntil": "2026-12-30T09:43:36.474410+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "42cfec23873e460cb21ac2c4057842f8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ece556f5127749f39c23f2f02a6c8cf1",
+      "title": "《同上一堂课》 20200904 小学六年级 数学 李萌（北京市第一六一中学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDESv0Z2HJVNT2QuhMhDhrD200904.shtml",
+      "publishedAt": "2020-09-04 17:30:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ece556f5127749f39c23f2f02a6c8cf1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3432,
+          "checkedAt": "2026-12-29T21:43:39.769333+00:00",
+          "validUntil": "2026-12-30T09:43:39.769315+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ece556f5127749f39c23f2f02a6c8cf1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5651c8db6bad47b592e8e5b4696f1962",
+      "title": "《同上一堂课》 20200908 六年级 数学 王婕（北京第一实验小学前门分校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEnrQSC7xrMY1Wtg6V4iKX200908.shtml",
+      "publishedAt": "2020-09-08 23:44:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5651c8db6bad47b592e8e5b4696f1962/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3430,
+          "checkedAt": "2026-12-29T21:43:39.818096+00:00",
+          "validUntil": "2026-12-30T09:43:39.818082+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5651c8db6bad47b592e8e5b4696f1962"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

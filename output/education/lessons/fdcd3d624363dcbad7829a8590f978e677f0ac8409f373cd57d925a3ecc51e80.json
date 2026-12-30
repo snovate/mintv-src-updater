@@ -1,0 +1,135 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "9d767e6f8bd843f0a8b64780cee383bc",
+      "title": "《同上一堂课》 20200902 小学六年级 英语 王欢（北京市海淀区上地实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEsSZeJUvl1xPQ5Ma3hQFA200902.shtml",
+      "publishedAt": "2020-09-02 15:03:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9d767e6f8bd843f0a8b64780cee383bc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3451,
+          "checkedAt": "2026-12-29T21:51:02.072926+00:00",
+          "validUntil": "2026-12-30T09:51:02.072907+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9d767e6f8bd843f0a8b64780cee383bc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "75adec436d664752907ef0a85c3ff3f0",
+      "title": "《同上一堂课》 20200903 小学六年级 英语 杨瑞欢（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/03/VIDEoveRGQG0DXOgidZRUpqF200903.shtml",
+      "publishedAt": "2020-09-03 15:42:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/75adec436d664752907ef0a85c3ff3f0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3331,
+          "checkedAt": "2026-12-29T21:51:01.924116+00:00",
+          "validUntil": "2026-12-30T09:51:01.924096+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "75adec436d664752907ef0a85c3ff3f0"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "888c27fee7694e0d8560fcf99cbc20f9",
+      "title": "《同上一堂课·名师课堂》 20200904 小学六年级 英语 崔岑岑（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDEGvd5xVnRwzgrMh1vFpdT200904.shtml",
+      "publishedAt": "2020-09-04 10:09:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/888c27fee7694e0d8560fcf99cbc20f9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3375,
+          "checkedAt": "2026-12-29T21:51:01.989420+00:00",
+          "validUntil": "2026-12-30T09:51:01.989398+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "888c27fee7694e0d8560fcf99cbc20f9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1ac182359dfe4d4ba570a8483bc640f2",
+      "title": "《同上一堂课》 20200908 六年级 英语 杨瑞欢（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEQYxlZjxtSPe10C3Ev703200908.shtml",
+      "publishedAt": "2020-09-08 23:27:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1ac182359dfe4d4ba570a8483bc640f2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3413,
+          "checkedAt": "2026-12-29T21:51:02.026404+00:00",
+          "validUntil": "2026-12-30T09:51:02.026390+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1ac182359dfe4d4ba570a8483bc640f2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}
