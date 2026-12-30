@@ -1,0 +1,89 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4922eaa4980047dab750bf837e0b2225",
+      "title": "《同上一堂课·名师课堂》 20200703 小学五年级上册 数学 井兰娟（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/03/VIDEqD63F7cYtcb52JzxmWiz200703.shtml",
+      "publishedAt": "2020-07-03 13:09:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4922eaa4980047dab750bf837e0b2225/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3374,
+          "checkedAt": "2026-12-30T10:39:18.840391+00:00",
+          "validUntil": "2026-12-30T22:39:18.840377+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4922eaa4980047dab750bf837e0b2225"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0
+    },
+    {
+      "id": "5095a2556c6448a297da283cbc301914",
+      "title": "《同上一堂课·名师课堂》 20200703 小学五年级上册 数学 刘大鹏（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/03/VIDEJZamRPgixEiVgA9m6Iuu200703.shtml",
+      "publishedAt": "2020-07-03 13:12:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5095a2556c6448a297da283cbc301914/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4551,
+          "checkedAt": "2026-12-30T10:39:20.019153+00:00",
+          "validUntil": "2026-12-30T22:39:20.019138+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5095a2556c6448a297da283cbc301914"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1
+    },
+    {
+      "id": "d357756fc2c944ee851c6683f1253c6f",
+      "title": "《同上一堂课·名师课堂》 20200827 小学五年级上册 数学 黄惟袆（上海市黄浦区卢湾一中心小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/27/VIDEqMHfrwHnB7LXvq5ZRKHi200827.shtml",
+      "publishedAt": "2020-08-27 11:09:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d357756fc2c944ee851c6683f1253c6f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3604,
+          "checkedAt": "2026-12-30T10:39:19.073408+00:00",
+          "validUntil": "2026-12-30T22:39:19.073394+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d357756fc2c944ee851c6683f1253c6f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2
+    }
+  ]
+}

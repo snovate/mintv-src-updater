@@ -1,0 +1,33 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e4681a808d4d4a808470f87544458528",
+      "title": "《同上一堂课》 20200909 人美版二年级美术《小花猫在睡觉》 郝岩（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/10/VIDECU6OtC1KjIqVpIEK3sWD200910.shtml",
+      "publishedAt": "2020-09-10 02:53:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e4681a808d4d4a808470f87544458528/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4878,
+          "checkedAt": "2026-12-30T03:24:28.251819+00:00",
+          "validUntil": "2026-12-30T15:24:28.251800+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e4681a808d4d4a808470f87544458528"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0
+    }
+  ]
+}
