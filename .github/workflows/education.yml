@@ -70,6 +70,7 @@ jobs:
           name: education-diagnostics
           path: |
             output/education/status.json
+            output/education/playable-delta.json
             output/education/coverage.json
             output/education/coverage-audit.json
             output/education/backfill-jobs.json

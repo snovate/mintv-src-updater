@@ -47,7 +47,7 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
     if not leaves:
         raise ValueError("Textbook evidence contains no curriculum leaves")
     by_node = {row["id"]: row for row in leaves}
-    seen = set()
+    seen, rejected = set(), []
     for resource in resources:
         key = resource["id"]
         if not key or key in seen:
@@ -61,9 +61,13 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
             continue
         if ident not in resource.get("teachmeterial_ids", []):
             raise ValueError("Foreign textbook video resource")
-        for chapter in dict.fromkeys(resource.get("chapter_ids", [])):
-            if chapter not in nodes:
-                raise ValueError("Resource refers to a foreign curriculum node")
+        chapters = list(dict.fromkeys(resource.get("chapter_ids", [])))
+        foreign = [chapter for chapter in chapters if chapter not in nodes]
+        if foreign:
+            rejected.append({"id": key, "reason": "foreign-curriculum-node",
+                             "chapterIds": chapters, "foreignChapterIds": foreign})
+            continue
+        for chapter in chapters:
             if chapter in by_node:
                 by_node[chapter]["resourceRefs"].append(
                     {"course": course["id"], "lesson": key})
@@ -76,6 +80,7 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
         "resourceEvidenceUrl": resources_url,
         "resourceEvidenceSha256": hashes["resources"],
         "denominator": "Official tree leaf nodes, not school timetable periods",
+        "rejectedResources": rejected,
         "lessons": leaves,
     }
 
@@ -111,6 +116,7 @@ def record_bundle(course, tree, tree_url, tree_hash, manifest_url, manifest_hash
         if merged is None:
             merged = book
         else:
+            merged["rejectedResources"].extend(book["rejectedResources"])
             for target, source in zip(merged["lessons"], book["lessons"]):
                 target["resourceRefs"].extend(source["resourceRefs"])
     merged.pop("resourceEvidenceUrl")

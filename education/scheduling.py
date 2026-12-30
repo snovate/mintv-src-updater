@@ -63,6 +63,10 @@ def activate_backfill(checkpoint, jobs, limit=4):
 def select_batch(pairs, attempts, batch, coverage=None):
     coverage = coverage or {}
     grades = coverage.get("grades") or {}
+    cells = {}
+    for cell in coverage.get("classificationCells") or []:
+        key = tuple(cell.get(field, "") for field in ("grade", "subject", "edition", "term"))
+        cells[key] = cells.get(key, 0) + cell.get("uniquePlayableVideos", 0)
     gaps = {}
     for gap in coverage.get("gaps") or []:
         if gap.get("course"):
@@ -77,9 +81,14 @@ def select_batch(pairs, attempts, batch, coverage=None):
 
     def priority(pair):
         ident = pair[0]["id"]
+        tags = pair[1]
+        key = (grade(pair), tags.get("zxxxk", "未标注学科"),
+               tags.get("zxxbb", "未标注版本"), tags.get("zxxcc", "未标注册次"))
         # Expiring successful routes retain priority. Untouched records then
         # precede failures, even where the failed record has more missing nodes.
-        return (attempts.get(ident, 0), -gaps.get("smartedu:" + ident, 0))
+        attempt = attempts.get(ident, 0)
+        return (min(attempt, 0), bool(attempt > 0), cells.get(key, 0),
+                -gaps.get("smartedu:" + ident, 0), max(attempt, 0))
 
     buckets = {}
     for pair in sorted(pairs, key=priority):

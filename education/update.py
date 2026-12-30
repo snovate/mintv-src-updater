@@ -411,6 +411,9 @@ def publish_locked(config, output):
     staged = output / "catalog-state.json"
     accumulated = json.loads(staged.read_text(encoding="utf-8")) if staged.exists() else {}
     old = json.loads(index.read_text(encoding="utf-8")) if index.exists() else {}
+    from playable_catalog import inventory, project, difference
+    before_playable = inventory(old.get("courses", []), output, _media_is_fresh,
+                                include_expired=True)
     existing = {**accumulated, **{c["id"]: c for c in old.get("courses", [])}}
 
     def previous_lessons(course_id):
@@ -709,6 +712,13 @@ def publish_locked(config, output):
                 default="")
     accumulated.update({c["id"]: c for c in courses})
     atomic(staged, accumulated)
+    audit_input_courses = list(courses)
+    courses, excluded = project(courses, output, _media_is_fresh, atomic)
+    atomic(output / "playable-delta.json", {
+        "generatedAt": now().isoformat(),
+        **difference(before_playable, inventory(courses, output, _media_is_fresh)),
+        "excluded": excluded,
+    })
     coverage, diagnostics = {}, {}
     for course in courses:
         key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject", "edition", "term"))
@@ -724,11 +734,15 @@ def publish_locked(config, output):
     atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
     from coverage_audit import summarize, backfill_jobs
     baseline_path = Path(__file__).with_name("textbook-baseline.json")
-    baseline = json.loads(baseline_path.read_text(encoding="utf-8"))
+    baseline = (json.loads(baseline_path.read_text(encoding="utf-8"))
+                if config.get("textbookAudit", False) else {"textbooks": []})
     documents, audit_courses = {}, []
-    for course in courses:
+    for course in audit_input_courses:
         document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
-        documents[course["id"]] = document["lessons"]
+        documents[course["id"]] = [
+            {**lesson, "media": [media for media in lesson.get("media", [])
+                                if _media_is_fresh(media, margin_minutes=0)]}
+            for lesson in document["lessons"]]
         audit_courses.append({**course, "curriculum": document.get("curriculum", []),
                               "curriculumEvidence": document.get("curriculumEvidence", "")})
     audit = summarize(audit_courses, documents, baseline, allow_absent_courses=True)
@@ -740,12 +754,13 @@ def publish_locked(config, output):
     atomic(output / "backfill-jobs.json", {"generatedAt": generated_at,
                                          "jobs": backfill_jobs(audit_courses, audit)})
     playable_lessons = sum(c["playableCount"] for c in courses)
-    publication = "ready" if playable_lessons else "ready-no-playable"
+    publication = "ready" if playable_lessons else "ready-empty"
     atomic(output / "status.json", {"checkedAt": now().isoformat(), "courses": len(courses), "failures": failures,
                                    "discovery": discovery, "playableLessons": playable_lessons,
                                    "mediaDiagnostics": diagnostics,
                                    "publication": publication,
-                                   "playableRequirement": "media is verified when present; metadata remains publishable"})
+                                   "excluded": excluded,
+                                   "playableRequirement": "only current verified media; framework remains independent"})
     if index.exists():
         atomic(output / "education.previous.json", old)
     courses.sort(key=lambda c: (-c["playableCount"], c["title"]))

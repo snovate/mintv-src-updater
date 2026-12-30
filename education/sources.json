@@ -11,7 +11,8 @@
     "lessonPages": 10
   },
   "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 64, "detailRequestsPerCourse": 512, "includeMetadata": true},
-  "requirePlayable": false,
+  "requirePlayable": true,
+  "textbookAudit": false,
   "retainDays": 7,
   "sourceInventory": {"enabled": true, "maxSourcesPerRun": 2},
   "publicDiscovery": {

@@ -71,11 +71,19 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(result["lessons"][1]["resourceRefs"], [])
         self.assertNotIn("schoolYear", result)
         for bad in ([resource, resource],
-                    [{**resource, "teachmeterial_ids": ["other"]}],
-                    [{**resource, "chapter_ids": ["other"]}]):
+                    [{**resource, "teachmeterial_ids": ["other"]}]):
             with self.assertRaises(ValueError):
                 record(book, tree, bad, tree_url, resources_url,
                        {"tree": "a" * 64, "resources": "b" * 64})
+        quarantined = record(
+            book, tree, [resource, {**resource, "id": "bad",
+                                  "chapter_ids": ["a", "other"]}],
+            tree_url, resources_url, {"tree": "a" * 64, "resources": "b" * 64})
+        self.assertEqual(quarantined["lessons"][0]["resourceRefs"],
+                         [{"course": "smartedu:book", "lesson": "r"}])
+        self.assertEqual(quarantined["rejectedResources"], [{
+            "id": "bad", "reason": "foreign-curriculum-node",
+            "chapterIds": ["a", "other"], "foreignChapterIds": ["other"]}])
         with self.assertRaises(ValueError):
             record(book, tree, [resource], tree_url.replace("book.json", "other.json"),
                    resources_url, {"tree": "a" * 64, "resources": "b" * 64})
@@ -1012,8 +1020,8 @@ class EducationTests(unittest.TestCase):
             document = json.loads((output / row["lessonsUrl"]).read_text(encoding="utf-8"))
             self.assertEqual(row["playableCount"], 1)
             self.assertEqual(row["playableUntil"], media["validUntil"])
-            self.assertEqual(document["lessons"][0]["diagnosticCode"], "verified")
-            self.assertEqual(document["lessons"][0]["reason"], "")
+            self.assertEqual(document["lessons"][0]["status"], "available")
+            self.assertNotIn("reason", document["lessons"][0])
             self.assertEqual(document["lessons"][0]["media"][0]["url"], media["url"])
             self.assertEqual(document["lessons"][0]["media"][0]["reviewedAlternative"]["course"],
                              first["id"])
@@ -1022,12 +1030,7 @@ class EducationTests(unittest.TestCase):
                         {**second, "discoveryOnly": True}]
             module.publish({"courses": retained}, output)
             updated = json.loads((output / "education.json").read_text(encoding="utf-8"))
-            row = next(course for course in updated["courses"] if course["id"] == "alternative")
-            document = json.loads((output / row["lessonsUrl"]).read_text(encoding="utf-8"))
-            self.assertEqual(row["playableCount"], 0)
-            self.assertEqual(row["playableUntil"], "")
-            self.assertEqual(document["lessons"][0]["media"], [])
-            self.assertEqual(document["lessons"][0]["status"], "unavailable")
+            self.assertFalse(any(course["id"] == "alternative" for course in updated["courses"]))
             probe.assert_called_once()
 
     def test_reviewed_alternatives_do_not_propagate_through_other_mappings(self):
@@ -1177,6 +1180,22 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(select_batch(pairs, {"seven-b": 123}, 1, coverage)[0][0]["id"],
                          "seven-a")
         self.assertEqual(select_batch(pairs, {"one": -1}, 1, coverage)[0][0]["id"], "one")
+
+    def test_gap_scheduler_prioritizes_uncovered_subject_and_volume_without_starvation(self):
+        from scheduling import select_batch
+        pairs = [({"id": ident}, {"zxxnj": "七年级", "zxxxk": subject,
+                                  "zxxbb": "人教版", "zxxcc": term})
+                 for ident, subject, term in [
+                     ("covered", "数学", "上册"), ("gap", "数学", "下册"),
+                     ("other", "语文", "上册")]]
+        coverage = {"classificationCells": [
+            {"grade": "七年级", "subject": "数学", "edition": "人教版",
+             "term": "上册", "uniquePlayableVideos": 20}]}
+        self.assertEqual(select_batch(pairs, {}, 1, coverage)[0][0]["id"], "gap")
+        self.assertEqual(select_batch(pairs, {"gap": 12}, 1, coverage)[0][0]["id"],
+                         "other")
+        self.assertEqual({p[0]["id"] for p in select_batch(pairs, {}, 3, coverage)},
+                         {"covered", "gap", "other"})
 
     def test_reviewed_matches_reject_conflicting_optional_classification(self):
         from matching import associate
@@ -1639,10 +1658,9 @@ class EducationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             module.publish({"courses": [{**self.course(), "lessons": [],
                                         "discoveryOnly": True}]}, Path(root))
-            row = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))["courses"][0]
-            self.assertEqual(row["discoveryStatus"], "metadata-only")
-            self.assertEqual(row["playableCount"], 0)
-            self.assertEqual(row["lessonCount"], 0)
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["courses"], [])
+            self.assertTrue(index["schoolYears"])
 
     def test_smartedu_enumerates_metadata_outside_detail_batch(self):
         from smartedu import collect, BASE
@@ -1734,11 +1752,7 @@ class EducationTests(unittest.TestCase):
                 with patch.object(module, "fetch", side_effect=TimeoutError("timeout")):
                     module.publish({"courses": [other], "catalogs": ["https://example.org/offline"]}, output)
             index = json.loads((output / "education.json").read_text(encoding="utf-8"))
-            course = next(row for row in index["courses"] if row["id"] == "math1")
-            self.assertEqual(course["playableCount"], 0)
-            lesson = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))["lessons"][0]
-            self.assertEqual(lesson["media"], [])
-            self.assertEqual(lesson["diagnosticCode"], "verification-expired")
+            self.assertEqual(index["courses"], [])
 
     def test_expiring_success_is_prioritized_for_refresh(self):
         with tempfile.TemporaryDirectory() as root:
@@ -1780,14 +1794,15 @@ class EducationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             module.validate_url("http://127.0.0.1/a")
 
-    def test_zero_playable_publishes_metadata_without_media(self):
+    def test_zero_playable_publishes_framework_without_courses(self):
         with tempfile.TemporaryDirectory() as root:
             path = Path(root)
             with patch.object(module, "probe", side_effect=ValueError("unavailable")):
                 module.publish({"courses": [self.course()], "requirePlayable": True}, path)
             self.assertTrue((path / "education.json").exists())
             self.assertTrue((path / "catalog-state.json").exists())
-            self.assertEqual(json.loads((path / "status.json").read_text())["publication"], "ready-no-playable")
+            self.assertEqual(json.loads((path / "status.json").read_text())["publication"], "ready-empty")
+            self.assertEqual(json.loads((path / "education.json").read_text(encoding="utf-8"))["courses"], [])
 
     def test_year_needs_evidence(self):
         with tempfile.TemporaryDirectory() as root:
@@ -1806,7 +1821,7 @@ class EducationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=ValueError("HTTP 403")):
             module.publish({"courses": [self.course()]}, Path(root))
             index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
-            self.assertEqual(index["courses"][0]["playableCount"], 0)
+            self.assertEqual(index["courses"], [])
 
     def test_hls_key_cannot_be_hidden_by_later_none(self):
         text = b'#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="key"\n#EXT-X-KEY:METHOD=NONE\nseg.ts'
@@ -2083,8 +2098,34 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(row["playableCount"], 1)
             course["sourceRevision"] = "two"
             module.publish({"courses": [course]}, output)
-            row = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
-            self.assertEqual(row["playableCount"], 0)
+            self.assertEqual(json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"], [])
+
+    def test_playable_projection_excludes_empty_lessons_and_separates_route_updates(self):
+        media = {"url": "https://example.org/a.mp4", "latencyMs": 5,
+                 "verification": "bounded-video-frame", "checkedAt": module.now().isoformat(),
+                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value=media):
+            output = Path(root)
+            course = self.course()
+            course["lessons"].append({"id": "empty", "title": "Empty", "candidates": []})
+            module.publish({"courses": [course]}, output)
+            index = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            row = index["courses"][0]
+            self.assertEqual(row["lessonCount"], 1)
+            document = json.loads((output / row["lessonsUrl"]).read_text(encoding="utf-8"))
+            self.assertEqual([lesson["id"] for lesson in document["lessons"]], ["one"])
+            self.assertNotIn("curriculum", document)
+            delta = json.loads((output / "playable-delta.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(delta["added"]), 1)
+            module.publish({"courses": [course]}, output)
+            delta = json.loads((output / "playable-delta.json").read_text(encoding="utf-8"))
+            self.assertEqual(delta["added"], [])
+        from playable_catalog import difference
+        before = {"key": {"course": "a", "lesson": "b", "routes": ["old"]}}
+        after = {"key": {"course": "a", "lesson": "b", "routes": ["new"]}}
+        delta = difference(before, after)
+        self.assertEqual(delta["added"], [])
+        self.assertEqual(len(delta["routeUpdated"]), 1)
 
     def test_completed_empty_public_detail_is_not_misreported_as_deferred(self):
         from smartedu import collect, BASE
