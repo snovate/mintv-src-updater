@@ -16,6 +16,107 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_snapshot_rejects_outside_and_missing_directory(self):
+        from pipeline import document, validate
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            with self.assertRaises(ValueError):
+                document(root, "../outside.json")
+            module.atomic(root / "education.json",
+                          {"courses": [], "directory": "../outside.json"})
+            with self.assertRaises(ValueError):
+                validate(root)
+            module.atomic(root / "education.json",
+                          {"courses": [], "directory": "directories/missing.json"})
+            with self.assertRaises(FileNotFoundError):
+                validate(root)
+
+    def test_expired_prior_media_is_recorded_as_removed_not_new(self):
+        from playable_catalog import inventory, difference
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            media = {"url": "https://example.org/video.mp4",
+                     "verification": "bounded-video-frame",
+                     "checkedAt": (module.now() - dt.timedelta(hours=2)).isoformat(),
+                     "validUntil": (module.now() - dt.timedelta(hours=1)).isoformat()}
+            module.atomic(root / "lessons" / "old.json",
+                          {"lessons": [{"id": "one", "title": "Old", "media": [media]}]})
+            courses = [{"id": "course", "lessonsUrl": "lessons/old.json"}]
+            before = inventory(courses, root, module._media_is_fresh, include_expired=True)
+            after = inventory(courses, root, module._media_is_fresh)
+            delta = difference(before, after)
+            self.assertEqual(len(delta["removed"]), 1)
+            self.assertEqual(delta["added"], [])
+
+    def test_pipeline_migrates_legacy_state_and_removes_public_diagnostics(self):
+        from pipeline import run
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            output, runtime = root / "public", root / "runtime"
+            media = {"url": "https://example.org/video.mp4", "latencyMs": 1,
+                     "verification": "bounded-video-frame",
+                     "checkedAt": module.now().isoformat(),
+                     "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+            with patch.object(module, "probe", return_value=media):
+                module.publish({"courses": [self.course()]}, output)
+            with patch("update.probe", return_value=media):
+                run({"courses": [self.course()]}, output, runtime)
+            self.assertTrue((runtime / "migration-backup" / "catalog-state.json").exists())
+            self.assertFalse((output / "catalog-state.json").exists())
+            for path in output.rglob("*.json"):
+                payload = json.loads(path.read_text(encoding="utf-8"))
+                self.assertNotIn("curriculum", payload)
+                for lesson in payload.get("lessons", []):
+                    self.assertNotIn("probeErrors", lesson)
+
+    def test_pipeline_keeps_runtime_private_and_retains_snapshot_on_failure(self):
+        from pipeline import run, validate
+        with tempfile.TemporaryDirectory() as root:
+            output, runtime = Path(root) / "public", Path(root) / "runtime"
+            media = {"url": "https://example.org/video.mp4", "latencyMs": 1,
+                     "verification": "bounded-video-frame",
+                     "checkedAt": module.now().isoformat(),
+                     "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+            with patch("update.probe", return_value=media):
+                # pipeline imports the ordinary update module, not this test's alias.
+                self.assertEqual(run({"courses": [self.course()]}, output, runtime), 1)
+            index = validate(output)
+            self.assertTrue((output / index["directory"]).is_file())
+            self.assertEqual(len(index["courses"]), 1)
+            self.assertTrue((runtime / "collector" / "catalog-state.json").exists())
+            self.assertFalse((output / "catalog-state.json").exists())
+            self.assertFalse((output / "status.json").exists())
+            previous = (output / "education.json").read_bytes()
+            with patch("pipeline.publish", side_effect=ValueError("failed")):
+                with self.assertRaises(ValueError):
+                    run({}, output, runtime)
+            self.assertEqual(previous, (output / "education.json").read_bytes())
+            with self.assertRaises(ValueError):
+                run({}, output, output / "runtime")
+
+    def test_textbook_rebuild_initializes_without_local_index(self):
+        from textbook_task import rebuild, BASE
+        ident = "00000000-0000-0000-0000-000000000001"
+        shard = BASE + "/catalog.json"
+        rows = [{"id": ident, "title": "Book", "status": "ONLINE",
+                 "update_time": "one",
+                 "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}]
+        def transport(url):
+            return json.dumps({"urls": [shard]} if url.endswith("data_version.json")
+                              else rows).encode(), url, 1
+        calls = []
+        def collector(course, evidence, refresh, fetch):
+            calls.append(course["id"])
+            return {**course, "lessons": [{"id": "chapter", "title": "One"}]}
+        with tempfile.TemporaryDirectory() as root:
+            runtime = Path(root)
+            report = rebuild(runtime, transport=transport, collector=collector)
+            self.assertEqual(report["completedThisRun"], 1)
+            self.assertTrue((runtime / "audit" / "textbook-baseline.json").exists())
+            self.assertEqual(rebuild(runtime, transport=transport,
+                                     collector=collector)["selected"], 0)
+            self.assertEqual(len(calls), 1)
+
     def test_textbook_bundle_requires_all_shards_and_rejects_duplicate_resources(self):
         from record_textbook import record_bundle
         course = {**self.course(), "id": "smartedu:book"}

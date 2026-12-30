@@ -2,6 +2,12 @@ name: Update education catalog
 
 on:
   workflow_dispatch:
+    inputs:
+      task:
+        description: Education task
+        type: choice
+        options: [courses, textbooks]
+        default: courses
   schedule:
     - cron: "43 */2 * * *"
   push:
@@ -20,6 +26,8 @@ jobs:
   education:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,10 +39,34 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes ffmpeg
+      - name: Restore durable education state
+        id: restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global credential.helper '!gh auth git-credential'
+          mkdir -p "$RUNNER_TEMP/education-state-store"
+          git -C "$RUNNER_TEMP/education-state-store" init
+          git -C "$RUNNER_TEMP/education-state-store" remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git ls-remote origin refs/heads/education-state > "$RUNNER_TEMP/education-state-ref"
+          if test -s "$RUNNER_TEMP/education-state-ref"; then
+            git -C "$RUNNER_TEMP/education-state-store" fetch --depth=1 origin education-state
+            git -C "$RUNNER_TEMP/education-state-store" checkout -b education-state FETCH_HEAD
+            mkdir -p runtime/education
+            test -d "$RUNNER_TEMP/education-state-store/data"
+            rsync -a "$RUNNER_TEMP/education-state-store/data/" runtime/education/
+          else
+            git -C "$RUNNER_TEMP/education-state-store" checkout --orphan education-state
+          fi
       - name: Collect and verify courses
         id: collect
+        if: inputs.task != 'textbooks'
         continue-on-error: true
         run: python education/update.py
+      - name: Validate public education snapshot
+        if: steps.collect.outcome == 'success'
+        run: |
+          PYTHONPATH=education python -c "from pathlib import Path; from pipeline import validate; validate(Path('output/education'))"
       - name: Publish independent education output
         if: steps.collect.outcome == 'success'
         run: |
@@ -58,10 +90,28 @@ jobs:
           done
           echo "Could not publish education output after three attempts."
           exit 1
+      - name: Generate textbook audit from official sources
+        if: github.event_name == 'schedule' || inputs.task == 'textbooks'
+        run: python education/textbook_task.py --batch 32
+      - name: Persist education state independently
+        if: always() && steps.restore.outcome == 'success'
+        run: |
+          test -d runtime/education || exit 0
+          STATE="$RUNNER_TEMP/education-state-store"
+          test -d "$STATE/.git" || exit 1
+          mkdir -p "$STATE/data"
+          rsync -a --delete --exclude='.publish.lock' runtime/education/ "$STATE/data/"
+          git -C "$STATE" config user.name "mintv-source-bot"
+          git -C "$STATE" config user.email "mintv-source-bot@users.noreply.github.com"
+          git -C "$STATE" add data/
+          if ! git -C "$STATE" diff --cached --quiet; then
+            git -C "$STATE" commit -m "chore: persist generated education collection state"
+            git -C "$STATE" push origin HEAD:refs/heads/education-state
+          fi
       - name: Report incomplete publication
         if: steps.collect.outcome == 'failure'
         run: |
-          echo "::error::Education publication blocked. Inspect output/education/status.json and coverage.json."
+          echo "::error::Education publication blocked. Inspect runtime/education/collector/status.json."
           exit 1
       - name: Retain education diagnostics
         if: always()
@@ -69,15 +119,11 @@ jobs:
         with:
           name: education-diagnostics
           path: |
-            output/education/status.json
-            output/education/playable-delta.json
-            output/education/coverage.json
-            output/education/coverage-audit.json
-            output/education/backfill-jobs.json
-            output/education/lesson-matches.json
-            output/education/source-discovery.json
-            output/education/source-inventory.json
-            output/education/cctv-discovery-state.json
-            output/education/discovery-state.json
+            runtime/education/last-run.json
+            runtime/education/collector/*report*.json
+            runtime/education/collector/status.json
+            runtime/education/collector/playable-delta.json
+            runtime/education/collector/coverage*.json
+            runtime/education/audit/textbook-report.json
           if-no-files-found: ignore
           retention-days: 7

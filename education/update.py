@@ -720,22 +720,26 @@ def publish_locked(config, output):
         "excluded": excluded,
     })
     coverage, diagnostics = {}, {}
+    for course in audit_input_courses:
+        lesson_document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+        for lesson in lesson_document["lessons"]:
+            code = lesson.get("diagnosticCode", "legacy-unclassified")
+            diagnostics[code] = diagnostics.get(code, 0) + 1
     for course in courses:
         key = " / ".join(course.get(field) or "未标注" for field in ("province", "city", "district", "schoolYear", "grade", "subject", "edition", "term"))
         row = coverage.setdefault(key, {"courses": 0, "lessons": 0, "playableLessons": 0})
         row["courses"] += 1
         row["lessons"] += course["lessonCount"]
         row["playableLessons"] += course["playableCount"]
-        lesson_document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
-        for lesson in lesson_document["lessons"]:
-            code = lesson.get("diagnosticCode", "legacy-unclassified")
-            diagnostics[code] = diagnostics.get(code, 0) + 1
     generated_at = now().isoformat()
     atomic(output / "coverage.json", {"generatedAt": generated_at, "groups": coverage})
     from coverage_audit import summarize, backfill_jobs
-    baseline_path = Path(__file__).with_name("textbook-baseline.json")
+    baseline_path = Path(config.get(
+        "_baselinePath", Path(__file__).parent.parent / "runtime" / "education" /
+        "audit" / "textbook-baseline.json"))
     baseline = (json.loads(baseline_path.read_text(encoding="utf-8"))
-                if config.get("textbookAudit", False) else {"textbooks": []})
+                if config.get("textbookAudit", False) and baseline_path.exists()
+                else {"textbooks": []})
     documents, audit_courses = {}, []
     for course in audit_input_courses:
         document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
@@ -789,8 +793,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, default=Path(__file__).with_name("sources.json"))
     parser.add_argument("--output", type=Path, default=Path(__file__).parent.parent / "output" / "education")
+    parser.add_argument("--runtime", type=Path, default=Path(__file__).parent.parent / "runtime" / "education")
     args = parser.parse_args()
-    count = publish(json.loads(args.config.read_text(encoding="utf-8-sig")), args.output)
+    from pipeline import run
+    count = run(json.loads(args.config.read_text(encoding="utf-8-sig")), args.output, args.runtime)
     print(f"Published {count} education courses")
 
 
