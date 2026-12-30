@@ -1,0 +1,161 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "aa2243de-1ffc-c3c5-acd4-5224dc5b44fe",
+      "title": "第2课 蔬菜印一印",
+      "unit": "第3单元 大自然真奇妙 / 第2课 蔬菜印一印",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/aa2243de-1ffc-c3c5-acd4-5224dc5b44fe.json",
+      "publishedAt": "2026-01-21T22:23:43.091+0800",
+      "chapterIds": [
+        "0a3c9af5-7bd3-448d-b7af-c439b31dc12d",
+        "42d6899c-eccc-43b7-801a-615bbd8ef3a4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4d4b4ef4-f31a-92eb-444d-611a18889c13",
+      "title": "第3课 多彩下雨天",
+      "unit": "第3单元 大自然真奇妙 / 第3课 多彩下雨天",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4d4b4ef4-f31a-92eb-444d-611a18889c13.json",
+      "publishedAt": "2026-06-03T18:29:00.557+0800",
+      "chapterIds": [
+        "0a3c9af5-7bd3-448d-b7af-c439b31dc12d",
+        "d773bb8c-56ad-433a-8a44-d2de77a576e5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2a942e34-5bbb-d83c-78da-a3012b73f51a",
+      "title": "第2课 笔筒立起来",
+      "unit": "第5单元 文具巧变身 / 第2课 笔筒立起来",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2a942e34-5bbb-d83c-78da-a3012b73f51a.json",
+      "publishedAt": "2026-01-21T22:21:10.503+0800",
+      "chapterIds": [
+        "15cbc037-7f10-4049-8f66-1632597039e0",
+        "0f2f6d0c-3332-4099-96dd-1a0368db021f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "9190c48d-daa2-4907-b1b0-900247e5856f",
+      "title": "第1课 校园真美丽",
+      "path": "第1单元 上学啦 / 第1课 校园真美丽"
+    },
+    {
+      "id": "cb2f55aa-6771-48c0-ac8f-d2d3191f90f4",
+      "title": "第2课 一起去发现",
+      "path": "第1单元 上学啦 / 第2课 一起去发现"
+    },
+    {
+      "id": "a3fffa0e-344e-44d3-8c03-23103e7b802a",
+      "title": "第1课 独一无二的我",
+      "path": "第2单元 手拉手，好朋友 / 第1课 独一无二的我"
+    },
+    {
+      "id": "7ee072df-015c-46ca-b62a-a4864b891b54",
+      "title": "第2课 介绍我自己",
+      "path": "第2单元 手拉手，好朋友 / 第2课 介绍我自己"
+    },
+    {
+      "id": "1e0ff538-15ce-4ccd-869f-8c4954c70381",
+      "title": "第3课 我的立体名片",
+      "path": "第2单元 手拉手，好朋友 / 第3课 我的立体名片"
+    },
+    {
+      "id": "df2d5030-e366-4a4a-aa60-e9eca4fc657a",
+      "title": "第4课 你好，新朋友",
+      "path": "第2单元 手拉手，好朋友 / 第4课 你好，新朋友"
+    },
+    {
+      "id": "c58919f0-6964-459e-96f7-1713c4bf7fba",
+      "title": "第1课 树叶拼一拼",
+      "path": "第3单元 大自然真奇妙 / 第1课 树叶拼一拼"
+    },
+    {
+      "id": "42d6899c-eccc-43b7-801a-615bbd8ef3a4",
+      "title": "第2课 蔬菜印一印",
+      "path": "第3单元 大自然真奇妙 / 第2课 蔬菜印一印"
+    },
+    {
+      "id": "d773bb8c-56ad-433a-8a44-d2de77a576e5",
+      "title": "第3课 多彩下雨天",
+      "path": "第3单元 大自然真奇妙 / 第3课 多彩下雨天"
+    },
+    {
+      "id": "21096cf5-6f61-491e-a3b8-6eb5e5675e50",
+      "title": "第4课 作品展一展",
+      "path": "第3单元 大自然真奇妙 / 第4课 作品展一展"
+    },
+    {
+      "id": "a32d9a9a-22fa-4a42-823b-9b5969ea5e84",
+      "title": "第1课 泥巴玩一玩",
+      "path": "第4单元 一起玩泥巴 / 第1课 泥巴玩一玩"
+    },
+    {
+      "id": "6a26f110-78f8-47c4-b6c4-791530c98646",
+      "title": "第2课 泥巴变一变",
+      "path": "第4单元 一起玩泥巴 / 第2课 泥巴变一变"
+    },
+    {
+      "id": "e9e16e65-d2fb-44a1-8d22-fe98c0075f31",
+      "title": "第3课 泥片印一印",
+      "path": "第4单元 一起玩泥巴 / 第3课 泥片印一印"
+    },
+    {
+      "id": "63361d4e-632a-4f8e-adb5-7100f532c8da",
+      "title": "第4课 泥条盘一盘",
+      "path": "第4单元 一起玩泥巴 / 第4课 泥条盘一盘"
+    },
+    {
+      "id": "ff51e96f-2dd0-401f-927a-82700b180626",
+      "title": "第1课 铅笔小精灵",
+      "path": "第5单元 文具巧变身 / 第1课 铅笔小精灵"
+    },
+    {
+      "id": "0f2f6d0c-3332-4099-96dd-1a0368db021f",
+      "title": "第2课 笔筒立起来",
+      "path": "第5单元 文具巧变身 / 第2课 笔筒立起来"
+    },
+    {
+      "id": "ccf8937a-1cfa-4b1a-be34-f30ab82937c5",
+      "title": "第3课 创意小书签",
+      "path": "第5单元 文具巧变身 / 第3课 创意小书签"
+    },
+    {
+      "id": "359cf104-34e0-458a-b1ac-fa3f4741e0bb",
+      "title": "第4课 书立真有趣",
+      "path": "第5单元 文具巧变身 / 第4课 书立真有趣"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1ee21606-7822-4542-8cc4-1ccb13e6a37e.json"
+}

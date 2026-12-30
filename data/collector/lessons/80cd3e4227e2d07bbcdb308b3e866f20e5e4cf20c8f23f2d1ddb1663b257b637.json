@@ -1,0 +1,140 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ed1fe1f2-d7be-f62f-202d-3df3abd5a8ce",
+      "title": "第1课 一叶知秋",
+      "unit": "第2单元 秋天来了 / 第1课 一叶知秋",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ed1fe1f2-d7be-f62f-202d-3df3abd5a8ce.json",
+      "publishedAt": "2026-06-03T18:29:00.726+0800",
+      "chapterIds": [
+        "7c7c37ab-2674-4350-8f32-231e5c437f90",
+        "34753104-3dab-49f0-8e28-77f424fbdb45"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0650bc82-fd78-811a-055b-2827d6ca935e",
+      "title": "第2课 剪出来",
+      "unit": "第4单元 生肖奇遇记 / 第2课 剪出来",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0650bc82-fd78-811a-055b-2827d6ca935e.json",
+      "publishedAt": "2026-11-06T16:01:46.187+0800",
+      "chapterIds": [
+        "c974bf4e-37f5-4bb7-970c-bae703cd7970",
+        "150e7e4b-ed6f-45bf-bd04-0ed34ae22f04"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "0cf43a17-5b74-4492-bc73-3975d4aab6f3",
+      "title": "第1课 自然的记录",
+      "path": "第1单元 大自然的魅力 / 第1课 自然的记录"
+    },
+    {
+      "id": "2c03336e-4c5b-4ecd-955f-7c560d3d9a45",
+      "title": "第2课 封存的留恋",
+      "path": "第1单元 大自然的魅力 / 第2课 封存的留恋"
+    },
+    {
+      "id": "34753104-3dab-49f0-8e28-77f424fbdb45",
+      "title": "第1课 一叶知秋",
+      "path": "第2单元 秋天来了 / 第1课 一叶知秋"
+    },
+    {
+      "id": "eb3cfd3e-acce-469a-b4e1-a5aa1f9d4516",
+      "title": "第2课 果子熟了",
+      "path": "第2单元 秋天来了 / 第2课 果子熟了"
+    },
+    {
+      "id": "58493671-58b2-4905-bdbc-5637e103f779",
+      "title": "第3课 秋天的田野",
+      "path": "第2单元 秋天来了 / 第3课 秋天的田野"
+    },
+    {
+      "id": "796b7e44-484d-4327-b609-4fd5ab36a11c",
+      "title": "第4课 丰收的喜悦",
+      "path": "第2单元 秋天来了 / 第4课 丰收的喜悦"
+    },
+    {
+      "id": "dd732c2f-3782-418f-8859-173ea53d13e3",
+      "title": "第1课 创意动起来",
+      "path": "第3单元 立体图册 / 第1课 创意动起来"
+    },
+    {
+      "id": "0bc96f52-67fc-42c7-b1f5-0683b6d42a43",
+      "title": "第2课 图册绘出来",
+      "path": "第3单元 立体图册 / 第2课 图册绘出来"
+    },
+    {
+      "id": "3ab85380-2801-4054-8404-2e205be5baf0",
+      "title": "第3课 形象立起来",
+      "path": "第3单元 立体图册 / 第3课 形象立起来"
+    },
+    {
+      "id": "39451501-c037-463d-b321-749e27b2f45f",
+      "title": "第4课 展示更精彩",
+      "path": "第3单元 立体图册 / 第4课 展示更精彩"
+    },
+    {
+      "id": "138111f7-90d4-44f8-9e62-eda751362d62",
+      "title": "第1课 撕出来",
+      "path": "第4单元 生肖奇遇记 / 第1课 撕出来"
+    },
+    {
+      "id": "150e7e4b-ed6f-45bf-bd04-0ed34ae22f04",
+      "title": "第2课 剪出来",
+      "path": "第4单元 生肖奇遇记 / 第2课 剪出来"
+    },
+    {
+      "id": "3e62c071-4ba3-43dd-993e-40c6ebfed8dd",
+      "title": "第3课 编故事，做场景",
+      "path": "第4单元 生肖奇遇记 / 第3课 编故事，做场景"
+    },
+    {
+      "id": "73bd3927-45f4-4464-b949-ff4c4b0364a1",
+      "title": "第4课 生肖奇遇记",
+      "path": "第4单元 生肖奇遇记 / 第4课 生肖奇遇记"
+    },
+    {
+      "id": "e204f652-fa8e-46d3-a35f-cd056b432241",
+      "title": "第1课 四季头饰",
+      "path": "第5单元 走过四季 / 第1课 四季头饰"
+    },
+    {
+      "id": "47a1b229-8e45-499f-9d12-948257cb4c24",
+      "title": "第2课 四季妙想",
+      "path": "第5单元 走过四季 / 第2课 四季妙想"
+    },
+    {
+      "id": "f8855c03-327e-4985-b5fe-97735c621867",
+      "title": "第3课 四季服饰",
+      "path": "第5单元 走过四季 / 第3课 四季服饰"
+    },
+    {
+      "id": "b362ec84-0324-45e4-bee6-936f5f6ea430",
+      "title": "第4课 四季漫步",
+      "path": "第5单元 走过四季 / 第4课 四季漫步"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/60a42ea8-5266-418d-8b13-04ce2e0784f9.json"
+}

@@ -1,0 +1,147 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4a60ec62-3932-0947-0101-e63f7adb3ebe",
+      "title": "学习项目一 数字化时代的音乐创作",
+      "unit": "第一单元  音乐的数字化 / 学习项目一 数字化时代的音乐创作",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4a60ec62-3932-0947-0101-e63f7adb3ebe.json",
+      "publishedAt": "2026-11-17T16:33:48.392+0800",
+      "chapterIds": [
+        "c667a58c-a829-463c-b389-3e0a57fef7a8",
+        "01379e39-5861-4fab-bbb6-9aa9565f64de"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1747852c-b008-f3d2-9abd-63b7c0bbcd26",
+      "title": "学习项目二 一个人的音乐工程",
+      "unit": "第一单元  音乐的数字化 / 学习项目二  一个人的音乐工程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1747852c-b008-f3d2-9abd-63b7c0bbcd26.json",
+      "publishedAt": "2026-11-17T16:54:50.056+0800",
+      "chapterIds": [
+        "c667a58c-a829-463c-b389-3e0a57fef7a8",
+        "c7532117-cd95-4811-8451-f39d4a9a0faa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5bf8a3b3-16d4-fa64-a78e-652e7deb0bb9",
+      "title": "学习项目一 一首作品的旅行",
+      "unit": "第二单元  音乐的传播 / 学习项目一  一首作品的旅行",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5bf8a3b3-16d4-fa64-a78e-652e7deb0bb9.json",
+      "publishedAt": "2026-12-07T10:14:27.639+0800",
+      "chapterIds": [
+        "1e99f3d9-489a-4151-ad0f-ad8cf1167636",
+        "dc97d678-34d8-493f-bc7b-e0755c6132cf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "eea8e609-f8a7-d9d9-64d7-f44fd7b8344b",
+      "title": "学习项目二 一首作品旅途中的伙伴",
+      "unit": "第二单元  音乐的传播 / 学习项目二  一首作品旅途中的伙伴",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/eea8e609-f8a7-d9d9-64d7-f44fd7b8344b.json",
+      "publishedAt": "2026-12-07T10:34:04.319+0800",
+      "chapterIds": [
+        "1e99f3d9-489a-4151-ad0f-ad8cf1167636",
+        "18b4ee5c-b1c9-4364-a53e-02ad521d6797"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "01379e39-5861-4fab-bbb6-9aa9565f64de",
+      "title": "学习项目一 数字化时代的音乐创作",
+      "path": "第一单元  音乐的数字化 / 学习项目一 数字化时代的音乐创作"
+    },
+    {
+      "id": "c7532117-cd95-4811-8451-f39d4a9a0faa",
+      "title": "学习项目二  一个人的音乐工程",
+      "path": "第一单元  音乐的数字化 / 学习项目二  一个人的音乐工程"
+    },
+    {
+      "id": "dc97d678-34d8-493f-bc7b-e0755c6132cf",
+      "title": "学习项目一  一首作品的旅行",
+      "path": "第二单元  音乐的传播 / 学习项目一  一首作品的旅行"
+    },
+    {
+      "id": "18b4ee5c-b1c9-4364-a53e-02ad521d6797",
+      "title": "学习项目二  一首作品旅途中的伙伴",
+      "path": "第二单元  音乐的传播 / 学习项目二  一首作品旅途中的伙伴"
+    },
+    {
+      "id": "03af41c0-f00e-40e0-8934-b5e4f0700d30",
+      "title": "学习项目一 音乐审美有差异",
+      "path": "第三单元  音乐的品鉴 / 学习项目一 音乐审美有差异"
+    },
+    {
+      "id": "aeba4142-272e-4558-bb03-80926326d70d",
+      "title": "学习项目二 音乐审美有标准",
+      "path": "第三单元  音乐的品鉴 / 学习项目二 音乐审美有标准"
+    },
+    {
+      "id": "f3543ef4-6688-47a3-9a65-d48e106bc466",
+      "title": "学习项目一 校园音乐剧策划会",
+      "path": "第四单元  一部校园音乐剧的诞生 / 学习项目一 校园音乐剧策划会"
+    },
+    {
+      "id": "e913d0fb-53f9-446b-9401-8b74071bfb79",
+      "title": "学习项目二 校园音乐剧创演",
+      "path": "第四单元  一部校园音乐剧的诞生 / 学习项目二 校园音乐剧创演"
+    },
+    {
+      "id": "e8374eb6-fe82-4386-ba15-14ed7542c9df",
+      "title": "学习项目三 校园音乐剧宣传与总结",
+      "path": "第四单元  一部校园音乐剧的诞生 / 学习项目三 校园音乐剧宣传与总结"
+    },
+    {
+      "id": "d2eb9d9a-e552-4b40-8769-e474ea1bc330",
+      "title": "印在心里的歌  我爱你 中国 \n妈妈教我一支歌",
+      "path": "印在心里的歌  我爱你 中国 \n妈妈教我一支歌"
+    },
+    {
+      "id": "9da4c1c8-baea-4499-8e6c-24f1e9c747d4",
+      "title": "学习测评",
+      "path": "学习测评"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d16cfb59-065a-4e78-abac-489176972457.json"
+}

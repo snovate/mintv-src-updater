@@ -1,0 +1,273 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "f7f2061a-5bdc-5c27-c9c1-cc75589cb12e",
+      "title": "Lesson 7 Arriving in Beijing",
+      "unit": "Unit 2 In Beijing / Lesson 7 Arriving in Beijing",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f7f2061a-5bdc-5c27-c9c1-cc75589cb12e.json",
+      "publishedAt": "2026-01-21T22:20:55.303+0800",
+      "chapterIds": [
+        "dca89660-2f1e-3bd6-99ab-6da98aa049f6",
+        "86e90fbe-a4a5-31e1-ac7e-398bc2c25bc6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e69a5d02-cd68-9e64-496d-3bb577b18044",
+      "title": "Lesson 10 The Great Wall",
+      "unit": "Unit 2 In Beijing / Lesson 10 The Great Wall",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e69a5d02-cd68-9e64-496d-3bb577b18044.json",
+      "publishedAt": "2026-01-21T22:21:05.869+0800",
+      "chapterIds": [
+        "dca89660-2f1e-3bd6-99ab-6da98aa049f6",
+        "63994bb8-3b83-3935-86ea-db01b70ace23"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4c764e42-8425-a69b-7c7d-d5702ec6bb55",
+      "title": "Lesson 14 Jenny Writes a Postcard",
+      "unit": "Unit 3 Writing Home / Lesson 14 Jenny Writes a Postcard",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4c764e42-8425-a69b-7c7d-d5702ec6bb55.json",
+      "publishedAt": "2026-01-21T22:21:34.115+0800",
+      "chapterIds": [
+        "21c0644b-759b-3256-9e84-1c67e87d694c",
+        "e703af5e-e620-3502-a850-6f1ede32ff54"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d3b1bed4-1213-a7f9-9585-fad181f1476d",
+      "title": "Lesson 17 Danny's Email",
+      "unit": "Unit 3 Writing Home / Lesson 17 Danny's Email",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d3b1bed4-1213-a7f9-9585-fad181f1476d.json",
+      "publishedAt": "2026-01-21T22:21:33.742+0800",
+      "chapterIds": [
+        "21c0644b-759b-3256-9e84-1c67e87d694c",
+        "9e823ca7-8cae-3c7a-9a2d-218dcf7fe3f6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "92176e95-e4fe-5eca-4934-ef91867fd231",
+      "title": "Lesson 18 Little Zeke Sends an Email",
+      "unit": "Unit 3 Writing Home / Lesson 18 Little Zeke Sends an Email",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/92176e95-e4fe-5eca-4934-ef91867fd231.json",
+      "publishedAt": "2026-01-21T22:21:33.822+0800",
+      "chapterIds": [
+        "21c0644b-759b-3256-9e84-1c67e87d694c",
+        "28edd8b9-c576-33a9-962d-a5e161f45b06"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "516e355f-7459-3afe-a15c-bb52d317c8ec",
+      "title": "Lesson 1 I Am Excited!",
+      "path": "Unit 1 Going to Beijing? / Lesson 1 I Am Excited!"
+    },
+    {
+      "id": "f44483bf-a1fd-3aa3-94a7-0504e23af34d",
+      "title": "Lesson 2 What Are You Doing?",
+      "path": "Unit 1 Going to Beijing? / Lesson 2 What Are You Doing?"
+    },
+    {
+      "id": "ad260c31-e899-3347-ab09-eb82bb866c5b",
+      "title": "Lesson 3 Who Is Singing?",
+      "path": "Unit 1 Going to Beijing? / Lesson 3 Who Is Singing?"
+    },
+    {
+      "id": "8e5968b4-bc85-3d9d-bf07-ff1867309f94",
+      "title": "Lesson 4 Who Is Hungry?",
+      "path": "Unit 1 Going to Beijing? / Lesson 4 Who Is Hungry?"
+    },
+    {
+      "id": "9ab375d9-f0e8-35e4-a297-1312d33ac3e2",
+      "title": "Lesson 5 What Are They Doing?",
+      "path": "Unit 1 Going to Beijing? / Lesson 5 What Are They Doing?"
+    },
+    {
+      "id": "d69ca0ef-ca90-30c3-9336-fcca8a449671",
+      "title": "Lesson 6 Danny Is Lost!",
+      "path": "Unit 1 Going to Beijing? / Lesson 6 Danny Is Lost!"
+    },
+    {
+      "id": "179523ec-aabe-3e2d-86cc-69947d5f4199",
+      "title": "Again, Please！",
+      "path": "Unit 1 Going to Beijing? / Again, Please！"
+    },
+    {
+      "id": "8e24d38b-f539-32f5-9d5f-53f251d46ade",
+      "title": "Unit 1 Review",
+      "path": "Unit 1 Going to Beijing? / Unit 1 Review"
+    },
+    {
+      "id": "86e90fbe-a4a5-31e1-ac7e-398bc2c25bc6",
+      "title": "Lesson 7 Arriving in Beijing",
+      "path": "Unit 2 In Beijing / Lesson 7 Arriving in Beijing"
+    },
+    {
+      "id": "f51dae68-352b-3d88-9fd3-d03c69957c33",
+      "title": "Lesson 8 Tian'anmen Square",
+      "path": "Unit 2 In Beijing / Lesson 8 Tian'anmen Square"
+    },
+    {
+      "id": "f79eb483-50e7-390b-b426-b1facf3d358c",
+      "title": "Lesson 9 The Palace Museum",
+      "path": "Unit 2 In Beijing / Lesson 9 The Palace Museum"
+    },
+    {
+      "id": "63994bb8-3b83-3935-86ea-db01b70ace23",
+      "title": "Lesson 10 The Great Wall",
+      "path": "Unit 2 In Beijing / Lesson 10 The Great Wall"
+    },
+    {
+      "id": "d1c04e32-ad90-39b7-8f04-3c9566c5d949",
+      "title": "Lesson 11 Shopping in Beijing",
+      "path": "Unit 2 In Beijing / Lesson 11 Shopping in Beijing"
+    },
+    {
+      "id": "c50f092b-0d7f-3396-8ce8-b3a68602ae6e",
+      "title": "Lesson 12 A Visit to the Great Wall",
+      "path": "Unit 2 In Beijing / Lesson 12 A Visit to the Great Wall"
+    },
+    {
+      "id": "ae0ad072-bf3e-3b1e-9936-fed87b78a3ce",
+      "title": "Again, Please！",
+      "path": "Unit 2 In Beijing / Again, Please！"
+    },
+    {
+      "id": "984afc79-e4a3-318e-931e-2e1c02bf4682",
+      "title": "Unit 2 Review",
+      "path": "Unit 2 In Beijing / Unit 2 Review"
+    },
+    {
+      "id": "f98d1810-f3d4-3d56-b9d7-2f5a04b40059",
+      "title": "Lesson 13 Let's Buy Postcards!",
+      "path": "Unit 3 Writing Home / Lesson 13 Let's Buy Postcards!"
+    },
+    {
+      "id": "e703af5e-e620-3502-a850-6f1ede32ff54",
+      "title": "Lesson 14 Jenny Writes a Postcard",
+      "path": "Unit 3 Writing Home / Lesson 14 Jenny Writes a Postcard"
+    },
+    {
+      "id": "6c3d3f4c-f10d-39b0-ade9-4bc471ac3934",
+      "title": "Lesson 15 Sending the Postcards",
+      "path": "Unit 3 Writing Home / Lesson 15 Sending the Postcards"
+    },
+    {
+      "id": "276657d1-66cb-36f1-9ccd-29762f00d134",
+      "title": "Lesson 16 An Email Is Fast",
+      "path": "Unit 3 Writing Home / Lesson 16 An Email Is Fast"
+    },
+    {
+      "id": "9e823ca7-8cae-3c7a-9a2d-218dcf7fe3f6",
+      "title": "Lesson 17 Danny's Email",
+      "path": "Unit 3 Writing Home / Lesson 17 Danny's Email"
+    },
+    {
+      "id": "28edd8b9-c576-33a9-962d-a5e161f45b06",
+      "title": "Lesson 18 Little Zeke Sends an Email",
+      "path": "Unit 3 Writing Home / Lesson 18 Little Zeke Sends an Email"
+    },
+    {
+      "id": "df2f5f86-1e35-38a9-ba5a-e171986ba6a7",
+      "title": "Again, Please！",
+      "path": "Unit 3 Writing Home / Again, Please！"
+    },
+    {
+      "id": "3bd37c8c-ce68-3142-9f54-124b1ba3527b",
+      "title": "Unit 3 Review",
+      "path": "Unit 3 Writing Home / Unit 3 Review"
+    },
+    {
+      "id": "9e67cf8f-e744-300e-a4aa-a9cd7c8e0e26",
+      "title": "Lesson 19 Li Ming Comes Home",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 19 Li Ming Comes Home"
+    },
+    {
+      "id": "ae410dad-ea16-378c-b73f-d256f9005ecb",
+      "title": "Lesson 20 Jenny Goes Home",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 20 Jenny Goes Home"
+    },
+    {
+      "id": "cd1f1799-9e14-3c1c-923b-c2e1d5523fb0",
+      "title": "Lesson 21 Look at the Photos！",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 21 Look at the Photos！"
+    },
+    {
+      "id": "49452484-536c-380f-ad52-e4fe26ecfe40",
+      "title": "Lesson 22 Gifts for Everyone",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 22 Gifts for Everyone"
+    },
+    {
+      "id": "849d5603-8b95-3a56-bc27-ca435fd262d4",
+      "title": "Lesson 23 An Email from Li Ming",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 23 An Email from Li Ming"
+    },
+    {
+      "id": "60d593f3-4a6d-3ad1-8614-dccb8f25b6ee",
+      "title": "Lesson 24 A Gift for Little Zeke",
+      "path": "Unit 4 Did You Have a Nice Trip? / Lesson 24 A Gift for Little Zeke"
+    },
+    {
+      "id": "3aff2821-a4fd-3561-9bd8-69d8c5505369",
+      "title": "Again, Please！",
+      "path": "Unit 4 Did You Have a Nice Trip? / Again, Please！"
+    },
+    {
+      "id": "815ec53d-388a-3e11-85f1-8586d48e2148",
+      "title": "Unit 4 Review",
+      "path": "Unit 4 Did You Have a Nice Trip? / Unit 4 Review"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/c5c59f41-7347-374b-e226-0f8d327cde62.json"
+}
