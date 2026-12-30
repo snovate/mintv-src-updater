@@ -16,6 +16,39 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_textbook_bundle_requires_all_shards_and_rejects_duplicate_resources(self):
+        from record_textbook import record_bundle
+        course = {**self.course(), "id": "smartedu:book"}
+        tree = [{"id": "chapter", "title": "Lesson", "tree_id": "book"}]
+        root = "https://s-file-1.ykt.cbern.com.cn/zxx/"
+        tree_url = root + "ndrv2/national_lesson/trees/book.json"
+        prefix = root + "ndrs/national_lesson/teachingmaterials/book/resources/"
+        urls = [prefix + "one.json", prefix + "two.json"]
+        resource = {"id": "r1", "status": "ONLINE", "teachmeterial_ids": ["book"],
+                    "chapter_ids": ["chapter"], "relations": {"course_resource": [
+                        {"resource_type_code": "micro_lesson_video"}]}}
+        shards = [{"url": urls[0], "sha256": "a" * 64, "resources": [resource]},
+                  {"url": urls[1], "sha256": "b" * 64,
+                   "resources": [{**resource, "id": "r2"}]}]
+        def bundle(parts=shards):
+            return record_bundle(course, tree, tree_url, "c" * 64,
+                                 prefix + "parts.json", "d" * 64, urls, parts)
+        book = bundle()
+        self.assertEqual(len(book["lessons"][0]["resourceRefs"]), 2)
+        self.assertEqual(len(book["resourceEvidence"]), 2)
+        self.assertNotIn("resourceEvidenceUrl", book)
+        with self.assertRaises(ValueError):
+            bundle(shards[:1])
+        with self.assertRaises(ValueError):
+            bundle([shards[0], {**shards[1], "resources": [resource]}])
+        audio = {"id": "audio", "status": "ONLINE", "teachmeterial_ids": [],
+                 "relations": {}, "resource_type_code": "listening"}
+        mixed = [shards[0], {**shards[1], "resources": [audio]}]
+        self.assertEqual(len(bundle(mixed)["lessons"][0]["resourceRefs"]), 1)
+        with self.assertRaises(ValueError):
+            bundle([shards[0], {**shards[1], "resources": [
+                {**resource, "id": "foreign", "teachmeterial_ids": []}]}])
+
     def test_textbook_evidence_uses_only_explicit_leaf_resource_relations(self):
         from record_textbook import record
         book = {**self.course(), "id": "smartedu:book"}
@@ -813,6 +846,35 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(report["attempted"], 2)
         self.assertEqual(len(report["errors"]), 2)
         self.assertNotIn("secret", json.dumps(report))
+
+    def test_wuhan_checkpoint_reaches_all_grades_and_wraps_after_failures(self):
+        from wuhan import collect, PAGE
+        state = {}
+        def fetch(url):
+            if url == PAGE:
+                return b'<a index="1" ym="202002">Week</a>', url, 1
+            raise TimeoutError("unavailable")
+        observed = []
+        for _ in range(6):
+            _, report = collect({"maxRequests": 2}, fetch, state)
+            observed.extend(report["catalogs"])
+            self.assertEqual(report["remainingCatalogs"], 10)
+        self.assertEqual(observed, [f"wuhan-{grade}-1" for grade in range(1, 13)])
+        self.assertEqual(state["nextCatalog"], "1:1")
+
+    def test_wuhan_checkpoint_recovers_when_advertised_weeks_change(self):
+        from wuhan import collect, PAGE
+        state = {"nextCatalog": "99:7"}
+        def fetch(url):
+            if url == PAGE:
+                return b'<a index="2" ym="202002">Week</a>', url, 1
+            return b'{"code":"000000","list":[]}', url, 1
+        _, report = collect({"maxRequests": 1}, fetch, state)
+        self.assertEqual(report["catalogs"], ["wuhan-1-2"])
+        self.assertEqual(state["nextCatalog"], "2:2")
+        _, report = collect({"weeks": [99]}, fetch, state)
+        self.assertEqual(report["attempted"], 0)
+        self.assertNotIn("nextCatalog", state)
 
     def test_baseline_rejects_unscoped_and_duplicate_book_claims(self):
         from coverage_audit import summarize
@@ -1912,6 +1974,34 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["lessons"][0]["candidates"], [])
         self.assertIn("authorized playback",
                       courses[0]["lessons"][0]["discoveryErrors"][0])
+
+    def test_mixed_public_relations_query_both_advertised_sections(self):
+        from smartedu import collect, BASE
+        video = {"resource_type_code": "micro_lesson_video", "ti_items": []}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json":
+                {"urls": [BASE + "/catalog.json"]},
+            BASE + "/catalog.json": [{"id": "book", "title": "Book", "status": "ONLINE",
+                "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}],
+            BASE + "/ndrs/national_lesson/teachingmaterials/book/resources/parts.json":
+                [BASE + "/lessons.json"],
+            BASE + "/ndrv2/national_lesson/trees/book.json": [],
+            BASE + "/lessons.json": [{"id": "lesson", "title": "Lesson", "status": "ONLINE",
+                "relations": {"national_course_resource": [video], "course_resource": [video]}}],
+            BASE + "/ndrv2/national_lesson/resources/details/lesson.json": {"relations": {}},
+            BASE + "/ndrv2/resources/lesson.json": {"relations": {"course_resource": [{
+                **video, "ti_items": [{"ti_storages": ["https://example.org/public.mp4"]}]}]}},
+        }
+        visited = []
+        def fetch(url):
+            visited.append(url)
+            return json.dumps(documents[url]).encode(), url, 1
+        courses, report = collect({"batchSize": 1}, fetch)
+        lesson = courses[0]["lessons"][0]
+        self.assertEqual(lesson["candidates"][0]["url"], "https://example.org/public.mp4")
+        self.assertEqual(lesson["sourceUrl"], BASE + "/ndrv2/resources/lesson.json")
+        self.assertIn(BASE + "/ndrv2/national_lesson/resources/details/lesson.json", visited)
+        self.assertEqual(report["completed"], 1)
 
     def test_failed_course_does_not_starve_untouched_course(self):
         from smartedu import collect, BASE

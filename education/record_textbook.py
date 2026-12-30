@@ -50,8 +50,8 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
     seen = set()
     for resource in resources:
         key = resource["id"]
-        if not key or key in seen or ident not in resource.get("teachmeterial_ids", []):
-            raise ValueError("Duplicate or foreign textbook resource")
+        if not key or key in seen:
+            raise ValueError("Duplicate textbook resource")
         seen.add(key)
         relations = resource.get("relations") or {}
         related = (relations.get("course_resource") or []) + (
@@ -59,6 +59,8 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
         if resource.get("status") != "ONLINE" or not any(
                 item.get("resource_type_code") == "micro_lesson_video" for item in related):
             continue
+        if ident not in resource.get("teachmeterial_ids", []):
+            raise ValueError("Foreign textbook video resource")
         for chapter in dict.fromkeys(resource.get("chapter_ids", [])):
             if chapter not in nodes:
                 raise ValueError("Resource refers to a foreign curriculum node")
@@ -76,6 +78,47 @@ def record(course, tree, resources, tree_url, resources_url, hashes):
         "denominator": "Official tree leaf nodes, not school timetable periods",
         "lessons": leaves,
     }
+
+
+def record_bundle(course, tree, tree_url, tree_hash, manifest_url, manifest_hash,
+                  manifest, shards):
+    """Require every advertised shard before replacing a textbook denominator."""
+    ident = course["id"].removeprefix("smartedu:")
+    expected = (f"/zxx/ndrs/national_lesson/teachingmaterials/{ident}"
+                "/resources/parts.json")
+    parsed = urllib.parse.urlsplit(manifest_url)
+    if (parsed.scheme != "https"
+            or parsed.hostname not in ("s-file-1.ykt.cbern.com.cn", "s-file-2.ykt.cbern.com.cn")
+            or parsed.path != expected or parsed.query or parsed.fragment
+            or parsed.username or parsed.password):
+        raise ValueError("Official textbook shard manifest required")
+    if (not isinstance(manifest, list) or not manifest
+            or any(not isinstance(url, str) for url in manifest)
+            or len(set(manifest)) != len(manifest)
+            or [shard["url"] for shard in shards] != manifest):
+        raise ValueError("Complete ordered textbook shard evidence required")
+    merged, seen, evidence = None, set(), []
+    for shard in shards:
+        rows = shard["resources"]
+        book = record(course, tree, rows, tree_url, shard["url"],
+                      {"tree": tree_hash, "resources": shard["sha256"]})
+        keys = {row["id"] for row in rows}
+        if keys & seen:
+            raise ValueError("Duplicate textbook resource across shards")
+        seen.update(keys)
+        evidence.append({"url": shard["url"], "sha256": shard["sha256"],
+                         "resources": len(rows)})
+        if merged is None:
+            merged = book
+        else:
+            for target, source in zip(merged["lessons"], book["lessons"]):
+                target["resourceRefs"].extend(source["resourceRefs"])
+    merged.pop("resourceEvidenceUrl")
+    merged.pop("resourceEvidenceSha256")
+    merged["resourceManifestUrl"] = manifest_url
+    merged["resourceManifestSha256"] = manifest_hash
+    merged["resourceEvidence"] = evidence
+    return merged
 
 
 def main():

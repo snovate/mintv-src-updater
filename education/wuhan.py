@@ -11,7 +11,7 @@ SUBJECTS = {"语文", "数学", "英语", "物理", "化学", "生物", "生物�
             "历史", "地理", "道德与法治", "思想政治", "政治", "科学"}
 
 
-def collect(options, fetch):
+def collect(options, fetch, checkpoint=None):
     from html.parser import HTMLParser
 
     class Filters(HTMLParser):
@@ -33,16 +33,20 @@ def collect(options, fetch):
     requested = options.get("weeks", [])
     weeks = [week for week in weeks if not requested or week in {str(w) for w in requested}]
     budget = max(1, min(int(options.get("maxRequests", 12)), 252))
+    checkpoint = checkpoint if checkpoint is not None else {}
+    jobs = [(week, grade) for week in weeks for grade in range(1, 13)]
+    previous = checkpoint.get("nextCatalog")
+    keys = [f"{week}:{grade}" for week, grade in jobs]
+    start = keys.index(previous) if previous in keys else 0
+    selected = (jobs[start:] + jobs[:start])[:budget]
     report = {"attempted": 0, "rows": 0, "instructionalRows": 0,
               "explicitMedia": 0, "webOnlyRows": 0, "errors": [],
-              "archiveYears": [], "truncated": False,
+              "archiveYears": [], "truncated": len(jobs) > len(selected),
+              "catalogs": [], "remainingCatalogs": max(0, len(jobs) - len(selected)),
               "policy": "Public archive; no inferred current textbook adoption"}
     groups, seen, years = {}, set(), set()
-    for week in weeks:
-        for grade in range(1, 13):
-            if report["attempted"] >= budget:
-                report["truncated"] = True
-                break
+    for week, grade in selected:
+            report["catalogs"].append(f"wuhan-{grade}-{week}")
             query = urllib.parse.urlencode(
                 {"get": f"areaCode-420102_grade-{grade}_weekId-{week}"})
             url = API + "?" + query
@@ -104,7 +108,9 @@ def collect(options, fetch):
                 # Do not retain query strings or third-party playback tokens.
                 report["errors"].append({"catalog": f"wuhan-{grade}-{week}",
                                          "error": type(error).__name__})
-        if report["truncated"]:
-            break
+    if jobs:
+        checkpoint["nextCatalog"] = keys[(start + len(selected)) % len(jobs)]
+    else:
+        checkpoint.pop("nextCatalog", None)
     report["archiveYears"] = sorted(years)
     return list(groups.values()), report

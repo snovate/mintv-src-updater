@@ -432,7 +432,11 @@ def publish_locked(config, output):
     if config.get("wuhanEducation", {}).get("enabled"):
         from wuhan import collect as collect_wuhan
         try:
-            found, report = collect_wuhan(config["wuhanEducation"], fetch)
+            wuhan_state_path = output / "wuhan-discovery-state.json"
+            wuhan_state = (json.loads(wuhan_state_path.read_text(encoding="utf-8"))
+                           if wuhan_state_path.exists() else {})
+            found, report = collect_wuhan(config["wuhanEducation"], fetch, wuhan_state)
+            atomic(wuhan_state_path, wuhan_state)
             inputs.extend(found)
             discovery["wuhanEducation"] = report
             failures.extend(report["errors"])

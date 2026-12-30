@@ -10,7 +10,7 @@ from classification import grade
 
 BASE = "https://s-file-1.ykt.cbern.com.cn/zxx"
 PUBLIC = "https://basic.smartedu.cn"
-PARSER_REVISION = "public-detail-4"
+PARSER_REVISION = "public-detail-5"
 
 
 def _retryable(error):
@@ -155,22 +155,30 @@ def collect(options, fetch, checkpoint=None, coverage=None):
                     detail_attempts[lesson["id"]] = max(detail_attempts.values(), default=0) + 1
                     candidate_discovery = "public-detail"
                     # Public lesson detail only; no token acquisition or storage-path guessing.
-                    section = "national_lesson/resources/details" if relations.get("national_course_resource") else "resources"
-                    detail_url = BASE + f"/ndrv2/{section}/{urllib.parse.quote(lesson['id'], safe='')}.json"
-                    try:
-                        detail = official(detail_url)
-                        detail_relations = detail.get("relations") or {}
-                        for key in ("course_resource", "national_course_resource"):
-                            for video in detail_relations.get(key) or []:
-                                if video.get("resource_type_code") == "micro_lesson_video":
-                                    restricted |= protected(video) or requires_login(video)
-                                    candidates.extend(extract_candidates(video))
-                        if not candidates:
-                            done.add(lesson["id"])
-                            state["outcomes"][lesson["id"]] = (
-                                "protected" if restricted else "no-public-media")
-                    except Exception as error:
-                        discovery_errors.append("Public lesson detail: " + str(error))
+                    sections = [section for key, section in (
+                        ("national_course_resource", "national_lesson/resources/details"),
+                        ("course_resource", "resources")) if relations.get(key)]
+                    detail_url = ""
+                    for section in sections:
+                        url = BASE + f"/ndrv2/{section}/{urllib.parse.quote(lesson['id'], safe='')}.json"
+                        try:
+                            detail = official(url)
+                            detail_relations = detail.get("relations") or {}
+                            for key in ("course_resource", "national_course_resource"):
+                                for video in detail_relations.get(key) or []:
+                                    if video.get("resource_type_code") == "micro_lesson_video":
+                                        restricted |= protected(video) or requires_login(video)
+                                        found = extract_candidates(video)
+                                        if found and not detail_url:
+                                            detail_url = url
+                                        candidates.extend(found)
+                        except Exception as error:
+                            discovery_errors.append("Public lesson detail: " + url + ": " + str(error))
+                    detail_url = detail_url or BASE + f"/ndrv2/{sections[0]}/{urllib.parse.quote(lesson['id'], safe='')}.json"
+                    if not candidates and not discovery_errors:
+                        done.add(lesson["id"])
+                        state["outcomes"][lesson["id"]] = (
+                            "protected" if restricted else "no-public-media")
                 if restricted and not candidates and not any(
                         "Protected media requires" in error for error in discovery_errors):
                     discovery_errors.append("Protected media requires supported authorized playback")
