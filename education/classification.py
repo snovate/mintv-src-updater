@@ -3,6 +3,9 @@ import re
 
 GRADES = tuple(n + "年级" for n in "一二三四五六七八九") + ("高一", "高二", "高三")
 ALIASES = {"高一年级": "高一", "高二年级": "高二", "高三年级": "高三"}
+ALIASES.update(dict(zip(("初一", "初二", "初三"), GRADES[6:9])))
+ALIASES.update({str(index) + "年级": name for index, name in enumerate(GRADES[:9], 1)})
+ALIASES.update({"高" + str(index): name for index, name in enumerate(GRADES[9:], 1)})
 RANGES = {"一至二年级": GRADES[:2], "三至四年级": GRADES[2:4],
           "五至六年级": GRADES[4:6]}
 SUBJECT_ALIASES = {"生物": "生物学", "政治": "思想政治", "体育": "体育与健康",
@@ -11,6 +14,17 @@ SUBJECT_ALIASES = {"生物": "生物学", "政治": "思想政治", "体育": "�
 
 def grade(value):
     return ALIASES.get(str(value or "").strip(), str(value or "").strip())
+
+
+def title_grade(title):
+    """Only explicit single-grade labels qualify; stages/topics are insufficient."""
+    if re.search(r"[一二三四五六七八九1-9]\s*(?:至|到|[-—~～])\s*"
+                 r"[一二三四五六七八九1-9]\s*年级", title):
+        return ""
+    labels = re.findall(r"(?<![一二三四五六七八九十\d])"
+                        r"(?:[一二三四五六七八九1-9]年级|初[一二三]|高[一二三123](?:年级)?)", title)
+    names = {grade(label) for label in labels}
+    return names.pop() if len(names) == 1 else ""
 
 
 def applicable_grades(course):

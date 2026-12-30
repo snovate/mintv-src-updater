@@ -1,0 +1,110 @@
+"""Bounded collection of the publicly advertised Wuhan classroom archive."""
+import datetime as dt
+import json
+import urllib.parse
+
+from classification import GRADES
+
+PAGE = "https://sky.wuhaneduyun.cn/"
+API = PAGE + "sky-ajax"
+SUBJECTS = {"语文", "数学", "英语", "物理", "化学", "生物", "生物学",
+            "历史", "地理", "道德与法治", "思想政治", "政治", "科学"}
+
+
+def collect(options, fetch):
+    from html.parser import HTMLParser
+
+    class Filters(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.weeks = []
+
+        def handle_starttag(self, tag, attrs):
+            row = dict(attrs)
+            if tag == "a" and row.get("ym") and row.get("index", "").isdigit():
+                self.weeks.append(row["index"])
+
+    body, final, _ = fetch(PAGE)
+    if urllib.parse.urlsplit(final).hostname != "sky.wuhaneduyun.cn":
+        raise ValueError("Wuhan classroom redirected outside its public portal")
+    parser = Filters()
+    parser.feed(body.decode("utf-8"))
+    weeks = list(dict.fromkeys(parser.weeks))
+    requested = options.get("weeks", [])
+    weeks = [week for week in weeks if not requested or week in {str(w) for w in requested}]
+    budget = max(1, min(int(options.get("maxRequests", 12)), 252))
+    report = {"attempted": 0, "rows": 0, "instructionalRows": 0,
+              "explicitMedia": 0, "webOnlyRows": 0, "errors": [],
+              "archiveYears": [], "truncated": False,
+              "policy": "Public archive; no inferred current textbook adoption"}
+    groups, seen, years = {}, set(), set()
+    for week in weeks:
+        for grade in range(1, 13):
+            if report["attempted"] >= budget:
+                report["truncated"] = True
+                break
+            query = urllib.parse.urlencode(
+                {"get": f"areaCode-420102_grade-{grade}_weekId-{week}"})
+            url = API + "?" + query
+            report["attempted"] += 1
+            try:
+                raw, resolved, _ = fetch(url)
+                if urllib.parse.urlsplit(resolved).hostname != "sky.wuhaneduyun.cn":
+                    raise ValueError("Wuhan list redirected outside public portal")
+                payload = json.loads(raw)
+                if payload.get("code") != "000000" or not isinstance(payload.get("list"), list):
+                    raise ValueError("Unrecognized public classroom response")
+                for row in payload["list"]:
+                    report["rows"] += 1
+                    if row.get("subject") not in SUBJECTS or not row.get("id") or not row.get("name"):
+                        continue
+                    if str(row.get("grade")) != str(grade) or row["id"] in seen:
+                        continue
+                    seen.add(row["id"])
+                    report["instructionalRows"] += 1
+                    year = dt.datetime.fromtimestamp(
+                        int(row["startTime"]), dt.timezone.utc).year
+                    years.add(year)
+                    # Only accept a media URL explicitly supplied in the public player link.
+                    player = urllib.parse.urlsplit(row.get("speUrl") or "")
+                    values = urllib.parse.parse_qs(player.query).get("video", [])
+                    candidates = []
+                    if player.hostname == "sky.wuhaneduyun.cn" and player.path == "/mp4.html":
+                        for value in values[:1]:
+                            media = urllib.parse.urlsplit(value)
+                            if (media.scheme in ("https", "http") and media.hostname
+                                    and not media.username and not media.password
+                                    and media.path.lower().endswith((".mp4", ".m3u8"))):
+                                encoded = urllib.parse.urlunsplit((
+                                    media.scheme, media.netloc,
+                                    urllib.parse.quote(media.path, safe="/%:@"),
+                                    urllib.parse.quote(media.query, safe="=&%/:?@,+"), ""))
+                                candidates.append({"url": encoded, "label": "公开历史课堂",
+                                                   "allowFullFileProbe": True})
+                    report["explicitMedia"] += bool(candidates)
+                    report["webOnlyRows"] += not bool(candidates)
+                    key = (grade, row["subject"], year)
+                    if key not in groups:
+                        groups[key] = {
+                            "id": f"wuhan-archive-420102-{grade}-{row['subject']}-{year}",
+                            "title": f"武汉公开历史课堂 · {GRADES[grade - 1]} · {row['subject']} · {year}",
+                            "grade": GRADES[grade - 1], "subject": row["subject"],
+                            "province": "全国通用教材", "city": "", "district": "",
+                            "edition": "未标注版本", "term": "未标注册次",
+                            "schoolYear": "未标注学年", "source": "武汉教育云公开历史课堂",
+                            "sourceUrl": PAGE, "scope": f"{year}年江岸区公开历史课程，非当前教材采用证明",
+                            "lessons": [],
+                        }
+                    groups[key]["lessons"].append({
+                        "id": "wuhan-" + str(row["id"]), "title": row["name"].strip(),
+                        "unit": "公开历史课堂", "candidates": candidates,
+                        "discoveryErrors": [] if candidates else ["No explicit public media; webpage is not a stream"],
+                    })
+            except (ValueError, TypeError, KeyError, OSError) as error:
+                # Do not retain query strings or third-party playback tokens.
+                report["errors"].append({"catalog": f"wuhan-{grade}-{week}",
+                                         "error": type(error).__name__})
+        if report["truncated"]:
+            break
+    report["archiveYears"] = sorted(years)
+    return list(groups.values()), report

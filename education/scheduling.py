@@ -1,7 +1,63 @@
 """Use measured public-media gaps without guessing curriculum assignments."""
 from collections import deque
+import time
 
 from classification import applicable_grades
+
+
+def activate_backfill(checkpoint, jobs, limit=4):
+    """Reopen bounded completed SmartEdu courses using published gap jobs."""
+    if not isinstance(jobs, list):
+        raise ValueError("Backfill jobs must be a list")
+    limit = max(0, min(int(limit), 32))
+    candidates, unsupported = [], set()
+    targets, whole_courses = {}, set()
+    for job in jobs:
+        if not isinstance(job, dict) or job.get("action") != "recollect-public-course-detail":
+            continue
+        course = job.get("course")
+        if not isinstance(course, str):
+            continue
+        if not course.startswith("smartedu:"):
+            unsupported.add(course)
+            continue
+        ident = course.removeprefix("smartedu:")
+        if isinstance(job.get("resourceLesson"), str) and job["resourceLesson"]:
+            targets.setdefault(ident, set()).add(job["resourceLesson"])
+        else:
+            whole_courses.add(ident)
+        if ident and ident in checkpoint and ident not in candidates:
+            candidates.append(ident)
+    candidates.sort()
+    # Persist an identifier cursor, not a position in a changing list.
+    cursor = checkpoint.get("_backfillCursor", "")
+    if not isinstance(cursor, str):
+        cursor = ""
+    ordered = [ident for ident in candidates if ident > cursor]
+    ordered.extend(ident for ident in candidates if ident <= cursor)
+    selected = ordered[:limit]
+    for ident in selected:
+        checkpoint.pop(ident, None)
+        details = checkpoint.setdefault("_details", {})
+        state = details.get(ident)
+        if ident not in whole_courses and isinstance(state, dict):
+            requested = targets.get(ident, set())
+            state["done"] = [lesson for lesson in state.get("done", [])
+                             if lesson not in requested]
+            for key in ("outcomes", "attempts"):
+                values = state.get(key)
+                if isinstance(values, dict):
+                    for lesson in requested:
+                        values.pop(lesson, None)
+        else:
+            details.pop(ident, None)
+        # Reopened gaps must not jump ahead of untouched catalog records.
+        checkpoint.setdefault("_attempts", {})[ident] = time.time_ns()
+    if selected:
+        checkpoint["_backfillCursor"] = selected[-1]
+    return {"reopenedCourses": ["smartedu:" + ident for ident in selected],
+            "unsupportedCourses": sorted(unsupported),
+            "remainingCompletedCourses": len(candidates) - len(selected)}
 
 
 def select_batch(pairs, attempts, batch, coverage=None):
@@ -11,6 +67,8 @@ def select_batch(pairs, attempts, batch, coverage=None):
     for gap in coverage.get("gaps") or []:
         if gap.get("course"):
             gaps[gap["course"]] = gaps.get(gap["course"], 0) + 1
+        for course_id in gap.get("courseIds", []):
+            gaps[course_id] = gaps.get(course_id, 0) + 1
 
     def grade(pair):
         tags = pair[1]

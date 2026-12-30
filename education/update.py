@@ -13,6 +13,7 @@ import socket
 import shutil
 import subprocess
 import threading
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -75,13 +76,19 @@ def now():
 
 
 def _media_is_fresh(media, margin_minutes=5):
+    from media import protected, restricted
+    if protected(media) or restricted(media):
+        return False
     try:
         valid_until = dt.datetime.fromisoformat(
             str(media["validUntil"]).replace("Z", "+00:00"))
-        if valid_until.tzinfo is None:
-            valid_until = valid_until.replace(tzinfo=dt.timezone.utc)
+        checked_at = dt.datetime.fromisoformat(
+            str(media["checkedAt"]).replace("Z", "+00:00"))
+        reference = now()
         return (media.get("verification") == "bounded-video-frame"
-                and valid_until > now() + dt.timedelta(minutes=margin_minutes))
+                and valid_until.tzinfo is not None and checked_at.tzinfo is not None
+                and checked_at <= reference
+                and valid_until > reference + dt.timedelta(minutes=margin_minutes))
     except (KeyError, TypeError, ValueError):
         return False
 
@@ -102,7 +109,7 @@ class Redirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch(url, limit=MAX_BYTES, headers=None, partial=False):
+def fetch(url, limit=MAX_BYTES, headers=None, partial=False, total_seconds=None):
     validate_url(url)
     fields = {"User-Agent": "MinTV-Education/1.0"}
     fields.update(headers or {})
@@ -111,7 +118,22 @@ def fetch(url, limit=MAX_BYTES, headers=None, partial=False):
     request = urllib.request.Request(url, headers=fields)
     started = time.monotonic()
     with urllib.request.build_opener(Redirect()).open(request, timeout=6) as response:
-        body = response.read(limit if partial else limit + 1)
+        if total_seconds is None:
+            body = response.read(limit if partial else limit + 1)
+        else:
+            # read1 avoids waiting to fill a large buffer on a slow stream.
+            chunks, size = [], 0
+            while size <= limit:
+                if time.monotonic() - started >= total_seconds:
+                    raise TimeoutError("Education full-file probe total download deadline exceeded")
+                chunk = response.read1(min(65536, limit + 1 - size))
+                if time.monotonic() - started >= total_seconds:
+                    raise TimeoutError("Education full-file probe total download deadline exceeded")
+                if not chunk:
+                    break
+                chunks.append(chunk)
+                size += len(chunk)
+            body = b"".join(chunks)
         if len(body) > limit:
             raise ValueError("Response too large")
         return body, response.geturl(), int((time.monotonic() - started) * 1000)
@@ -140,17 +162,32 @@ def video_sample(url, headers, depth=0):
     return body, latency
 
 
-def decode_sample(body):
+def decode_sample(body, seekable=False):
+    if seekable:
+        with tempfile.TemporaryDirectory(prefix="mintv-education-probe-") as directory:
+            path = Path(directory) / "sample.mp4"
+            path.write_bytes(body)
+            return _decode_sample(None, str(path))
+    return _decode_sample(body)
+
+
+def _decode_sample(body, input_name="pipe:0"):
+    protocols = "pipe" if input_name == "pipe:0" else "file,pipe"
     ffmpeg, ffprobe = shutil.which("ffmpeg"), shutil.which("ffprobe")
     if not ffmpeg or not ffprobe:
         raise ValueError("ffmpeg and ffprobe are required for verified video publication")
-    fields = subprocess.run([ffprobe, "-v", "error", "-protocol_whitelist", "pipe",
-                             "-select_streams", "v:0", "-show_entries", "stream=codec_name,width,height",
-                             "-of", "json", "pipe:0"], input=body, capture_output=True, timeout=8, check=True)
+    try:
+        fields = subprocess.run([ffprobe, "-v", "error", "-protocol_whitelist", protocols,
+                                 "-select_streams", "v:0", "-show_entries", "stream=codec_name,width,height",
+                                 "-of", "json", input_name], input=body, capture_output=True, timeout=8, check=True)
+    except subprocess.CalledProcessError as error:
+        if b"moov atom not found" in (error.stderr or b"").lower():
+            raise ValueError("MP4 index absent from bounded sample; full-file playability unverified") from error
+        raise ValueError("Video sample inspection failed; full-resource playability unverified") from error
     streams = json.loads(fields.stdout).get("streams", [])
     if not streams or not streams[0].get("width") or not streams[0].get("height"):
         raise ValueError("No video stream in media sample")
-    decoded = subprocess.run([ffmpeg, "-v", "error", "-protocol_whitelist", "pipe", "-i", "pipe:0",
+    decoded = subprocess.run([ffmpeg, "-v", "error", "-protocol_whitelist", protocols, "-i", input_name,
                               "-map", "0:v:0", "-frames:v", "1", "-f", "image2pipe", "-c:v", "mjpeg", "pipe:1"],
                              input=body, capture_output=True, timeout=8)
     if not decoded.stdout.startswith(b"\xff\xd8"):
@@ -169,7 +206,21 @@ def probe(candidate):
     body, latency = video_sample(url, headers)
     if not (b"ftyp" in body[:64] or body[:1] == b"\x47" or body.startswith(b"\x1a\x45\xdf\xa3")):
         raise ValueError("Not recognized video media; HTML pages are not playback URLs")
-    properties = decode_sample(body)
+    try:
+        properties = decode_sample(body)
+    except ValueError as error:
+        # Some public MP4 files place the moov index at the tail. The bounded
+        # prefix is insufficient in that case; only explicitly opted-in
+        # education candidates may request the bounded full file fallback.
+        if ("MP4 index absent from bounded sample" not in str(error)
+                or not candidate.get("allowFullFileProbe")
+                or not url.lower().split("?", 1)[0].endswith(".mp4")):
+            raise
+        full, _, elapsed = fetch(url, 128 * 1024 * 1024, headers, False,
+                                 total_seconds=20)
+        body = full
+        latency += elapsed
+        properties = decode_sample(body, seekable=True)
     valid_until = now() + dt.timedelta(hours=12)
     if candidate.get("expiresAt"):
         valid_until = min(valid_until, dt.datetime.fromisoformat(candidate["expiresAt"].replace("Z", "+00:00")))
@@ -192,6 +243,8 @@ def failure_code(errors, candidate_count):
         return "protected-media"
     if "deferred by request budget" in text:
         return "detail-pending"
+    if "mp4 index absent from bounded sample" in text:
+        return "sample-index-missing"
     if re.search(r"\b(?:401|403)\b", text):
         return "access-restricted"
     if "timed out" in text or "timeout" in text:
@@ -214,17 +267,32 @@ def refresh_due(checkpoint, output):
     for course in json.loads(index.read_text(encoding="utf-8")).get("courses", []):
         if not course.get("id", "").startswith("smartedu:") or not course.get("playableCount"):
             continue
+        due = None
         try:
             document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
             deadlines = [dt.datetime.fromisoformat(media["validUntil"].replace("Z", "+00:00"))
                          for lesson in document["lessons"] for media in lesson.get("media", [])]
-            if deadlines and min(deadlines) > now() + dt.timedelta(hours=3):
+            if deadlines and all(_media_is_fresh(media, margin_minutes=180)
+                                 for lesson in document["lessons"]
+                                 for media in lesson.get("media", [])):
                 continue
+            due = {lesson["id"] for lesson in document["lessons"]
+                   if any(not _media_is_fresh(media)
+                          or dt.datetime.fromisoformat(media["validUntil"].replace("Z", "+00:00"))
+                          <= now() + dt.timedelta(hours=3)
+                          for media in lesson.get("media", []))}
         except (OSError, KeyError, ValueError, TypeError):
             pass
         ident = course["id"].removeprefix("smartedu:")
         checkpoint.pop(ident, None)
         checkpoint.setdefault("_attempts", {})[ident] = -1
+        state = checkpoint.get("_details", {}).get(ident)
+        if state and due is None:
+            checkpoint["_details"].pop(ident, None)
+        elif state:
+            state["done"] = [key for key in state.get("done", []) if key not in due]
+            for key in due:
+                state.get("attempts", {}).pop(key, None)
 
 
 def atomic(path, value):
@@ -301,8 +369,8 @@ def apply_assignments(courses, framework):
         if not all(isinstance(assignment.get(key), str) and assignment[key].strip()
                    for key in ("courseId", "province", "evidenceUrl", "evidenceNote")):
             raise ValueError("Textbook assignment evidence is incomplete")
-        parsed = urllib.parse.urlsplit(assignment["evidenceUrl"])
-        if parsed.scheme != "https" or not parsed.hostname:
+        from matching import https_evidence
+        if not https_evidence(assignment["evidenceUrl"]):
             raise ValueError("Textbook assignment evidence URL must be HTTPS")
         parent = ""
         if assignment.get("district") and not assignment.get("city"):
@@ -315,11 +383,21 @@ def apply_assignments(courses, framework):
             if row is None:
                 raise ValueError("Unknown textbook assignment region")
             parent = row["code"]
-        if assignment.get("schoolYear") and not assignment.get("yearEvidence"):
-            raise ValueError("Textbook assignment academic year needs evidence")
+        if assignment.get("schoolYear"):
+            validate_school_year(assignment["schoolYear"], assignment.get("yearEvidence"))
         if assignment["courseId"] in identities:
             identities[assignment["courseId"]]["applicability"].append(assignment)
     return records
+
+
+def validate_school_year(value, evidence):
+    """Require a real consecutive academic-year label and documentary URL."""
+    from matching import https_evidence
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{4}", value):
+        raise ValueError("Academic year must use YYYY-YYYY")
+    start, end = map(int, value.split("-"))
+    if end != start + 1 or not https_evidence(evidence):
+        raise ValueError("Academic year requires consecutive years and public HTTPS evidence")
 
 
 def publish(config, output):
@@ -351,10 +429,23 @@ def publish_locked(config, output):
     rejected = {key: entry for key, entry in rejected.items() if entry.get("until", 0) > time.time()}
     discovery = {}
     inputs = list(config.get("courses", []))
+    if config.get("wuhanEducation", {}).get("enabled"):
+        from wuhan import collect as collect_wuhan
+        try:
+            found, report = collect_wuhan(config["wuhanEducation"], fetch)
+            inputs.extend(found)
+            discovery["wuhanEducation"] = report
+            failures.extend(report["errors"])
+        except Exception as error:
+            failures.append({"catalog": "wuhanEducation", "error": public_error(error)})
     if config.get("cctvEducation", {}).get("enabled"):
         from cctv_education import collect as collect_public_lessons
         try:
-            found, report = collect_public_lessons(config["cctvEducation"], fetch)
+            cctv_state_path = output / "cctv-discovery-state.json"
+            cctv_state = (json.loads(cctv_state_path.read_text(encoding="utf-8"))
+                          if cctv_state_path.exists() else {})
+            found, report = collect_public_lessons(config["cctvEducation"], fetch, cctv_state)
+            atomic(cctv_state_path, cctv_state)
             inputs.extend(found)
             discovery["cctvEducation"] = report
             failures.extend(report["errors"])
@@ -368,6 +459,15 @@ def publish_locked(config, output):
             checkpoint = (json.loads(state_path.read_text(encoding="utf-8"))
                           if state_path.exists() and (output / "catalog-state.json").exists() else {})
             refresh_due(checkpoint, output)
+            from scheduling import activate_backfill
+            try:
+                jobs_path = output / "backfill-jobs.json"
+                jobs = (json.loads(jobs_path.read_text(encoding="utf-8")).get("jobs", [])
+                        if jobs_path.exists() else [])
+                discovery["backfillExecution"] = activate_backfill(
+                    checkpoint, jobs, config["smartedu"].get("backfillCoursesPerRun", 4))
+            except (OSError, ValueError, TypeError) as error:
+                discovery["backfillExecution"] = {"error": public_error(error)}
             audit_path = output / "coverage-audit.json"
             try:
                 prior_coverage = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
@@ -379,20 +479,57 @@ def publish_locked(config, output):
             failures.extend(discovery["errors"])
         except Exception as error:
             failures.append({"catalog": "smartedu", "error": str(error)})
-    for url in config.get("catalogs", []):
+    for catalog_config in config.get("catalogs", []):
+        url = catalog_config.get("url") if isinstance(catalog_config, dict) else catalog_config
         try:
-            body, _, _ = fetch(url)
-            catalog = json.loads(body)
-            inputs.extend(catalog["courses"])
+            if isinstance(catalog_config, dict):
+                from discovery import collect_catalog
+                found, report = collect_catalog(
+                    catalog_config, lambda address: fetch(address, total_seconds=12))
+                inputs.extend(found)
+                discovery.setdefault("mappedCatalogs", []).append(
+                    {"id": catalog_config.get("id"), **report})
+                if not report["complete"]:
+                    failures.append({"catalog": catalog_config.get("id"),
+                                     "error": "Mapped catalog collection incomplete"})
+            else:
+                body, _, _ = fetch(url, total_seconds=12)
+                catalog = json.loads(body)
+                inputs.extend(catalog["courses"])
         except Exception as error:
             failures.append({"catalog": url, "error": str(error)})
     from discovery import collect as discover
+    discovery_options = dict(config.get("publicDiscovery", {}))
+    if config.get("sourceInventory", {}).get("enabled"):
+        from source_registry import prepare
+        try:
+            inventory_path = output / "source-inventory.json"
+            try:
+                prior = json.loads(inventory_path.read_text(encoding="utf-8")) if inventory_path.exists() else {}
+            except (OSError, ValueError):
+                prior = {}
+            extra, inventory = prepare(config["sourceInventory"], prior)
+            discovery_options["sources"] = list(discovery_options.get("sources", [])) + extra
+            atomic(inventory_path, inventory)
+        except Exception as error:
+            failures.append({"catalog": "sourceInventory", "error": public_error(error)})
     try:
-        found, discovery_report = discover(config.get("publicDiscovery", {}), fetch)
+        found, discovery_report = discover(
+            discovery_options, lambda url: fetch(url, total_seconds=12))
     except Exception as error:
         found, discovery_report = [], {"sources": [], "error": public_error(error)}
         failures.append({"catalog": "publicDiscovery", "error": public_error(error)})
     inputs.extend(found)
+    for source_report in discovery_report.get("sources", []):
+        if (source_report.get("errors") or source_report.get("paginationTruncated")
+                or source_report.get("budgetExhausted")
+                or source_report.get("linkLimitReached")):
+            failures.append({"catalog": source_report.get("id", "publicDiscovery"),
+                             "error": "Public discovery incomplete",
+                             "errorCount": len(source_report.get("errors", [])),
+                             "paginationTruncated": bool(source_report.get("paginationTruncated")),
+                             "budgetExhausted": bool(source_report.get("budgetExhausted")),
+                             "linkLimitReached": bool(source_report.get("linkLimitReached"))})
     atomic(output / "source-discovery.json", discovery_report)
     from classification import normalize
     identities = set()
@@ -405,18 +542,25 @@ def publish_locked(config, output):
                 raise ValueError("Duplicate course id")
             identities.add(course["id"])
             # Never infer a school year or a district textbook assignment from fetch time.
-            if (course.get("province") not in (None, "", "全国通用教材") or course.get("city") or course.get("district")) and not course.get("mappingEvidence"):
-                raise ValueError("Regional assignment needs evidence")
-            if course.get("schoolYear") not in (None, "", "未标注学年") and not course.get("yearEvidence"):
-                raise ValueError("Academic year needs evidence")
+            from matching import https_evidence
+            if (course.get("province") not in (None, "", "全国通用教材") or course.get("city") or course.get("district")) and not https_evidence(course.get("mappingEvidence")):
+                raise ValueError("Regional assignment needs public HTTPS evidence")
+            if course.get("schoolYear") not in (None, "", "未标注学年"):
+                validate_school_year(course["schoolYear"], course.get("yearEvidence"))
             if course.get("discoveryOnly") and course["id"] in existing:
                 # Metadata enumeration must not erase previously resolved lesson documents.
                 courses.append(existing[course["id"]])
                 continue
             lessons = course.get("lessons", [])
             if course.get("lessonsSource"):
-                body, _, _ = fetch(course["lessonsSource"])
-                lessons = json.loads(body)["lessons"]
+                from discovery import link_url, collect_lessons
+                address = link_url(course.get("sourceUrl", ""), course["lessonsSource"])
+                if not address:
+                    raise ValueError("Invalid public lesson directory URL")
+                lesson_mapping = course.get("lessonMapping")
+                lessons = collect_lessons(
+                    address, lesson_mapping,
+                    lambda url: fetch(url, total_seconds=12))
             old_lessons = previous_lessons(course["id"])
             def normalize_lesson(item):
                 position, lesson = item
@@ -424,11 +568,18 @@ def publish_locked(config, output):
                     raise ValueError("Lesson id/title missing")
                 media, errors = [], [public_error(error) for error in lesson.get("discoveryErrors") or []]
                 candidates = list({c["url"]: c for c in lesson.get("candidates", [])[:8]}.values())
+                old_course = existing.get(course["id"], {})
+                if (lesson.get("detailDeferred") and not candidates
+                        and course.get("sourceRevision")
+                        and course["sourceRevision"] == old_course.get("sourceRevision")):
+                    media.extend(item for item in old_lessons.get(lesson["id"], {}).get("media", [])
+                                 if _media_is_fresh(item))
                 for candidate in candidates:
                     from media import protected, restricted
                     old = old_lessons.get(lesson["id"], {})
                     reusable = next((media for media in old.get("media", [])
                                      if media.get("url") == candidate.get("url")
+                                     and not media.get("reviewedAlternative")
                                      and not protected(candidate) and not restricted(candidate)
                                      and media.get("headers", {}) == candidate.get("headers", {})
                                      and media.get("resolver", "") == candidate.get("resolver", "")
@@ -444,6 +595,8 @@ def publish_locked(config, output):
                         errors.append(public_error(error))
                 media.sort(key=lambda m: (m["latencyMs"], m.get("width", 0) * m.get("height", 0) * -1))
                 return {"id": lesson["id"], "title": lesson["title"], "unit": lesson.get("unit", ""),
+                                   "sourceUrl": lesson.get("sourceUrl", ""),
+                                   "publishedAt": lesson.get("publishedAt", ""),
                                    "chapterIds": lesson.get("chapterIds", []),
                                    "media": media, "status": "available" if media else "unavailable",
                                    "unitOrder": lesson.get("unitOrder", 0),
@@ -464,7 +617,7 @@ def publish_locked(config, output):
             row = {k: course.get(k, "") for k in (
                 "id", "title", "province", "city", "district", "schoolYear", "grade", "subject",
                 "edition", "term", "cover", "source", "sourceUrl", "sourceRevision", "mappingEvidence", "yearEvidence",
-                "stage", "resourceType", "courseType", "volume", "semester", "classificationEvidence")}
+                "stage", "resourceType", "courseType", "volume", "module", "semester", "classificationEvidence")}
             row["applicableGrades"] = course["applicableGrades"]
             row["rawClassification"] = course["rawClassification"]
             row["scope"] = course.get("scope", "地区教材采用关系待核验")
@@ -482,7 +635,8 @@ def publish_locked(config, output):
     # A failed source must not erase previously published courses.
     if index.exists():
         previous = {c["id"]: c for c in old["courses"]}
-        if failures or config.get("smartedu", {}).get("enabled"):
+        if (failures or config.get("smartedu", {}).get("enabled")
+                or config.get("cctvEducation", {}).get("enabled")):
             previous.update({c["id"]: c for c in courses})
             courses = list(previous.values())
     accumulated.update({c["id"]: c for c in courses})
@@ -500,12 +654,8 @@ def publish_locked(config, output):
         for lesson in document["lessons"]:
             current = []
             for media in lesson.get("media", []):
-                try:
-                    if (media.get("verification") == "bounded-video-frame"
-                            and dt.datetime.fromisoformat(media["validUntil"].replace("Z", "+00:00")) > now()):
-                        current.append(media)
-                except (KeyError, ValueError, TypeError):
-                    pass
+                if _media_is_fresh(media, margin_minutes=0):
+                    current.append(media)
             if current != lesson.get("media", []):
                 changed = True
                 lesson["media"] = current
@@ -530,6 +680,29 @@ def publish_locked(config, output):
     # Selectable years are a browsing framework, not claims about course applicability.
     framework["schoolYears"] = [f"{year}-{year + 1}" for year in range(start, start - 5, -1)]
     framework["schoolYears"].append("未标注学年")
+    from matching import merge_reviewed_media
+    course_documents = {}
+    for course in courses:
+        document = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+        course_documents[course["id"]] = document["lessons"]
+    merge_report = merge_reviewed_media(
+        courses, course_documents, config.get("lessonMappings", []), now())
+    if merge_report["changedCourses"]:
+        for course in courses:
+            if course["id"] not in merge_report["changedCourses"]:
+                continue
+            lessons = course_documents[course["id"]]
+            payload = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))
+            payload["lessons"] = lessons
+            encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode()
+            filename = "lessons/" + hashlib.sha256(encoded).hexdigest() + ".json"
+            atomic(output / filename, payload)
+            course["lessonsUrl"] = filename
+            course["lessonCount"] = len(lessons)
+            course["playableCount"] = sum(bool(lesson.get("media")) for lesson in lessons)
+            course["playableUntil"] = max(
+                (media["validUntil"] for lesson in lessons for media in lesson.get("media", [])),
+                default="")
     accumulated.update({c["id"]: c for c in courses})
     atomic(staged, accumulated)
     coverage, diagnostics = {}, {}
@@ -555,6 +728,10 @@ def publish_locked(config, output):
         audit_courses.append({**course, "curriculum": document.get("curriculum", []),
                               "curriculumEvidence": document.get("curriculumEvidence", "")})
     audit = summarize(audit_courses, documents, baseline)
+    from matching import associate
+    matches = associate(audit_courses, documents, config.get("lessonMappings", []))
+    matches["mergedMediaReferences"] = merge_report["mergedMediaReferences"]
+    atomic(output / "lesson-matches.json", {"generatedAt": generated_at, **matches})
     atomic(output / "coverage-audit.json", {"generatedAt": generated_at, **audit})
     atomic(output / "backfill-jobs.json", {"generatedAt": generated_at,
                                          "jobs": backfill_jobs(audit_courses, audit)})
