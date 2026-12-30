@@ -515,9 +515,9 @@ def publish_locked(config, output):
                 prior = json.loads(inventory_path.read_text(encoding="utf-8")) if inventory_path.exists() else {}
             except (OSError, ValueError):
                 prior = {}
-            extra, inventory = prepare(config["sourceInventory"], prior)
+            extra, inventory_report = prepare(config["sourceInventory"], prior)
             discovery_options["sources"] = list(discovery_options.get("sources", [])) + extra
-            atomic(inventory_path, inventory)
+            atomic(inventory_path, inventory_report)
         except Exception as error:
             failures.append({"catalog": "sourceInventory", "error": public_error(error)})
     try:

@@ -16,6 +16,22 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_inventory_discovery_and_playable_delta_can_publish_together(self):
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root)
+            media = {"url": "https://example.org/video.mp4", "latencyMs": 1,
+                     "verification": "bounded-video-frame",
+                     "checkedAt": module.now().isoformat(),
+                     "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+            config = {"courses": [self.course()],
+                      "sourceInventory": {"enabled": True, "maxSourcesPerRun": 1}}
+            with patch.object(module, "probe", return_value=media), \
+                    patch.object(module, "fetch",
+                                 return_value=(b"<html></html>", "https://example.org/", 1)):
+                self.assertEqual(module.publish(config, output), 1)
+            delta = json.loads((output / "playable-delta.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(delta["added"]), 1)
+
     def test_snapshot_rejects_outside_and_missing_directory(self):
         from pipeline import document, validate
         with tempfile.TemporaryDirectory() as root:
