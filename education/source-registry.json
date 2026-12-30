@@ -1,0 +1,99 @@
+{
+  "evidence": {
+    "portal": "https://www.smartedu.cn/",
+    "navigation": "https://www.smartedu.cn/js/app-0fb4e9d8.js",
+    "observedOn": "2026-12-17",
+    "note": "Province names and /home/province routes were read from the published official navigation. Routes are directory entrances, not video catalogs or evidence of regional textbook adoption."
+  },
+  "regions": [
+    {"code": "110000", "name": "北京市", "portalName": "北京"},
+    {"code": "120000", "name": "天津市", "portalName": "天津"},
+    {"code": "130000", "name": "河北省", "portalName": "河北"},
+    {"code": "140000", "name": "山西省", "portalName": "山西"},
+    {"code": "150000", "name": "内蒙古自治区", "portalName": "内蒙古"},
+    {"code": "210000", "name": "辽宁省", "portalName": "辽宁"},
+    {"code": "220000", "name": "吉林省", "portalName": "吉林"},
+    {"code": "230000", "name": "黑龙江省", "portalName": "黑龙江"},
+    {"code": "310000", "name": "上海市", "portalName": "上海"},
+    {"code": "320000", "name": "江苏省", "portalName": "江苏"},
+    {"code": "330000", "name": "浙江省", "portalName": "浙江"},
+    {"code": "340000", "name": "安徽省", "portalName": "安徽"},
+    {"code": "350000", "name": "福建省", "portalName": "福建"},
+    {"code": "360000", "name": "江西省", "portalName": "江西"},
+    {"code": "370000", "name": "山东省", "portalName": "山东"},
+    {"code": "410000", "name": "河南省", "portalName": "河南"},
+    {"code": "420000", "name": "湖北省", "portalName": "湖北"},
+    {"code": "430000", "name": "湖南省", "portalName": "湖南"},
+    {"code": "440000", "name": "广东省", "portalName": "广东"},
+    {"code": "450000", "name": "广西壮族自治区", "portalName": "广西"},
+    {"code": "460000", "name": "海南省", "portalName": "海南"},
+    {"code": "500000", "name": "重庆市", "portalName": "重庆"},
+    {"code": "510000", "name": "四川省", "portalName": "四川"},
+    {"code": "520000", "name": "贵州省", "portalName": "贵州"},
+    {"code": "530000", "name": "云南省", "portalName": "云南"},
+    {"code": "540000", "name": "西藏自治区", "portalName": "西藏"},
+    {"code": "610000", "name": "陕西省", "portalName": "陕西"},
+    {"code": "620000", "name": "甘肃省", "portalName": "甘肃"},
+    {"code": "630000", "name": "青海省", "portalName": "青海"},
+    {"code": "640000", "name": "宁夏回族自治区", "portalName": "宁夏"},
+    {"code": "650000", "name": "新疆维吾尔自治区", "portalName": "新疆"},
+    {"code": "710000", "name": "台湾省", "portalName": null, "reason": "No entry in the inspected national portal navigation; separate public curriculum catalog not qualified."},
+    {"code": "810000", "name": "香港特别行政区", "portalName": null, "reason": "No entry in the inspected national portal navigation; separate public curriculum catalog not qualified."},
+    {"code": "820000", "name": "澳门特别行政区", "portalName": null, "reason": "No entry in the inspected national portal navigation; separate public curriculum catalog not qualified."}
+  ],
+  "additionalDirectories": [
+    {"id": "xpcc-portal", "name": "新疆生产建设兵团", "portalName": "兵团", "region": "650000"}
+  ],
+  "sources": [
+    {
+      "id": "national-basic", "name": "国家中小学智慧教育平台",
+      "region": "national", "kind": "course-catalog",
+      "url": "https://basic.smartedu.cn/", "evidenceUrl": "https://www.smartedu.cn/",
+      "access": "mixed", "adapter": "smartedu", "status": "integrated",
+      "discovery": false,
+      "note": "Public metadata collector exists. Individual media may require login; only independently qualified public media may be published."
+    },
+    {
+      "id": "cctv-education", "name": "央视网教育云课堂",
+      "region": "national", "kind": "course-catalog",
+      "url": "https://edu.cctv.com/ykt/", "evidenceUrl": "https://edu.cctv.com/ykt/",
+      "access": "public", "adapter": "cctvEducation", "status": "integrated",
+      "discovery": false,
+      "note": "Existing structured catalog and public resolver. This registration is not fresh playback acceptance."
+    },
+    {
+      "id": "cetv-public", "name": "中国教育电视台公开栏目",
+      "region": "national", "kind": "directory",
+      "url": "https://www.cetv.cn/contents/dxpp/108.html",
+      "evidenceUrl": "https://www.cetv.cn/contents/dxpp/108.html",
+      "access": "public", "adapter": "publicDiscovery", "status": "discovery-only",
+      "discovery": true, "allowedHosts": ["www.cetv.cn", "www.centv.cn"],
+      "note": "Legacy linked course targets may be unavailable; no qualified new media established."
+    },
+    {
+      "id": "pep-textbooks", "name": "人民教育出版社电子教材",
+      "region": "national", "kind": "textbook",
+      "url": "https://jc.pep.com.cn/", "evidenceUrl": "https://jc.pep.com.cn/",
+      "access": "unknown", "adapter": "publicDiscovery", "status": "discovery-only",
+      "discovery": true,
+      "note": "Electronic textbook entrance; not a video course provider or regional edition assignment."
+    },
+    {
+      "id": "wuhan-archive", "name": "武汉教育云历史空中课堂",
+      "region": "420000", "kind": "archive",
+      "url": "https://sky.wuhaneduyun.cn/", "evidenceUrl": "https://sky.wuhaneduyun.cn/",
+      "access": "mixed", "adapter": "wuhanEducation", "status": "disabled",
+      "discovery": false,
+      "note": "Inspected archive advertises 2020. Collector disabled: bounded qualification has not established new playable resources."
+    },
+    {
+      "id": "wuhan-resources", "name": "武汉教育云教学资源",
+      "region": "420000", "kind": "resource-catalog",
+      "url": "https://res.wuhaneduyun.cn/cms-portal/teachResListPage.html",
+      "evidenceUrl": "https://res.wuhaneduyun.cn/cms-portal/teachResListPage.html",
+      "access": "mixed", "adapter": "publicDiscovery", "status": "discovery-only",
+      "discovery": true,
+      "note": "Public entrance with login-related scripts. Resource/media access must be qualified separately."
+    }
+  ]
+}

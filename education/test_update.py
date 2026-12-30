@@ -1,8 +1,12 @@
 import importlib.util
 import json
+import subprocess
 import datetime as dt
 from pathlib import Path
 import tempfile
+import threading
+import urllib.error
+import urllib.parse
 import unittest
 from unittest.mock import patch
 
@@ -12,6 +16,1256 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_remote_mapped_directory_flows_through_publisher(self):
+        course = {**self.course(), "lessons": [],
+                  "lessonsSource": "https://example.org/directory.json",
+                  "lessonMapping": {"lessonsPath": "data.rows",
+                                    "lessonFields": {"id": "key", "title": "name",
+                                                     "chapterIds": "chapters"},
+                                    "mediaPath": "streams"}}
+        document = {"data": {"rows": [{
+            "key": "remote", "name": "Remote lesson", "chapters": ["chapter"],
+            "streams": {"videoUrl": "https://example.org/full.mp4"}}]}}
+        verified = {"url": "https://example.org/full.mp4", "latencyMs": 5,
+                    "checkedAt": module.now().isoformat(),
+                    "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat(),
+                    "verification": "bounded-video-frame"}
+        with tempfile.TemporaryDirectory() as temporary, \
+                patch.object(module, "fetch", return_value=(
+                    json.dumps(document).encode(), course["lessonsSource"], 1)), \
+                patch.object(module, "probe", return_value=verified):
+            output = Path(temporary)
+            module.publish({"courses": [course]}, output)
+            index = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            row = index["courses"][0]
+            self.assertEqual(row["playableCount"], 1)
+            lessons = json.loads((output / row["lessonsUrl"]).read_text(
+                encoding="utf-8"))["lessons"]
+            self.assertEqual(lessons[0]["id"], "remote")
+            self.assertEqual(lessons[0]["chapterIds"], ["chapter"])
+
+    def test_embedded_course_json_uses_explicit_mapping(self):
+        from discovery import collect
+        course = {"id": "book", "title": "Math", "grade": "初一",
+                  "subject": "数学", "edition": "人教版", "term": "上册",
+                  "lessons": [{"id": "one", "title": "Lesson",
+                               "chapters": ["chapter"], "order": 3,
+                               "media": {"videoUrl": "https://example.org/a.mp4"}}]}
+        document = json.dumps({"courses": [course]}, ensure_ascii=False)
+        body = ('<script type="application/json">' + document + '</script>').encode()
+        mapping = {"fields": {key: key for key in (
+            "id", "title", "grade", "subject", "edition", "term")},
+            "lessonFields": {"id": "id", "title": "title",
+                             "chapterIds": "chapters", "lessonOrder": "order"}}
+        courses, report = collect({"sources": [{
+            "id": "embedded", "seeds": ["https://example.org/catalog"],
+            "embeddedJson": [{"courseMapping": mapping}], "maxPages": 1}]},
+            lambda url: (body, url, 1))
+        self.assertEqual(courses[0]["id"], "embedded:book")
+        self.assertEqual(courses[0]["lessons"][0]["chapterIds"], ["chapter"])
+        self.assertEqual(courses[0]["lessons"][0]["lessonOrder"], 3)
+        self.assertEqual(report["sources"][0]["courses"], 1)
+
+    def test_cctv_catalog_detail_selection_rotates(self):
+        from cctv_education import discover_albums
+        state = {}
+        visited = []
+        def fetch(url):
+            if url == "https://edu.cctv.com/catalog":
+                body = ('<a href="/2024/01/01/VIDEa.shtml">同上一堂课 数学</a>'
+                        '<a href="/2024/01/01/VIDEb.shtml">同上一堂课 语文</a>')
+            else:
+                visited.append(url)
+                body = 'var videotvCodes = "VIDAa";'
+            return body.encode(), url, 1
+        for _ in range(2):
+            discover_albums(["https://edu.cctv.com/catalog"], fetch, 1, state)
+        self.assertEqual(len(set(visited)), 2)
+
+    def test_canonical_remote_lessons_preserve_probe_policy_and_chapter_ids(self):
+        from discovery import collect_lessons
+        lesson = {"id": "one", "title": "Lesson", "chapterIds": ["chapter"],
+                  "candidates": [{"url": "https://example.org/full.mp4",
+                                  "allowFullFileProbe": True}]}
+        lessons = collect_lessons("https://example.org/lessons", None,
+            lambda url: (json.dumps({"lessons": [lesson]}).encode(), url, 1))
+        self.assertEqual(lessons[0]["chapterIds"], ["chapter"])
+        self.assertTrue(lessons[0]["candidates"][0]["allowFullFileProbe"])
+
+    def test_coverage_keeps_distinct_volumes_and_modules(self):
+        from coverage_audit import summarize
+        base = {"grade": "高一", "subject": "数学", "edition": "人教版", "term": "上册"}
+        courses = [{**base, "id": "one", "volume": "必修一", "module": "集合"},
+                   {**base, "id": "two", "volume": "必修二", "module": "几何"}]
+        report = summarize(courses, {}, {})
+        self.assertEqual(len(report["classificationCells"]), 2)
+        self.assertEqual({cell["volume"] for cell in report["classificationCells"]},
+                         {"必修一", "必修二"})
+
+    def test_cctv_bounded_album_selection_rotates_between_runs(self):
+        from cctv_education import collect, ALBUMS
+        state = {}
+
+        def fetch(url):
+            if url.startswith(ALBUMS):
+                data = {"data": {"total": 2, "list": [
+                    {"id": "VIDAa", "title": "同上一堂课 数学"},
+                    {"id": "VIDAb", "title": "同上一堂课 语文"}]}}
+            else:
+                data = {"data": {"total": 0, "list": []}}
+            return json.dumps(data).encode(), url, 1
+
+        options = {"pages": ["PAGEtest"], "maxAlbums": 1}
+        _, first = collect(options, fetch, state)
+        _, second = collect(options, fetch, state)
+        self.assertEqual(first["selectedAlbumIds"], ["VIDAa"])
+        self.assertEqual(second["selectedAlbumIds"], ["VIDAb"])
+        self.assertTrue(first["albumLimitTruncated"])
+
+    def test_remote_lesson_mapping_pagination_and_scope(self):
+        from discovery import collect_lessons, mapped_catalog, resolve_course_links
+        mapping = {"id": "sample", "fields": {key: key for key in (
+            "id", "title", "grade", "subject", "edition", "term", "lessonsSource")},
+            "remoteLessonsPath": "data.rows",
+            "lessonFields": {"id": "key", "title": "name", "sourceUrl": "page"},
+            "mediaPath": "streams",
+            "lessonPagination": {"nextPath": "next", "maxPages": 2}}
+        book = {"id": "book", "title": "Math", "grade": "初一", "subject": "数学",
+                "edition": "人教版", "term": "上册", "lessonsSource": "lessons.json"}
+        course = mapped_catalog({"courses": [book]}, mapping)[0]
+        resolve_course_links(course, "https://example.org/catalog/index.json")
+        self.assertEqual(course["lessonsSource"], "https://example.org/catalog/lessons.json")
+        visited = []
+
+        def fetch(url):
+            visited.append(url)
+            number = len(visited)
+            document = {"data": {"rows": [{
+                "key": str(number), "name": "Lesson", "page": "lesson.html",
+                "streams": {"videoUrl": "https://example.org/video.mp4"}}]},
+                "next": "next.json" if number == 1 else ""}
+            return json.dumps(document).encode(), url, 1
+
+        lessons = collect_lessons(course["lessonsSource"], course["lessonMapping"], fetch)
+        self.assertEqual([row["lessonOrder"] for row in lessons], [0, 1])
+        self.assertEqual(lessons[0]["sourceUrl"], "https://example.org/catalog/lesson.html")
+        visited.clear()
+        with self.assertRaises(ValueError):
+            collect_lessons(course["lessonsSource"], {**course["lessonMapping"],
+                "pagination": {"nextPath": "next", "maxPages": 1}}, fetch)
+        with self.assertRaises(ValueError):
+            collect_lessons(course["lessonsSource"], course["lessonMapping"],
+                            lambda url: (b'{"data":{"rows":[]}}',
+                                         "https://other.org/lessons", 1))
+        with self.assertRaises(ValueError):
+            mapped_catalog({"courses": [book]}, {**mapping, "remoteLessonsPath": []})
+
+    def test_cctv_explicit_complete_alternatives_exclude_chapter_segments(self):
+        from cctv_education import public_streams
+        document = {"hls_url": "https://example.org/main.m3u8",
+                    "video": {"chapters": [{"url": "https://example.org/full.mp4"}],
+                              "chapters2": [{"url": "https://example.org/first.mp4"},
+                                            {"url": "https://example.org/second.mp4"}]}}
+        rows = public_streams(document, "a" * 32)
+        self.assertEqual([row["url"] for row in rows],
+                         ["https://example.org/main.m3u8", "https://example.org/full.mp4"])
+        self.assertEqual(rows[0]["resolver"], "cctv-public")
+        self.assertNotIn("resolver", rows[1])
+        self.assertEqual(public_streams({**document, "requiresLogin": True}, "a" * 32), [])
+
+    def test_mapped_media_keeps_explicit_resolver_identity(self):
+        from media import candidates
+        row = {"url": "https://example.org/a.m3u8",
+               "resolver": "cctv-public", "resourceId": "a" * 32}
+        self.assertEqual(candidates(row)[0]["resourceId"], row["resourceId"])
+
+    def test_registry_passes_explicit_collector_settings_without_mutating_inventory(self):
+        from source_registry import discovery_config, prepare
+        settings = {"maxPages": 5, "jsonCatalogs": [{
+            "url": "https://example.org/catalog",
+            "courseMapping": {"coursesPath": "books"}}]}
+        source = {"id": "sample", "name": "Sample",
+                  "url": "https://example.org/", "discovery": True,
+                  "collector": settings}
+        registry = {"sources": [source], "regions": [], "evidence": {}}
+        rows, _ = prepare({"maxSourcesPerRun": 1}, registry=registry)
+        self.assertEqual(rows[0]["maxPages"], 5)
+        self.assertEqual(rows[0]["jsonCatalogs"], settings["jsonCatalogs"])
+        rows[0]["jsonCatalogs"][0]["courseMapping"]["coursesPath"] = "changed"
+        self.assertEqual(settings["jsonCatalogs"][0]["courseMapping"]["coursesPath"], "books")
+        for invalid in ([], {"unknown": True},
+                        {"jsonCatalogs": [{"url": "https://example.org/?token=private"}]}):
+            with self.assertRaises(ValueError):
+                discovery_config({**source, "collector": invalid})
+
+    def test_json_discovery_maps_courses_and_paginates_without_page_links(self):
+        from discovery import collect
+        mapping = {"coursesPath": "books",
+                   "fields": {key: key for key in (
+                       "id", "title", "grade", "subject", "edition", "term")},
+                   "lessonFields": {"id": "id", "title": "title"}}
+        source = {"id": "public-course", "allowedHosts": ["example.org"],
+                  "maxPages": 3, "jsonCatalogs": [{
+                      "url": "https://example.org/catalog", "courseMapping": mapping,
+                      "pagination": {"parameter": "page", "maxPages": 3}}]}
+        visited = []
+
+        def fetch(url):
+            visited.append(url)
+            page = int(dict(urllib.parse.parse_qsl(
+                urllib.parse.urlsplit(url).query))["page"])
+            rows = [] if page == 3 else [{
+                "id": str(page), "title": "Math", "grade": "初一",
+                "subject": "数学", "edition": "人教版", "term": "上册",
+                "lessons": [{"id": "lesson", "title": "First",
+                             "media": {"videoUrl": "https://example.org/video.mp4"}}]}]
+            return json.dumps({"books": rows}).encode(), url, 1
+
+        courses, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(len(visited), 3)
+        self.assertEqual([course["id"] for course in courses],
+                         ["public-course:1", "public-course:2"])
+        self.assertEqual(report["sources"][0]["courses"], 2)
+        self.assertFalse(report["sources"][0]["paginationTruncated"])
+        self.assertEqual(report["sources"][0]["errors"], [])
+
+    def test_resource_backfill_preserves_other_lesson_progress(self):
+        from scheduling import activate_backfill
+        state = {"a": "revision", "_details": {"a": {
+            "revision": "revision", "done": ["missing", "other"],
+            "outcomes": {"missing": "no-public-media", "other": "protected"},
+            "attempts": {"missing": 8, "other": 3}}}}
+        jobs = [{"course": "smartedu:a", "resourceLesson": "missing",
+                 "action": "recollect-public-course-detail"}]
+        activate_backfill(state, jobs, 1)
+        self.assertNotIn("a", state)
+        details = state["_details"]["a"]
+        self.assertEqual(details["done"], ["other"])
+        self.assertEqual(details["outcomes"], {"other": "protected"})
+        self.assertEqual(details["attempts"], {"other": 3})
+        self.assertEqual(details["revision"], "revision")
+
+    def test_unavailable_lessons_generate_scoped_backfill_with_public_evidence(self):
+        from coverage_audit import summarize, backfill_jobs
+        course = {"id": "smartedu:a", "grade": "七年级",
+                  "curriculumEvidence": "https://example.org/tree"}
+        documents = {"smartedu:a": [
+            {"id": "missing", "title": "Missing", "media": []},
+            {"id": "available", "title": "Available",
+             "media": [{"url": "https://example.org/video.mp4"}]}]}
+        audit = summarize([course], documents, {})
+        jobs = backfill_jobs([course], audit)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["resourceLesson"], "missing")
+        self.assertEqual(jobs[0]["evidenceUrl"], course["curriculumEvidence"])
+        self.assertNotIn("media", jobs[0])
+        del course["curriculumEvidence"]
+        self.assertEqual(backfill_jobs(
+            [course], summarize([course], documents, {})), [])
+
+    def test_mapped_catalog_pagination_is_scoped_bounded_and_reports_failures(self):
+        from discovery import collect_catalog
+        mapping = {"id": "public-source", "url": "https://example.org/catalog",
+                   "fields": {key: key for key in (
+                       "id", "title", "grade", "subject", "edition", "term")},
+                   "lessonFields": {"id": "id", "title": "title"},
+                   "pagination": {"nextPath": "next", "maxPages": 2}}
+        course = {"id": "one", "title": "Math", "grade": "七年级",
+                  "subject": "数学", "edition": "人教版", "term": "上册",
+                  "lessons": [{"id": "public", "title": "Public",
+                               "media": {"videoUrl": "https://example.org/a.mp4"}},
+                              {"id": "locked", "title": "Locked", "encrypted": True}]}
+        pages = {"https://example.org/catalog": {
+                    "courses": [course], "next": "/page2"},
+                 "https://example.org/page2": {
+                    "courses": [{**course, "id": "two"}]}}
+        requested = []
+
+        def fetch(url):
+            requested.append(url)
+            return json.dumps(pages[url]).encode(), url, {}
+
+        rows, report = collect_catalog(mapping, fetch)
+        self.assertTrue(report["complete"])
+        self.assertEqual(report["pages"], 2)
+        self.assertEqual([row["id"] for row in rows],
+                         ["public-source:one", "public-source:two"])
+        self.assertEqual(len(rows[0]["lessons"]), 1)
+        rows, report = collect_catalog(
+            {**mapping, "pagination": {"nextPath": "next", "maxPages": 1}}, fetch)
+        self.assertTrue(report["budgetExhausted"])
+        self.assertFalse(report["complete"])
+        pages["https://example.org/catalog"]["next"] = "https://other.org/page"
+        requested.clear()
+        rows, report = collect_catalog(mapping, fetch)
+        self.assertFalse(report["complete"])
+        self.assertEqual(len(requested), 1)
+        self.assertEqual(report["errors"][0]["type"], "ValueError")
+        pages["https://example.org/catalog"]["next"] = "/catalog"
+        _, report = collect_catalog(mapping, fetch)
+        self.assertEqual(report["errors"][0]["type"], "PaginationCycle")
+        pages["https://example.org/catalog"]["next"] = "/page2"
+        pages["https://example.org/page2"]["courses"] = [course]
+        rows, report = collect_catalog(mapping, fetch)
+        self.assertFalse(report["complete"])
+        self.assertEqual(len(rows), 1)
+
+    def test_school_year_requires_consecutive_label_and_public_evidence(self):
+        module.validate_school_year("2026-2027", "https://example.org/assignment")
+        for value, evidence in (
+                ("2026", "https://example.org/assignment"),
+                ("2026-2028", "https://example.org/assignment"),
+                ("2026-2027", "note only"),
+                ("2026-2027", "https://example.org/assignment?token=private")):
+            with self.assertRaises(ValueError):
+                module.validate_school_year(value, evidence)
+
+    def test_backfill_execution_is_bounded_rotating_and_keeps_pending_progress(self):
+        from scheduling import activate_backfill
+        state = {"a": "revision", "b": "revision",
+                 "_details": {"a": {"done": ["one"]}, "b": {"done": ["two"]},
+                              "pending": {"done": ["three"]}}}
+        jobs = [{"course": course, "action": "recollect-public-course-detail"}
+                for course in ("smartedu:a", "smartedu:a", "smartedu:b", "cctv:one")]
+        result = activate_backfill(state, jobs, 1)
+        self.assertEqual(result["reopenedCourses"], ["smartedu:a"])
+        self.assertEqual(result["unsupportedCourses"], ["cctv:one"])
+        self.assertNotIn("a", state)
+        self.assertNotIn("a", state["_details"])
+        self.assertEqual(state["_details"]["pending"]["done"], ["three"])
+        state["a"] = "revision"
+        result = activate_backfill(state, jobs, 1)
+        self.assertEqual(result["reopenedCourses"], ["smartedu:b"])
+        before = json.loads(json.dumps(state))
+        self.assertEqual(activate_backfill(state, jobs, 0)["reopenedCourses"], [])
+        self.assertEqual(state, before)
+
+    def test_mapped_public_catalog_preserves_classification_and_filters_access(self):
+        from discovery import mapped_catalog
+        mapping = {"id": "public-source", "coursesPath": "data.books",
+                   "fields": {key: key for key in ("id", "title", "grade", "subject", "edition", "term")},
+                   "lessonsPath": "units",
+                   "lessonFields": {"id": "key", "title": "name"},
+                   "mediaPath": "streams"}
+        book = {"id": "book", "title": "Math", "grade": "初一", "subject": "数学",
+                "edition": "人教版", "term": "上册", "units": [
+                    {"key": "one", "name": "First", "streams": {"videoUrl": "https://example.org/a.mp4"}},
+                    {"key": "two", "name": "Restricted", "requiresLogin": True, "streams": []}]}
+        rows = mapped_catalog({"data": {"books": [book]}}, mapping)
+        self.assertEqual(rows[0]["id"], "public-source:book")
+        self.assertEqual(rows[0]["grade"], "七年级")
+        self.assertEqual(len(rows[0]["lessons"]), 1)
+        self.assertEqual(rows[0]["lessons"][0]["candidates"][0]["url"], "https://example.org/a.mp4")
+        self.assertEqual(mapped_catalog({"requiresLogin": True}, mapping), [])
+        self.assertEqual(mapped_catalog({"encrypted": True}, mapping), [])
+        self.assertEqual(mapped_catalog(
+            {"data": {"books": [{**book, "encrypted": True}]}}, mapping), [])
+        for invalid in (None, {**mapping, "coursesPath": []},
+                        {**mapping, "fields": []},
+                        {**mapping, "lessonFields": {"id": 1}}):
+            with self.assertRaises(ValueError):
+                mapped_catalog({"data": {"books": [book]}}, invalid)
+        with self.assertRaises(ValueError):
+            mapped_catalog({"data": {"books": [{**book, "grade": ""}]}}, mapping)
+        with self.assertRaises(ValueError):
+            mapped_catalog({"data": {"books": [book, book]}}, mapping)
+
+    def test_baseline_audit_checks_integrity_and_reference_time(self):
+        from baseline_audit import audit
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            index = root / "education.json"
+            lesson = root / "lesson.json"
+            lesson.write_text(json.dumps({"lessons": [
+                {"id": "one", "media": [{"url": "https://example.org/video.mp4",
+                 "checkedAt": "2026-12-16T00:00:00+00:00",
+                 "validUntil": "2026-12-18T00:00:00+00:00",
+                 "verification": "bounded-video-frame"}]}]}),
+                encoding="utf-8")
+            catalog = {"generatedAt": "2026-12-16T00:00:00+00:00",
+                       "courses": [{"id": "course", "lessonsUrl": "lesson.json"}]}
+            index.write_text(json.dumps(catalog), encoding="utf-8")
+            reference = dt.datetime(2026, 12, 17, tzinfo=dt.timezone.utc)
+            report = audit(index, reference)
+            self.assertEqual(report["status"], "passed")
+            self.assertEqual(report["publishedMediaAssociations"], 1)
+            self.assertEqual(report["readableCourseReferences"], 1)
+            self.assertEqual(report["readableLessonDocuments"], 1)
+            self.assertEqual(report["freshVerifiedMediaReferences"], 1)
+            catalog["generatedAt"] = "2026-12-29T00:00:00+00:00"
+            catalog["courses"].extend([
+                {"id": "missing", "lessonsUrl": "missing.json"},
+                {"id": "outside", "lessonsUrl": "../outside.json"}])
+            index.write_text(json.dumps(catalog), encoding="utf-8")
+            report = audit(index, reference)
+            self.assertEqual(report["status"], "failed")
+            self.assertEqual({issue["reason"] for issue in report["issues"]}, {
+                "snapshot-time-after-reference", "outside-snapshot",
+                "unreadable-or-invalid-lesson-document"})
+
+    def test_baseline_rejects_stale_media_and_incorrect_counts(self):
+        from baseline_audit import audit
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "lesson.json").write_text(json.dumps({"lessons": [
+                {"id": "expired", "media": [{"checkedAt": "2026-12-15T00:00:00Z",
+                                              "validUntil": "2026-12-16T00:00:00Z"}]},
+                {"id": "invalid", "media": [{"validUntil": "invalid"}]},
+                {"id": "unverified", "media": [{"checkedAt": "2026-12-16T00:00:00Z",
+                                                 "validUntil": "2026-12-18T00:00:00Z"}]},
+                {"id": "future", "media": [{"checkedAt": "2026-12-18T00:00:00Z",
+                                             "validUntil": "2026-12-19T00:00:00Z",
+                                             "verification": "bounded-video-frame"}]}
+            ]}), encoding="utf-8")
+            index = root / "education.json"
+            index.write_text(json.dumps({"generatedAt": "2026-12-16T00:00:00Z",
+                "courses": [{"id": "course", "lessonsUrl": "lesson.json",
+                             "playableCount": 9, "lessonCount": 9}]}), encoding="utf-8")
+            report = audit(index, dt.datetime(2026, 12, 17, tzinfo=dt.timezone.utc))
+            self.assertEqual(report["status"], "failed")
+            self.assertEqual(report["freshVerifiedMediaReferences"], 0)
+            self.assertEqual({row["reason"] for row in report["issues"]}, {
+                "playable-count-mismatch", "lesson-count-mismatch",
+                "media-verification-expired", "invalid-media-verification-time",
+                "media-verification-missing", "media-verification-after-reference"})
+
+    def test_dynamic_catalog_follows_shards_with_encoded_metadata_ids(self):
+        from discovery import collect
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return ((b'{"urls":["https://example.org/shard"]}' if url.endswith("/version")
+                    else b'[{"id":"book/one"},{"id":"private","requiresLogin":true}]'), url, 1)
+        source = {"id": "layered", "allowedHosts": ["example.org"], "maxPages": 3,
+                  "jsonCatalogs": [{"url": "https://example.org/version", "itemsPath": "urls",
+                                   "nextCatalog": {"itemsPath": "", "urlPath": "id",
+                                                   "urlPrefix": "https://public.org/book/"}}]}
+        courses, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(calls, ["https://example.org/version", "https://example.org/shard"])
+        self.assertEqual(courses, [])
+        self.assertIn("https://public.org/book/book%2Fone", report["sources"][0]["discovered"])
+        self.assertFalse(any("private" in s for s in report["sources"][0]["discovered"]))
+
+    def test_dynamic_catalog_protected_sibling_does_not_hide_public_record(self):
+        from discovery import collect
+        source = {"id": "mixed", "allowedHosts": ["example.org"],
+                  "jsonCatalogs": [{"url": "https://example.org/api", "itemsPath": "items", "urlPath": "url"}]}
+        _, report = collect({"sources": [source]}, lambda url: (
+            b'{"items":[{"url":"/good"},{"url":"/protected","custom_properties":{"encryption":"drm"}}]}',
+            url, 1))
+        self.assertEqual(report["sources"][0]["discovered"], ["https://example.org/good"])
+
+    def test_dynamic_catalog_rejects_foreign_next_page_and_truncates_explicit_limit(self):
+        from discovery import collect
+        source = {"id": "limit", "allowedHosts": ["example.org"],
+                  "jsonCatalogs": [{"url": "https://example.org/api", "itemsPath": "items",
+                                   "pagination": {"nextPath": "next", "maxPages": 1}}]}
+        _, report = collect({"sources": [source]}, lambda url: (
+            b'{"items":["/lesson"],"next":"/api?page=2"}', url, 1))
+        self.assertTrue(report["sources"][0]["paginationTruncated"])
+        _, report = collect({"sources": [source]}, lambda url: (
+            b'{"items":["/lesson"],"next":"https://other.org/api"}', url, 1))
+        self.assertEqual(report["sources"][0]["attempted"], 1)
+        self.assertFalse(report["sources"][0]["budgetExhausted"])
+
+    def test_dynamic_catalog_search_pagination_and_shared_budget(self):
+        from discovery import collect
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            page = int(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)["page"][0])
+            return json.dumps({"data": {"list": [{"href": f"/lesson/{page}"}]}}).encode(), url, 1
+        source = {"id": "dynamic", "allowedHosts": ["example.org"], "maxPages": 2,
+                  "jsonCatalogs": [{"url": "https://example.org/search",
+                                   "itemsPath": "data.list", "urlPath": "href",
+                                   "search": {"parameter": "q", "terms": ["七年级 数学"]},
+                                   "pagination": {"parameter": "page", "maxPages": 3}}]}
+        courses, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(courses, [])
+        row = report["sources"][0]
+        self.assertEqual(row["searchPages"], 2)
+        self.assertEqual(row["attempted"], 2)
+        self.assertTrue(row["budgetExhausted"])
+        self.assertEqual(row["discovered"], ["https://example.org/lesson/1",
+                                            "https://example.org/lesson/2"])
+        self.assertEqual(urllib.parse.parse_qs(urllib.parse.urlsplit(requested[0]).query)["q"],
+                         ["七年级 数学"])
+
+    def test_dynamic_catalog_next_links_stop_on_cycles_and_foreign_hosts(self):
+        from discovery import collect
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return b'{"rooms":[{"url":"/lesson"}],"next":"/api"}', url, 1
+        source = {"id": "next", "allowedHosts": ["example.org"], "maxPages": 6,
+                  "jsonCatalogs": [{"url": "https://example.org/api", "itemsPath": "rooms",
+                                   "urlPath": "url", "pagination": {"nextPath": "next", "maxPages": 5}}]}
+        _, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(report["sources"][0]["jsonPages"], 1)
+        source["jsonCatalogs"][0]["url"] = "https://external.org/api"
+        _, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(report["sources"][0]["attempted"], 0)
+        self.assertEqual(len(calls), 1)
+
+    def test_embedded_json_uses_explicit_paths_without_executing_scripts(self):
+        from discovery import collect
+        def fetch(url):
+            return (b'<script type="application/json">{"props":{"items":[{"url":"/lesson"}]}}</script>'
+                    b'<script>throw new Error("never execute");</script>', url, 1)
+        source = {"id": "embedded", "seeds": ["https://example.org/"],
+                  "embeddedJson": [{"itemsPath": "props.items", "urlPath": "url"}]}
+        courses, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(report["sources"][0]["embeddedJsonLinks"], 1)
+        self.assertEqual(report["sources"][0]["discovered"], ["https://example.org/lesson"])
+
+    def test_dynamic_catalog_restricted_rows_and_signed_links_are_not_discovered(self):
+        from discovery import collect
+        def fetch(url):
+            return (b'{"items":[{"url":"/good"},{"url":"/private","requiresLogin":true},'
+                    b'{"url":"/signed?token=secret"},{"url":"https://user:pass@example.org/a"}]}', url, 1)
+        source = {"id": "filtered", "allowedHosts": ["example.org"],
+                  "jsonCatalogs": [{"url": "https://example.org/api", "itemsPath": "items", "urlPath": "url"}]}
+        _, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(report["sources"][0]["discovered"], ["https://example.org/good"])
+        self.assertNotIn("secret", json.dumps(report))
+
+    def test_dynamic_catalog_errors_consume_budget_and_do_not_expose_queries(self):
+        from discovery import collect
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            raise ValueError("secret")
+        source = {"id": "failed", "allowedHosts": ["example.org"], "maxPages": 1,
+                  "jsonCatalogs": [{"url": "https://example.org/search",
+                                   "search": {"parameter": "q", "terms": ["one", "two"]}}]}
+        _, report = collect({"sources": [source]}, fetch)
+        self.assertEqual(len(calls), 1)
+        self.assertTrue(report["sources"][0]["budgetExhausted"])
+        self.assertNotIn("secret", json.dumps(report))
+
+    def test_dynamic_official_index_supports_comma_separated_shards(self):
+        from discovery import collect
+        source = {"id": "shards", "allowedHosts": ["example.org"],
+                  "jsonCatalogs": [{"url": "https://example.org/version",
+                                   "itemsPath": "urls", "split": ","}]}
+        _, report = collect({"sources": [source]},
+                            lambda url: (b'{"urls":"https://example.org/one,https://example.org/two"}', url, 1))
+        self.assertEqual(report["sources"][0]["discovered"],
+                         ["https://example.org/one", "https://example.org/two"])
+
+    def test_source_inventory_accounts_for_framework_without_claiming_playback(self):
+        from source_registry import load, report
+        registry = load()
+        inventory = report(registry)
+        self.assertEqual(inventory["regionCount"], 34)
+        self.assertEqual(inventory["sourceCount"], 38)
+        self.assertEqual(len({s["id"] for s in inventory["sources"]}), 38)
+        self.assertEqual(sum(bool(r.get("portalName")) for r in registry["regions"]), 31)
+        self.assertEqual(sum(not r["sourceIds"] for r in inventory["regions"]), 3)
+        self.assertFalse(any("playable" in s for s in inventory["sources"]))
+
+    def test_source_inventory_rejects_missing_region_duplicate_and_unknown_adapter(self):
+        from source_registry import load
+        original = json.loads(Path(__file__).with_name("source-registry.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "registry.json"
+            for mutation in ("region", "duplicate", "adapter"):
+                data = json.loads(json.dumps(original))
+                if mutation == "region":
+                    data["regions"].pop()
+                elif mutation == "duplicate":
+                    data["sources"].append(data["sources"][0])
+                else:
+                    data["sources"][0]["adapter"] = "unknown"
+                path.write_text(json.dumps(data), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    load(path)
+
+    def test_source_inventory_rejects_credentials_and_signed_urls(self):
+        from source_registry import public_url
+        for value in ("http://example.org/", "https://user:secret@example.org/",
+                      "https://example.org/?token=secret",
+                      "https://example.org/#secret"):
+            with self.assertRaises(ValueError):
+                public_url(value)
+        self.assertEqual(public_url("https://example.org/?name=test"),
+                         "https://example.org/?name=test")
+
+    def test_source_inventory_rotates_bounded_discovery_and_keeps_metadata_separate(self):
+        from source_registry import load, prepare
+        registry = load()
+        options = {"maxSourcesPerRun": 2}
+        first, state = prepare(options, registry=registry)
+        second, next_state = prepare(options, state, registry)
+        self.assertEqual(len(first), 2)
+        self.assertEqual(len(second), 2)
+        self.assertFalse({s["id"] for s in first} & {s["id"] for s in second})
+        all_ids = set()
+        state = {}
+        for _ in range(18):
+            rows, state = prepare(options, state, registry)
+            all_ids.update(s["id"].removeprefix("registry-") for s in rows)
+            self.assertTrue(all(s["mode"] == "discover" and s["maxPages"] == 1
+                                and s["maxDepth"] == 0 for s in rows))
+        self.assertEqual(all_ids, {s["id"] for s in registry["sources"] if s["discovery"]})
+        self.assertEqual(next_state["nextOffset"], 4)
+        self.assertEqual(prepare({"maxSourcesPerRun": 0}, registry=registry)[0], [])
+        self.assertLessEqual(len(prepare({"maxSourcesPerRun": 999}, registry=registry)[0]), 8)
+
+    def test_source_inventory_audit_does_not_leak_errors_or_claim_media(self):
+        from source_registry import audit
+        def fetch(url):
+            if "fail" in url:
+                raise ValueError("private token=secret")
+            return b"<html>login shell</html>", "https://external.org/?token=secret", 3
+        registry = {"regions": [], "evidence": {}, "sources": [
+            {"id": "redirect", "url": "https://example.org/", "access": "public", "status": "discovery-only"},
+            {"id": "failed", "url": "https://example.org/fail", "access": "unknown", "status": "discovery-only"},
+            {"id": "disabled", "url": "https://example.org/", "access": "mixed", "status": "disabled"}]}
+        result = audit(registry, fetch)
+        self.assertEqual([r["state"] for r in result["checks"]],
+                         ["redirect-review", "failed", "skipped-by-policy"])
+        self.assertNotIn("secret", json.dumps(result))
+
+    def test_source_inventory_integration_preserves_discovery_and_courses(self):
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder)
+            config = {"sourceInventory": {"enabled": True, "maxSourcesPerRun": 1},
+                      "publicDiscovery": {"sources": [
+                          {"id": "existing", "seeds": ["https://example.org/"]}]}}
+            with patch.object(module, "fetch", return_value=(b"<html></html>", "https://example.org/", 1)):
+                with self.assertRaisesRegex(ValueError, "No valid courses"):
+                    module.publish(config, output)
+            inventory = json.loads((output / "source-inventory.json").read_text(encoding="utf-8"))
+            discovery = json.loads((output / "source-discovery.json").read_text(encoding="utf-8"))
+            self.assertEqual(inventory["nextOffset"], 1)
+            self.assertEqual(discovery["sources"][0]["id"], "existing")
+            self.assertEqual(len(discovery["sources"]), 2)
+            self.assertFalse((output / "education.json").exists())
+
+    def test_seekable_probe_removes_temporary_file_on_decode_failure(self):
+        paths = []
+        def fail(body, filename):
+            paths.append(Path(filename))
+            self.assertIsNone(body)
+            self.assertEqual(Path(filename).read_bytes(), b"mp4 data")
+            raise ValueError("test failure")
+        with patch.object(module, "_decode_sample", side_effect=fail):
+            with self.assertRaisesRegex(ValueError, "test failure"):
+                module.decode_sample(b"mp4 data", seekable=True)
+        self.assertFalse(paths[0].exists())
+        self.assertFalse(paths[0].parent.exists())
+
+    def test_full_file_fetch_stops_at_total_deadline(self):
+        from unittest.mock import MagicMock
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read1.return_value = b"data"
+        opener = MagicMock()
+        opener.open.return_value = response
+        with patch.object(module, "validate_url"), \
+                patch.object(module.urllib.request, "build_opener", return_value=opener), \
+                patch.object(module.time, "monotonic", side_effect=[0, 0, 21]):
+            with self.assertRaisesRegex(TimeoutError, "total download deadline"):
+                module.fetch("https://example.org/a.mp4", total_seconds=20)
+        response.__exit__.assert_called_once()
+
+    def test_tail_index_mp4_is_inconclusive_not_proven_broken(self):
+        failure = subprocess.CalledProcessError(
+            1, ["ffprobe"], stderr=b"moov atom not found")
+        with patch.object(module.shutil, "which", return_value="media-tool"), \
+                patch.object(module.subprocess, "run", side_effect=failure):
+            with self.assertRaisesRegex(ValueError, "MP4 index absent") as raised:
+                module.decode_sample(b"\x00\x00\x00\x18ftypisom")
+        self.assertEqual(module.failure_code([str(raised.exception)], 1),
+                         "sample-index-missing")
+
+    def test_opted_in_mp4_falls_back_to_bounded_full_file(self):
+        with patch.object(module, "video_sample", return_value=(b"\x00\x00\x00\x18ftypisom", 4)), \
+                patch.object(module, "decode_sample",
+                             side_effect=[ValueError("MP4 index absent from bounded sample"),
+                                          {"width": 640, "height": 360,
+                                           "codec_name": "h264"}]), \
+                patch.object(module, "fetch", return_value=(b"complete mp4", "https://example.org/a.mp4", 8)):
+            candidate = {"url": "https://example.org/a.mp4",
+                         "allowFullFileProbe": True}
+            with patch.object(module, "now", return_value=dt.datetime.now(dt.timezone.utc)):
+                result = module.probe(candidate)
+        self.assertEqual(result["verification"], "bounded-video-frame")
+        self.assertEqual(result["latencyMs"], 12)
+
+    def test_wuhan_only_accepts_explicit_public_media_and_keeps_archive_year(self):
+        from wuhan import collect, PAGE
+        page = b'<a index="1" ym="202002">Week</a>'
+        rows = [
+            {"id": "a", "name": "Lesson", "grade": "1", "subject": "数学",
+             "startTime": "1581292800", "speUrl":
+             PAGE + "mp4.html?video=https%3A%2F%2Fexample.org%2F%E8%AF%BE.mp4"},
+            {"id": "b", "name": "Web only", "grade": "1", "subject": "数学",
+             "startTime": "1581292800", "speUrl": "https://other.org/watch?v=1"},
+            {"id": "c", "name": "Excluded exercise", "grade": "1", "subject": "眼保健操",
+             "startTime": "1581292800"},
+        ]
+        def fetch(url):
+            return (page if url == PAGE else json.dumps(
+                {"code": "000000", "list": rows}).encode(), url, 1)
+        courses, report = collect({"maxRequests": 1}, fetch)
+        self.assertEqual(report["archiveYears"], [2020])
+        self.assertEqual(report["explicitMedia"], 1)
+        self.assertEqual(report["webOnlyRows"], 1)
+        self.assertTrue(report["truncated"])
+        self.assertEqual(courses[0]["schoolYear"], "未标注学年")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/%E8%AF%BE.mp4")
+        self.assertEqual(courses[0]["lessons"][1]["candidates"], [])
+
+    def test_wuhan_failure_is_reported_and_request_budget_is_bounded(self):
+        from wuhan import collect, PAGE
+        def fetch(url):
+            if url == PAGE:
+                return b'<a index="1" ym="202002">Week</a>', url, 1
+            raise TimeoutError("timeout?secret=not-for-report")
+        courses, report = collect({"maxRequests": 2}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(report["attempted"], 2)
+        self.assertEqual(len(report["errors"]), 2)
+        self.assertNotIn("secret", json.dumps(report))
+
+    def test_baseline_rejects_unscoped_and_duplicate_book_claims(self):
+        from coverage_audit import summarize
+        courses = [{"id": "a", "grade": "一年级"}]
+        book = {"id": "book", "evidenceUrl": "https://example.org/book",
+                "courseIds": ["a"], "lessons": [{"id": "one", "title": "One"}]}
+        self.assertEqual(summarize(courses, {}, {"textbooks": [book]})["expectedLessons"], 1)
+        for books in ([book, book],
+                      [{**book, "courseIds": ["missing"]}],
+                      [{**book, "lessons": book["lessons"] * 2}],
+                      [{**book, "evidenceUrl": "https://user:secret@example.org/book"}]):
+            with self.assertRaises(ValueError):
+                summarize(courses, {}, {"textbooks": books})
+
+    def test_baseline_matching_keeps_course_namespace_and_volume_cells(self):
+        from coverage_audit import summarize
+        courses = [{"id": ident, "grade": "一年级", "subject": "数学",
+                    "edition": "人教版", "term": term}
+                   for ident, term in (("a", "上册"), ("b", "下册"))]
+        documents = {"a": [{"id": "one", "media": []}],
+                     "b": [{"id": "one", "media": [{"url": "https://example.org/video.mp4"}]}]}
+        lesson = {"id": "chapter", "title": "Chapter", "resourceIds": ["one"]}
+        book = {"id": "book", "evidenceUrl": "https://example.org/catalog",
+                "courseIds": ["a", "b"], "lessons": [lesson]}
+        with self.assertRaisesRegex(ValueError, "Ambiguous"):
+            summarize(courses, documents, {"textbooks": [book]})
+        lesson.pop("resourceIds")
+        lesson["resourceRefs"] = [{"course": "a", "lesson": "one"}]
+        result = summarize(courses, documents, {"textbooks": [book]})
+        self.assertEqual(result["matchedLessons"], 0)
+        self.assertEqual({c["term"]: c["uniquePlayableVideos"]
+                          for c in result["classificationCells"]}, {"上册": 0, "下册": 1})
+        lesson["resourceRefs"] = [{"course": "b", "lesson": "one"}]
+        self.assertEqual(summarize(courses, documents, {"textbooks": [book]})["matchedLessons"], 1)
+
+    def test_media_matching_uses_namespaced_identity_not_title(self):
+        from matching import associate
+        courses = [{"id": ident} for ident in ("a", "b", "c")]
+        docs = {
+            "a": [{"id": "one", "title": "same", "media": [
+                {"url": "https://example.org/old", "resolver": "official", "resourceId": "1"}]}],
+            "b": [{"id": "two", "title": "different", "media": [
+                {"url": "https://example.org/new", "resolver": "official", "resourceId": "1"}]}],
+            "c": [{"id": "three", "title": "same", "media": [
+                {"url": "https://example.org/third", "resolver": "other", "resourceId": "1"}]}]}
+        result = associate(courses, docs)
+        self.assertEqual(len(result["mediaAssociations"]), 1)
+        self.assertEqual(result["mediaAssociations"][0]["members"],
+                         [{"course": "a", "lesson": "one"}, {"course": "b", "lesson": "two"}])
+
+    def test_reviewed_matches_require_evidence_and_explicit_same_book(self):
+        from matching import associate
+        courses = [{"id": ident, "grade": "一年级", "subject": "数学",
+                    "edition": "人教版", "term": "上册"} for ident in ("a", "b")]
+        docs = {ident: [{"id": "one", "media": []}] for ident in ("a", "b")}
+        mapping = {"members": [{"course": ident, "lesson": "one"} for ident in ("a", "b")],
+                   "evidenceUrl": "https://example.org/catalog", "evidenceNote": "Explicit mapping"}
+        self.assertEqual(len(associate(courses, docs, [mapping])["reviewedAssociations"]), 1)
+        for query in ("token=secret", "Authorization=secret", "signature=secret",
+                      "cookie=secret", "%74oken=secret"):
+            mapping["evidenceUrl"] = "https://example.org/catalog?" + query
+            self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+        mapping["evidenceUrl"] = "https://example.org/catalog?year=2026"
+        self.assertEqual(len(associate(courses, docs, [mapping])["reviewedAssociations"]), 1)
+        courses[1]["term"] = "下册"
+        self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+        courses[1]["term"] = "未标注册次"
+        self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+        mapping["evidenceUrl"] = "https://user:password@example.org/catalog"
+        self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+
+    def test_reviewed_media_merge_shares_only_fresh_verified_routes(self):
+        from matching import merge_reviewed_media
+        now = dt.datetime(2026, 12, 17, tzinfo=dt.timezone.utc)
+        courses = [{"id": ident, "grade": "一年级", "subject": "数学",
+                    "edition": "人教版", "term": "上册"} for ident in ("a", "b")]
+        media = {"url": "https://example.org/lesson.m3u8", "latencyMs": 10,
+                 "width": 640, "height": 360, "verification": "bounded-video-frame",
+                 "checkedAt": "2026-12-16T00:00:00Z", "validUntil": "2026-12-18T00:00:00Z"}
+        docs = {"a": [{"id": "one", "media": [media]}],
+                "b": [{"id": "two", "media": []}]}
+        mapping = {"members": [{"course": "a", "lesson": "one"},
+                               {"course": "b", "lesson": "two"}],
+                   "evidenceUrl": "https://example.org/textbook",
+                   "evidenceNote": "Reviewed official matching table"}
+        self.assertEqual(merge_reviewed_media(courses, docs, [], now)["changedCourses"], [])
+        self.assertEqual(docs["b"][0]["media"], [])
+        courses[1]["term"] = "下册"
+        rejected = merge_reviewed_media(courses, docs, [mapping], now)
+        self.assertEqual(len(rejected["rejectedMappings"]), 1)
+        self.assertEqual(docs["b"][0]["media"], [])
+        courses[1]["term"] = "上册"
+        result = merge_reviewed_media(courses, docs, [mapping], now)
+        self.assertEqual(result["mergedMediaReferences"], 1)
+        self.assertEqual(docs["b"][0]["media"][0]["url"], media["url"])
+        self.assertEqual(docs["b"][0]["media"][0]["reviewedAlternative"],
+                         {"course": "a", "lesson": "one",
+                          "evidenceUrl": mapping["evidenceUrl"]})
+        merge_reviewed_media(courses, docs, [], now)
+        self.assertEqual(docs["b"][0]["media"], [])
+        stale = {**media, "validUntil": "2026-12-16T00:00:00Z"}
+        docs["a"][0]["media"] = [stale]
+        docs["b"][0]["media"] = []
+        result = merge_reviewed_media(courses, docs, [mapping], now)
+        self.assertEqual(result["mergedMediaReferences"], 0)
+        self.assertEqual(docs["b"][0]["media"], [])
+        for invalid in (
+                {**media, "checkedAt": "2026-12-18T00:00:00Z"},
+                {**media, "checkedAt": "invalid"},
+                {**media, "verification": "metadata-only"}):
+            docs["a"][0]["media"] = [invalid]
+            docs["b"][0]["media"] = []
+            result = merge_reviewed_media(courses, docs, [mapping], now)
+            self.assertEqual(result["mergedMediaReferences"], 0)
+            self.assertEqual(docs["b"][0]["media"], [])
+
+    def test_publisher_persists_reviewed_alternatives_and_availability(self):
+        first = self.course()
+        second = {**self.course(), "id": "alternative",
+                  "lessons": [{"id": "two", "title": "Lesson 1", "candidates": []}]}
+        mapping = {"members": [{"course": first["id"], "lesson": "one"},
+                               {"course": second["id"], "lesson": "two"}],
+                   "evidenceUrl": "https://example.org/mapping",
+                   "evidenceNote": "Reviewed same textbook lesson"}
+        checked = module.now()
+        media = {"url": "https://example.org/a.mp4", "latencyMs": 5,
+                 "verification": "bounded-video-frame", "checkedAt": checked.isoformat(),
+                 "validUntil": (checked + dt.timedelta(hours=1)).isoformat()}
+        with tempfile.TemporaryDirectory() as temporary, \
+                patch.object(module, "probe", return_value=media) as probe:
+            output = Path(temporary)
+            module.publish({"courses": [first, second], "lessonMappings": [mapping]}, output)
+            index = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            row = next(course for course in index["courses"] if course["id"] == "alternative")
+            document = json.loads((output / row["lessonsUrl"]).read_text(encoding="utf-8"))
+            self.assertEqual(row["playableCount"], 1)
+            self.assertEqual(row["playableUntil"], media["validUntil"])
+            self.assertEqual(document["lessons"][0]["diagnosticCode"], "verified")
+            self.assertEqual(document["lessons"][0]["reason"], "")
+            self.assertEqual(document["lessons"][0]["media"][0]["url"], media["url"])
+            self.assertEqual(document["lessons"][0]["media"][0]["reviewedAlternative"]["course"],
+                             first["id"])
+            probe.assert_called_once()
+            retained = [{**first, "discoveryOnly": True},
+                        {**second, "discoveryOnly": True}]
+            module.publish({"courses": retained}, output)
+            updated = json.loads((output / "education.json").read_text(encoding="utf-8"))
+            row = next(course for course in updated["courses"] if course["id"] == "alternative")
+            document = json.loads((output / row["lessonsUrl"]).read_text(encoding="utf-8"))
+            self.assertEqual(row["playableCount"], 0)
+            self.assertEqual(row["playableUntil"], "")
+            self.assertEqual(document["lessons"][0]["media"], [])
+            self.assertEqual(document["lessons"][0]["status"], "unavailable")
+            probe.assert_called_once()
+
+    def test_reviewed_alternatives_do_not_propagate_through_other_mappings(self):
+        from matching import merge_reviewed_media
+        reference = dt.datetime(2026, 12, 17, tzinfo=dt.timezone.utc)
+        courses = [{"id": ident, "grade": "一年级", "subject": "数学",
+                    "edition": "人教版", "term": "上册"} for ident in ("a", "b", "c")]
+        media = {"url": "https://example.org/video.mp4", "verification": "bounded-video-frame",
+                 "checkedAt": "2026-12-16T00:00:00Z", "validUntil": "2026-12-18T00:00:00Z"}
+        docs = {ident: [{"id": "one", "media": [media] if ident == "a" else []}]
+                for ident in ("a", "b", "c")}
+        mappings = [{"members": [{"course": ident, "lesson": "one"} for ident in pair],
+                     "evidenceUrl": "https://example.org/review", "evidenceNote": "Reviewed pair"}
+                    for pair in (("a", "b"), ("b", "c"))]
+        merge_reviewed_media(courses, docs, mappings, reference)
+        self.assertTrue(docs["b"][0]["media"])
+        self.assertEqual(docs["c"][0]["media"], [])
+        merge_reviewed_media(courses, docs, mappings, reference)
+        self.assertEqual(docs["c"][0]["media"], [])
+
+    def test_explicit_grade_aliases_do_not_infer_topics_or_conflicts(self):
+        from classification import grade, title_grade
+        for label, expected in (("初一", "七年级"), ("8年级", "八年级"),
+                                ("高2", "高二"), ("高一年级", "高一")):
+            self.assertEqual(grade(label), expected)
+            self.assertEqual(title_grade("数学 " + label + " 下册"), expected)
+        for title in ("初中数学 有理数", "高中数学", "一年级 二年级联合课堂",
+                      "十一年级", "10年级", "高一 高二", "一至二年级", "3-4年级"):
+            self.assertEqual(title_grade(title), "")
+
+    def test_acceptance_command_reports_missing_coverage_as_failure(self):
+        import acceptance
+        from unittest.mock import patch
+        for state, expected in (("passed", 0), ("missing", 1), ("failed", 1)):
+            with patch("sys.argv", ["acceptance", "--index", "index.json",
+                                    "--report", "report.json"]), \
+                    patch.object(acceptance, "run", return_value={
+                        "grades": {"test-grade": {"status": state}}}), \
+                    patch("builtins.print"):
+                self.assertEqual(acceptance.main(), expected)
+
+    def test_acceptance_uses_same_public_resolver_as_android(self):
+        from acceptance import resolve
+        ident = "a" * 32
+        old = {"url": "https://old.example.org/video.m3u8",
+               "resolver": "cctv-public", "resourceId": ident}
+        calls = []
+        def download(url, limit, headers):
+            calls.append(url)
+            address = "https://media.example.org/" + ident + "/main.m3u8"
+            return json.dumps({"hls_url": address}).encode(), url, 1
+        result = resolve(old, download)
+        self.assertEqual(result["url"], "https://media.example.org/" + ident + "/main.m3u8")
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(old["url"], "https://old.example.org/video.m3u8")
+
+    def test_acceptance_rejects_unknown_and_invalid_public_resolution(self):
+        from acceptance import resolve
+        for resolver, ident in (("unknown", "a" * 32), ("cctv-public", "invalid")):
+            with self.assertRaises(ValueError):
+                resolve({"resolver": resolver, "resourceId": ident},
+                        lambda *args: self.fail("Invalid IDs must not be fetched"))
+        for address in ("http://media.example.org/" + "a" * 32 + "/main.m3u8",
+                        "https://user:secret@media.example.org/" + "a" * 32 + "/main.m3u8",
+                        "https://media.example.org/wrong/main.m3u8"):
+            with self.assertRaises(ValueError):
+                resolve({"resolver": "cctv-public", "resourceId": "a" * 32},
+                        lambda url, limit, headers: (
+                            json.dumps({"hls_url": address}).encode(), url, 1))
+
+    def test_acceptance_decodes_opening_middle_and_tail(self):
+        from acceptance import inspect
+        playlist = "#EXTM3U\n" + "".join(
+            f"#EXTINF:10,\n{i}.ts\n" for i in range(8)) + "#EXT-X-ENDLIST\n"
+        requested = []
+        def download(url, limit, headers):
+            requested.append(url)
+            return (playlist.encode() if url.endswith(".m3u8") else b"video"), url, 1
+        report = inspect({"url": "https://example.org/a.m3u8"}, download, lambda body: {})
+        self.assertEqual(report["samples"]["opening"]["durationSeconds"], 20)
+        self.assertEqual(requested[1:], [
+            f"https://example.org/{i}.ts" for i in (0, 1, 4, 7)])
+
+    def test_acceptance_rejects_encrypted_live_and_byte_range(self):
+        from acceptance import segments
+        for playlist in ("#EXTM3U\n#EXTINF:10,\na.ts",
+                         "#EXT-X-KEY:METHOD=AES-128\n#EXT-X-ENDLIST",
+                         "#EXT-X-BYTERANGE:100\n#EXT-X-ENDLIST"):
+            with self.assertRaises(ValueError):
+                segments(playlist, "https://example.org/a.m3u8")
+
+    def test_acceptance_does_not_pass_on_short_opening_budget(self):
+        from acceptance import inspect
+        playlist = "#EXTM3U\n" + "#EXTINF:1,\na.ts\n" * 25 + "#EXT-X-ENDLIST"
+        with self.assertRaisesRegex(ValueError, "budget insufficient"):
+            inspect({"url": "https://example.org/a.m3u8"},
+                    lambda url, limit, headers: (playlist.encode(), url, 1),
+                    lambda body: {})
+
+    def test_acceptance_decode_failure_is_not_ignored(self):
+        from acceptance import inspect
+        def decode(body):
+            raise ValueError("Video frame decode failed")
+        with self.assertRaisesRegex(ValueError, "decode failed"):
+            inspect({"url": "https://example.org/a.m3u8"},
+                    lambda url, limit, headers: (
+                        b"#EXTM3U\n#EXTINF:10,\na.ts\n#EXT-X-ENDLIST", url, 1), decode)
+
+    def test_album_filter_cannot_synthesize_undiscovered_albums(self):
+        from cctv_education import collect
+        courses, report = collect({"pages": [], "albumIds": ["VIDAmissing"]},
+                                  lambda url: self.fail("No URL may be guessed"))
+        self.assertEqual(courses, [])
+        self.assertEqual(report["requestedAlbumsNotDiscovered"], ["VIDAmissing"])
+        self.assertFalse(report["albumLimitTruncated"])
+
+    def test_catalog_discovery_follows_labelled_official_lessons_only(self):
+        from cctv_education import discover_albums
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if url.endswith("index.shtml"):
+                body = ('<a href="/2020/02/11/VIDEabc.shtml">同上一堂课 初中数学</a>'
+                        '<a href="https://other.org/2020/02/11/VIDEbad.shtml">同上一堂课</a>'
+                        '<a href="/2020/02/11/VIDEother.shtml">无关视频</a>')
+            else:
+                body = 'var videotvCodes = "VIDApublic";'
+            return body.encode(), url, 1
+        albums, report = discover_albums(["https://edu.cctv.com/index.shtml"], fetch)
+        self.assertEqual(set(albums), {"VIDApublic"})
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(report["errors"], [])
+        self.assertFalse(report["truncated"])
+        albums, report = discover_albums(["https://edu.cctv.com/index.shtml"], fetch, 0)
+        self.assertEqual(albums, {})
+        self.assertTrue(report["truncated"])
+
+    def test_gap_scheduler_prioritizes_uncovered_grades_and_missing_nodes(self):
+        from scheduling import select_batch
+        pairs = [({"id": ident}, {"zxxnj": grade}) for ident, grade in
+                 [("one", "一年级"), ("seven-a", "七年级"), ("seven-b", "七年级")]]
+        coverage = {"grades": {"一年级": {"uniquePlayableVideos": 100},
+                               "七年级": {"uniquePlayableVideos": 0}},
+                    "gaps": [{"course": "smartedu:seven-b"}]}
+        self.assertEqual([p[0]["id"] for p in select_batch(pairs, {}, 2, coverage)],
+                         ["seven-b", "one"])
+        self.assertEqual(select_batch(pairs, {"seven-b": 123}, 1, coverage)[0][0]["id"],
+                         "seven-a")
+        self.assertEqual(select_batch(pairs, {"one": -1}, 1, coverage)[0][0]["id"], "one")
+
+    def test_reviewed_matches_reject_conflicting_optional_classification(self):
+        from matching import associate
+        courses = [{"id": ident, "grade": "高一", "subject": "数学",
+                    "edition": "人教版", "term": "上册"} for ident in ("a", "b")]
+        docs = {ident: [{"id": "one", "media": []}] for ident in ("a", "b")}
+        mapping = {"members": [{"course": ident, "lesson": "one"} for ident in ("a", "b")],
+                   "evidenceUrl": "https://example.org/catalog", "evidenceNote": "Reviewed"}
+        for field in ("volume", "module", "schoolYear"):
+            courses[0][field] = "explicit"
+            self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+            courses[1][field] = "different"
+            self.assertEqual(len(associate(courses, docs, [mapping])["rejectedMappings"]), 1)
+            courses[1][field] = "explicit"
+            self.assertEqual(len(associate(courses, docs, [mapping])["reviewedAssociations"]), 1)
+            del courses[0][field]
+            del courses[1][field]
+
+    def test_textbook_gaps_generate_scoped_backfill_and_scheduling_priority(self):
+        from coverage_audit import backfill_jobs, summarize
+        from scheduling import select_batch
+        courses = [{"id": ident, "grade": "七年级", "subject": "数学"}
+                   for ident in ("smartedu:a", "smartedu:b")]
+        baseline = {"textbooks": [{"id": "book", "evidenceUrl": "https://example.org/book",
+                    "courseIds": ["smartedu:b"],
+                    "lessons": [{"id": "one", "title": "First lesson"}]}]}
+        audit = summarize(courses, {}, baseline)
+        jobs = backfill_jobs(courses, audit)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["course"], "smartedu:b")
+        self.assertEqual(jobs[0]["baselineLesson"], "one")
+        self.assertEqual(jobs[0]["evidenceUrl"], "https://example.org/book")
+        pairs = [({"id": ident}, {"zxxnj": "七年级"}) for ident in ("a", "b")]
+        self.assertEqual(select_batch(pairs, {}, 1, audit)[0][0]["id"], "b")
+
+    def test_backfill_jobs_keep_official_evidence_and_deduplicate(self):
+        from coverage_audit import backfill_jobs, summarize
+        course = {"id": "smartedu:a", "grade": "七年级", "subject": "数学",
+                  "curriculumEvidence": "https://example.org/tree.json",
+                  "curriculum": [{"id": "one", "title": "One"}]}
+        audit = summarize([course], {}, {"textbooks": []})
+        audit["gaps"].append(audit["gaps"][-1])
+        jobs = backfill_jobs([course], audit)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["evidenceUrl"], course["curriculumEvidence"])
+        self.assertEqual(jobs[0]["action"], "recollect-public-course-detail")
+        self.assertNotIn("media", jobs[0])
+
+    def test_unscoped_resource_ids_do_not_merge_different_media(self):
+        from coverage_audit import summarize
+        course = {"id": "a", "grade": "一年级"}
+        lessons = [{"media": [{"resourceId": "1", "url": "https://example.org/a.mp4"},
+                              {"resourceId": "1", "url": "https://other.org/b.mp4"}]}]
+        self.assertEqual(summarize([course], {"a": lessons}, {})["uniquePlayableVideos"], 2)
+
+    def test_cctv_discovers_advertised_pages_without_adding_non_teaching_albums(self):
+        import cctv_education
+        visited = []
+        def fetch(url):
+            if url == "https://edu.cctv.com/ykt/":
+                return b'<a href="?pagenum=PAGEnew">school</a>', url, 1
+            if url.startswith(cctv_education.ALBUMS):
+                query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+                visited.append(query["id"])
+                return json.dumps({"data": {"list": [
+                    {"id": "VIDAaccounting", "title": "注册会计师"}]}}).encode(), url, 1
+            raise AssertionError(url)
+        courses, report = cctv_education.collect({"pages": ["PAGEold"],
+                    "discoveryPages": ["https://edu.cctv.com/ykt/"]}, fetch)
+        self.assertEqual(visited, ["PAGEold", "PAGEnew"])
+        self.assertEqual(courses, [])
+        self.assertEqual(report["discoveredPages"], visited)
+
+    def test_subject_aliases_preserve_original_classification(self):
+        from classification import normalize
+        row = normalize({"grade": "七年级", "subject": "生物"})
+        self.assertEqual(row["subject"], "生物学")
+        self.assertEqual(row["rawClassification"]["subject"], "生物")
+        self.assertEqual(normalize(row), row)
+
+    def test_discovery_reads_namespaced_sitemap_and_limits_hosts(self):
+        from discovery import collect
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            if url.endswith(".xml"):
+                return (b'<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                        b'<url><loc>https://example.org/lesson</loc></url>'
+                        b'<url><loc>https://external.org/lesson</loc></url></urlset>', url, 1)
+            return b'<title>Lesson</title>', url, 1
+        courses, report = collect({"sources": [{"id": "map",
+            "sitemaps": ["https://example.org/sitemap.xml"], "maxPages": 4,
+            "maxDepth": 1, "followPattern": "/lesson"}]}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(requested, ["https://example.org/sitemap.xml", "https://example.org/lesson"])
+        self.assertEqual(report["sources"][0]["pages"], 2)
+
+    def test_discovery_failed_requests_consume_budget(self):
+        from discovery import collect
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            raise urllib.error.HTTPError(url, 404, "missing", {}, None)
+        _, report = collect({"sources": [{"id": "broken", "maxPages": 1,
+            "seeds": ["https://example.org/a", "https://example.org/b"]}]}, fetch)
+        self.assertEqual(len(requested), 1)
+        row = report["sources"][0]
+        self.assertTrue(row["budgetExhausted"])
+        self.assertEqual(row["errors"][0]["httpStatus"], 404)
+        self.assertEqual(row["errors"][0]["path"], "/a")
+
+    def test_grade_ranges_do_not_invent_stage_assignments(self):
+        from classification import normalize, title_volume
+        self.assertEqual(normalize({"grade": "一至二年级"})["applicableGrades"],
+                         ["一年级", "二年级"])
+        self.assertEqual(normalize({"grade": "初中"})["applicableGrades"], [])
+        self.assertEqual(normalize({"grade": "高一年级"})["grade"], "高一")
+        self.assertEqual(title_volume("七年级 数学 上册 第三课"), "上册")
+        self.assertEqual(title_volume("高一数学 选择性必修 第二章"), "")
+        self.assertEqual(title_volume("数学 选择性必修二"), "选择性必修二")
+
+    def test_discovery_is_bounded_and_does_not_publish_links_as_courses(self):
+        from discovery import collect
+        seen = []
+        def fetch(url):
+            seen.append(url)
+            return (b'<title>Course</title><a href="/lesson?token=private">lesson</a>'
+                    b'<a href="https://other.org/course">external</a>'
+                    b'<source src="/lesson.mp4">', url, 1)
+        courses, report = collect({"sources": [{"id": "test", "seeds": ["https://example.org/"],
+                                  "mode": "discover", "maxPages": 2, "maxDepth": 2,
+                                  "followPattern": "/lesson"}]}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(len(seen), 1)
+        self.assertFalse(any("token=" in url for url in seen))
+        self.assertNotIn("private", json.dumps(report))
+        self.assertTrue(all(url.startswith("https://example.org/") for url in seen))
+
+    def test_public_page_requires_explicit_course_metadata_and_media(self):
+        from discovery import collect
+        def fetch(url):
+            return b'<title>Lesson</title><video src="/teaching.mp4"></video>', url, 1
+        source = {"id": "test", "seeds": ["https://example.org/lesson"],
+                  "mode": "collect", "lessonTitlePattern": "^Lesson$",
+                  "course": {"grade": "高一年级", "subject": "数学",
+                             "edition": "未标注版本", "term": "未标注册次"}}
+        courses, _ = collect({"sources": [source]}, fetch)
+        self.assertEqual(len(courses), 1)
+        self.assertEqual(courses[0]["grade"], "高一")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
+                         "https://example.org/teaching.mp4")
+        source["course"].pop("grade")
+        self.assertEqual(collect({"sources": [source]}, fetch)[0], [])
+
+    def test_coverage_counts_unique_media_and_requires_evidenced_baseline(self):
+        from coverage_audit import summarize
+        courses = [{"id": "a", "grade": "一年级", "source": "one"},
+                   {"id": "b", "grade": "一年级", "source": "two"}]
+        lesson = {"id": "l", "media": [{"url": "https://example.org/one.mp4"}]}
+        result = summarize(courses, {"a": [lesson], "b": [lesson]}, {"textbooks": []})
+        self.assertEqual(result["uniquePlayableVideos"], 1)
+        self.assertEqual(result["grades"]["一年级"]["lessonAssociations"], 2)
+        self.assertIsNone(result["coverageRatio"])
+        with self.assertRaises(ValueError):
+            summarize(courses, {}, {"textbooks": [{"id": "book"}]})
+
+    def test_official_curriculum_nodes_are_not_claimed_as_full_textbook_coverage(self):
+        from coverage_audit import summarize
+        course = {"id": "book", "grade": "七年级",
+                  "curriculumEvidence": "https://example.org/tree.json",
+                  "curriculum": [{"id": "one", "title": "One"}, {"id": "two", "title": "Two"}]}
+        result = summarize([course], {"book": [{"id": "lesson", "chapterIds": ["one"],
+                           "media": [{"url": "https://example.org/video.mp4"}]}]}, {"textbooks": []})
+        self.assertEqual(result["advertisedCurriculumNodes"], 2)
+        self.assertEqual(result["matchedCurriculumNodes"], 1)
+        self.assertIsNone(result["coverageRatio"])
+
+    def test_cctv_mixed_subject_and_art_albums_are_collected(self):
+        import cctv_education
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                result = {"data": {"list": [
+                    {"id": "VIDAmixed", "title": "同上一堂课高三知识点串讲"},
+                    {"id": "VIDAart", "title": "少儿美术课堂"},
+                    {"id": "VIDAunrelated", "title": "亲子数学游戏"}]}}
+            elif url.startswith(cctv_education.LESSONS + "?"):
+                rows = ([{"guid": "a" * 32, "title": "高三物理 知识点串讲"},
+                         {"guid": "b" * 32, "title": "高三化学 知识点串讲"},
+                         {"guid": "c" * 32, "title": "无学科标注的课程"}]
+                        if query["id"] == "VIDAmixed" else
+                        [{"guid": "d" * 32, "title": "人美版二年级美术 小花猫在睡觉"}])
+                result = {"data": {"list": rows}}
+            else:
+                result = {"hls_url": "https://example.org/lesson.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = cctv_education.collect({"pages": ["PAGEtest"]}, fetch)
+        self.assertEqual(report["selected"], 2)
+        self.assertEqual(report["lessons"], 3)
+        self.assertEqual({c["subject"] for c in courses}, {"物理", "化学", "美术"})
+        self.assertEqual(len({c["id"] for c in courses}), 3)
+        self.assertEqual(next(c for c in courses if c["subject"] == "美术")["grade"], "二年级")
+        self.assertEqual(next(c for c in courses if c["subject"] == "美术")["edition"], "人美版")
+
+    def test_cctv_explicit_editions_do_not_mix_or_infer_local_adoption(self):
+        import cctv_education
+
+        def fetch(url):
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                result = {"data": {"list": [
+                    {"id": "VIDAversions", "title": "同上一堂课二年级数学"}]}}
+            elif url.startswith(cctv_education.LESSONS + "?"):
+                result = {"data": {"list": [
+                    {"guid": "a" * 32, "title": "人教版二年级数学 上册 第一课"},
+                    {"guid": "b" * 32, "title": "北师大版二年级数学 上册 第一课"},
+                    {"guid": "c" * 32, "title": "二年级数学 上册 第一课"},
+                    {"guid": "d" * 32, "title": "人教版与北师大版二年级数学 上册 对比"}]}}
+            else:
+                result = {"hls_url": "https://example.org/lesson.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = cctv_education.collect({"pages": ["PAGEtest"]}, fetch)
+        self.assertEqual(report["lessons"], 4)
+        self.assertEqual(len(courses), 3)
+        self.assertEqual({c["edition"] for c in courses}, {"人教版", "北师大版", "未标注版本"})
+        unknown = next(c for c in courses if c["edition"] == "未标注版本")
+        self.assertEqual(len(unknown["lessons"]), 2)
+        self.assertEqual(unknown["id"], "cctv-VIDAversions-二年级-上册")
+        self.assertTrue(all(c["province"] == "全国通用教材" for c in courses))
+        self.assertTrue(all(c["schoolYear"] == "未标注学年" for c in courses))
+
     def test_public_teaching_catalog_keeps_upstream_grades_and_skips_vip(self):
         import cctv_education
         guid = "a" * 32
@@ -34,6 +1288,117 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["schoolYear"], "未标注学年")
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
                          "https://example.org/teaching.m3u8")
+        self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["resourceId"], guid)
+
+    def test_cctv_pages_and_lessons_follow_pagination_without_total(self):
+        import cctv_education
+        album = {"id": "VIDAelementary", "title": "同上一堂课小学一年级数学"}
+        requested_pages = []
+
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                requested_pages.append(("album", query["id"], query["p"]))
+                if query["p"] == "1":
+                    rows = [{"id": f"VIDAother{number}", "title": "其他公开专题"}
+                            for number in range(50)]
+                    return json.dumps({"data": {"total": 51, "list": rows}}).encode(), url, 1
+                return json.dumps({"data": {"total": 51, "list": [album]}}).encode(), url, 1
+            if url.startswith(cctv_education.LESSONS + "?"):
+                requested_pages.append(("lesson", query["id"], query["p"]))
+                if query["p"] == "1":
+                    rows = [{"guid": f"{number:032x}", "title": "小学一年级下 数学课"}
+                            for number in range(1, 21)]
+                    return json.dumps({"data": {"list": rows}}).encode(), url, 1
+                row = {"guid": f"{21:032x}", "title": "小学一年级下 数学课"}
+                duplicate = {"guid": f"{1:032x}", "title": "小学一年级下 数学课"}
+                return json.dumps({"data": {"list": [duplicate, row]}}).encode(), url, 1
+            return json.dumps({"hls_url": "https://example.org/lesson.m3u8"}).encode(), url, 1
+
+        courses, report = cctv_education.collect({
+            "pages": ["PAGEelementary"], "albumPages": 2, "lessonPages": 3,
+        }, fetch)
+        self.assertIn(("album", "PAGEelementary", "2"), requested_pages)
+        self.assertIn(("lesson", "VIDAelementary", "2"), requested_pages)
+        self.assertEqual(report["lessons"], 21)
+        self.assertEqual(len(courses[0]["lessons"]), 21)
+
+    def test_cctv_retries_transient_but_not_authorization_errors(self):
+        import cctv_education
+        album = {"id": "VIDAelementary", "title": "同上一堂课小学一年级数学"}
+        calls = {}
+
+        def fetch(url):
+            calls[url] = calls.get(url, 0) + 1
+            if url.startswith(cctv_education.ALBUMS + "?") and calls[url] == 1:
+                raise TimeoutError("timed out")
+            if url.startswith(cctv_education.ALBUMS + "?"):
+                return json.dumps({"data": {"total": 1, "list": [album]}}).encode(), url, 1
+            if url.startswith(cctv_education.LESSONS + "?"):
+                return json.dumps({"data": {"total": 0, "list": []}}).encode(), url, 1
+            raise AssertionError("No lesson resolver should be requested")
+
+        with patch.object(cctv_education.time, "sleep"):
+            _, report = cctv_education.collect({"pages": ["PAGEelementary"]}, fetch)
+        album_url = next(url for url in calls if url.startswith(cctv_education.ALBUMS))
+        self.assertEqual(calls[album_url], 2)
+        self.assertEqual(report["errors"], [])
+
+        denied_calls = 0
+        def denied(url):
+            nonlocal denied_calls
+            denied_calls += 1
+            raise urllib.error.HTTPError(url, 403, "forbidden", {}, None)
+
+        with patch.object(cctv_education.time, "sleep"):
+            _, denied_report = cctv_education.collect({"pages": ["PAGEelementary"]}, denied)
+        self.assertEqual(denied_calls, 1)
+        self.assertEqual(denied_report["errors"][0]["stage"], "album-page")
+
+    def test_public_resolver_retained_only_after_media_verification(self):
+        candidate = {"url": "https://example.org/lesson.m3u8",
+                     "resolver": "cctv-public", "resourceId": "a" * 32}
+        with patch.object(module, "video_sample", return_value=(b"\x47video", 12)), \
+                patch.object(module, "decode_sample", return_value={"width": 480, "height": 270}):
+            result = module.probe(candidate)
+            self.assertEqual(result["resolver"], "cctv-public")
+            self.assertEqual(result["resourceId"], "a" * 32)
+            self.assertEqual(result["verification"], "bounded-video-frame")
+            with self.assertRaises(ValueError):
+                module.probe({**candidate, "resourceId": "../arbitrary"})
+
+    def test_lesson_probes_are_bounded_and_preserve_source_order(self):
+        barrier = threading.Barrier(4)
+        lock = threading.Lock()
+        active, maximum = 0, 0
+        course = self.course()
+        course["lessons"] = [
+            {"id": str(number), "title": f"Lesson {number}",
+             "candidates": [{"url": f"https://example.org/{number}.mp4"}]}
+            for number in range(8)]
+
+        def probe(candidate):
+            nonlocal active, maximum
+            with lock:
+                active += 1
+                maximum = max(active, maximum)
+            try:
+                barrier.wait(timeout=5)
+                return {"url": candidate["url"], "latencyMs": 5,
+                        "verification": "bounded-video-frame",
+                        "checkedAt": module.now().isoformat(),
+                        "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}
+            finally:
+                with lock:
+                    active -= 1
+
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=probe):
+            module.publish({"courses": [course]}, Path(root))
+            index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
+            payload = json.loads((Path(root) / index["courses"][0]["lessonsUrl"]).read_text(encoding="utf-8"))
+        self.assertEqual(maximum, 4)
+        self.assertEqual([row["id"] for row in payload["lessons"]], [str(n) for n in range(8)])
+        self.assertTrue(all(row["media"] for row in payload["lessons"]))
 
     def test_restricted_candidate_backoff_and_revision(self):
         rejected = {}
@@ -56,14 +1421,140 @@ class EducationTests(unittest.TestCase):
                     term="First", lessons=[dict(id="one", title="Lesson 1",
                     candidates=[dict(url="https://example.org/a.mp4")])])
 
+    def test_metadata_refresh_preserves_resolved_lessons(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            before = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            metadata = {**self.course(), "lessons": [], "discoveryOnly": True}
+            module.publish({"courses": [metadata]}, output)
+            after = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(after["lessonsUrl"], before["lessonsUrl"])
+            self.assertEqual(after["playableCount"], 1)
+            self.assertEqual(after["lessonCount"], 1)
+
+    def test_fresh_media_is_reused_without_reprobe(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            module.publish({"courses": [self.course()]}, output)
+            self.assertEqual(probe.call_count, 1)
+
+    def test_changed_headers_require_reprobe(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            changed = self.course()
+            changed["lessons"][0]["candidates"][0]["headers"] = {"Referer": "https://example.org/"}
+            module.publish({"courses": [changed]}, output)
+            self.assertEqual(probe.call_count, 2)
+
+    def test_only_verified_media_is_fresh(self):
+        deadline = (module.now() + dt.timedelta(hours=1)).isoformat()
+        checked = (module.now() - dt.timedelta(minutes=1)).isoformat()
+        self.assertFalse(module._media_is_fresh({"validUntil": deadline}))
+        self.assertFalse(module._media_is_fresh({
+            "validUntil": deadline, "verification": "metadata-only"}))
+        self.assertTrue(module._media_is_fresh({
+            "validUntil": deadline, "checkedAt": checked, "verification": "bounded-video-frame"}))
+        for invalid in ("", "invalid", "2026-01-01T00:00:00",
+                        (module.now() + dt.timedelta(minutes=1)).isoformat()):
+            self.assertFalse(module._media_is_fresh({
+                "validUntil": deadline, "checkedAt": invalid,
+                "verification": "bounded-video-frame"}))
+        self.assertFalse(module._media_is_fresh({
+            "validUntil": deadline, "checkedAt": checked,
+            "verification": "bounded-video-frame", "encrypt": True}))
+
+    def test_expired_media_is_reprobed(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", side_effect=[
+                {"url": "https://example.org/a.mp4", "latencyMs": 5,
+                 "verification": "bounded-video-frame",
+                 "validUntil": (module.now() - dt.timedelta(minutes=1)).isoformat()},
+                {"url": "https://example.org/a.mp4", "latencyMs": 6,
+                 "verification": "bounded-video-frame",
+                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()},
+        ]) as probe:
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            module.publish({"courses": [self.course()]}, output)
+            self.assertEqual(probe.call_count, 2)
+
+    def test_metadata_only_course_is_not_playable(self):
+        with tempfile.TemporaryDirectory() as root:
+            module.publish({"courses": [{**self.course(), "lessons": [],
+                                        "discoveryOnly": True}]}, Path(root))
+            row = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(row["discoveryStatus"], "metadata-only")
+            self.assertEqual(row["playableCount"], 0)
+            self.assertEqual(row["lessonCount"], 0)
+
+    def test_smartedu_enumerates_metadata_outside_detail_batch(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        rows = [{"id": ident, "title": ident, "status": "ONLINE",
+                 "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+                for ident in ("a", "b", "c")]
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: rows,
+        }
+        requested = []
+        def fetch(url):
+            requested.append(url)
+            return json.dumps(documents.get(url, [])).encode(), url, 1
+        courses, report = collect({"batchSize": 1, "includeMetadata": True}, fetch)
+        self.assertEqual({row["id"] for row in courses}, {"smartedu:a", "smartedu:b", "smartedu:c"})
+        self.assertEqual(sum(bool(row.get("discoveryOnly")) for row in courses), 2)
+        self.assertEqual(report["collected"], 1)
+        self.assertEqual(report["metadata"], 3)
+        self.assertEqual(report["remaining"], 2)
+        self.assertEqual(sum("/trees/" in url for url in requested), 1)
+
+    def test_smartedu_retries_transient_fetch_failures(self):
+        from smartedu import collect, BASE
+        shard = BASE + "/catalog.json"
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [],
+        }
+        calls = {}
+        def fetch(url):
+            calls[url] = calls.get(url, 0) + 1
+            if calls[url] == 1:
+                raise TimeoutError("TLS handshake timed out")
+            return json.dumps(documents[url]).encode(), url, 1
+        with patch("smartedu.time.sleep"):
+            courses, status = collect({"batchSize": 1}, fetch)
+        self.assertEqual(courses, [])
+        self.assertEqual(status["errors"], [])
+        self.assertEqual(calls[BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json"], 2)
+
     def test_publish_and_sort(self):
         with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
                 "url": "https://example.org/a.mp4", "latencyMs": 5,
                 "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
                 "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
             module.publish({"courses": [self.course()]}, Path(root))
             index = json.loads((Path(root) / "education.json").read_text(encoding="utf-8"))
             self.assertEqual(index["courses"][0]["playableCount"], 1)
+            matches = json.loads((Path(root) / "lesson-matches.json").read_text(encoding="utf-8"))
+            self.assertEqual(matches["mediaAssociations"], [])
+            self.assertEqual(matches["reviewedAssociations"], [])
+            self.assertEqual(matches["rejectedMappings"], [])
             self.assertTrue((Path(root) / index["courses"][0]["lessonsUrl"]).exists())
             directory = json.loads((Path(root) / "directory.json").read_text(encoding="utf-8"))
             self.assertEqual(directory["kind"], "education-directory")
@@ -105,6 +1596,22 @@ class EducationTests(unittest.TestCase):
             lesson = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))["lessons"][0]
             self.assertEqual(lesson["media"], [])
             self.assertEqual(lesson["diagnosticCode"], "verification-expired")
+
+    def test_expiring_success_is_prioritized_for_refresh(self):
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root)
+            module.atomic(output / "education.json", {"courses": [
+                {"id": "smartedu:one", "playableCount": 1, "lessonsUrl": "one.json"}]})
+            module.atomic(output / "one.json", {"lessons": [{"id": "lesson", "media": [
+                {"validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}]}]})
+            checkpoint = {"one": "same", "_attempts": {"one": 123},
+                          "_details": {"one": {"done": ["lesson", "other"],
+                                               "attempts": {"lesson": 1, "other": 2}}}}
+            module.refresh_due(checkpoint, output)
+            self.assertNotIn("one", checkpoint)
+            self.assertEqual(checkpoint["_attempts"]["one"], -1)
+            self.assertEqual(checkpoint["_details"]["one"]["done"], ["other"])
+            self.assertEqual(checkpoint["_details"]["one"]["attempts"], {"other": 2})
 
     def test_empty_preserves_index(self):
         with tempfile.TemporaryDirectory() as root:
@@ -229,6 +1736,22 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(module.failure_code(["Protected media requires authorization"], 0),
                          "protected-media")
 
+    def test_explicit_encryption_flags_exclude_only_affected_candidates(self):
+        from media import candidates, protected
+        for key in ("encrypt", "encrypted", "encryption"):
+            for flag in (True, 1, "true", "1", "drm"):
+                with self.subTest(key=key, flag=flag):
+                    blocked = {key: flag, "urls": ["https://example.org/private.m3u8"]}
+                    public = {"encrypt": False, "urls": ["https://example.org/public.m3u8"]}
+                    self.assertTrue(protected(blocked))
+                    self.assertFalse(protected(public))
+                    self.assertEqual([item["url"] for item in candidates([blocked, public])],
+                                     ["https://example.org/public.m3u8"])
+                    with patch.object(module, "probe") as probe:
+                        with self.assertRaisesRegex(ValueError, "Protected media"):
+                            module.verified_candidate(blocked, {})
+                        probe.assert_not_called()
+
     def test_parser_revision_recollects_unchanged_course(self):
         from smartedu import collect, BASE, PARSER_REVISION
         ident = "revision"
@@ -268,11 +1791,19 @@ class EducationTests(unittest.TestCase):
                     **video, "ti_items": [{"ti_storages": ["https://example.org/public.mp4"]}]}]}},
         }
         fetch = lambda url: (json.dumps(documents[url]).encode(), url, 1)
-        courses, _ = collect({"batchSize": 1}, fetch)
+        courses, report = collect({"batchSize": 1}, fetch)
+        self.assertEqual(report["completed"], 1)
+        self.assertEqual(report["incomplete"], 0)
+        self.assertEqual(report["failed"], 0)
+        self.assertEqual(report["remaining"], 0)
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
                          "https://example.org/public.mp4")
+        self.assertEqual(report["detailOutcomes"]["publicDetailCandidates"], 1)
         checkpoint = {}
-        courses, _ = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
+        courses, report = collect({"batchSize": 1, "detailRequestsPerCourse": 0}, fetch, checkpoint)
+        self.assertEqual(report["completed"], 0)
+        self.assertEqual(report["incomplete"], 1)
+        self.assertEqual(report["remaining"], 1)
         self.assertNotIn(ident, checkpoint)
         self.assertIn(ident, checkpoint["_attempts"])
         self.assertIn("deferred", courses[0]["lessons"][0]["discoveryErrors"][0])
@@ -281,11 +1812,25 @@ class EducationTests(unittest.TestCase):
             if "/resources/details/" in url:
                 raise TimeoutError("detail timed out")
             return fetch(url)
-        courses, _ = collect({"batchSize": 1}, unavailable_detail, checkpoint)
+        courses, report = collect({"batchSize": 1}, unavailable_detail, checkpoint)
+        self.assertEqual(report["completed"], 0)
+        self.assertEqual(report["remaining"], 1)
         self.assertNotIn(ident, checkpoint)
         self.assertIn("detail timed out", courses[0]["lessons"][0]["discoveryErrors"][0])
+        self.assertEqual(report["detailOutcomes"]["detailFailures"], 1)
         self.assertEqual(module.failure_code(["Public lesson detail: timed out"], 0),
                          "detail-timeout")
+        def login_detail(url):
+            if "/resources/details/" in url:
+                return json.dumps({"relations": {"national_course_resource": [{
+                    **video, "requiresLogin": True,
+                    "ti_items": [{"ti_storages": ["https://example.org/private.mp4"]}]
+                }]}}).encode(), url, 1
+            return fetch(url)
+        courses, report = collect({"batchSize": 1}, login_detail)
+        self.assertEqual(courses[0]["lessons"][0]["candidates"], [])
+        self.assertIn("authorized playback",
+                      courses[0]["lessons"][0]["discoveryErrors"][0])
 
     def test_failed_course_does_not_starve_untouched_course(self):
         from smartedu import collect, BASE
@@ -304,10 +1849,128 @@ class EducationTests(unittest.TestCase):
                 raise TimeoutError("unavailable")
             return json.dumps(documents[url]).encode(), url, 1
         checkpoint = {}
-        collect({"batchSize": 1}, fetch, checkpoint)
+        _, report = collect({"batchSize": 1}, fetch, checkpoint)
+        self.assertEqual(report["completed"], 0)
+        self.assertEqual(report["failed"], 1)
+        self.assertEqual(report["incomplete"], 0)
+        self.assertEqual(report["remaining"], 2)
         collect({"batchSize": 1}, fetch, checkpoint)
         self.assertIn("/b/", requested[0])
-        self.assertIn("/a/", requested[1])
+        self.assertTrue(any("/a/" in url for url in requested[1:]))
+
+    def test_detail_budget_resumes_and_failed_lesson_does_not_starve_later_lessons(self):
+        from smartedu import collect, BASE
+        shard, lesson_shard = BASE + "/catalog.json", BASE + "/lessons.json"
+        raw = {"id": "book", "title": "Book", "status": "ONLINE",
+               "update_time": "one",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        video = {"resource_type_code": "micro_lesson_video", "ti_items": []}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + "/ndrs/national_lesson/teachingmaterials/book/resources/parts.json": [lesson_shard],
+            BASE + "/ndrv2/national_lesson/trees/book.json": [],
+            lesson_shard: [{"id": ident, "title": ident, "status": "ONLINE",
+                            "relations": {"national_course_resource": [video]}}
+                           for ident in ("a", "b", "c")]}
+        requested = []
+        def fetch(url):
+            if "/resources/details/" in url:
+                requested.append(url.rsplit("/", 1)[-1][:-5])
+                if requested[-1] == "a":
+                    raise ValueError("detail unavailable")
+                return b'{"relations":{}}', url, 1
+            return json.dumps(documents[url]).encode(), url, 1
+        checkpoint = {}
+        options = {"batchSize": 1, "detailRequestsPerCourse": 1}
+        for _ in range(3):
+            courses, report = collect(options, fetch, checkpoint)
+            checkpoint = json.loads(json.dumps(checkpoint))
+        self.assertEqual(requested, ["a", "b", "c"])
+        self.assertEqual([lesson["id"] for lesson in courses[0]["lessons"]], ["a", "b", "c"])
+        self.assertEqual(report["completed"], 0)
+        self.assertEqual(report["remaining"], 1)
+        self.assertFalse(courses[0]["lessons"][1]["detailDeferred"])
+        self.assertIn("No explicit public media URL",
+                      courses[0]["lessons"][1]["discoveryErrors"][0])
+        raw["update_time"] = "two"
+        collect(options, fetch, checkpoint)
+        self.assertEqual(requested[-1], "a")
+
+    def test_deferred_detail_preserves_only_fresh_same_revision_media(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+            output = Path(root)
+            course = {**self.course(), "sourceRevision": "one"}
+            module.publish({"courses": [course]}, output)
+            course["lessons"][0].update(candidates=[], detailDeferred=True)
+            module.publish({"courses": [course]}, output)
+            row = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(row["playableCount"], 1)
+            course["sourceRevision"] = "two"
+            module.publish({"courses": [course]}, output)
+            row = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            self.assertEqual(row["playableCount"], 0)
+
+    def test_completed_empty_public_detail_is_not_misreported_as_deferred(self):
+        from smartedu import collect, BASE
+        shard, lessons_url = BASE + "/catalog.json", BASE + "/lessons.json"
+        ident = "empty-public-detail"
+        raw = {"id": ident, "title": "Book", "status": "ONLINE",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        video = {"resource_type_code": "micro_lesson_video", "ti_items": []}
+        documents = {
+            BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json": {"urls": [shard]},
+            shard: [raw],
+            BASE + f"/ndrs/national_lesson/teachingmaterials/{ident}/resources/parts.json": [lessons_url],
+            BASE + f"/ndrv2/national_lesson/trees/{ident}.json": [],
+            lessons_url: [{"id": "empty", "title": "Empty", "status": "ONLINE",
+                           "relations": {"national_course_resource": [video]}}],
+            BASE + "/ndrv2/national_lesson/resources/details/empty.json": {"relations": {}},
+        }
+        def fetch(url):
+            return json.dumps(documents[url]).encode(), url, 1
+        checkpoint = {}
+        options = {"batchSize": 1, "detailRequestsPerCourse": 1}
+        documents[lessons_url].append({
+            "id": "later", "title": "Later", "status": "ONLINE",
+            "relations": {"national_course_resource": [video]}})
+        documents[BASE + "/ndrv2/national_lesson/resources/details/later.json"] = {"relations": {}}
+        courses, first = collect(options, fetch, checkpoint)
+        self.assertEqual(first["completed"], 0)
+        self.assertEqual(first["detailOutcomes"]["noExplicitPublicMedia"], 1)
+        courses, second = collect(options, fetch, checkpoint)
+        lesson = courses[0]["lessons"][0]
+        self.assertFalse(lesson["detailDeferred"])
+        self.assertIn("No explicit public media URL", lesson["discoveryErrors"][0])
+        self.assertEqual(second["detailOutcomes"]["deferred"], 0)
+        self.assertEqual(second["detailOutcomes"]["noExplicitPublicMedia"], 2)
+        self.assertEqual(second["completed"], 1)
+        checkpoint = {}
+        documents[BASE + "/ndrv2/national_lesson/resources/details/empty.json"] = {
+            "relations": {"national_course_resource": [{
+                **video, "requiresLogin": True}]}}
+        collect(options, fetch, checkpoint)
+        checkpoint = json.loads(json.dumps(checkpoint))
+        courses, third = collect(options, fetch, checkpoint)
+        lesson = courses[0]["lessons"][0]
+        self.assertFalse(lesson["detailDeferred"])
+        self.assertEqual(lesson["candidates"], [])
+        self.assertIn("Protected media requires", lesson["discoveryErrors"][0])
+        self.assertEqual(third["detailOutcomes"]["protected"], 1)
+        checkpoint = {}
+        documents[BASE + "/ndrv2/national_lesson/resources/details/empty.json"] = {
+            "relations": {"national_course_resource": [{
+                **video, "ti_items": [{"ti_storages": ["https://example.org/public.mp4"]}]}]}}
+        courses, _ = collect(options, fetch, checkpoint)
+        self.assertTrue(courses[0]["lessons"][0]["candidates"])
+        self.assertNotIn("empty", checkpoint["_details"][ident]["done"])
+        collect(options, fetch, checkpoint)
+        courses, _ = collect(options, fetch, checkpoint)
+        self.assertTrue(courses[0]["lessons"][0]["candidates"])
 
 
 if __name__ == "__main__":

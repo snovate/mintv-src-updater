@@ -71,5 +71,12 @@ jobs:
           path: |
             output/education/status.json
             output/education/coverage.json
+            output/education/coverage-audit.json
+            output/education/backfill-jobs.json
+            output/education/lesson-matches.json
+            output/education/source-discovery.json
+            output/education/source-inventory.json
+            output/education/cctv-discovery-state.json
+            output/education/discovery-state.json
           if-no-files-found: ignore
           retention-days: 7

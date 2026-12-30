@@ -1,8 +1,61 @@
 {
-  "cctvEducation": {"enabled": true, "maxAlbums": 8, "lessonPages": 2},
-  "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 8, "detailRequestsPerCourse": 512},
+  "wuhanEducation": {"enabled": false, "weeks": [1], "maxRequests": 12},
+  "cctvEducation": {
+    "enabled": true,
+    "discoveryPages": ["https://edu.cctv.com/ykt/"],
+    "catalogPages": ["https://edu.cctv.com/ykt/ykt2024/index.shtml"],
+    "catalogDetails": 48,
+    "pages": ["PAGEhYdXU1ZOG9iGaOzbfhr5201126", "PAGEfpnjs3ulee3yz9opTCq7201126"],
+    "maxAlbums": 128,
+    "albumPages": 10,
+    "lessonPages": 10
+  },
+  "smartedu": {"enabled": true, "maxCourses": 0, "batchSize": 64, "detailRequestsPerCourse": 512, "includeMetadata": true},
   "requirePlayable": false,
   "retainDays": 7,
+  "sourceInventory": {"enabled": true, "maxSourcesPerRun": 2},
+  "publicDiscovery": {
+    "sources": [
+      {
+        "id": "smartedu-public-index",
+        "name": "国家中小学智慧教育公开课程索引发现",
+        "allowedHosts": ["s-file-1.ykt.cbern.com.cn", "s-file-2.ykt.cbern.com.cn"],
+        "mode": "discover",
+        "maxPages": 5,
+        "jsonCatalogs": [
+          {
+            "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/national_lesson/teachingmaterials/version/data_version.json",
+            "itemsPath": "urls",
+            "urlPath": "",
+            "split": ",",
+            "nextCatalog": {
+              "itemsPath": "",
+              "urlPath": "id",
+              "urlPrefix": "https://basic.smartedu.cn/syncClassroom/textBook/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cetv-public",
+        "name": "中国教育电视台公开栏目",
+        "seeds": ["https://www.cetv.cn/contents/dxpp/108.html"],
+        "allowedHosts": ["www.centv.cn", "www.cetv.cn"],
+        "mode": "discover",
+        "maxPages": 6,
+        "maxDepth": 1,
+        "followPattern": "/(?:z/497626|contents/)"
+      },
+      {
+        "id": "national-portal",
+        "name": "国家智慧教育地方平台发现",
+        "seeds": ["https://www.smartedu.cn/"],
+        "mode": "discover",
+        "maxPages": 1,
+        "maxDepth": 0
+      }
+    ]
+  },
   "catalogs": [],
   "courses": []
 }

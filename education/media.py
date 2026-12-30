@@ -2,6 +2,11 @@
 import urllib.parse
 
 
+def _encrypted(resource):
+    return any(str(resource.get(key, "")).lower() in ("true", "1", "drm")
+               for key in ("encrypt", "encrypted", "encryption"))
+
+
 def restricted(resource):
     """Check access requirements on this object; siblings remain independent."""
     if not isinstance(resource, dict):
@@ -15,6 +20,8 @@ def protected(resource):
         return any(protected(item) for item in resource)
     if not isinstance(resource, dict):
         return False
+    if _encrypted(resource):
+        return True
     properties = resource.get("custom_properties") or {}
     if isinstance(properties, dict) and (
             str(properties.get("encryption", "")).lower() in ("drm", "true")
@@ -32,7 +39,7 @@ def candidates(resource):
             for item in value:
                 walk(item, media_context, metadata)
         elif isinstance(value, dict):
-            if restricted(value):
+            if restricted(value) or _encrypted(value):
                 return
             protection = value.get("custom_properties") or {}
             if isinstance(protection, dict) and (
@@ -43,6 +50,9 @@ def candidates(resource):
                 metadata["headers"] = value["headers"]
             if isinstance(value.get("expiresAt"), str):
                 metadata["expiresAt"] = value["expiresAt"]
+            for key in ("resolver", "resourceId"):
+                if isinstance(value.get(key), str):
+                    metadata[key] = value[key]
             label = value.get("label") or value.get("ti_format")
             if isinstance(label, str):
                 metadata["label"] = label
