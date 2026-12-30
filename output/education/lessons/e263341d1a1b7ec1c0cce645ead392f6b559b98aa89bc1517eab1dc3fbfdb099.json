@@ -1,0 +1,757 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "455c62ba-4b6c-4649-a6bf-2da63d4ff7c0",
+      "title": "电荷",
+      "unit": "第九章 静电场及其应用 / 1.电荷",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/455c62ba-4b6c-4649-a6bf-2da63d4ff7c0.json",
+      "publishedAt": "2026-01-21T23:38:05.582+0800",
+      "chapterIds": [
+        "2a680bad-29ef-312b-a784-ecbd422b361b",
+        "69cc2c82-5f84-35d0-8b4a-ce236ac744a7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b2dcd980-36b9-414e-935f-3d890d22f635",
+      "title": "库仑定律",
+      "unit": "第九章 静电场及其应用 / 2.库仑定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b2dcd980-36b9-414e-935f-3d890d22f635.json",
+      "publishedAt": "2026-01-21T23:37:42.298+0800",
+      "chapterIds": [
+        "2a680bad-29ef-312b-a784-ecbd422b361b",
+        "3235404f-a36b-3a30-b1cb-18cb944e2098"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9f0dfa9d-ae7b-4636-8ce2-79932dd27bea",
+      "title": "电场 电场强度",
+      "unit": "第九章 静电场及其应用 / 3.电场 电场强度",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9f0dfa9d-ae7b-4636-8ce2-79932dd27bea.json",
+      "publishedAt": "2026-01-21T23:38:05.586+0800",
+      "chapterIds": [
+        "2a680bad-29ef-312b-a784-ecbd422b361b",
+        "873057b7-92bb-3214-81da-0d0028c0f060"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2972fdb4-228a-42cc-8db7-fdc7b24cdba7",
+      "title": "静电的防止与利用",
+      "unit": "第九章 静电场及其应用 / 4.静电的防止与利用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2972fdb4-228a-42cc-8db7-fdc7b24cdba7.json",
+      "publishedAt": "2026-01-21T23:38:05.584+0800",
+      "chapterIds": [
+        "2a680bad-29ef-312b-a784-ecbd422b361b",
+        "e67cadde-1a49-341c-afd0-b23ce4b232b7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ecc423a0-a39e-4f36-a6d8-a64d1af2ddaa",
+      "title": "静电场及其应用复习",
+      "unit": "第九章 静电场及其应用 / 4.静电的防止与利用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ecc423a0-a39e-4f36-a6d8-a64d1af2ddaa.json",
+      "publishedAt": "2026-01-21T23:38:05.585+0800",
+      "chapterIds": [
+        "2a680bad-29ef-312b-a784-ecbd422b361b",
+        "e67cadde-1a49-341c-afd0-b23ce4b232b7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "64d6ab86-e71e-48fb-b004-b1137334bdbe",
+      "title": "电势能和电势",
+      "unit": "第十章 静电场中的能量 / 1.电势能和电势",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/64d6ab86-e71e-48fb-b004-b1137334bdbe.json",
+      "publishedAt": "2026-01-21T23:42:30.048+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "1eb3c003-23f1-315f-8bff-2a9462ff833d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f9b579e6-0586-4b67-88a7-3bf93960aa04",
+      "title": "电势差",
+      "unit": "第十章 静电场中的能量 / 2.电势差",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f9b579e6-0586-4b67-88a7-3bf93960aa04.json",
+      "publishedAt": "2026-01-21T23:41:21.909+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "399e2d25-b3c0-3e19-b71b-9ba46f161eb0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cd9eda2d-1090-49c5-afb7-1348a3d73e21",
+      "title": "电势差与电场强度的关系",
+      "unit": "第十章 静电场中的能量 / 3.电势差与电场强度的关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cd9eda2d-1090-49c5-afb7-1348a3d73e21.json",
+      "publishedAt": "2026-01-21T23:41:42.041+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "be9bd393-9cdd-3375-a13b-a060e1720865"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f45d13e6-626b-4e8b-8cb3-dae2f009a88a",
+      "title": "电容器的电容",
+      "unit": "第十章 静电场中的能量 / 4.电容器的电容",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f45d13e6-626b-4e8b-8cb3-dae2f009a88a.json",
+      "publishedAt": "2026-01-21T23:41:23.408+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "3f1bbd42-0213-32b2-88f5-8db797b00765"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "011a549e-ad60-45ab-9254-fe97ced7043a",
+      "title": "静电场中的能量复习",
+      "unit": "第十章 静电场中的能量 / 5.带电粒子在电场中的运动",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/011a549e-ad60-45ab-9254-fe97ced7043a.json",
+      "publishedAt": "2026-01-21T23:43:38.859+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "e1846db2-c878-3564-87ed-de680a716535"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2876a953-9f57-42a8-994c-67bc4968e754",
+      "title": "带电粒子的电场中的运动",
+      "unit": "第十章 静电场中的能量 / 5.带电粒子在电场中的运动",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2876a953-9f57-42a8-994c-67bc4968e754.json",
+      "publishedAt": "2026-01-21T23:43:24.805+0800",
+      "chapterIds": [
+        "05ada5f3-7472-3570-85a9-f9f1caa55af2",
+        "e1846db2-c878-3564-87ed-de680a716535"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2dd44aa2-74d7-4c4e-bd5a-531c934ca69b",
+      "title": "电源和电流",
+      "unit": "第十一章 电路及其应用 / 1.电源和电流",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2dd44aa2-74d7-4c4e-bd5a-531c934ca69b.json",
+      "publishedAt": "2026-01-21T23:38:21.022+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "87a2a7b1-c3d6-3e4b-ac8f-48d4da2bf1ec"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9a2a67be-9892-43c5-a8ef-34bd28abd541",
+      "title": "导体的电阻",
+      "unit": "第十一章 电路及其应用 / 2.导体的电阻",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9a2a67be-9892-43c5-a8ef-34bd28abd541.json",
+      "publishedAt": "2026-01-21T23:38:20.162+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "fe1412a8-f6e0-31de-9a34-b2b5b20ddc9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "595eb0de-e0cf-459a-86a2-49b6d45b0251",
+      "title": "实验：导体电阻率的测量",
+      "unit": "第十一章 电路及其应用 / 3.实验：导体电阻率的测量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/595eb0de-e0cf-459a-86a2-49b6d45b0251.json",
+      "publishedAt": "2026-01-21T23:38:07.762+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "34167e9d-ab08-3d19-9ac3-0e4f091453dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f6f89c91-7485-42de-8045-9e7f22b82b5f",
+      "title": "串联电路和并联电路",
+      "unit": "第十一章 电路及其应用 / 4.串联电路和并联电路",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f6f89c91-7485-42de-8045-9e7f22b82b5f.json",
+      "publishedAt": "2026-01-21T23:38:20.938+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "60983bc2-f3fc-30b1-97bf-5a0b35ae7e68"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "855f38d0-9aa5-4d46-8242-c30d8771cfb2",
+      "title": "实验：练习使用多用电表",
+      "unit": "第十一章 电路及其应用 / 5.实验：练习使用多用电表",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/855f38d0-9aa5-4d46-8242-c30d8771cfb2.json",
+      "publishedAt": "2026-01-21T23:42:10.738+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "ecd3e0e6-6849-3247-ad69-dac815369bc7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3ee38e68-8ee9-46ea-a7a5-192119f18105",
+      "title": "电路及其应用复习",
+      "unit": "第十一章 电路及其应用 / 5.实验：练习使用多用电表",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3ee38e68-8ee9-46ea-a7a5-192119f18105.json",
+      "publishedAt": "2026-01-21T23:42:43.408+0800",
+      "chapterIds": [
+        "0332b921-0a6d-3386-b740-3a8b280327cd",
+        "ecd3e0e6-6849-3247-ad69-dac815369bc7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "17cf5dec-af9b-4610-9c6a-cbf581a3c451",
+      "title": "电路中的能量转化",
+      "unit": "第十二章 电能 能量守恒定律 / 1.电路中的能量转化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/17cf5dec-af9b-4610-9c6a-cbf581a3c451.json",
+      "publishedAt": "2026-01-21T23:43:31.128+0800",
+      "chapterIds": [
+        "b98e5c04-bfa0-32fe-8350-d03fb51b199e",
+        "97325014-ef2c-3aee-a300-60acde1696e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a56540bc-7ed4-44af-8518-e2be9ba7ea1a",
+      "title": "闭合电路的欧姆定律",
+      "unit": "第十二章 电能 能量守恒定律 / 2.闭合电路的欧姆定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a56540bc-7ed4-44af-8518-e2be9ba7ea1a.json",
+      "publishedAt": "2026-01-21T23:38:07.766+0800",
+      "chapterIds": [
+        "b98e5c04-bfa0-32fe-8350-d03fb51b199e",
+        "46e3a242-fee0-39bd-add0-37ad8c469c69"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6d68481b-1fab-4f8c-9380-f3167e09313e",
+      "title": "实验：电池电动势和内阻的测量",
+      "unit": "第十二章 电能 能量守恒定律 / 3.实验：电池电动势和内阻的测量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6d68481b-1fab-4f8c-9380-f3167e09313e.json",
+      "publishedAt": "2026-01-21T23:38:07.757+0800",
+      "chapterIds": [
+        "b98e5c04-bfa0-32fe-8350-d03fb51b199e",
+        "a2937765-ae63-3940-aaa6-a3b4444803f6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f5f92cff-a2b5-497f-b2c5-a032c25dff58",
+      "title": "能源与可持续发展",
+      "unit": "第十二章 电能 能量守恒定律 / 4.能源与可持续发展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f5f92cff-a2b5-497f-b2c5-a032c25dff58.json",
+      "publishedAt": "2026-01-21T23:37:43.029+0800",
+      "chapterIds": [
+        "b98e5c04-bfa0-32fe-8350-d03fb51b199e",
+        "609e7e01-fe2d-3d13-92f5-17588b660b36"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ea45483d-dba0-43cc-800a-96bf11ff3f15",
+      "title": "电能 能量守恒定律复习",
+      "unit": "第十二章 电能 能量守恒定律 / 4.能源与可持续发展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ea45483d-dba0-43cc-800a-96bf11ff3f15.json",
+      "publishedAt": "2026-01-21T23:38:07.765+0800",
+      "chapterIds": [
+        "b98e5c04-bfa0-32fe-8350-d03fb51b199e",
+        "609e7e01-fe2d-3d13-92f5-17588b660b36"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a96d4733-fadb-4990-97b3-6774eec4fa92",
+      "title": "磁场 磁感线",
+      "unit": "第十三章 电磁感应与电磁波初步 / 1.磁场 磁感线",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a96d4733-fadb-4990-97b3-6774eec4fa92.json",
+      "publishedAt": "2026-01-21T23:38:29.474+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "42c8040e-86a9-37a1-bccd-5d1469c12d8f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bb210499-e159-47ce-842a-ef67519c8b2b",
+      "title": "磁感应强度 磁通量",
+      "unit": "第十三章 电磁感应与电磁波初步 / 2.磁感应强度 磁通量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bb210499-e159-47ce-842a-ef67519c8b2b.json",
+      "publishedAt": "2026-01-21T23:41:48.285+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "af9f94e2-5e59-39b2-9584-53a8027c1733"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fce8c15e-30a8-4fea-81cd-9dc17efd03c7",
+      "title": "电磁感应现象及应用",
+      "unit": "第十三章 电磁感应与电磁波初步 / 3.电磁感应现象及应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fce8c15e-30a8-4fea-81cd-9dc17efd03c7.json",
+      "publishedAt": "2026-01-21T23:38:19.322+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "95c97125-9819-3609-aba6-56b62344a820"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e790a072-805c-4b39-a0a9-742a21e8186f",
+      "title": "电磁波的发现及应用",
+      "unit": "第十三章 电磁感应与电磁波初步 / 4.电磁波的发现及应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e790a072-805c-4b39-a0a9-742a21e8186f.json",
+      "publishedAt": "2026-01-21T23:38:19.317+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "ed2ef00b-3a15-3f18-8182-432ebc944c35"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9884786b-e4b6-4906-865d-36e2c0cb2c3d",
+      "title": "能量量子化",
+      "unit": "第十三章 电磁感应与电磁波初步 / 5.能量量子化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9884786b-e4b6-4906-865d-36e2c0cb2c3d.json",
+      "publishedAt": "2026-01-21T23:38:13.814+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "992e3206-5b27-349a-8f26-20f7c5c2de14"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f42c3825-786c-4ef6-a187-05701b6785f5",
+      "title": "电磁感应与电磁波初步复习",
+      "unit": "第十三章 电磁感应与电磁波初步 / 5.能量量子化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f42c3825-786c-4ef6-a187-05701b6785f5.json",
+      "publishedAt": "2026-01-21T23:38:15.592+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "992e3206-5b27-349a-8f26-20f7c5c2de14"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "21f1db43-e9cc-4a18-a83a-f24ca0535805",
+      "title": "必修第三册复习",
+      "unit": "第十三章 电磁感应与电磁波初步 / 5.能量量子化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/21f1db43-e9cc-4a18-a83a-f24ca0535805.json",
+      "publishedAt": "2026-01-21T23:38:05.755+0800",
+      "chapterIds": [
+        "ebdf16dd-243e-3b7c-9fcf-6efe407f917b",
+        "992e3206-5b27-349a-8f26-20f7c5c2de14"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4aa-7c82-fc59-017c-83f032850391",
+      "title": "课题研究",
+      "unit": "课题研究",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4aa-7c82-fc59-017c-83f032850391.json",
+      "publishedAt": "2026-01-21T22:23:21.666+0800",
+      "chapterIds": [
+        "e821a735-8d12-3d51-93ea-bd98f4fbbebb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "69cc2c82-5f84-35d0-8b4a-ce236ac744a7",
+      "title": "1.电荷",
+      "path": "第九章 静电场及其应用 / 1.电荷"
+    },
+    {
+      "id": "3235404f-a36b-3a30-b1cb-18cb944e2098",
+      "title": "2.库仑定律",
+      "path": "第九章 静电场及其应用 / 2.库仑定律"
+    },
+    {
+      "id": "873057b7-92bb-3214-81da-0d0028c0f060",
+      "title": "3.电场 电场强度",
+      "path": "第九章 静电场及其应用 / 3.电场 电场强度"
+    },
+    {
+      "id": "e67cadde-1a49-341c-afd0-b23ce4b232b7",
+      "title": "4.静电的防止与利用",
+      "path": "第九章 静电场及其应用 / 4.静电的防止与利用"
+    },
+    {
+      "id": "1eb3c003-23f1-315f-8bff-2a9462ff833d",
+      "title": "1.电势能和电势",
+      "path": "第十章 静电场中的能量 / 1.电势能和电势"
+    },
+    {
+      "id": "399e2d25-b3c0-3e19-b71b-9ba46f161eb0",
+      "title": "2.电势差",
+      "path": "第十章 静电场中的能量 / 2.电势差"
+    },
+    {
+      "id": "be9bd393-9cdd-3375-a13b-a060e1720865",
+      "title": "3.电势差与电场强度的关系",
+      "path": "第十章 静电场中的能量 / 3.电势差与电场强度的关系"
+    },
+    {
+      "id": "3f1bbd42-0213-32b2-88f5-8db797b00765",
+      "title": "4.电容器的电容",
+      "path": "第十章 静电场中的能量 / 4.电容器的电容"
+    },
+    {
+      "id": "e1846db2-c878-3564-87ed-de680a716535",
+      "title": "5.带电粒子在电场中的运动",
+      "path": "第十章 静电场中的能量 / 5.带电粒子在电场中的运动"
+    },
+    {
+      "id": "87a2a7b1-c3d6-3e4b-ac8f-48d4da2bf1ec",
+      "title": "1.电源和电流",
+      "path": "第十一章 电路及其应用 / 1.电源和电流"
+    },
+    {
+      "id": "fe1412a8-f6e0-31de-9a34-b2b5b20ddc9c",
+      "title": "2.导体的电阻",
+      "path": "第十一章 电路及其应用 / 2.导体的电阻"
+    },
+    {
+      "id": "34167e9d-ab08-3d19-9ac3-0e4f091453dd",
+      "title": "3.实验：导体电阻率的测量",
+      "path": "第十一章 电路及其应用 / 3.实验：导体电阻率的测量"
+    },
+    {
+      "id": "60983bc2-f3fc-30b1-97bf-5a0b35ae7e68",
+      "title": "4.串联电路和并联电路",
+      "path": "第十一章 电路及其应用 / 4.串联电路和并联电路"
+    },
+    {
+      "id": "ecd3e0e6-6849-3247-ad69-dac815369bc7",
+      "title": "5.实验：练习使用多用电表",
+      "path": "第十一章 电路及其应用 / 5.实验：练习使用多用电表"
+    },
+    {
+      "id": "97325014-ef2c-3aee-a300-60acde1696e0",
+      "title": "1.电路中的能量转化",
+      "path": "第十二章 电能 能量守恒定律 / 1.电路中的能量转化"
+    },
+    {
+      "id": "46e3a242-fee0-39bd-add0-37ad8c469c69",
+      "title": "2.闭合电路的欧姆定律",
+      "path": "第十二章 电能 能量守恒定律 / 2.闭合电路的欧姆定律"
+    },
+    {
+      "id": "a2937765-ae63-3940-aaa6-a3b4444803f6",
+      "title": "3.实验：电池电动势和内阻的测量",
+      "path": "第十二章 电能 能量守恒定律 / 3.实验：电池电动势和内阻的测量"
+    },
+    {
+      "id": "609e7e01-fe2d-3d13-92f5-17588b660b36",
+      "title": "4.能源与可持续发展",
+      "path": "第十二章 电能 能量守恒定律 / 4.能源与可持续发展"
+    },
+    {
+      "id": "42c8040e-86a9-37a1-bccd-5d1469c12d8f",
+      "title": "1.磁场 磁感线",
+      "path": "第十三章 电磁感应与电磁波初步 / 1.磁场 磁感线"
+    },
+    {
+      "id": "af9f94e2-5e59-39b2-9584-53a8027c1733",
+      "title": "2.磁感应强度 磁通量",
+      "path": "第十三章 电磁感应与电磁波初步 / 2.磁感应强度 磁通量"
+    },
+    {
+      "id": "95c97125-9819-3609-aba6-56b62344a820",
+      "title": "3.电磁感应现象及应用",
+      "path": "第十三章 电磁感应与电磁波初步 / 3.电磁感应现象及应用"
+    },
+    {
+      "id": "ed2ef00b-3a15-3f18-8182-432ebc944c35",
+      "title": "4.电磁波的发现及应用",
+      "path": "第十三章 电磁感应与电磁波初步 / 4.电磁波的发现及应用"
+    },
+    {
+      "id": "992e3206-5b27-349a-8f26-20f7c5c2de14",
+      "title": "5.能量量子化",
+      "path": "第十三章 电磁感应与电磁波初步 / 5.能量量子化"
+    },
+    {
+      "id": "e821a735-8d12-3d51-93ea-bd98f4fbbebb",
+      "title": "课题研究",
+      "path": "课题研究"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f85ffb75-546d-4c21-8d60-3e00e861f11f.json"
+}

@@ -560,41 +560,56 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-cetv-public",
-      "pages": 0,
+      "id": "registry-wuhan-resources",
+      "pages": 1,
       "attempted": 1,
-      "discovered": [],
-      "courses": 0,
-      "errors": [
-        {
-          "host": "www.cetv.cn",
-          "path": "/contents/dxpp/108.html",
-          "type": "HTTPError",
-          "httpStatus": 405
-        }
+      "discovered": [
+        "http://www.beian.gov.cn/portal/registerSystemInfo",
+        "http://www.huijiaoyun.com/",
+        "https://apps.wuhaneduyun.cn/ac/index/2",
+        "https://beian.miit.gov.cn",
+        "https://ecard.wuhaneduyun.cn/",
+        "https://kcsq.wuhaneduyun.cn/index.php",
+        "https://ke.wuhaneduyun.cn/",
+        "https://open.wuhaneduyun.cn",
+        "https://res.wuhaneduyun.cn/cms-portal/resSpecialNoRetModel.html",
+        "https://res.wuhaneduyun.cn/cms-portal/resourceHome.html",
+        "https://res.wuhaneduyun.cn/cms-portal/teachResListPage.html",
+        "https://res.wuhaneduyun.cn/cms-portal/ztXqJY.html",
+        "https://res.wuhaneduyun.cn/cms-portal/ztzyMenu.html",
+        "https://show.wuhaneduyun.cn/cams/home/activity",
+        "https://show.wuhaneduyun.cn/cams/home/cycle/index-wh",
+        "https://show.wuhaneduyun.cn/eschool",
+        "https://show.wuhaneduyun.cn/special/preschool/index/index",
+        "https://sky.wuhaneduyun.cn/",
+        "https://studio.wuhaneduyun.cn/",
+        "https://www.wuhaneduyun.cn",
+        "https://www.wuhaneduyun.cn/index.php"
       ],
+      "courses": 0,
+      "errors": [],
       "jsonPages": 0,
       "searchPages": 0,
       "embeddedJsonLinks": 0,
       "restrictedResponses": 0,
       "paginationTruncated": false,
-      "discoveredCount": 0,
+      "discoveredCount": 21,
       "reportTruncated": false,
       "linkLimitReached": false,
       "budgetExhausted": false
     },
     {
-      "id": "registry-pep-textbooks",
+      "id": "registry-province-110000",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
       "courses": 0,
       "errors": [
         {
-          "host": "jc.pep.com.cn",
-          "path": "/",
+          "host": "www.smartedu.cn",
+          "path": "/home/province",
           "type": "HTTPError",
-          "httpStatus": 405
+          "httpStatus": 403
         }
       ],
       "jsonPages": 0,

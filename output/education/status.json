@@ -1,7 +1,11 @@
 {
-  "checkedAt": "2026-12-30T03:24:39.138554+00:00",
+  "checkedAt": "2026-12-30T07:04:48.334773+00:00",
   "courses": 2934,
   "failures": [
+    {
+      "course": "4cc5aa84-b688-4a03-ba52-49920b9bd3f3",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
     {
       "catalog": "smartedu-public-index",
       "error": "Public discovery incomplete",
@@ -19,15 +23,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-cetv-public",
-      "error": "Public discovery incomplete",
-      "errorCount": 1,
-      "paginationTruncated": false,
-      "budgetExhausted": false,
-      "linkLimitReached": false
-    },
-    {
-      "catalog": "registry-pep-textbooks",
+      "catalog": "registry-province-110000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -101,30 +97,45 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:0116df06-8067-4aea-b891-e900259e2cb1",
-        "smartedu:02cb3780-847c-4663-8035-883ada3bb03b",
-        "smartedu:02fce1e2-7fee-48f6-8a76-307239018dee",
-        "smartedu:05aabc26-38c9-442e-ad54-9ce98032e6d8"
+        "smartedu:05b44c1b-a7b3-4a7d-bdfc-4666e0e0c59c",
+        "smartedu:05d6252b-e590-4a6b-81d1-c554cd10d55f",
+        "smartedu:05e1e5ff-ed6d-4897-895e-454c5e70f3a9",
+        "smartedu:06db958a-0219-4a8c-8095-9a9a559254f2"
       ],
-      "unsupportedCourses": [],
-      "remainingCompletedCourses": 188
+      "unsupportedCourses": [
+        "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
+        "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-上学期",
+        "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-上学期",
+        "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-上学期",
+        "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-上学期",
+        "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上学期",
+        "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上学期",
+        "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期",
+        "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
+      ],
+      "remainingCompletedCourses": 758
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-4",
     "eligible": 2832,
     "selected": 64,
-    "collected": 64,
+    "collected": 63,
     "metadata": 2832,
-    "completed": 64,
+    "completed": 63,
     "incomplete": 0,
-    "failed": 0,
-    "remaining": 2768,
-    "errors": [],
+    "failed": 1,
+    "remaining": 2705,
+    "errors": [
+      {
+        "course": "4cc5aa84-b688-4a03-ba52-49920b9bd3f3",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      }
+    ],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 1406,
+      "protected": 2540,
       "deferred": 0,
       "detailFailures": 0
     },
@@ -132,11 +143,10 @@
   },
   "playableLessons": 795,
   "mediaDiagnostics": {
-    "protected-media": 2585,
-    "legacy-unclassified": 5996,
-    "no-public-media": 2828,
-    "access-restricted": 107,
-    "probe-inconclusive": 2,
+    "protected-media": 4636,
+    "legacy-unclassified": 4549,
+    "no-public-media": 2234,
+    "access-restricted": 99,
     "verified": 795,
     "verification-expired": 25
   },
