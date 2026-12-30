@@ -1,0 +1,934 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7f3081c1-9861-f1d3-3919-a0b437e1dca5",
+      "title": "Unit 1 Hello (1)",
+      "unit": "Hello / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7f3081c1-9861-f1d3-3919-a0b437e1dca5.json",
+      "publishedAt": "2026-03-05T23:00:13.859+0800",
+      "chapterIds": [
+        "1c5e69b3-d266-48d1-9a98-0bbeef20e441",
+        "32b2127c-c3ac-46da-9a35-9db42c8d3fe8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f3b03d43-481e-7e88-6fd9-37e2ff351225",
+      "title": "Unit 1 Hello (2)",
+      "unit": "Hello / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f3b03d43-481e-7e88-6fd9-37e2ff351225.json",
+      "publishedAt": "2026-03-05T23:00:14.502+0800",
+      "chapterIds": [
+        "1c5e69b3-d266-48d1-9a98-0bbeef20e441",
+        "12a2dda3-9212-447c-b48c-3f4a2ef2cc8e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "692cf3e9-56a2-aa42-6992-debcf2bbc058",
+      "title": "Unit 1 Hello (3)",
+      "unit": "Hello / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/692cf3e9-56a2-aa42-6992-debcf2bbc058.json",
+      "publishedAt": "2026-03-05T23:00:15.077+0800",
+      "chapterIds": [
+        "1c5e69b3-d266-48d1-9a98-0bbeef20e441",
+        "041cf875-c27d-43c6-aa8b-cecbfd517424"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6c9c4179-de9f-d9ed-0ae6-a69fe7e20318",
+      "title": "Unit 2 My name (1)",
+      "unit": "My name / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6c9c4179-de9f-d9ed-0ae6-a69fe7e20318.json",
+      "publishedAt": "2026-01-21T23:38:41.892+0800",
+      "chapterIds": [
+        "b96e531f-357f-443d-b0d3-3ec0bab38a6f",
+        "d811a6c0-1eb5-475b-b3fd-24e03197c203"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4b460fc3-ce80-1c92-384b-1af7b7e52f91",
+      "title": "Unit 2 My name (2)",
+      "unit": "My name / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4b460fc3-ce80-1c92-384b-1af7b7e52f91.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "b96e531f-357f-443d-b0d3-3ec0bab38a6f",
+        "8e748ea3-1c57-4dd7-91ec-2d5733d10aa2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ae957a72-815a-4c1e-fd8c-bfe1d578fb7c",
+      "title": "Unit 2 My name (3)",
+      "unit": "My name / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ae957a72-815a-4c1e-fd8c-bfe1d578fb7c.json",
+      "publishedAt": "2026-01-21T23:37:20.889+0800",
+      "chapterIds": [
+        "b96e531f-357f-443d-b0d3-3ec0bab38a6f",
+        "b1ef67b3-f108-4162-ae7a-596a83f41ff3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "600259d8-a716-00d7-cd5a-cae8f8239c4b",
+      "title": "Let's Read",
+      "unit": "My name / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/600259d8-a716-00d7-cd5a-cae8f8239c4b.json",
+      "publishedAt": "2026-01-21T22:21:25.263+0800",
+      "chapterIds": [
+        "b96e531f-357f-443d-b0d3-3ec0bab38a6f",
+        "b1ef67b3-f108-4162-ae7a-596a83f41ff3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 35,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "06380f53-a666-58a7-9a22-3ba11c045be3",
+      "title": "Unit 3 Visit to the farm (1)",
+      "unit": "Visit to the farm / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/06380f53-a666-58a7-9a22-3ba11c045be3.json",
+      "publishedAt": "2026-01-21T23:38:41.889+0800",
+      "chapterIds": [
+        "f8eedde8-643e-4c1a-8147-522d7d174517",
+        "6efdfde9-db40-448e-8c41-9b7b3f2eec2e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b37cedb6-1cb4-50d0-b293-8302b9e3ff20",
+      "title": "Unit 3 Visit to the farm (2)",
+      "unit": "Visit to the farm / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b37cedb6-1cb4-50d0-b293-8302b9e3ff20.json",
+      "publishedAt": "2026-01-21T23:38:41.893+0800",
+      "chapterIds": [
+        "f8eedde8-643e-4c1a-8147-522d7d174517",
+        "c6ad482d-1633-4008-88fe-e0f3fa96c2dc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4f9bf55b-dba9-9239-bae1-f02f10e1388a",
+      "title": "Unit 3 Visit to the farm (3)",
+      "unit": "Visit to the farm / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4f9bf55b-dba9-9239-bae1-f02f10e1388a.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "f8eedde8-643e-4c1a-8147-522d7d174517",
+        "21f7e579-aae6-4580-a9c6-292b9370f2f8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d52afaa0-1565-8074-81cf-4e84aa2c9917",
+      "title": "Unit 4 My body (1)",
+      "unit": "My body / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d52afaa0-1565-8074-81cf-4e84aa2c9917.json",
+      "publishedAt": "2026-01-21T23:38:41.925+0800",
+      "chapterIds": [
+        "818fac65-a8d1-425b-abe4-20b3dc5169d7",
+        "5db6c9cd-830a-4f05-b814-1737dd08543c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "721caf93-58aa-3b6e-b4ff-98cae9feed09",
+      "title": "Unit 4 My body (2)",
+      "unit": "My body / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/721caf93-58aa-3b6e-b4ff-98cae9feed09.json",
+      "publishedAt": "2026-01-21T23:38:41.927+0800",
+      "chapterIds": [
+        "818fac65-a8d1-425b-abe4-20b3dc5169d7",
+        "b57677ae-1888-46fa-b95b-f9d781815096"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4447f94e-2882-8057-0936-43c917e6500a",
+      "title": "Unit 4 My body (3)",
+      "unit": "My body / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4447f94e-2882-8057-0936-43c917e6500a.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "818fac65-a8d1-425b-abe4-20b3dc5169d7",
+        "99de5ae6-35c3-46fd-aa45-1c660a75f0dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c07b8ce2-4718-6d27-543d-1d5ca1fd6553",
+      "title": "Unit 5 Animals around us (1)",
+      "unit": "Animals around us / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c07b8ce2-4718-6d27-543d-1d5ca1fd6553.json",
+      "publishedAt": "2026-01-21T23:38:41.894+0800",
+      "chapterIds": [
+        "0bcb5fb6-42d3-477b-b824-e110ff180ab5",
+        "b15d4d82-5826-49f7-92df-091f85013164"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b2553454-613c-96b4-7c35-8c3b6c7d10fc",
+      "title": "Get Ready&Let's Learn-A",
+      "unit": "Animals around us / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b2553454-613c-96b4-7c35-8c3b6c7d10fc.json",
+      "publishedAt": "2026-01-21T22:21:37.686+0800",
+      "chapterIds": [
+        "0bcb5fb6-42d3-477b-b824-e110ff180ab5",
+        "b15d4d82-5826-49f7-92df-091f85013164"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 34,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9afddd27-501a-dca5-4979-359b071a63eb",
+      "title": "Unit 5 Animals around us (2)",
+      "unit": "Animals around us / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9afddd27-501a-dca5-4979-359b071a63eb.json",
+      "publishedAt": "2026-01-21T23:38:42.123+0800",
+      "chapterIds": [
+        "0bcb5fb6-42d3-477b-b824-e110ff180ab5",
+        "e4d40dc0-ee25-4ddf-a37e-dbc1d5bbcf78"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5bc23fe1-e799-acdd-31f6-38789e5ab1cf",
+      "title": "Unit 5 Animals around us (3)",
+      "unit": "Animals around us / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5bc23fe1-e799-acdd-31f6-38789e5ab1cf.json",
+      "publishedAt": "2026-01-21T23:38:42.125+0800",
+      "chapterIds": [
+        "0bcb5fb6-42d3-477b-b824-e110ff180ab5",
+        "f450ccca-861c-4798-839f-199b3e4bdbe0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4dce2185-8677-be16-bb71-99e40960c19c",
+      "title": "Unit 6 My schoolbag (1)",
+      "unit": "My schoolbag / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4dce2185-8677-be16-bb71-99e40960c19c.json",
+      "publishedAt": "2026-01-21T23:38:42.263+0800",
+      "chapterIds": [
+        "5b827da2-b5d6-4e5d-8eac-ab740c65eda9",
+        "81dd3090-997e-458f-ad2e-da7531a9dddd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "edbbbb08-a314-8994-3b25-5e599976691b",
+      "title": "Unit 6 My schoolbag (2)",
+      "unit": "My schoolbag / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/edbbbb08-a314-8994-3b25-5e599976691b.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "5b827da2-b5d6-4e5d-8eac-ab740c65eda9",
+        "0b3aa71c-85e3-4b26-81a8-e9c91db5c650"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bd5cbf02-d299-e373-8ae6-d7fa8ec90563",
+      "title": "Unit 6 My schoolbag (3)",
+      "unit": "My schoolbag / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bd5cbf02-d299-e373-8ae6-d7fa8ec90563.json",
+      "publishedAt": "2026-01-21T23:38:41.895+0800",
+      "chapterIds": [
+        "5b827da2-b5d6-4e5d-8eac-ab740c65eda9",
+        "63232248-cb58-44a7-8ae1-5c482fa97c51"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a761ee56-ebb7-0360-1357-3f65aa052a4c",
+      "title": "Unit 7 Colours (1)",
+      "unit": "Colours / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a761ee56-ebb7-0360-1357-3f65aa052a4c.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "c23c919c-3a15-4000-8dd3-454d49e6eb2a",
+        "7c598b2b-f85e-4e79-af79-b3b6b6cc0dca"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fb6fd5e7-6c91-5cca-a6c5-9101bc238dad",
+      "title": "Unit 7 Colours (2)",
+      "unit": "Colours / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fb6fd5e7-6c91-5cca-a6c5-9101bc238dad.json",
+      "publishedAt": "2026-01-21T23:38:41.891+0800",
+      "chapterIds": [
+        "c23c919c-3a15-4000-8dd3-454d49e6eb2a",
+        "ff5a67bd-0b0f-41d3-937b-c4a554ff089a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "07c99e29-0b7f-6e67-ee39-568455963bb0",
+      "title": "Unit 7 Colours (3)",
+      "unit": "Colours / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/07c99e29-0b7f-6e67-ee39-568455963bb0.json",
+      "publishedAt": "2026-01-21T23:38:41.893+0800",
+      "chapterIds": [
+        "c23c919c-3a15-4000-8dd3-454d49e6eb2a",
+        "706c1f21-de90-45e1-ab2e-755388450c95"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "44f25c8a-9bc5-5a54-81d1-e2415fee7992",
+      "title": "Unit 8 My age (1)",
+      "unit": "My age / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/44f25c8a-9bc5-5a54-81d1-e2415fee7992.json",
+      "publishedAt": "2026-01-21T23:38:41.889+0800",
+      "chapterIds": [
+        "aaf658d1-1b65-483c-a671-6312d583f762",
+        "531f6cf3-10ad-4b18-b21c-17afd14ce7f5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "213aa6a2-83ce-cddb-ef6b-e0c6005aee11",
+      "title": "Unit 8 My age (2)",
+      "unit": "My age / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/213aa6a2-83ce-cddb-ef6b-e0c6005aee11.json",
+      "publishedAt": "2026-01-21T23:37:20.892+0800",
+      "chapterIds": [
+        "aaf658d1-1b65-483c-a671-6312d583f762",
+        "2f0912dc-3b3c-48ce-b061-39768a722090"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fc6d08f1-ef30-088d-4e52-8e9667f98077",
+      "title": "Unit 8 My age (3)",
+      "unit": "My age / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fc6d08f1-ef30-088d-4e52-8e9667f98077.json",
+      "publishedAt": "2026-01-21T23:38:41.893+0800",
+      "chapterIds": [
+        "aaf658d1-1b65-483c-a671-6312d583f762",
+        "89fb21e4-f721-4bd6-bf04-aa4744e37360"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5548a2de-f1d2-bed0-ebcd-6a613c9cf580",
+      "title": "Unit 9 My family (1)",
+      "unit": "My family / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5548a2de-f1d2-bed0-ebcd-6a613c9cf580.json",
+      "publishedAt": "2026-01-21T23:38:41.893+0800",
+      "chapterIds": [
+        "e11e7da2-bfb4-407e-b4e6-2e1040d5bb3d",
+        "c638626b-aaeb-4f8a-9c13-cc615c84f873"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8d9b3b4f-2579-4f89-3f7b-dc9b6097251f",
+      "title": "Unit 9 My family (2)",
+      "unit": "My family / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8d9b3b4f-2579-4f89-3f7b-dc9b6097251f.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "e11e7da2-bfb4-407e-b4e6-2e1040d5bb3d",
+        "c94d2f9c-ee57-491f-8844-4fa166696f1a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "58fb9d1e-a6ae-168f-b51f-f1496a8f4901",
+      "title": "Unit 9 My family (3)",
+      "unit": "My family / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/58fb9d1e-a6ae-168f-b51f-f1496a8f4901.json",
+      "publishedAt": "2026-01-21T23:38:42.080+0800",
+      "chapterIds": [
+        "e11e7da2-bfb4-407e-b4e6-2e1040d5bb3d",
+        "22133d1b-c93d-4aba-a737-95038c064924"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ab63e3c9-d79b-5b35-0b83-020510c8f4a5",
+      "title": "Unit 10 My new friends (1)",
+      "unit": "My new friends / Get Ready&Let's Learn-A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ab63e3c9-d79b-5b35-0b83-020510c8f4a5.json",
+      "publishedAt": "2026-01-21T23:38:41.892+0800",
+      "chapterIds": [
+        "20ae92dd-f1b6-432a-b5e7-4207f7c84cd4",
+        "a69f493b-a218-4f4b-ae52-0972351c9da2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a1f881e3-28f9-4779-19c8-6d9183d5fb54",
+      "title": "Unit 10 My new friends (2)",
+      "unit": "My new friends / Let's Learn-B&Letters",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a1f881e3-28f9-4779-19c8-6d9183d5fb54.json",
+      "publishedAt": "2026-01-21T23:38:42.127+0800",
+      "chapterIds": [
+        "20ae92dd-f1b6-432a-b5e7-4207f7c84cd4",
+        "7ddcd8f6-4eea-451a-99d7-b4fafe265dcd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d078d725-5b54-c51b-2bb4-6b0e4d27108e",
+      "title": "Unit 10 My new friends (3)",
+      "unit": "My new friends / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d078d725-5b54-c51b-2bb4-6b0e4d27108e.json",
+      "publishedAt": "2026-01-21T23:38:41.898+0800",
+      "chapterIds": [
+        "20ae92dd-f1b6-432a-b5e7-4207f7c84cd4",
+        "eda9561d-4bfe-4bf2-9efc-305a32c8c401"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "084c2d7c-47bf-5e33-67a8-d9d3818863cf",
+      "title": "Unit 11 Maths in everyday life (1)",
+      "unit": "Maths in everyday life / Shapes",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/084c2d7c-47bf-5e33-67a8-d9d3818863cf.json",
+      "publishedAt": "2026-01-21T23:38:41.890+0800",
+      "chapterIds": [
+        "fb46f998-c409-45a5-8de1-f5468436f7b5",
+        "115020b4-c196-45f5-ac1f-04a2a664be6b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 41,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e112839e-6239-e362-3405-907e817726e8",
+      "title": "Unit 11 Maths in everyday life (2)",
+      "unit": "Maths in everyday life / Numbers",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e112839e-6239-e362-3405-907e817726e8.json",
+      "publishedAt": "2026-01-21T23:38:42.078+0800",
+      "chapterIds": [
+        "fb46f998-c409-45a5-8de1-f5468436f7b5",
+        "481017d2-6c6e-4c3a-bd4f-ca38f3b0b017"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4b2b2bbc-17eb-4d7b-912e-9b8e794605f3",
+      "title": "Unit 12 Revision (1)",
+      "unit": "Revision / Let's Read",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4b2b2bbc-17eb-4d7b-912e-9b8e794605f3.json",
+      "publishedAt": "2026-01-21T23:38:41.956+0800",
+      "chapterIds": [
+        "be3a8a60-4670-4657-a332-e64c8da3c9fb",
+        "868474e4-b53c-40c8-b70e-c6440b7884d2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 44,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "254a7d9b-891d-416b-1aa1-4761cb37445a",
+      "title": "Unit 12 Revision (2)",
+      "unit": "Revision / Let's Practise",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/254a7d9b-891d-416b-1aa1-4761cb37445a.json",
+      "publishedAt": "2026-01-21T23:38:41.894+0800",
+      "chapterIds": [
+        "be3a8a60-4670-4657-a332-e64c8da3c9fb",
+        "0dcb4a90-bc24-4a3d-8a27-81c02adbc32e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 45,
+      "lessonOrder": 33,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "32b2127c-c3ac-46da-9a35-9db42c8d3fe8",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "Hello / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "12a2dda3-9212-447c-b48c-3f4a2ef2cc8e",
+      "title": "Let's Learn-B&Letters",
+      "path": "Hello / Let's Learn-B&Letters"
+    },
+    {
+      "id": "041cf875-c27d-43c6-aa8b-cecbfd517424",
+      "title": "Let's Read",
+      "path": "Hello / Let's Read"
+    },
+    {
+      "id": "d811a6c0-1eb5-475b-b3fd-24e03197c203",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My name / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "8e748ea3-1c57-4dd7-91ec-2d5733d10aa2",
+      "title": "Let's Learn-B&Letters",
+      "path": "My name / Let's Learn-B&Letters"
+    },
+    {
+      "id": "b1ef67b3-f108-4162-ae7a-596a83f41ff3",
+      "title": "Let's Read",
+      "path": "My name / Let's Read"
+    },
+    {
+      "id": "6efdfde9-db40-448e-8c41-9b7b3f2eec2e",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "Visit to the farm / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "c6ad482d-1633-4008-88fe-e0f3fa96c2dc",
+      "title": "Let's Learn-B&Letters",
+      "path": "Visit to the farm / Let's Learn-B&Letters"
+    },
+    {
+      "id": "21f7e579-aae6-4580-a9c6-292b9370f2f8",
+      "title": "Let's Read",
+      "path": "Visit to the farm / Let's Read"
+    },
+    {
+      "id": "5db6c9cd-830a-4f05-b814-1737dd08543c",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My body / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "b57677ae-1888-46fa-b95b-f9d781815096",
+      "title": "Let's Learn-B&Letters",
+      "path": "My body / Let's Learn-B&Letters"
+    },
+    {
+      "id": "99de5ae6-35c3-46fd-aa45-1c660a75f0dd",
+      "title": "Let's Read",
+      "path": "My body / Let's Read"
+    },
+    {
+      "id": "b15d4d82-5826-49f7-92df-091f85013164",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "Animals around us / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "e4d40dc0-ee25-4ddf-a37e-dbc1d5bbcf78",
+      "title": "Let's Learn-B&Letters",
+      "path": "Animals around us / Let's Learn-B&Letters"
+    },
+    {
+      "id": "f450ccca-861c-4798-839f-199b3e4bdbe0",
+      "title": "Let's Read",
+      "path": "Animals around us / Let's Read"
+    },
+    {
+      "id": "81dd3090-997e-458f-ad2e-da7531a9dddd",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My schoolbag / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "0b3aa71c-85e3-4b26-81a8-e9c91db5c650",
+      "title": "Let's Learn-B&Letters",
+      "path": "My schoolbag / Let's Learn-B&Letters"
+    },
+    {
+      "id": "63232248-cb58-44a7-8ae1-5c482fa97c51",
+      "title": "Let's Read",
+      "path": "My schoolbag / Let's Read"
+    },
+    {
+      "id": "7c598b2b-f85e-4e79-af79-b3b6b6cc0dca",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "Colours / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "ff5a67bd-0b0f-41d3-937b-c4a554ff089a",
+      "title": "Let's Learn-B&Letters",
+      "path": "Colours / Let's Learn-B&Letters"
+    },
+    {
+      "id": "706c1f21-de90-45e1-ab2e-755388450c95",
+      "title": "Let's Read",
+      "path": "Colours / Let's Read"
+    },
+    {
+      "id": "531f6cf3-10ad-4b18-b21c-17afd14ce7f5",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My age / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "2f0912dc-3b3c-48ce-b061-39768a722090",
+      "title": "Let's Learn-B&Letters",
+      "path": "My age / Let's Learn-B&Letters"
+    },
+    {
+      "id": "89fb21e4-f721-4bd6-bf04-aa4744e37360",
+      "title": "Let's Read",
+      "path": "My age / Let's Read"
+    },
+    {
+      "id": "c638626b-aaeb-4f8a-9c13-cc615c84f873",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My family / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "c94d2f9c-ee57-491f-8844-4fa166696f1a",
+      "title": "Let's Learn-B&Letters",
+      "path": "My family / Let's Learn-B&Letters"
+    },
+    {
+      "id": "22133d1b-c93d-4aba-a737-95038c064924",
+      "title": "Let's Read",
+      "path": "My family / Let's Read"
+    },
+    {
+      "id": "a69f493b-a218-4f4b-ae52-0972351c9da2",
+      "title": "Get Ready&Let's Learn-A",
+      "path": "My new friends / Get Ready&Let's Learn-A"
+    },
+    {
+      "id": "7ddcd8f6-4eea-451a-99d7-b4fafe265dcd",
+      "title": "Let's Learn-B&Letters",
+      "path": "My new friends / Let's Learn-B&Letters"
+    },
+    {
+      "id": "eda9561d-4bfe-4bf2-9efc-305a32c8c401",
+      "title": "Let's Read",
+      "path": "My new friends / Let's Read"
+    },
+    {
+      "id": "115020b4-c196-45f5-ac1f-04a2a664be6b",
+      "title": "Shapes",
+      "path": "Maths in everyday life / Shapes"
+    },
+    {
+      "id": "481017d2-6c6e-4c3a-bd4f-ca38f3b0b017",
+      "title": "Numbers",
+      "path": "Maths in everyday life / Numbers"
+    },
+    {
+      "id": "868474e4-b53c-40c8-b70e-c6440b7884d2",
+      "title": "Let's Read",
+      "path": "Revision / Let's Read"
+    },
+    {
+      "id": "0dcb4a90-bc24-4a3d-8a27-81c02adbc32e",
+      "title": "Let's Practise",
+      "path": "Revision / Let's Practise"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f635d7cf-2994-4be9-8cb9-f03375f7ddea.json"
+}

@@ -1,0 +1,925 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4a5ca531-24b6-450d-a7f8-0ae3bb51413e",
+      "title": "数列的概念",
+      "unit": "第四章 数列 / 4.1 数列的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4a5ca531-24b6-450d-a7f8-0ae3bb51413e.json",
+      "publishedAt": "2026-01-21T23:38:19.322+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "20a17ea6-1911-375b-940d-3d996bb2c6d4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ded083b4-9922-3706-7700-2e520beea914",
+      "title": "阅读与思考 斐波那契数列",
+      "unit": "第四章 数列 / 阅读与思考 斐波那契数列",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ded083b4-9922-3706-7700-2e520beea914.json",
+      "publishedAt": "2026-01-21T22:22:25.871+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "05bf6fec-ab27-3118-bd00-f53ce77e6727"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 34,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dd0cff91-2704-456d-ae0c-1d8604e2253b",
+      "title": "等差数列的概念",
+      "unit": "第四章 数列 / 4.2 等差数列 / 4.2.1等差数列的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/dd0cff91-2704-456d-ae0c-1d8604e2253b.json",
+      "publishedAt": "2026-01-21T23:38:18.468+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "631a6488-fd96-38f7-b07b-56a9fb6d3bf4",
+        "91eeb7b4-37b9-3f83-a923-d0e4790cee2c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3b47075f-378e-49ca-aa86-bb979f810924",
+      "title": "等差数列的前n项和公式",
+      "unit": "第四章 数列 / 4.2 等差数列 / 4.2.2等差数列的前n项和公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3b47075f-378e-49ca-aa86-bb979f810924.json",
+      "publishedAt": "2026-01-21T23:38:18.616+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "631a6488-fd96-38f7-b07b-56a9fb6d3bf4",
+        "f00ef412-6b59-37fe-a5dd-248324e7f126"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "55980039-26c8-44e1-974b-94d990e8f2af",
+      "title": "等比数列的概念",
+      "unit": "第四章 数列 / 4.3 等比数列 / 4.3.1等比数列的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/55980039-26c8-44e1-974b-94d990e8f2af.json",
+      "publishedAt": "2026-01-21T23:38:18.612+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "a0f6618c-4099-3434-9273-5caaa369a124",
+        "80c0d4c6-4d04-3f1f-9ea4-880356b8ca79"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e56aa740-5544-4138-b5a0-861e8dd91863",
+      "title": "等比数列的前n项和公式",
+      "unit": "第四章 数列 / 4.3 等比数列 / 4.3.2等比数列的前n项和公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e56aa740-5544-4138-b5a0-861e8dd91863.json",
+      "publishedAt": "2026-01-21T23:38:18.474+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "a0f6618c-4099-3434-9273-5caaa369a124",
+        "4c29f694-706e-3564-bc5d-99ffa32dddfa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d1ce292a-ad76-2216-4d0b-c12492225edc",
+      "title": "阅读与思考 中国古代数学家求数列和的方法",
+      "unit": "第四章 数列 / 阅读与思考 中国古代数学家求数列和的方法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d1ce292a-ad76-2216-4d0b-c12492225edc.json",
+      "publishedAt": "2026-01-21T22:22:30.293+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "4359a0f5-7718-3e6e-ad4f-695f98387dee"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b0ae48e6-7573-42e9-8d15-d2598f5c512a",
+      "title": "2.1合情推理和演绎推理",
+      "unit": "第四章 数列 / 合情推理和演绎推理",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b0ae48e6-7573-42e9-8d15-d2598f5c512a.json",
+      "publishedAt": "2026-01-21T23:41:52.834+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "99460c71-47e9-3876-87c2-8d7211ffd52b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2be79d1c-08bf-4f55-a4cc-f258f01eb3ea",
+      "title": "2.2直接证明与间接证明",
+      "unit": "第四章 数列 / 直接证明与间接证明",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2be79d1c-08bf-4f55-a4cc-f258f01eb3ea.json",
+      "publishedAt": "2026-01-21T23:43:23.588+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "072f4c2a-121b-3a54-a547-93ecbadcaca8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2988ee52-0e0a-41ac-9ef6-78a6b8191d95",
+      "title": "2.3数学归纳法",
+      "unit": "第四章 数列 / 4.4*数学归纳法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2988ee52-0e0a-41ac-9ef6-78a6b8191d95.json",
+      "publishedAt": "2026-01-21T23:43:24.621+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "14183e57-ed04-32b6-b04f-d7b498a2ee5f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "65686557-a206-44dc-982f-2bb094c5d17f",
+      "title": "*数学归纳法",
+      "unit": "第四章 数列 / 4.4*数学归纳法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/65686557-a206-44dc-982f-2bb094c5d17f.json",
+      "publishedAt": "2026-01-21T23:38:19.463+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "14183e57-ed04-32b6-b04f-d7b498a2ee5f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4238a0e6-2e46-4cb0-9156-2a45c5990f23",
+      "title": "数列小结",
+      "unit": "第四章 数列 / 小结",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4238a0e6-2e46-4cb0-9156-2a45c5990f23.json",
+      "publishedAt": "2026-01-21T23:38:19.319+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "c5a42301-3c75-3648-a385-c23e760acae3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6d7e1114-9e14-9a28-f905-d3aa6529e158",
+      "title": "复习参考题4",
+      "unit": "第四章 数列 / 复习参考题4",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6d7e1114-9e14-9a28-f905-d3aa6529e158.json",
+      "publishedAt": "2026-06-03T18:31:16.919+0800",
+      "chapterIds": [
+        "b35492dc-3850-34af-aa3e-14ad45718cfe",
+        "f84b581f-c67d-3d5f-9752-8b78dd9d3fc7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 35,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "57b73c67-2dd4-40c5-acf0-6e1063b7793a",
+      "title": "1.1.1变化率问题（选修2-2）",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.1变化率问题",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/57b73c67-2dd4-40c5-acf0-6e1063b7793a.json",
+      "publishedAt": "2026-01-21T23:42:34.493+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "9fcae222-94a7-3f35-b3d6-5cd7755d1080"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "258f6ec5-f8ef-4d1f-a16b-68f72ee2e1dc",
+      "title": "变化率问题",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.1变化率问题",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/258f6ec5-f8ef-4d1f-a16b-68f72ee2e1dc.json",
+      "publishedAt": "2026-01-21T23:38:18.515+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "9fcae222-94a7-3f35-b3d6-5cd7755d1080"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "68953836-3855-45ec-86a1-12774d9a550f",
+      "title": "1.1.2导数的概念（选修2-2）",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.2导数的概念及其几何意义",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/68953836-3855-45ec-86a1-12774d9a550f.json",
+      "publishedAt": "2026-01-21T23:42:28.603+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "b6d83ce5-4f30-3793-8a21-1abebdff2eb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2ae2327e-788e-4452-af88-e6d0a4320584",
+      "title": "变化率与导数的概念习题课",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.2导数的概念及其几何意义",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2ae2327e-788e-4452-af88-e6d0a4320584.json",
+      "publishedAt": "2026-01-21T23:43:23.756+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "b6d83ce5-4f30-3793-8a21-1abebdff2eb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d023b118-f0aa-4563-b9a3-6679d954c025",
+      "title": "导数的概念及其几何意义",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.2导数的概念及其几何意义",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d023b118-f0aa-4563-b9a3-6679d954c025.json",
+      "publishedAt": "2026-01-21T23:38:18.623+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "b6d83ce5-4f30-3793-8a21-1abebdff2eb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0b62bbff-9fb6-4256-9712-249433100a7e",
+      "title": "1.1.3 导数的几何意义",
+      "unit": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.2导数的概念及其几何意义",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0b62bbff-9fb6-4256-9712-249433100a7e.json",
+      "publishedAt": "2026-01-21T23:43:34.821+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4e121954-bc6c-382a-9ed2-c0b11beb2d87",
+        "b6d83ce5-4f30-3793-8a21-1abebdff2eb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5b3f06bb-3180-4c05-b116-a1dfb9e23dd4",
+      "title": "1.2.1几个常用函数的导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.1基本初等函数的导数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5b3f06bb-3180-4c05-b116-a1dfb9e23dd4.json",
+      "publishedAt": "2026-01-21T23:42:33.730+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "24539ba9-c030-3f80-b474-3acae0424b21",
+        "0ca0c43c-8391-3f36-896f-f915d5c4cd66"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7a0168c8-e06e-44a0-8074-dcef37381612",
+      "title": "基本初等函数的导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.1基本初等函数的导数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7a0168c8-e06e-44a0-8074-dcef37381612.json",
+      "publishedAt": "2026-01-21T23:38:18.377+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "24539ba9-c030-3f80-b474-3acae0424b21",
+        "0ca0c43c-8391-3f36-896f-f915d5c4cd66"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5ddacc03-de15-4a01-8ed7-bb863e90baef",
+      "title": "导数的四则运算法则",
+      "unit": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.2导数的四则运算法则",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5ddacc03-de15-4a01-8ed7-bb863e90baef.json",
+      "publishedAt": "2026-01-21T23:38:19.465+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "24539ba9-c030-3f80-b474-3acae0424b21",
+        "082390ad-e68b-307e-92bb-8c2227e86715"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6bc16904-bcda-4e16-a0cf-c66c5af44bbb",
+      "title": "1.2.2基本初等函数的导数公式及导数的运算法则",
+      "unit": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.2导数的四则运算法则",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6bc16904-bcda-4e16-a0cf-c66c5af44bbb.json",
+      "publishedAt": "2026-07-28T11:21:29.463+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "24539ba9-c030-3f80-b474-3acae0424b21",
+        "082390ad-e68b-307e-92bb-8c2227e86715"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "93c505d5-f10d-4ab0-9d08-38faf1423273",
+      "title": "简单复合函数的导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.3简单复合函数的导数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/93c505d5-f10d-4ab0-9d08-38faf1423273.json",
+      "publishedAt": "2026-01-21T23:38:18.614+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "24539ba9-c030-3f80-b474-3acae0424b21",
+        "af573254-c54c-3e8b-8235-e0df613952da"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e77d2613-fadd-4a9b-351b-ebaf3aaef2ff",
+      "title": "探究与发现 牛顿法——用导数方法求方程的近似解",
+      "unit": "第五章 一元函数的导数及其应用 / 探究与发现 牛顿法——用导数方法求方程的近似解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e77d2613-fadd-4a9b-351b-ebaf3aaef2ff.json",
+      "publishedAt": "2026-01-21T22:22:39.874+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4b2123a8-4b5c-300e-872a-d73dee27894f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "671fa283-fcbd-372b-8739-505afd5fceae",
+      "title": "探究与发现 牛顿法——用导数方法求方程的近似解",
+      "unit": "第五章 一元函数的导数及其应用 / 探究与发现 牛顿法——用导数方法求方程的近似解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/671fa283-fcbd-372b-8739-505afd5fceae.json",
+      "publishedAt": "2026-01-21T22:22:28.775+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "4b2123a8-4b5c-300e-872a-d73dee27894f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "07516385-26c3-49d8-8c88-c4566f286228",
+      "title": "函数的单调性",
+      "unit": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.1函数的单调性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/07516385-26c3-49d8-8c88-c4566f286228.json",
+      "publishedAt": "2026-01-21T23:38:19.320+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "3962672d-1d3c-3736-95e1-c7deb8c7992a",
+        "8ec3ab3a-11aa-32f6-9b14-8ac185bbb4e2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "36f1c739-9a57-4182-a082-ac4ec5e97947",
+      "title": "1.3.1 函数的单调性与导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.1函数的单调性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/36f1c739-9a57-4182-a082-ac4ec5e97947.json",
+      "publishedAt": "2026-01-21T23:42:57.501+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "3962672d-1d3c-3736-95e1-c7deb8c7992a",
+        "8ec3ab3a-11aa-32f6-9b14-8ac185bbb4e2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ecf38c77-97e5-41f7-89f3-c3b6f1bbd667",
+      "title": "函数的极值与最大（小）值",
+      "unit": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.2函数的极值与最大（小）值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ecf38c77-97e5-41f7-89f3-c3b6f1bbd667.json",
+      "publishedAt": "2026-01-21T23:38:18.363+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "3962672d-1d3c-3736-95e1-c7deb8c7992a",
+        "923130bd-197d-358d-a00c-76685f16f7b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d319543c-7b28-4eef-b3e6-e405db424c26",
+      "title": "1.3.2函数的极值与导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.2函数的极值与最大（小）值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d319543c-7b28-4eef-b3e6-e405db424c26.json",
+      "publishedAt": "2026-07-27T16:19:20.431+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "3962672d-1d3c-3736-95e1-c7deb8c7992a",
+        "923130bd-197d-358d-a00c-76685f16f7b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "244a76c3-c7a8-401e-b327-4016e86aeddb",
+      "title": "1.3.3函数的最大（小）值与导数",
+      "unit": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.2函数的极值与最大（小）值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/244a76c3-c7a8-401e-b327-4016e86aeddb.json",
+      "publishedAt": "2026-01-21T23:41:10.591+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "3962672d-1d3c-3736-95e1-c7deb8c7992a",
+        "923130bd-197d-358d-a00c-76685f16f7b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "89540aa9-b64c-75ae-42b0-2736be463cc1",
+      "title": "信息技术应用 图形技术与函数性质",
+      "unit": "第五章 一元函数的导数及其应用 / 信息技术应用 图形技术与函数性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/89540aa9-b64c-75ae-42b0-2736be463cc1.json",
+      "publishedAt": "2026-01-21T22:22:00.633+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "a918ec2f-377a-3ea2-a627-349057433203"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9e578d11-e05a-f46b-e60f-2cf9bf18260d",
+      "title": "文献阅读与数学写作* 微积分的创立与发展",
+      "unit": "第五章 一元函数的导数及其应用 / 文献阅读与数学写作* 微积分的创立与发展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9e578d11-e05a-f46b-e60f-2cf9bf18260d.json",
+      "publishedAt": "2026-06-03T18:31:17.379+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "06fc1c00-7dd1-3471-bb78-a6c248a7452b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 36,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "000b3021-7917-4174-90a9-b681fde80ece",
+      "title": "导数在研究函数中的应用小结",
+      "unit": "第五章 一元函数的导数及其应用 / 小结",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/000b3021-7917-4174-90a9-b681fde80ece.json",
+      "publishedAt": "2026-01-21T23:38:19.419+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "08766624-fddb-3cd0-a87d-5877c0faf2b3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8fb9349d-149a-4163-907e-052af4847c55",
+      "title": "一元函数的导数及其应用小结",
+      "unit": "第五章 一元函数的导数及其应用 / 小结",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8fb9349d-149a-4163-907e-052af4847c55.json",
+      "publishedAt": "2026-01-21T23:38:18.618+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "08766624-fddb-3cd0-a87d-5877c0faf2b3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1b9f4454-651d-44e7-8ebd-fcf1ddd579f4",
+      "title": "1.4生活中的优化问题举例",
+      "unit": "第五章 一元函数的导数及其应用 / 小结",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1b9f4454-651d-44e7-8ebd-fcf1ddd579f4.json",
+      "publishedAt": "2026-01-21T23:43:29.638+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "08766624-fddb-3cd0-a87d-5877c0faf2b3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0d85509d-2b7b-df9b-323c-ced99a380c87",
+      "title": "复习参考题5",
+      "unit": "第五章 一元函数的导数及其应用 / 复习参考题5",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0d85509d-2b7b-df9b-323c-ced99a380c87.json",
+      "publishedAt": "2026-01-21T22:22:27.756+0800",
+      "chapterIds": [
+        "c2c7161d-82f8-3f1a-917c-c7c784f14035",
+        "2813a974-0eeb-3fa8-801e-3859de4da8d3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 33,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "20a17ea6-1911-375b-940d-3d996bb2c6d4",
+      "title": "4.1 数列的概念",
+      "path": "第四章 数列 / 4.1 数列的概念"
+    },
+    {
+      "id": "05bf6fec-ab27-3118-bd00-f53ce77e6727",
+      "title": "阅读与思考 斐波那契数列",
+      "path": "第四章 数列 / 阅读与思考 斐波那契数列"
+    },
+    {
+      "id": "91eeb7b4-37b9-3f83-a923-d0e4790cee2c",
+      "title": "4.2.1等差数列的概念",
+      "path": "第四章 数列 / 4.2 等差数列 / 4.2.1等差数列的概念"
+    },
+    {
+      "id": "f00ef412-6b59-37fe-a5dd-248324e7f126",
+      "title": "4.2.2等差数列的前n项和公式",
+      "path": "第四章 数列 / 4.2 等差数列 / 4.2.2等差数列的前n项和公式"
+    },
+    {
+      "id": "80c0d4c6-4d04-3f1f-9ea4-880356b8ca79",
+      "title": "4.3.1等比数列的概念",
+      "path": "第四章 数列 / 4.3 等比数列 / 4.3.1等比数列的概念"
+    },
+    {
+      "id": "4c29f694-706e-3564-bc5d-99ffa32dddfa",
+      "title": "4.3.2等比数列的前n项和公式",
+      "path": "第四章 数列 / 4.3 等比数列 / 4.3.2等比数列的前n项和公式"
+    },
+    {
+      "id": "4359a0f5-7718-3e6e-ad4f-695f98387dee",
+      "title": "阅读与思考 中国古代数学家求数列和的方法",
+      "path": "第四章 数列 / 阅读与思考 中国古代数学家求数列和的方法"
+    },
+    {
+      "id": "99460c71-47e9-3876-87c2-8d7211ffd52b",
+      "title": "合情推理和演绎推理",
+      "path": "第四章 数列 / 合情推理和演绎推理"
+    },
+    {
+      "id": "072f4c2a-121b-3a54-a547-93ecbadcaca8",
+      "title": "直接证明与间接证明",
+      "path": "第四章 数列 / 直接证明与间接证明"
+    },
+    {
+      "id": "14183e57-ed04-32b6-b04f-d7b498a2ee5f",
+      "title": "4.4*数学归纳法",
+      "path": "第四章 数列 / 4.4*数学归纳法"
+    },
+    {
+      "id": "c5a42301-3c75-3648-a385-c23e760acae3",
+      "title": "小结",
+      "path": "第四章 数列 / 小结"
+    },
+    {
+      "id": "f84b581f-c67d-3d5f-9752-8b78dd9d3fc7",
+      "title": "复习参考题4",
+      "path": "第四章 数列 / 复习参考题4"
+    },
+    {
+      "id": "9fcae222-94a7-3f35-b3d6-5cd7755d1080",
+      "title": "5.1.1变化率问题",
+      "path": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.1变化率问题"
+    },
+    {
+      "id": "b6d83ce5-4f30-3793-8a21-1abebdff2eb7",
+      "title": "5.1.2导数的概念及其几何意义",
+      "path": "第五章 一元函数的导数及其应用 / 5.1 导数的概念及其意义 / 5.1.2导数的概念及其几何意义"
+    },
+    {
+      "id": "0ca0c43c-8391-3f36-896f-f915d5c4cd66",
+      "title": "5.2.1基本初等函数的导数",
+      "path": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.1基本初等函数的导数"
+    },
+    {
+      "id": "082390ad-e68b-307e-92bb-8c2227e86715",
+      "title": "5.2.2导数的四则运算法则",
+      "path": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.2导数的四则运算法则"
+    },
+    {
+      "id": "af573254-c54c-3e8b-8235-e0df613952da",
+      "title": "5.2.3简单复合函数的导数",
+      "path": "第五章 一元函数的导数及其应用 / 5.2 导数的运算 / 5.2.3简单复合函数的导数"
+    },
+    {
+      "id": "4b2123a8-4b5c-300e-872a-d73dee27894f",
+      "title": "探究与发现 牛顿法——用导数方法求方程的近似解",
+      "path": "第五章 一元函数的导数及其应用 / 探究与发现 牛顿法——用导数方法求方程的近似解"
+    },
+    {
+      "id": "8ec3ab3a-11aa-32f6-9b14-8ac185bbb4e2",
+      "title": "5.3.1函数的单调性",
+      "path": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.1函数的单调性"
+    },
+    {
+      "id": "923130bd-197d-358d-a00c-76685f16f7b6",
+      "title": "5.3.2函数的极值与最大（小）值",
+      "path": "第五章 一元函数的导数及其应用 / 5.3 导数在研究函数中的应用 / 5.3.2函数的极值与最大（小）值"
+    },
+    {
+      "id": "a918ec2f-377a-3ea2-a627-349057433203",
+      "title": "信息技术应用 图形技术与函数性质",
+      "path": "第五章 一元函数的导数及其应用 / 信息技术应用 图形技术与函数性质"
+    },
+    {
+      "id": "06fc1c00-7dd1-3471-bb78-a6c248a7452b",
+      "title": "文献阅读与数学写作* 微积分的创立与发展",
+      "path": "第五章 一元函数的导数及其应用 / 文献阅读与数学写作* 微积分的创立与发展"
+    },
+    {
+      "id": "08766624-fddb-3cd0-a87d-5877c0faf2b3",
+      "title": "小结",
+      "path": "第五章 一元函数的导数及其应用 / 小结"
+    },
+    {
+      "id": "2813a974-0eeb-3fa8-801e-3859de4da8d3",
+      "title": "复习参考题5",
+      "path": "第五章 一元函数的导数及其应用 / 复习参考题5"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/fa45aaae-30d3-4132-a041-0ea0c59fa4b3.json"
+}

@@ -1,59 +1,13 @@
 {
-  "generatedAt": "2026-12-30T11:10:47.174437+00:00",
+  "generatedAt": "2026-12-30T12:33:42.239754+00:00",
   "identity": "source course ID and lesson ID; not inferred cross-source equivalence",
-  "before": 788,
+  "before": 793,
   "after": 793,
-  "added": [
-    {
-      "course": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次",
-      "lesson": "ffbf06d1079f47b6a65f7d6717e7d9cf",
-      "title": "《同上一堂课》 20200901 小学二年级 语文 马英（北京市海淀区太平路小学）",
-      "grade": "二年级",
-      "subject": "语文",
-      "edition": "未标注版本",
-      "term": "未标注册次"
-    },
-    {
-      "course": "cctv-VIDARPhEpDuwEl5dbbENxe4p200227-高中-未标注册次",
-      "lesson": "f9dea89931044cdd83c8dd1c4afcfd6d",
-      "title": "《同上一堂课》 20200219 高中语文阅读专题 呐喊（一） 王志彬（北京市第四中学）",
-      "grade": "高中",
-      "subject": "语文",
-      "edition": "未标注版本",
-      "term": "未标注册次"
-    },
-    {
-      "course": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-未标注册次",
-      "lesson": "04479a4558764059965d86400fa15c75",
-      "title": "《同上一堂课》 20200911 数学三年级《两位数乘一位数的口算乘法》 杨晓英（中国人民大学附属小学）",
-      "grade": "三年级",
-      "subject": "数学",
-      "edition": "未标注版本",
-      "term": "未标注册次"
-    },
-    {
-      "course": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
-      "lesson": "5942fbfc1c674fbb8941552212c5aa03",
-      "title": "《同上一堂课·直播课堂》 20200309 小学三年级下 英语 薛雅芹（清华大学附属小学）",
-      "grade": "三年级",
-      "subject": "英语",
-      "edition": "未标注版本",
-      "term": "下学期"
-    },
-    {
-      "course": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
-      "lesson": "a7d218389a0a4cd79fd93aeffad4b3ef",
-      "title": "《同上一堂课·直播课堂》 20200526 小学三年级下 英语 黄耀华（清华大学附属小学）",
-      "grade": "三年级",
-      "subject": "英语",
-      "edition": "未标注版本",
-      "term": "下学期"
-    }
-  ],
+  "added": [],
   "removed": [],
   "routeUpdated": [],
   "excluded": {
     "courses": 2843,
-    "lessons": 12301
+    "lessons": 12732
   }
 }

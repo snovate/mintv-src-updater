@@ -1,11 +1,7 @@
 {
-  "checkedAt": "2026-12-30T11:10:47.810247+00:00",
+  "checkedAt": "2026-12-30T12:33:42.989909+00:00",
   "courses": 91,
   "failures": [
-    {
-      "course": "ef9def17-9794-4e81-ad46-a4167e3af5dc",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
     {
       "catalog": "smartedu-public-index",
       "error": "Public discovery incomplete",
@@ -23,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-210000",
+      "catalog": "registry-province-230000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -31,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-220000",
+      "catalog": "registry-province-310000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -105,10 +101,10 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:0ab20ccf-27e7-43c1-8f2d-c4d67ea6cdec",
-        "smartedu:0b1fc3a2-9ac1-495e-8071-946db125f0bc",
-        "smartedu:0b2c91cd-be98-4332-8141-983d29981289",
-        "smartedu:0cd5f380-9a91-b0ae-c5f1-ea07e46cc562"
+        "smartedu:0e6f2e74-4699-4acc-97ae-f74c075367ff",
+        "smartedu:0ebeaece-24fa-423e-85d4-9f6f97b27fda",
+        "smartedu:0f0434e2-5d06-4707-95d4-b13de95e5af3",
+        "smartedu:0ffbaa49-0a7e-400e-b83d-e8bb49b65187"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -116,59 +112,50 @@
         "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-上学期",
         "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-上学期",
         "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-上学期",
-        "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次",
         "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上学期",
         "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上学期",
         "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期",
-        "cctv-VIDARPhEpDuwEl5dbbENxe4p200227-高中-未标注册次",
         "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次",
-        "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-未标注册次",
-        "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 768
+      "remainingCompletedCourses": 763
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
     "eligible": 2832,
     "selected": 64,
-    "collected": 63,
+    "collected": 64,
     "metadata": 2832,
-    "completed": 61,
-    "incomplete": 2,
-    "failed": 1,
-    "remaining": 2643,
-    "errors": [
-      {
-        "course": "ef9def17-9794-4e81-ad46-a4167e3af5dc",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      }
-    ],
+    "completed": 64,
+    "incomplete": 0,
+    "failed": 0,
+    "remaining": 2579,
+    "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 1366,
+      "protected": 1577,
       "deferred": 0,
-      "detailFailures": 3
+      "detailFailures": 0
     },
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
   "playableLessons": 793,
   "mediaDiagnostics": {
-    "protected-media": 6957,
-    "legacy-unclassified": 3444,
+    "protected-media": 8476,
+    "legacy-unclassified": 2729,
     "detail-timeout": 3,
-    "no-public-media": 1785,
-    "access-restricted": 85,
+    "no-public-media": 1424,
+    "access-restricted": 73,
     "verified": 793,
     "verification-expired": 27
   },
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 12301
+    "lessons": 12732
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }
