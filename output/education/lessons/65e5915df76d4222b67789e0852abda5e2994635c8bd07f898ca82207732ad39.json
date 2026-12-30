@@ -1,0 +1,536 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e4a85be9-4f99-25d9-cb10-c0748d27a580",
+      "title": "帕米尔的春天",
+      "unit": "第一单元 希望之光 / 听赏 帕米尔的春天",
+      "chapterIds": [
+        "fd381d31-bb93-4cd9-acea-94b2723af0e2",
+        "19d7c9ef-296d-41ab-8b66-1aa0475f331e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a59e321e-43f0-3867-a0da-e567387dff5f",
+      "title": "一起远航",
+      "unit": "第一单元 希望之光 / 演唱 一起远航",
+      "chapterIds": [
+        "fd381d31-bb93-4cd9-acea-94b2723af0e2",
+        "cd63c4bc-c945-46a8-831d-5af6e767535f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "62677ec8-657f-cd2d-a9de-ee2337cabc0b",
+      "title": "竖笛演奏 《渴望春天》",
+      "unit": "第一单元 希望之光 / 演奏 竖笛练习（一）",
+      "chapterIds": [
+        "fd381d31-bb93-4cd9-acea-94b2723af0e2",
+        "ac62f733-c6db-4b39-a26b-60a7416808e5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "72ea78e1-2d18-eb48-90d7-b59ebac14891",
+      "title": "献给无名烈士的歌",
+      "unit": "第二单元 清明雨花 / 听赏 献给无名烈士的歌",
+      "chapterIds": [
+        "403f6776-a2bf-4620-916a-195cc9a676b6",
+        "ea7198d2-73f2-4ebe-b52e-525d7bda0f75"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a23f6f2d-e2fd-58ec-1198-bd5b527bed93",
+      "title": "亮剑",
+      "unit": "第二单元 清明雨花 / 听赏 亮剑",
+      "chapterIds": [
+        "403f6776-a2bf-4620-916a-195cc9a676b6",
+        "f5f71cf0-84b9-4dce-bd12-a569cac1b86a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "810da222-7dc3-8d98-6b90-2f40292e905c",
+      "title": "五月的鲜花",
+      "unit": "第二单元 清明雨花 / 演唱 五月的鲜花",
+      "chapterIds": [
+        "403f6776-a2bf-4620-916a-195cc9a676b6",
+        "5d3876d1-0aa8-49d6-846a-f63b7e6ccff5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7e6d4f3d-103d-5b66-4134-7c198c3dfaa5",
+      "title": "竖笛演奏《五月的鲜花》",
+      "unit": "第二单元 清明雨花 / 演奏 竖笛练习（二）",
+      "chapterIds": [
+        "403f6776-a2bf-4620-916a-195cc9a676b6",
+        "3beb3708-5b70-453b-bc13-4172e9504409"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "174cc1eb-2058-6d27-621e-fadac1fca676",
+      "title": "江南雨丝",
+      "unit": "第三单元 长江春潮 / 听赏 江南雨丝（选段）",
+      "chapterIds": [
+        "22d17003-8dea-4a00-84a2-2f24d9e6b07d",
+        "91268db0-2a9d-4f87-a961-32390ae5e5eb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e38caa27-c1ed-2810-1d8e-b1c0b3a2ead4",
+      "title": "打支山歌过横排",
+      "unit": "第三单元 长江春潮 / 演唱 打支山歌过横排",
+      "chapterIds": [
+        "22d17003-8dea-4a00-84a2-2f24d9e6b07d",
+        "479f777c-5f49-403a-ac22-318f60348675"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4f8ab6cd-122a-e930-6d8d-f79e857a7960",
+      "title": "竖笛演奏《紫竹调》",
+      "unit": "第三单元 长江春潮 / 演奏 竖笛练习（三）",
+      "chapterIds": [
+        "22d17003-8dea-4a00-84a2-2f24d9e6b07d",
+        "2dbccc13-fa69-43a3-b6d1-a29aac1d99db"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "87587538-ae73-8884-c57f-020acf966f2d",
+      "title": "春江花月夜",
+      "unit": "第四单元 诗韵悠悠 / 听赏 春江花月夜",
+      "chapterIds": [
+        "26511ca2-f7ac-418d-b93a-3e34978149ec",
+        "b708c314-c58a-42a2-a633-c6abd72ce491"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "46e443e8-2df4-1492-5f9b-c59861ff3ac3",
+      "title": "伐檀",
+      "unit": "第四单元 诗韵悠悠 / 演唱 伐檀",
+      "chapterIds": [
+        "26511ca2-f7ac-418d-b93a-3e34978149ec",
+        "b1b98b0c-2b71-4560-9426-b402667db45d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a378e505-fd1b-3ebf-ff8d-1a882fbd27c6",
+      "title": "静夜思",
+      "unit": "第四单元 诗韵悠悠 / 演唱 静夜思",
+      "chapterIds": [
+        "26511ca2-f7ac-418d-b93a-3e34978149ec",
+        "a572634e-b213-4e36-99d8-097d08ed7551"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "952a3235-bd90-81c0-9458-19a63a7ab02e",
+      "title": " 竖笛演奏《春江花月夜》",
+      "unit": "第四单元 诗韵悠悠 / 演奏 竖笛练习（四）",
+      "chapterIds": [
+        "26511ca2-f7ac-418d-b93a-3e34978149ec",
+        "f097727d-aea6-4283-8c0e-ff65c4bf849e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b7243d87-5881-5be2-e64d-4eaae8f836be",
+      "title": "山林的节日",
+      "unit": "第五单元 绿色呼唤 / 听赏 山林的节日",
+      "chapterIds": [
+        "e23a8e85-c412-4181-a8a5-f904f56f0db9",
+        "d55b113f-23b4-4238-bde5-873906e1c4e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0d546822-dc67-54de-0af8-c3b592275f18",
+      "title": "绿色塞罕坝",
+      "unit": "第五单元 绿色呼唤 / 演唱 绿色塞罕坝",
+      "chapterIds": [
+        "e23a8e85-c412-4181-a8a5-f904f56f0db9",
+        "3a58f263-8117-4016-a951-e01fb63c2039"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "13c3edac-fd8f-f7d0-414f-8a69310284ab",
+      "title": "竖笛演奏《哦，林中那间小屋》",
+      "unit": "第五单元 绿色呼唤 / 演奏 竖笛练习（五）",
+      "chapterIds": [
+        "e23a8e85-c412-4181-a8a5-f904f56f0db9",
+        "b5e77e9b-3645-4356-a9d1-ed3d2253099a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "19d7c9ef-296d-41ab-8b66-1aa0475f331e",
+      "title": "听赏 帕米尔的春天",
+      "path": "第一单元 希望之光 / 听赏 帕米尔的春天"
+    },
+    {
+      "id": "b519af69-9bd9-4161-87d4-fe81c2ea757e",
+      "title": "听赏 春之声圆舞曲",
+      "path": "第一单元 希望之光 / 听赏 春之声圆舞曲"
+    },
+    {
+      "id": "40681a13-3902-47a8-950d-62a82f7fddb2",
+      "title": "演唱 渴望春天",
+      "path": "第一单元 希望之光 / 演唱 渴望春天"
+    },
+    {
+      "id": "cd63c4bc-c945-46a8-831d-5af6e767535f",
+      "title": "演唱 一起远航",
+      "path": "第一单元 希望之光 / 演唱 一起远航"
+    },
+    {
+      "id": "ac62f733-c6db-4b39-a26b-60a7416808e5",
+      "title": "演奏 竖笛练习（一）",
+      "path": "第一单元 希望之光 / 演奏 竖笛练习（一）"
+    },
+    {
+      "id": "50552187-64a8-4a43-9fae-e78eb8b26171",
+      "title": "编创展示",
+      "path": "第一单元 希望之光 / 编创展示"
+    },
+    {
+      "id": "5a380a66-188d-415b-a396-6d413ddc4728",
+      "title": "成长足迹",
+      "path": "第一单元 希望之光 / 成长足迹"
+    },
+    {
+      "id": "ea7198d2-73f2-4ebe-b52e-525d7bda0f75",
+      "title": "听赏 献给无名烈士的歌",
+      "path": "第二单元 清明雨花 / 听赏 献给无名烈士的歌"
+    },
+    {
+      "id": "f5f71cf0-84b9-4dce-bd12-a569cac1b86a",
+      "title": "听赏 亮剑",
+      "path": "第二单元 清明雨花 / 听赏 亮剑"
+    },
+    {
+      "id": "05e4328e-5173-45c1-9d9e-e4991ff2ac3f",
+      "title": "演唱 雨花石",
+      "path": "第二单元 清明雨花 / 演唱 雨花石"
+    },
+    {
+      "id": "5d3876d1-0aa8-49d6-846a-f63b7e6ccff5",
+      "title": "演唱 五月的鲜花",
+      "path": "第二单元 清明雨花 / 演唱 五月的鲜花"
+    },
+    {
+      "id": "3beb3708-5b70-453b-bc13-4172e9504409",
+      "title": "演奏 竖笛练习（二）",
+      "path": "第二单元 清明雨花 / 演奏 竖笛练习（二）"
+    },
+    {
+      "id": "b7de3681-40ce-484a-b480-63694a61147d",
+      "title": "探索发现",
+      "path": "第二单元 清明雨花 / 探索发现"
+    },
+    {
+      "id": "12659a71-b334-4343-882e-aeac659317b1",
+      "title": "成长足迹",
+      "path": "第二单元 清明雨花 / 成长足迹"
+    },
+    {
+      "id": "10dabbf1-acc3-4586-8df9-80f6673299db",
+      "title": "听赏 长江之歌",
+      "path": "第三单元 长江春潮 / 听赏 长江之歌"
+    },
+    {
+      "id": "cea45083-da76-4d2c-b705-205cbaca857b",
+      "title": "听赏 川江船夫号子",
+      "path": "第三单元 长江春潮 / 听赏 川江船夫号子"
+    },
+    {
+      "id": "91268db0-2a9d-4f87-a961-32390ae5e5eb",
+      "title": "听赏 江南雨丝（选段）",
+      "path": "第三单元 长江春潮 / 听赏 江南雨丝（选段）"
+    },
+    {
+      "id": "479f777c-5f49-403a-ac22-318f60348675",
+      "title": "演唱 打支山歌过横排",
+      "path": "第三单元 长江春潮 / 演唱 打支山歌过横排"
+    },
+    {
+      "id": "e7726429-9a30-4988-9c18-e064cfff26f2",
+      "title": "演唱 茉莉花",
+      "path": "第三单元 长江春潮 / 演唱 茉莉花"
+    },
+    {
+      "id": "2dbccc13-fa69-43a3-b6d1-a29aac1d99db",
+      "title": "演奏 竖笛练习（三）",
+      "path": "第三单元 长江春潮 / 演奏 竖笛练习（三）"
+    },
+    {
+      "id": "4922ce15-1d47-4c44-b53c-db8c9698ea3d",
+      "title": "探索发现",
+      "path": "第三单元 长江春潮 / 探索发现"
+    },
+    {
+      "id": "c5273442-e033-4429-9657-06f3985b444f",
+      "title": "成长足迹",
+      "path": "第三单元 长江春潮 / 成长足迹"
+    },
+    {
+      "id": "b708c314-c58a-42a2-a633-c6abd72ce491",
+      "title": "听赏 春江花月夜",
+      "path": "第四单元 诗韵悠悠 / 听赏 春江花月夜"
+    },
+    {
+      "id": "b1b98b0c-2b71-4560-9426-b402667db45d",
+      "title": "演唱 伐檀",
+      "path": "第四单元 诗韵悠悠 / 演唱 伐檀"
+    },
+    {
+      "id": "a572634e-b213-4e36-99d8-097d08ed7551",
+      "title": "演唱 静夜思",
+      "path": "第四单元 诗韵悠悠 / 演唱 静夜思"
+    },
+    {
+      "id": "f097727d-aea6-4283-8c0e-ff65c4bf849e",
+      "title": "演奏 竖笛练习（四）",
+      "path": "第四单元 诗韵悠悠 / 演奏 竖笛练习（四）"
+    },
+    {
+      "id": "067e10c0-0444-4177-898b-ee6807e61d0a",
+      "title": "探索发现",
+      "path": "第四单元 诗韵悠悠 / 探索发现"
+    },
+    {
+      "id": "0ed2b589-7b58-4f8a-8e62-79ddd78e1024",
+      "title": "成长足迹",
+      "path": "第四单元 诗韵悠悠 / 成长足迹"
+    },
+    {
+      "id": "d55b113f-23b4-4238-bde5-873906e1c4e0",
+      "title": "听赏 山林的节日",
+      "path": "第五单元 绿色呼唤 / 听赏 山林的节日"
+    },
+    {
+      "id": "fa7b294c-a7ae-447f-8ebc-9dd0e9d87203",
+      "title": "听赏 夏夜晚风",
+      "path": "第五单元 绿色呼唤 / 听赏 夏夜晚风"
+    },
+    {
+      "id": "3a58f263-8117-4016-a951-e01fb63c2039",
+      "title": "演唱 绿色塞罕坝",
+      "path": "第五单元 绿色呼唤 / 演唱 绿色塞罕坝"
+    },
+    {
+      "id": "f18c7c1f-f154-41a3-9bc8-2ad48f5faaf9",
+      "title": "演唱 哦，林中那间小屋",
+      "path": "第五单元 绿色呼唤 / 演唱 哦，林中那间小屋"
+    },
+    {
+      "id": "b5e77e9b-3645-4356-a9d1-ed3d2253099a",
+      "title": "演奏 竖笛练习（五）",
+      "path": "第五单元 绿色呼唤 / 演奏 竖笛练习（五）"
+    },
+    {
+      "id": "67f68d7c-7df9-49f9-95ad-62020aa8f742",
+      "title": "编创展示",
+      "path": "第五单元 绿色呼唤 / 编创展示"
+    },
+    {
+      "id": "b4943539-d0c2-44ed-ae0a-6b09c4d31b24",
+      "title": "成长足迹",
+      "path": "第五单元 绿色呼唤 / 成长足迹"
+    },
+    {
+      "id": "bdb087b8-b573-404d-bcdb-d7f24eacd98f",
+      "title": "创意实践活动 乐动青春向未来",
+      "path": "创意实践活动 乐动青春向未来"
+    },
+    {
+      "id": "9909377b-483e-4ad5-b6d2-6b7c8da581a3",
+      "title": "回音壁 我的采撷",
+      "path": "回音壁 我的采撷"
+    },
+    {
+      "id": "4689dc22-b1f8-4ab7-b29b-0a8d18eaa5dc",
+      "title": "回音壁 我的赏析",
+      "path": "回音壁 我的赏析"
+    },
+    {
+      "id": "edcca9f8-168b-417c-b9d6-132d1107ebef",
+      "title": "回音壁 我的表现",
+      "path": "回音壁 我的表现"
+    },
+    {
+      "id": "47f7c806-7e50-48b4-87e0-97daffca274b",
+      "title": "回音壁 我的创造",
+      "path": "回音壁 我的创造"
+    },
+    {
+      "id": "6eaab88d-86db-4717-816c-3a6fae92eada",
+      "title": "回音壁 我的联系",
+      "path": "回音壁 我的联系"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f357cdee-cc02-415f-826f-53e827944ed9.json"
+}

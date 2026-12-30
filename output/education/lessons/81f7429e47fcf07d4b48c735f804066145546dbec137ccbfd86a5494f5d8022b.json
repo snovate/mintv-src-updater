@@ -1,0 +1,527 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "16078da5-49d3-f7a8-1d75-99e8592d896d",
+      "title": "25.1 一元二次方程的概念",
+      "unit": "第二十五章 一元二次方程 / 25.1 一元二次方程的概念",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "2f8bd38e-5cd6-475f-b85d-a98b9a425c04"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c5237a2c-1caf-b905-575a-7f78fe85cd3f",
+      "title": "25.2.1 配方法",
+      "unit": "第二十五章 一元二次方程 / 25.2 降次——解一元二次方程",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "e0da798d-613b-42d4-acea-915551eeb18c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9952f826-09e1-c945-ee47-658c647cfb4f",
+      "title": "25.2.2 公式法",
+      "unit": "第二十五章 一元二次方程 / 25.2 降次——解一元二次方程",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "e0da798d-613b-42d4-acea-915551eeb18c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "00a39d45-b656-901f-ade9-af954caa03b6",
+      "title": "25.2.3 因式分解法",
+      "unit": "第二十五章 一元二次方程 / 25.2 降次——解一元二次方程",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "e0da798d-613b-42d4-acea-915551eeb18c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c512c565-0449-e186-bbbc-85e7a1b2e457",
+      "title": "25.2.4 一元二次方程的根与系数的关系",
+      "unit": "第二十五章 一元二次方程 / 25.2 降次——解一元二次方程",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "e0da798d-613b-42d4-acea-915551eeb18c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6834a919-184a-9335-849c-7c62fef08769",
+      "title": "25.3 实际问题与一元二次方程",
+      "unit": "第二十五章 一元二次方程 / 25.3 实际问题与一元二次方程",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "07b6f505-0616-4258-9143-923aa0efccf9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e745c5cd-93d5-22a7-0ade-702d91bcaa1f",
+      "title": "小结",
+      "unit": "第二十五章 一元二次方程 / 小结",
+      "chapterIds": [
+        "8fc991bb-4d69-45a4-a25d-41dc8d1fbc06",
+        "fad6c123-c3f4-471a-b817-b56130e42224"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "07c6eb91-d3c0-a94a-41bb-a3f019541d06",
+      "title": "26.1 二次函数的概念",
+      "unit": "第二十六章 二次函数 / 26.1 二次函数的概念",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "d8e8f27e-ce8f-4025-a4a0-cae79ac530b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "eb1ecae0-6d54-b914-7966-deb07b17578a",
+      "title": "26.2.1 二次函数y＝ax²的图象和性质",
+      "unit": "第二十六章 二次函数 / 26.2 二次函数的图象和性质",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "702eaf8d-707d-4020-83b5-85a4668844dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "34e264e8-f34a-55b8-1ccb-1cdf53ce9107",
+      "title": "26.2.2 二次函数y＝a(x－h)²＋k的图象和性质",
+      "unit": "第二十六章 二次函数 / 26.2 二次函数的图象和性质",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "702eaf8d-707d-4020-83b5-85a4668844dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f6ed4d91-6bc3-4784-b7f1-82cd1f9fedb1",
+      "title": "26.2.3 二次函数y＝ax²＋bx＋c的图象和性质",
+      "unit": "第二十六章 二次函数 / 26.2 二次函数的图象和性质",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "702eaf8d-707d-4020-83b5-85a4668844dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fd36d6b9-5040-f9b1-28bc-2aefaac05b04",
+      "title": "26.3 二次函数与一元二次方程",
+      "unit": "第二十六章 二次函数 / 26.3 二次函数与一元二次方程",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "28561321-12ed-4216-8c78-037f9f884742"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7b82e7e3-961b-d8ca-0e8b-cc582ad2da57",
+      "title": "26.4 实际问题与二次函数",
+      "unit": "第二十六章 二次函数 / 26.4 实际问题与二次函数",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "5a523d62-ac37-4dd1-9987-3164fd147633"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0ee6a5b7-580d-224c-3549-889a153dd7eb",
+      "title": "小结",
+      "unit": "第二十六章 二次函数 / 小结",
+      "chapterIds": [
+        "e1c06f4f-2ebc-48ae-bfbe-3c047cc8b621",
+        "910da939-20a6-482b-9120-29b5406577ed"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c05a936f-14e5-b314-a79f-1e75397d3770",
+      "title": "27.1 反比例函数的概念",
+      "unit": "第二十七章 反比例函数 / 27.1 反比例函数的概念",
+      "chapterIds": [
+        "98f8a17c-1ad9-4c5e-b64b-b2f58fa0bbf3",
+        "b7f9aaf7-cac5-4228-b681-d1d61b5cebd4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "59df701b-fad2-5d99-c77b-652c852ccf15",
+      "title": "27.2 反比例函数的图象和性质",
+      "unit": "第二十七章 反比例函数 / 27.2 反比例函数的图象和性质",
+      "chapterIds": [
+        "98f8a17c-1ad9-4c5e-b64b-b2f58fa0bbf3",
+        "d907ed90-b5d5-442b-83b1-bfab7fff24d0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bc232d52-fcbc-0bb8-62b3-caba89f1e65e",
+      "title": "27.3 实际问题与反比例函数",
+      "unit": "第二十七章 反比例函数 / 27.3 实际问题与反比例函数",
+      "chapterIds": [
+        "98f8a17c-1ad9-4c5e-b64b-b2f58fa0bbf3",
+        "628e895d-4613-4a85-8625-a4ba6637db46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "839f1f93-37d6-63d7-6e6a-f26291098065",
+      "title": "小结",
+      "unit": "第二十七章 反比例函数 / 小结",
+      "chapterIds": [
+        "98f8a17c-1ad9-4c5e-b64b-b2f58fa0bbf3",
+        "29f0be47-d007-4671-b7d3-272f8cea0bee"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6a9e221e-e27b-1f4d-73c4-0d15211cc4e0",
+      "title": "28.1 图形的旋转",
+      "unit": "第二十八章 旋转 / 28.1 图形的旋转",
+      "chapterIds": [
+        "3d48ece1-89ed-4728-b701-bbcad1b57992",
+        "3c59c42d-1bf2-49bc-978f-dcd976059d3f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8a7ab8c3-8ed6-1182-6fbe-0a88461fc346",
+      "title": "28.2 中心对称",
+      "unit": "第二十八章 旋转 / 28.2 中心对称",
+      "chapterIds": [
+        "3d48ece1-89ed-4728-b701-bbcad1b57992",
+        "200b12ea-57eb-4163-b0b4-62dbc40be634"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "edd3776c-28cc-fd64-1932-c6a0cd4f5793",
+      "title": "小结",
+      "unit": "第二十八章 旋转 / 小结",
+      "chapterIds": [
+        "3d48ece1-89ed-4728-b701-bbcad1b57992",
+        "3f630ff2-5e31-4948-a4aa-e3309abf9fef"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "2f8bd38e-5cd6-475f-b85d-a98b9a425c04",
+      "title": "25.1 一元二次方程的概念",
+      "path": "第二十五章 一元二次方程 / 25.1 一元二次方程的概念"
+    },
+    {
+      "id": "e0da798d-613b-42d4-acea-915551eeb18c",
+      "title": "25.2 降次——解一元二次方程",
+      "path": "第二十五章 一元二次方程 / 25.2 降次——解一元二次方程"
+    },
+    {
+      "id": "07b6f505-0616-4258-9143-923aa0efccf9",
+      "title": "25.3 实际问题与一元二次方程",
+      "path": "第二十五章 一元二次方程 / 25.3 实际问题与一元二次方程"
+    },
+    {
+      "id": "fad6c123-c3f4-471a-b817-b56130e42224",
+      "title": "小结",
+      "path": "第二十五章 一元二次方程 / 小结"
+    },
+    {
+      "id": "d8e8f27e-ce8f-4025-a4a0-cae79ac530b6",
+      "title": "26.1 二次函数的概念",
+      "path": "第二十六章 二次函数 / 26.1 二次函数的概念"
+    },
+    {
+      "id": "702eaf8d-707d-4020-83b5-85a4668844dd",
+      "title": "26.2 二次函数的图象和性质",
+      "path": "第二十六章 二次函数 / 26.2 二次函数的图象和性质"
+    },
+    {
+      "id": "28561321-12ed-4216-8c78-037f9f884742",
+      "title": "26.3 二次函数与一元二次方程",
+      "path": "第二十六章 二次函数 / 26.3 二次函数与一元二次方程"
+    },
+    {
+      "id": "5a523d62-ac37-4dd1-9987-3164fd147633",
+      "title": "26.4 实际问题与二次函数",
+      "path": "第二十六章 二次函数 / 26.4 实际问题与二次函数"
+    },
+    {
+      "id": "910da939-20a6-482b-9120-29b5406577ed",
+      "title": "小结",
+      "path": "第二十六章 二次函数 / 小结"
+    },
+    {
+      "id": "b7f9aaf7-cac5-4228-b681-d1d61b5cebd4",
+      "title": "27.1 反比例函数的概念",
+      "path": "第二十七章 反比例函数 / 27.1 反比例函数的概念"
+    },
+    {
+      "id": "d907ed90-b5d5-442b-83b1-bfab7fff24d0",
+      "title": "27.2 反比例函数的图象和性质",
+      "path": "第二十七章 反比例函数 / 27.2 反比例函数的图象和性质"
+    },
+    {
+      "id": "628e895d-4613-4a85-8625-a4ba6637db46",
+      "title": "27.3 实际问题与反比例函数",
+      "path": "第二十七章 反比例函数 / 27.3 实际问题与反比例函数"
+    },
+    {
+      "id": "29f0be47-d007-4671-b7d3-272f8cea0bee",
+      "title": "小结",
+      "path": "第二十七章 反比例函数 / 小结"
+    },
+    {
+      "id": "3c59c42d-1bf2-49bc-978f-dcd976059d3f",
+      "title": "28.1 图形的旋转",
+      "path": "第二十八章 旋转 / 28.1 图形的旋转"
+    },
+    {
+      "id": "200b12ea-57eb-4163-b0b4-62dbc40be634",
+      "title": "28.2 中心对称",
+      "path": "第二十八章 旋转 / 28.2 中心对称"
+    },
+    {
+      "id": "3f630ff2-5e31-4948-a4aa-e3309abf9fef",
+      "title": "小结",
+      "path": "第二十八章 旋转 / 小结"
+    },
+    {
+      "id": "60c38174-f985-4bc0-b989-85fac097cfa0",
+      "title": "29.1 圆的有关概念",
+      "path": "第二十九章 圆 / 29.1 圆的有关概念"
+    },
+    {
+      "id": "c7f5cade-b547-4e68-9929-6ae7b240a423",
+      "title": "29.2 圆的有关性质",
+      "path": "第二十九章 圆 / 29.2 圆的有关性质"
+    },
+    {
+      "id": "55b493df-8ef4-4ea5-bf15-db7136dfbc9b",
+      "title": "29.3 弧长和扇形面积",
+      "path": "第二十九章 圆 / 29.3 弧长和扇形面积"
+    },
+    {
+      "id": "50e3a475-3d8b-4c76-b57e-92c791cad3b7",
+      "title": "小结",
+      "path": "第二十九章 圆 / 小结"
+    },
+    {
+      "id": "9a9b1b35-b010-4984-8467-c68e5acbfeae",
+      "title": "30.1 直线与圆",
+      "path": "第三十章 直线与圆的位置关系 / 30.1 直线与圆"
+    },
+    {
+      "id": "d4395bfe-8dc9-4724-9963-ea9840ad2bab",
+      "title": "30.2 三角形的内切圆",
+      "path": "第三十章 直线与圆的位置关系 / 30.2 三角形的内切圆"
+    },
+    {
+      "id": "4c36a74b-f877-43b0-b5bf-2e516530f58d",
+      "title": "30.3 正多边形与圆",
+      "path": "第三十章 直线与圆的位置关系 / 30.3 正多边形与圆"
+    },
+    {
+      "id": "cccdce10-5c36-4593-b4a5-3c6ba6a7d7a1",
+      "title": "小结",
+      "path": "第三十章 直线与圆的位置关系 / 小结"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/7593f06c-44a8-44af-8e38-84e97ffde3ba.json"
+}

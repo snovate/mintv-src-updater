@@ -1,0 +1,271 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2412c1ec-a241-55ba-207c-d06ca87b2e9f",
+      "title": "第二节 库仑定律",
+      "unit": "第一章 静电场的描述 / 第二节 库仑定律",
+      "chapterIds": [
+        "178fa705-3a38-3e81-8635-d9fc1d9fae61",
+        "5d2329c9-aad5-3dca-81b7-0b5056bcd8b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5b9cfbea-51fa-7451-1291-5891415efd1b",
+      "title": "第四节 电势能与电势",
+      "unit": "第一章 静电场的描述 / 第四节 电势能与电势",
+      "chapterIds": [
+        "178fa705-3a38-3e81-8635-d9fc1d9fae61",
+        "9b2bbba4-67bf-3f00-a4ad-ba4020de4e03"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "705d4743-0fc1-891a-c3d4-7ab03ca22b72",
+      "title": "第二节 带电粒子在电场中的运动",
+      "unit": "第二章 静电场的应用 / 第二节 带电粒子在电场中的运动",
+      "chapterIds": [
+        "a8bc8df9-ced3-3fef-b6c5-c6dddf520752",
+        "fc72d1f5-39e2-3983-8c0b-846f459ab53e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b128bcff-6be9-7d8b-703a-78184b29e1b7",
+      "title": "第三节 静电的利用与防护",
+      "unit": "第二章 静电场的应用 / 第三节 静电的利用与防护",
+      "chapterIds": [
+        "a8bc8df9-ced3-3fef-b6c5-c6dddf520752",
+        "fa1dc30c-9477-3d0e-9416-5dd67ae70f0f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a2850c3f-8319-0c21-5472-2c02e361e7ea",
+      "title": "第二节 决定导体电阻大小的因素",
+      "unit": "第三章 恒定电流 / 第二节 决定导体电阻大小的因素",
+      "chapterIds": [
+        "858dae6d-98c9-369b-b959-3e96ec938d48",
+        "83bc478e-8db3-395c-8b7b-3bde9b93f75e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2bc0656c-4626-aeea-14eb-a5287222d1e4",
+      "title": "第三节 能量的转化与守恒",
+      "unit": "第五章 电能与能源的可持续发展 / 第三节 能量的转化与守恒",
+      "chapterIds": [
+        "db452111-54a7-3777-a04d-0268a9635ad6",
+        "85f3046a-3924-3c68-a351-4c6034b29459"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4883c971-6207-bc59-6b54-ab837c590da3",
+      "title": "第二节 磁感应强度",
+      "unit": "第六章 电磁现象与电磁波 / 第二节 磁感应强度",
+      "chapterIds": [
+        "3323a8d3-1acc-319b-8c2d-862dcb611169",
+        "7a6f4ef0-1911-3b3b-8018-5f6a63d10349"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "b2bbf0f6-b002-314b-b839-108f882ed354",
+      "title": "第一节 静电现象",
+      "path": "第一章 静电场的描述 / 第一节 静电现象"
+    },
+    {
+      "id": "5d2329c9-aad5-3dca-81b7-0b5056bcd8b9",
+      "title": "第二节 库仑定律",
+      "path": "第一章 静电场的描述 / 第二节 库仑定律"
+    },
+    {
+      "id": "50e2ffb2-b514-3de6-8b9f-d3a4981ec71c",
+      "title": "第三节 电场 电场强度",
+      "path": "第一章 静电场的描述 / 第三节 电场 电场强度"
+    },
+    {
+      "id": "9b2bbba4-67bf-3f00-a4ad-ba4020de4e03",
+      "title": "第四节 电势能与电势",
+      "path": "第一章 静电场的描述 / 第四节 电势能与电势"
+    },
+    {
+      "id": "78b24ee6-a843-3538-95e7-155dbe77a392",
+      "title": "第五节 电势差及其与电场强度的关系",
+      "path": "第一章 静电场的描述 / 第五节 电势差及其与电场强度的关系"
+    },
+    {
+      "id": "17626c5d-89a8-3a71-b005-32de4efab928",
+      "title": "第一节 电容器与电容",
+      "path": "第二章 静电场的应用 / 第一节 电容器与电容"
+    },
+    {
+      "id": "fc72d1f5-39e2-3983-8c0b-846f459ab53e",
+      "title": "第二节 带电粒子在电场中的运动",
+      "path": "第二章 静电场的应用 / 第二节 带电粒子在电场中的运动"
+    },
+    {
+      "id": "fa1dc30c-9477-3d0e-9416-5dd67ae70f0f",
+      "title": "第三节 静电的利用与防护",
+      "path": "第二章 静电场的应用 / 第三节 静电的利用与防护"
+    },
+    {
+      "id": "714de7de-7b6e-38f2-86ab-5fb5129840b5",
+      "title": "第一节 导体的伏安特性曲线",
+      "path": "第三章 恒定电流 / 第一节 导体的伏安特性曲线"
+    },
+    {
+      "id": "83bc478e-8db3-395c-8b7b-3bde9b93f75e",
+      "title": "第二节 决定导体电阻大小的因素",
+      "path": "第三章 恒定电流 / 第二节 决定导体电阻大小的因素"
+    },
+    {
+      "id": "f06ba2c9-95e9-31c6-815a-0cc91428471c",
+      "title": "第三节 测量金属丝的电阻率",
+      "path": "第三章 恒定电流 / 第三节 测量金属丝的电阻率"
+    },
+    {
+      "id": "6c6c8cf1-4beb-3fbc-9920-c3fb2086f73a",
+      "title": "第四节 电阻的串联与并联",
+      "path": "第三章 恒定电流 / 第四节 电阻的串联与并联"
+    },
+    {
+      "id": "eda22a47-c4ff-39aa-864c-5d07d545b4b8",
+      "title": "第一节 常见的电路元器件",
+      "path": "第四章 闭合电路 / 第一节 常见的电路元器件"
+    },
+    {
+      "id": "cc9d90a5-4205-3f5b-b877-b0c77cda54e4",
+      "title": "第二节 闭合电路的欧姆定律",
+      "path": "第四章 闭合电路 / 第二节 闭合电路的欧姆定律"
+    },
+    {
+      "id": "f7c61d60-389b-3e4f-968c-2641f2d1b5cf",
+      "title": "第三节 测量电源的电动势和内阻",
+      "path": "第四章 闭合电路 / 第三节 测量电源的电动势和内阻"
+    },
+    {
+      "id": "0d670eb3-e831-37e8-942e-78ac2afff53d",
+      "title": "第四节 练习使用多用电表",
+      "path": "第四章 闭合电路 / 第四节 练习使用多用电表"
+    },
+    {
+      "id": "fe31fdef-1817-33eb-8107-1b69e2fbe09c",
+      "title": "第五节 家庭电路与安全用电",
+      "path": "第四章 闭合电路 / 第五节 家庭电路与安全用电"
+    },
+    {
+      "id": "7ea1bd92-93e0-38f7-b486-80ea037b9499",
+      "title": "第一节 电路中的能量",
+      "path": "第五章 电能与能源的可持续发展 / 第一节 电路中的能量"
+    },
+    {
+      "id": "ad977abb-cefa-356c-8335-b25885446265",
+      "title": "第二节 能源的利用方式",
+      "path": "第五章 电能与能源的可持续发展 / 第二节 能源的利用方式"
+    },
+    {
+      "id": "85f3046a-3924-3c68-a351-4c6034b29459",
+      "title": "第三节 能量的转化与守恒",
+      "path": "第五章 电能与能源的可持续发展 / 第三节 能量的转化与守恒"
+    },
+    {
+      "id": "09c22390-31be-364d-a80d-82074c17daf4",
+      "title": "第四节 能源与环境",
+      "path": "第五章 电能与能源的可持续发展 / 第四节 能源与环境"
+    },
+    {
+      "id": "e4dbd774-4f58-34ec-9c59-76781a62bd27",
+      "title": "第一节 磁现象与磁场",
+      "path": "第六章 电磁现象与电磁波 / 第一节 磁现象与磁场"
+    },
+    {
+      "id": "7a6f4ef0-1911-3b3b-8018-5f6a63d10349",
+      "title": "第二节 磁感应强度",
+      "path": "第六章 电磁现象与电磁波 / 第二节 磁感应强度"
+    },
+    {
+      "id": "17667a7d-e231-38d6-98bd-06af9b22050b",
+      "title": "第三节 电磁感应现象",
+      "path": "第六章 电磁现象与电磁波 / 第三节 电磁感应现象"
+    },
+    {
+      "id": "9fbdc909-788c-307b-a73d-79488fa3fb50",
+      "title": "第四节 电磁波及其应用",
+      "path": "第六章 电磁现象与电磁波 / 第四节 电磁波及其应用"
+    },
+    {
+      "id": "50637d94-0e6c-32c8-adfd-a6669e946f5a",
+      "title": "第五节 量子化现象",
+      "path": "第六章 电磁现象与电磁波 / 第五节 量子化现象"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-90074ae03ef1.json"
+}

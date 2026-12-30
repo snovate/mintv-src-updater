@@ -1,0 +1,598 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a53e45be-4db1-4c17-9cef-11dc52c60ada",
+      "title": "地球的宇宙环境",
+      "unit": "第一章 宇宙中的地球 / 第一节 地球的宇宙环境",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "a6e334ef-f2bd-306a-ab87-14c9b1bc37a5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9ce75fd2-21ed-4125-8657-960a9ad6e645",
+      "title": "实践体验：模拟太阳系",
+      "unit": "第一章 宇宙中的地球 / 第一节 地球的宇宙环境",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "a6e334ef-f2bd-306a-ab87-14c9b1bc37a5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5178a1d8-3463-4add-a4c8-2a520719dc62",
+      "title": "太阳对地球的影响",
+      "unit": "第一章 宇宙中的地球 / 第二节 太阳对地球的影响",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "75b0adf6-f424-3702-bad0-cfe561596679"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c39697ea-e670-47be-abcc-64945e21d7b7",
+      "title": "地球的历史",
+      "unit": "第一章 宇宙中的地球 / 第三节 地球的历史",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "d76170e2-8300-3720-b503-e6a1cc5489ea"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "74bcb082-626c-4e8e-b278-642cba5481fc",
+      "title": "地球的圈层结构",
+      "unit": "第一章 宇宙中的地球 / 第四节 地球的圈层结构",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "5150eee9-087a-3424-be16-f661b134d500"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9344f83f-1306-8ff2-5e4e-e5dc58a24968",
+      "title": "问题研究  火星基地应该是什么样子",
+      "unit": "第一章 宇宙中的地球 / 问题研究  火星基地应该是什么样子",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "a05fe81d-e3db-35f8-8e17-be17ae9879f4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "63e87f84-d5ae-5c87-1f82-8ac7bab6b071",
+      "title": "问题研究  火星基地应该是什么样子",
+      "unit": "第一章 宇宙中的地球 / 问题研究  火星基地应该是什么样子",
+      "chapterIds": [
+        "fdc1a869-f946-3f99-8917-a90564f41b92",
+        "a05fe81d-e3db-35f8-8e17-be17ae9879f4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f0aead0a-fea4-4c48-ba61-862952dd6d3b",
+      "title": "大气的组成和垂直分层",
+      "unit": "第二章 地球上的大气 / 第一节 大气的组成和垂直分层",
+      "chapterIds": [
+        "a307b05f-60b2-372f-b7cc-6d13f7adc35a",
+        "eb074f37-1475-38d6-966b-de17f7a41bd1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7c0ece39-88af-464a-97b9-bdf5bba2de72",
+      "title": "大气受热过程和大气运动",
+      "unit": "第二章 地球上的大气 / 第二节 大气受热过程和大气运动",
+      "chapterIds": [
+        "a307b05f-60b2-372f-b7cc-6d13f7adc35a",
+        "187766aa-ae00-390f-a242-f0a489b803d1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "81f24adb-195e-4d45-af53-c6f800666f52",
+      "title": "实践研究：何时“蓝天”常在？",
+      "unit": "第二章 地球上的大气 / 问题研究 何时“蓝天”常在`",
+      "chapterIds": [
+        "a307b05f-60b2-372f-b7cc-6d13f7adc35a",
+        "d98e40cc-0fd2-3a26-8d41-8b76aade4c4f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c8eb2059-be8f-476c-b877-c3e2364da2db",
+      "title": "水循环",
+      "unit": "第三章 地球上的水 / 第一节 水循环",
+      "chapterIds": [
+        "2a708c1d-f231-3d77-8ab9-dafefd24f42f",
+        "c0e3b47f-8fcb-3e4f-b4b5-440fae1481c8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fd693df0-b37a-4380-a5b4-63bd7f6b41c8",
+      "title": "海水的性质",
+      "unit": "第三章 地球上的水 / 第二节 海水的性质",
+      "chapterIds": [
+        "2a708c1d-f231-3d77-8ab9-dafefd24f42f",
+        "c1b1e65b-5cd4-3f10-997d-1ac6c7b720c1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a6eca3cd-ebc7-43ee-8592-fad821f5d52c",
+      "title": "海水的运动",
+      "unit": "第三章 地球上的水 / 第三节 海水的运动",
+      "chapterIds": [
+        "2a708c1d-f231-3d77-8ab9-dafefd24f42f",
+        "e287f258-8a62-3485-b87d-5e915c635cd8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ab-7c77-78ea-017c-783002d401be",
+      "title": "问题研究 能否淡化海冰解决环渤海地区淡水短缺问题",
+      "unit": "第三章 地球上的水 / 问题研究 能否淡化海冰解决环渤海地区淡水短缺问题",
+      "chapterIds": [
+        "2a708c1d-f231-3d77-8ab9-dafefd24f42f",
+        "924bf1ae-2119-3512-a26b-b39a2933a12d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "20524ea9-d4fd-4512-b7a2-d0a14e8978ad",
+      "title": "常见地貌类型",
+      "unit": "第四章 地貌 / 第一节 常见地貌类型",
+      "chapterIds": [
+        "e2027967-820c-3bf1-b1b2-233727f16ac5",
+        "1c9f0b73-e4a3-3460-ad2b-bcfb9785a246"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "642f0f12-33cb-4a83-85b4-89bbbfd0fc88",
+      "title": "地貌的观察",
+      "unit": "第四章 地貌 / 第二节 地貌的观察",
+      "chapterIds": [
+        "e2027967-820c-3bf1-b1b2-233727f16ac5",
+        "0f8073be-b8f9-32f8-a033-537edfeacc16"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "045f66ff-2c85-46ff-87e9-2106262eb7a1",
+      "title": "实践问题研究——喀斯特地区的地貌和人类活动",
+      "unit": "第四章 地貌 / 问题研究 如何提升我国西南喀斯特峰丛山地的经济发展水平",
+      "chapterIds": [
+        "e2027967-820c-3bf1-b1b2-233727f16ac5",
+        "601cdb11-245c-3095-bd23-7a1332ecbb14"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "725a150e-92aa-4db5-bac4-6fe0ed4c1e65",
+      "title": "植被",
+      "unit": "第五章 植被与土壤 / 第一节 植被",
+      "chapterIds": [
+        "e8d4fb8e-31d1-3bd7-bc5e-1c661e368c7c",
+        "0b54d339-05c7-3e1c-a31f-ea74386fb6ab"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "38d534e4-38b4-4480-bab9-f1ca6098a0fc",
+      "title": "土壤",
+      "unit": "第五章 植被与土壤 / 第二节 土壤",
+      "chapterIds": [
+        "e8d4fb8e-31d1-3bd7-bc5e-1c661e368c7c",
+        "67e7a059-de1d-320f-95c5-adcb3b40786b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "72890773-9603-4067-8919-fcb68c8f4d01",
+      "title": "植被与土壤实践问题研究",
+      "unit": "第五章 植被与土壤 / 问题研究  如何让城市不再“看海”",
+      "chapterIds": [
+        "e8d4fb8e-31d1-3bd7-bc5e-1c661e368c7c",
+        "9f655a0b-d34c-304c-b32a-c4592fb0195a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "68d5f2bd-92f4-4a4d-98a8-b67f862413ef",
+      "title": "气象灾害",
+      "unit": "第六章 自然灾害 / 第一节 气象灾害",
+      "chapterIds": [
+        "0271f72a-c283-3daf-afa9-17bc04a7f721",
+        "a5c9a2e9-9fb6-3922-ab9a-f2c982187ef8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b5581fbe-5da8-48ea-b9cd-fe3106ce9504",
+      "title": "地质灾害",
+      "unit": "第六章 自然灾害 / 第二节 地质灾害",
+      "chapterIds": [
+        "0271f72a-c283-3daf-afa9-17bc04a7f721",
+        "a7696e29-9555-3e4a-83f6-0f83aad9f47c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "77c6732e-74f8-41c9-9d95-885ab4a2132c",
+      "title": "防灾减灾",
+      "unit": "第六章 自然灾害 / 第三节 防灾减灾",
+      "chapterIds": [
+        "0271f72a-c283-3daf-afa9-17bc04a7f721",
+        "96d426ae-45a3-3b91-aecd-e2cbe4bc0eba"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fbf3c43e-8783-4deb-819f-246d076db873",
+      "title": "地理信息技术在防灾减灾中的应用",
+      "unit": "第六章 自然灾害 / 第四节 地理信息技术在防灾减灾中的应用",
+      "chapterIds": [
+        "0271f72a-c283-3daf-afa9-17bc04a7f721",
+        "f51d9891-a833-3fde-b033-12f924dc85dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fe3ca0ce-ba31-4beb-9fa4-f04e4876fd8c",
+      "title": "实践问题研究：救灾物资储备库如何选址？",
+      "unit": "第六章 自然灾害 / 问题研究  救灾物资储备库应该建在哪里",
+      "chapterIds": [
+        "0271f72a-c283-3daf-afa9-17bc04a7f721",
+        "e702b6a8-f02f-363c-870a-4260796c7933"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "a6e334ef-f2bd-306a-ab87-14c9b1bc37a5",
+      "title": "第一节 地球的宇宙环境",
+      "path": "第一章 宇宙中的地球 / 第一节 地球的宇宙环境"
+    },
+    {
+      "id": "75b0adf6-f424-3702-bad0-cfe561596679",
+      "title": "第二节 太阳对地球的影响",
+      "path": "第一章 宇宙中的地球 / 第二节 太阳对地球的影响"
+    },
+    {
+      "id": "d76170e2-8300-3720-b503-e6a1cc5489ea",
+      "title": "第三节 地球的历史",
+      "path": "第一章 宇宙中的地球 / 第三节 地球的历史"
+    },
+    {
+      "id": "5150eee9-087a-3424-be16-f661b134d500",
+      "title": "第四节 地球的圈层结构",
+      "path": "第一章 宇宙中的地球 / 第四节 地球的圈层结构"
+    },
+    {
+      "id": "a05fe81d-e3db-35f8-8e17-be17ae9879f4",
+      "title": "问题研究  火星基地应该是什么样子",
+      "path": "第一章 宇宙中的地球 / 问题研究  火星基地应该是什么样子"
+    },
+    {
+      "id": "eb074f37-1475-38d6-966b-de17f7a41bd1",
+      "title": "第一节 大气的组成和垂直分层",
+      "path": "第二章 地球上的大气 / 第一节 大气的组成和垂直分层"
+    },
+    {
+      "id": "187766aa-ae00-390f-a242-f0a489b803d1",
+      "title": "第二节 大气受热过程和大气运动",
+      "path": "第二章 地球上的大气 / 第二节 大气受热过程和大气运动"
+    },
+    {
+      "id": "d98e40cc-0fd2-3a26-8d41-8b76aade4c4f",
+      "title": "问题研究 何时“蓝天”常在`",
+      "path": "第二章 地球上的大气 / 问题研究 何时“蓝天”常在`"
+    },
+    {
+      "id": "c0e3b47f-8fcb-3e4f-b4b5-440fae1481c8",
+      "title": "第一节 水循环",
+      "path": "第三章 地球上的水 / 第一节 水循环"
+    },
+    {
+      "id": "c1b1e65b-5cd4-3f10-997d-1ac6c7b720c1",
+      "title": "第二节 海水的性质",
+      "path": "第三章 地球上的水 / 第二节 海水的性质"
+    },
+    {
+      "id": "e287f258-8a62-3485-b87d-5e915c635cd8",
+      "title": "第三节 海水的运动",
+      "path": "第三章 地球上的水 / 第三节 海水的运动"
+    },
+    {
+      "id": "924bf1ae-2119-3512-a26b-b39a2933a12d",
+      "title": "问题研究 能否淡化海冰解决环渤海地区淡水短缺问题",
+      "path": "第三章 地球上的水 / 问题研究 能否淡化海冰解决环渤海地区淡水短缺问题"
+    },
+    {
+      "id": "1c9f0b73-e4a3-3460-ad2b-bcfb9785a246",
+      "title": "第一节 常见地貌类型",
+      "path": "第四章 地貌 / 第一节 常见地貌类型"
+    },
+    {
+      "id": "0f8073be-b8f9-32f8-a033-537edfeacc16",
+      "title": "第二节 地貌的观察",
+      "path": "第四章 地貌 / 第二节 地貌的观察"
+    },
+    {
+      "id": "601cdb11-245c-3095-bd23-7a1332ecbb14",
+      "title": "问题研究 如何提升我国西南喀斯特峰丛山地的经济发展水平",
+      "path": "第四章 地貌 / 问题研究 如何提升我国西南喀斯特峰丛山地的经济发展水平"
+    },
+    {
+      "id": "0b54d339-05c7-3e1c-a31f-ea74386fb6ab",
+      "title": "第一节 植被",
+      "path": "第五章 植被与土壤 / 第一节 植被"
+    },
+    {
+      "id": "67e7a059-de1d-320f-95c5-adcb3b40786b",
+      "title": "第二节 土壤",
+      "path": "第五章 植被与土壤 / 第二节 土壤"
+    },
+    {
+      "id": "9f655a0b-d34c-304c-b32a-c4592fb0195a",
+      "title": "问题研究  如何让城市不再“看海”",
+      "path": "第五章 植被与土壤 / 问题研究  如何让城市不再“看海”"
+    },
+    {
+      "id": "a5c9a2e9-9fb6-3922-ab9a-f2c982187ef8",
+      "title": "第一节 气象灾害",
+      "path": "第六章 自然灾害 / 第一节 气象灾害"
+    },
+    {
+      "id": "a7696e29-9555-3e4a-83f6-0f83aad9f47c",
+      "title": "第二节 地质灾害",
+      "path": "第六章 自然灾害 / 第二节 地质灾害"
+    },
+    {
+      "id": "96d426ae-45a3-3b91-aecd-e2cbe4bc0eba",
+      "title": "第三节 防灾减灾",
+      "path": "第六章 自然灾害 / 第三节 防灾减灾"
+    },
+    {
+      "id": "f51d9891-a833-3fde-b033-12f924dc85dd",
+      "title": "第四节 地理信息技术在防灾减灾中的应用",
+      "path": "第六章 自然灾害 / 第四节 地理信息技术在防灾减灾中的应用"
+    },
+    {
+      "id": "e702b6a8-f02f-363c-870a-4260796c7933",
+      "title": "问题研究  救灾物资储备库应该建在哪里",
+      "path": "第六章 自然灾害 / 问题研究  救灾物资储备库应该建在哪里"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1dd2eefb-e7b6-4ef0-ac84-dc4b2e48dcc2.json"
+}

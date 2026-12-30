@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T21:56:42.157754+00:00",
+  "checkedAt": "2026-12-30T03:08:17.374528+00:00",
   "courses": 2916,
   "failures": [],
   "discovery": {
@@ -41,14 +41,14 @@
     "selected": 64,
     "collected": 64,
     "metadata": 2832,
-    "remaining": 2408,
+    "remaining": 2344,
     "errors": [],
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
   "playableLessons": 793,
   "mediaDiagnostics": {
-    "protected-media": 2585,
-    "legacy-unclassified": 5996,
+    "protected-media": 3305,
+    "legacy-unclassified": 5743,
     "no-public-media": 2828,
     "access-restricted": 107,
     "probe-inconclusive": 2,
