@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2026-12-30T10:49:56.723139+00:00",
+  "generatedAt": "2026-12-30T11:10:47.273803+00:00",
   "levels": [
     "province",
     "city",
@@ -278,15 +278,20 @@
                                         {
                                           "id": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次",
                                           "title": "【同上一堂课】小学二年级语文 · 二年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/deb5e84eefc7a11651ecee4f5e1b59c16242c2b7b1e12dc448473e83c76c3efd.json",
-                                          "lessonCount": 4,
-                                          "playableCount": 4
+                                          "lessonsUrl": "lessons/96efd329245994c9a5e001e00af9ac433b11c60fe9331b918a5332648925cb8a.json",
+                                          "lessonCount": 5,
+                                          "playableCount": 5
                                         }
                                       ],
                                       "children": [
                                         {
                                           "name": "同上一堂课",
                                           "lessons": [
+                                            {
+                                              "id": "ffbf06d1079f47b6a65f7d6717e7d9cf",
+                                              "title": "《同上一堂课》 20200901 小学二年级 语文 马英（北京市海淀区太平路小学）",
+                                              "status": "available"
+                                            },
                                             {
                                               "id": "09fa79fa0fab4d7dac31683d04d4f44d",
                                               "title": "《同上一堂课》 20200902 小学二年级 语文 刘娟（北京市海淀国际小学）",
@@ -1971,9 +1976,9 @@
                                         {
                                           "id": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-未标注册次",
                                           "title": "【同上一堂课】小学三年级数学 · 三年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/a71f7b53897c62afff9f7022078e178b4ed5ec184e1531fc2a79de347488a51c.json",
-                                          "lessonCount": 4,
-                                          "playableCount": 4
+                                          "lessonsUrl": "lessons/87b189cb9c34168f03c22f6e311cc3dc1a643fccfcfa337287be47eedab917f7.json",
+                                          "lessonCount": 5,
+                                          "playableCount": 5
                                         }
                                       ],
                                       "children": [
@@ -1998,6 +2003,11 @@
                                             {
                                               "id": "4766ebe7b13149a8bdf26e678e108939",
                                               "title": "《同上一堂课》 20200908 三年级 数学 张佳丽（北京市西城区师范学校附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "04479a4558764059965d86400fa15c75",
+                                              "title": "《同上一堂课》 20200911 数学三年级《两位数乘一位数的口算乘法》 杨晓英（中国人民大学附属小学）",
                                               "status": "available"
                                             }
                                           ]
@@ -2128,9 +2138,9 @@
                                         {
                                           "id": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
                                           "title": "【同上一堂课】小学三年级英语 · 三年级 · 下学期",
-                                          "lessonsUrl": "lessons/5a356ef71ee61df0d1e92c85ca2f398f38da5aac6388a42787719d7985c092ed.json",
-                                          "lessonCount": 15,
-                                          "playableCount": 15
+                                          "lessonsUrl": "lessons/257c8a4006e248474d6a7eb4bdb49c0e091e371bd686181ab0c609faa17cc1e7.json",
+                                          "lessonCount": 17,
+                                          "playableCount": 17
                                         }
                                       ],
                                       "children": [
@@ -2150,6 +2160,11 @@
                                             {
                                               "id": "62cc62c4b59f4e779c171b0dddbb8b7d",
                                               "title": "《同上一堂课·直播课堂》 20200302 小学三年级下 英语 谢天（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "5942fbfc1c674fbb8941552212c5aa03",
+                                              "title": "《同上一堂课·直播课堂》 20200309 小学三年级下 英语 薛雅芹（清华大学附属小学）",
                                               "status": "available"
                                             },
                                             {
@@ -2200,6 +2215,11 @@
                                             {
                                               "id": "d657defa6ff248009ca54ae3ad5863da",
                                               "title": "《同上一堂课·直播课堂》 20200520 小学三年级下 英语 郭姗姗（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "a7d218389a0a4cd79fd93aeffad4b3ef",
+                                              "title": "《同上一堂课·直播课堂》 20200526 小学三年级下 英语 黄耀华（清华大学附属小学）",
                                               "status": "available"
                                             },
                                             {
@@ -5768,9 +5788,9 @@
                                         {
                                           "id": "cctv-VIDARPhEpDuwEl5dbbENxe4p200227-高中-未标注册次",
                                           "title": "【同上一堂课】高中语文阅读专题 · 高中 · 未标注册次",
-                                          "lessonsUrl": "lessons/d3363511bfef521a8edce063bbd7d663c6f0ebe83dcfcd1a3111cb6185000a60.json",
-                                          "lessonCount": 9,
-                                          "playableCount": 9
+                                          "lessonsUrl": "lessons/b27a27be69a5a03db46ee986afdf3d945d8729f68ece276c5000b130172d303e.json",
+                                          "lessonCount": 10,
+                                          "playableCount": 10
                                         }
                                       ],
                                       "children": [
@@ -5785,6 +5805,11 @@
                                             {
                                               "id": "3a55d735726849e9aa317fdb22fac838",
                                               "title": "《同上一堂课》 20200218 高中语文阅读专题 边城 关惠文（对外经济贸易大学附属中学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "f9dea89931044cdd83c8dd1c4afcfd6d",
+                                              "title": "《同上一堂课》 20200219 高中语文阅读专题 呐喊（一） 王志彬（北京市第四中学）",
                                               "status": "available"
                                             },
                                             {

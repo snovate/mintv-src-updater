@@ -112,6 +112,34 @@
       "status": "available",
       "unitOrder": 0,
       "lessonOrder": 3
+    },
+    {
+      "id": "04479a4558764059965d86400fa15c75",
+      "title": "《同上一堂课》 20200911 数学三年级《两位数乘一位数的口算乘法》 杨晓英（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/11/VIDESeEGjLkD8LOSXZcyNWrS200911.shtml",
+      "publishedAt": "2020-09-11 10:40:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04479a4558764059965d86400fa15c75/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3455,
+          "checkedAt": "2026-12-30T11:10:39.055385+00:00",
+          "validUntil": "2026-12-30T23:10:39.055370+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04479a4558764059965d86400fa15c75"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4
     }
   ]
 }
