@@ -1,0 +1,114 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "bd346b78-ad42-4659-2b07-3642dbfec499",
+      "title": "第一课 探究雕塑艺术的审美特征",
+      "unit": "第一单元 发现雕塑之美 / 第一课 探究雕塑艺术的审美特征",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "1f37b9a4-9749-5a7b-8f19-62ea660a9719",
+      "title": "第二课 形体与空间的魅力",
+      "unit": "第一单元 发现雕塑之美 / 第二课 形体与空间的魅力",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "c400be91-e3db-53af-e02f-756bd1aa4590",
+      "title": "第三课 加法与减法的艺术",
+      "unit": "第一单元 发现雕塑之美 / 第三课 加法与减法的艺术",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "1861ae47-6536-d401-a4f7-06aeb01e8dea",
+      "title": "第二课 精美的木雕",
+      "unit": "第二单元 走进中国传统雕塑 / 第二课 精美的木雕",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "20c219df-f6a5-16da-0e37-c7ba44139361",
+      "title": "第三课 绚丽的民间彩塑",
+      "unit": "第二单元 走进中国传统雕塑 / 第三课 绚丽的民间彩塑",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 6,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "6250d0d9-8c4f-92a4-7e33-eadac094c9ea",
+      "title": "第二课 捕捉人物的动态",
+      "unit": "第三单元 雕塑你我他 / 第二课 捕捉人物的动态",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "60eb10cd-a2c7-756f-513b-e542fb6a455f",
+      "title": "第一课 雕塑的公共性",
+      "unit": "第四单元 公共雕塑新天地 / 第一课 雕塑的公共性",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 5,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "5f196bbb-b175-6549-6849-2f7edbc4f117",
+      "title": "2.1  网络拓扑结构",
+      "unit": "第二章 网络技术基础 / 2.1  网络拓扑结构",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "88032792-3385-a466-fa46-f9e3829827cf",
+      "title": "3.1  网络服务概述",
+      "unit": "第三章 网络服务 / 3.1  网络服务概述",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "6c9df7cd-2e9f-4d75-a2b6-8d5281e276dc",
+      "title": "4.1  感知物联网",
+      "unit": "第四章 物联网 / 4.1  感知物联网",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "ce8821cb-953d-a044-b15b-a05cd536268b",
+      "title": "5.2  数据加密与安全认证",
+      "unit": "第五章 网络安全 / 5.2  数据加密与安全认证",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "bb64a1a8-efb9-6deb-f8dd-9a1f3d478b20",
+      "title": "第一课 人类用智慧设计世界 | 认识设计",
+      "unit": "第一单元 设计与生活密切相关 / 第一课 人类用智慧设计世界 | 认识设计",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "c3f17401-1189-c216-278d-7867f53241fa",
+      "title": "第三课 清晰的表达 | 产品设计的创新思维",
+      "unit": "第三单元 融合功能与审美的产品设计 / 第三课 清晰的表达 | 产品设计的创新思维",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "6e1db1cd-c7eb-61c1-51b3-2e844eb5ba20",
+      "title": "第一课 合理的布局 | 居住空间的设计",
+      "unit": "第四单元 环保而舒适的环境设计 / 第一课 合理的布局 | 居住空间的设计",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

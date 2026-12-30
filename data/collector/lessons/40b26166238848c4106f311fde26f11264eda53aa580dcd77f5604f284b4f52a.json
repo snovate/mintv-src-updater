@@ -1,0 +1,49 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2ddb7d29-97dd-cc6a-432c-8576eb13ccb2",
+      "title": "聆听 北京的桥",
+      "unit": "第4课 / 聆听 北京的桥",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "28a4944a-767c-d455-055b-f19ac275c894",
+      "title": "聆听 乒乓变奏曲",
+      "unit": "第7课 / 聆听 乒乓变奏曲",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

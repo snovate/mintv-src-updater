@@ -1,0 +1,1049 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "8ff2c1a29c7c44329cf1098a5d3b8691",
+      "title": "《同上一堂课·直播课堂》 20200217 小学五年级下 数学 陈军（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8ff2c1a29c7c44329cf1098a5d3b8691/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4109,
+          "checkedAt": "2026-12-29T02:52:02.168035+00:00",
+          "validUntil": "2026-12-29T14:52:02.168020+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8ff2c1a29c7c44329cf1098a5d3b8691"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f17ac7110e28450b80eb0ac759828d61",
+      "title": "《同上一堂课·直播课堂》 20200220 小学五年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f17ac7110e28450b80eb0ac759828d61/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3173,
+          "checkedAt": "2026-12-29T02:52:01.239438+00:00",
+          "validUntil": "2026-12-29T14:52:01.239422+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f17ac7110e28450b80eb0ac759828d61"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ecd5d5d198fa435daa6ce0619792dde1",
+      "title": "《同上一堂课·直播课堂》 20200227 小学五年级下 数学 郝晓红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ecd5d5d198fa435daa6ce0619792dde1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3172,
+          "checkedAt": "2026-12-29T02:52:01.241503+00:00",
+          "validUntil": "2026-12-29T14:52:01.241493+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ecd5d5d198fa435daa6ce0619792dde1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e648d0fb8fcd4986b3910e1c37d56252",
+      "title": "《同上一堂课·直播课堂》 20200302 小学五年级下 数学 李丽娜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e648d0fb8fcd4986b3910e1c37d56252/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3556,
+          "checkedAt": "2026-12-29T02:52:01.627128+00:00",
+          "validUntil": "2026-12-29T14:52:01.627111+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e648d0fb8fcd4986b3910e1c37d56252"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "77adcb779ecb4ff3a562e7d113467dcc",
+      "title": "《同上一堂课·直播课堂》 20200305 小学五年级下 数学 汤卫红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/77adcb779ecb4ff3a562e7d113467dcc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 8535,
+          "checkedAt": "2026-12-29T02:52:09.848325+00:00",
+          "validUntil": "2026-12-29T14:52:09.848308+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "77adcb779ecb4ff3a562e7d113467dcc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0f737beef29148c8a58c9c2c7542eaa3",
+      "title": "《同上一堂课·直播课堂》 20200309 小学五年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0f737beef29148c8a58c9c2c7542eaa3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3135,
+          "checkedAt": "2026-12-29T02:52:04.449304+00:00",
+          "validUntil": "2026-12-29T14:52:04.449289+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0f737beef29148c8a58c9c2c7542eaa3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a737f66119a94de189d47a5df15f811f",
+      "title": "《同上一堂课·直播课堂》 20200312 小学五年级下 数学 郝晓红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a737f66119a94de189d47a5df15f811f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3199,
+          "checkedAt": "2026-12-29T02:52:04.898785+00:00",
+          "validUntil": "2026-12-29T14:52:04.898768+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a737f66119a94de189d47a5df15f811f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b6dcb1e0f3294100b77ba8842b1f68ea",
+      "title": "《同上一堂课·直播课堂》 20200320 小学五年级下 数学 李丽娜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b6dcb1e0f3294100b77ba8842b1f68ea/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3143,
+          "checkedAt": "2026-12-29T02:52:05.385427+00:00",
+          "validUntil": "2026-12-29T14:52:05.385412+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b6dcb1e0f3294100b77ba8842b1f68ea"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a1f42dd330c147ce8fbf63b4c19ae953",
+      "title": "《同上一堂课·直播课堂》 20200323 小学五年级下 数学 殷春阳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a1f42dd330c147ce8fbf63b4c19ae953/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3152,
+          "checkedAt": "2026-12-29T02:52:07.674560+00:00",
+          "validUntil": "2026-12-29T14:52:07.674545+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a1f42dd330c147ce8fbf63b4c19ae953"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0a7502d0bcea4baa8d8e4b7bbd6e1e24",
+      "title": "《同上一堂课·直播课堂》 20200326 小学五年级下 数学 陈军（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0a7502d0bcea4baa8d8e4b7bbd6e1e24/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3094,
+          "checkedAt": "2026-12-29T02:52:08.066321+00:00",
+          "validUntil": "2026-12-29T14:52:08.066305+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0a7502d0bcea4baa8d8e4b7bbd6e1e24"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "27b6b28fed5048f4800ebd4704322eb2",
+      "title": "《同上一堂课·直播课堂》 20200401 小学五年级下 数学 郝晓红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/27b6b28fed5048f4800ebd4704322eb2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3154,
+          "checkedAt": "2026-12-29T02:52:08.611947+00:00",
+          "validUntil": "2026-12-29T14:52:08.611931+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "27b6b28fed5048f4800ebd4704322eb2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "452128a71d4b4d9c96ad4b3e4397301e",
+      "title": "《同上一堂课·直播课堂》 20200409 小学五年级下 数学 殷春阳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/452128a71d4b4d9c96ad4b3e4397301e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3250,
+          "checkedAt": "2026-12-29T02:52:10.995642+00:00",
+          "validUntil": "2026-12-29T14:52:10.995626+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "452128a71d4b4d9c96ad4b3e4397301e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b251ede7e842457ebc21d01eadd6de61",
+      "title": "《同上一堂课·直播课堂》 20200415 小学五年级下 数学 李丽娜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b251ede7e842457ebc21d01eadd6de61/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4075,
+          "checkedAt": "2026-12-29T02:52:12.211716+00:00",
+          "validUntil": "2026-12-29T14:52:12.211701+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b251ede7e842457ebc21d01eadd6de61"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "98ee30652689406b8f40f3e11b102459",
+      "title": "《同上一堂课·直播课堂》 20200422 小学五年级下 数学 陶岚（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/98ee30652689406b8f40f3e11b102459/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3185,
+          "checkedAt": "2026-12-29T02:52:11.868309+00:00",
+          "validUntil": "2026-12-29T14:52:11.868295+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "98ee30652689406b8f40f3e11b102459"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0807ea9a6a404f9880f4cb02885dc2e2",
+      "title": "《同上一堂课·直播课堂》 20200429 小学五年级下 数学 冯佳音（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0807ea9a6a404f9880f4cb02885dc2e2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3164,
+          "checkedAt": "2026-12-29T02:52:13.082994+00:00",
+          "validUntil": "2026-12-29T14:52:13.082978+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0807ea9a6a404f9880f4cb02885dc2e2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6ef2e30fc2994878881309ecfafe4dce",
+      "title": "《同上一堂课·直播课堂》 20200507 小学五年级下 数学 郝晓红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6ef2e30fc2994878881309ecfafe4dce/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3172,
+          "checkedAt": "2026-12-29T02:52:14.236309+00:00",
+          "validUntil": "2026-12-29T14:52:14.236294+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6ef2e30fc2994878881309ecfafe4dce"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "87ad07b3db8747929c3d9cd729c14e28",
+      "title": "《同上一堂课·直播课堂》 20200511 小学五年级下 数学 丁莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/87ad07b3db8747929c3d9cd729c14e28/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4148,
+          "checkedAt": "2026-12-29T02:52:16.091388+00:00",
+          "validUntil": "2026-12-29T14:52:16.091372+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "87ad07b3db8747929c3d9cd729c14e28"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7a44a918f8f549d7b50cc6064fe356c3",
+      "title": "《同上一堂课·直播课堂》 20200513 小学五年级下 数学 殷春阳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7a44a918f8f549d7b50cc6064fe356c3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4140,
+          "checkedAt": "2026-12-29T02:52:16.423345+00:00",
+          "validUntil": "2026-12-29T14:52:16.423331+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7a44a918f8f549d7b50cc6064fe356c3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f5d7e2b0b3d7432c859ac8a20e5fcf70",
+      "title": "《同上一堂课·直播课堂》 20200522 小学五年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f5d7e2b0b3d7432c859ac8a20e5fcf70/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3125,
+          "checkedAt": "2026-12-29T02:52:16.278614+00:00",
+          "validUntil": "2026-12-29T14:52:16.278598+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f5d7e2b0b3d7432c859ac8a20e5fcf70"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9a830676f1e84a65a946b43c199a4a79",
+      "title": "《同上一堂课·直播课堂》 20200526 小学五年级下 数学 陈军（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9a830676f1e84a65a946b43c199a4a79/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4038,
+          "checkedAt": "2026-12-29T02:52:18.346457+00:00",
+          "validUntil": "2026-12-29T14:52:18.346442+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9a830676f1e84a65a946b43c199a4a79"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "eea3b9ace3c840c193742dc9cedd391a",
+      "title": "《同上一堂课·直播课堂》 20200528 小学五年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/eea3b9ace3c840c193742dc9cedd391a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3251,
+          "checkedAt": "2026-12-29T02:52:19.414136+00:00",
+          "validUntil": "2026-12-29T14:52:19.414121+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "eea3b9ace3c840c193742dc9cedd391a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f01b2a23ef5e455bad21f027c9936ed1",
+      "title": "《同上一堂课·直播课堂》 20200602 小学五年级下 数学 李丽娜（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f01b2a23ef5e455bad21f027c9936ed1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3167,
+          "checkedAt": "2026-12-29T02:52:19.516481+00:00",
+          "validUntil": "2026-12-29T14:52:19.516465+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f01b2a23ef5e455bad21f027c9936ed1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "dff5811186af480995530e98662ba1f8",
+      "title": "《同上一堂课·直播课堂》 20200604 小学五年级下 数学 汤卫红（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/dff5811186af480995530e98662ba1f8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3137,
+          "checkedAt": "2026-12-29T02:52:19.630730+00:00",
+          "validUntil": "2026-12-29T14:52:19.630716+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "dff5811186af480995530e98662ba1f8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1ea9d26a3eab41d3928ffa77d8f7a816",
+      "title": "《同上一堂课·直播课堂》 20200609 小学五年级下 数学 易博（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1ea9d26a3eab41d3928ffa77d8f7a816/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3142,
+          "checkedAt": "2026-12-29T02:52:21.559476+00:00",
+          "validUntil": "2026-12-29T14:52:21.559460+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1ea9d26a3eab41d3928ffa77d8f7a816"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ac161514b3e64475a802a7c701beeeb1",
+      "title": "《同上一堂课·直播课堂》 20200611 小学五年级下 数学 陈军（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ac161514b3e64475a802a7c701beeeb1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3149,
+          "checkedAt": "2026-12-29T02:52:22.635159+00:00",
+          "validUntil": "2026-12-29T14:52:22.635142+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ac161514b3e64475a802a7c701beeeb1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5677db2c34ac46149729565be8652cd7",
+      "title": "《同上一堂课·名师课堂》 20200630 小学五年级下册 数学 李宇峰（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5677db2c34ac46149729565be8652cd7/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4099,
+          "checkedAt": "2026-12-29T02:52:23.688867+00:00",
+          "validUntil": "2026-12-29T14:52:23.688851+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5677db2c34ac46149729565be8652cd7"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4f6de48831af49c3ba3062c10fe70a3d",
+      "title": "《同上一堂课·名师课堂》 20200703 小学五年级下册 数学 李宇峰（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4f6de48831af49c3ba3062c10fe70a3d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3169,
+          "checkedAt": "2026-12-29T02:52:22.904600+00:00",
+          "validUntil": "2026-12-29T14:52:22.904583+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4f6de48831af49c3ba3062c10fe70a3d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "610b00eaa5cc4b77ae28539899513930",
+      "title": "《同上一堂课·名师课堂》 20200708 小学五年级下册 数学 石雪纳（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/610b00eaa5cc4b77ae28539899513930/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3142,
+          "checkedAt": "2026-12-29T02:52:24.772151+00:00",
+          "validUntil": "2026-12-29T14:52:24.772135+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "610b00eaa5cc4b77ae28539899513930"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e8994c66fd0b433ab58e0bae5ff99646",
+      "title": "《同上一堂课·名师课堂》 20200708 小学五年级下册 数学 曹芸（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e8994c66fd0b433ab58e0bae5ff99646/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4135,
+          "checkedAt": "2026-12-29T02:52:26.846794+00:00",
+          "validUntil": "2026-12-29T14:52:26.846776+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e8994c66fd0b433ab58e0bae5ff99646"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 28,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cdf7fb28f73048a2911344df363353cd",
+      "title": "《同上一堂课·名师课堂》 20200716 小学五年级下册 数学 黎妍（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cdf7fb28f73048a2911344df363353cd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3144,
+          "checkedAt": "2026-12-29T02:52:26.123395+00:00",
+          "validUntil": "2026-12-29T14:52:26.123379+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cdf7fb28f73048a2911344df363353cd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "287442793b584517a149458d92ba4c88",
+      "title": "《同上一堂课·名师课堂》 20200721 小学五年级下册 数学 孙博（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/287442793b584517a149458d92ba4c88/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3249,
+          "checkedAt": "2026-12-29T02:52:27.010886+00:00",
+          "validUntil": "2026-12-29T14:52:27.010871+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "287442793b584517a149458d92ba4c88"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "22c71d0dd47d4290bb4b52cb7bd387d4",
+      "title": "《同上一堂课·名师课堂》 20200724 小学五年级下册 数学 高雪艳（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/22c71d0dd47d4290bb4b52cb7bd387d4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3153,
+          "checkedAt": "2026-12-29T02:52:27.997809+00:00",
+          "validUntil": "2026-12-29T14:52:27.997792+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "22c71d0dd47d4290bb4b52cb7bd387d4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "507c0fe09a3545a3aad95c75ca4813c9",
+      "title": "《同上一堂课·名师课堂》 20200729 小学五年级下册 数学 刘大鹏（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/507c0fe09a3545a3aad95c75ca4813c9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3429,
+          "checkedAt": "2026-12-29T02:52:29.624585+00:00",
+          "validUntil": "2026-12-29T14:52:29.624569+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "507c0fe09a3545a3aad95c75ca4813c9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 32,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2149be8ce68f4b44ab216d386e9ca591",
+      "title": "《同上一堂课·名师课堂》 20200803 小学五年级下册 数学 刘大鹏（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2149be8ce68f4b44ab216d386e9ca591/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3119,
+          "checkedAt": "2026-12-29T02:52:30.041972+00:00",
+          "validUntil": "2026-12-29T14:52:30.041957+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2149be8ce68f4b44ab216d386e9ca591"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 33,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ffd2a9675d2147b1a431e99f9a53dc52",
+      "title": "《同上一堂课·名师课堂》 20200811 小学五年级下册 数学 刘伟男（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ffd2a9675d2147b1a431e99f9a53dc52/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3131,
+          "checkedAt": "2026-12-29T02:52:30.215805+00:00",
+          "validUntil": "2026-12-29T14:52:30.215788+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ffd2a9675d2147b1a431e99f9a53dc52"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 34,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8822a08b0b8c47e98199b158de6ce058",
+      "title": "《同上一堂课·名师课堂》 20200827 小学五年级下册 数学 郭静（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8822a08b0b8c47e98199b158de6ce058/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3514,
+          "checkedAt": "2026-12-29T02:52:31.582384+00:00",
+          "validUntil": "2026-12-29T14:52:31.582368+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8822a08b0b8c47e98199b158de6ce058"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 35,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "460159df29a1481b87046fff17deaa31",
+      "title": "《同上一堂课·名师课堂》 20200708 小学四年级下册 数学 于振华（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/460159df29a1481b87046fff17deaa31/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6027,
+          "checkedAt": "2026-12-29T07:13:45.667154+00:00",
+          "validUntil": "2026-12-29T19:13:45.667140+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "460159df29a1481b87046fff17deaa31"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "67684d15297f4e55a2a911366a6ad62d",
+      "title": "《同上一堂课·名师课堂》 20200713 小学四年级下册 数学 石秀荣（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/67684d15297f4e55a2a911366a6ad62d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4306,
+          "checkedAt": "2026-12-29T07:13:43.949413+00:00",
+          "validUntil": "2026-12-29T19:13:43.949399+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "67684d15297f4e55a2a911366a6ad62d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e566dd960c1d49d78408bd6efb69e66a",
+      "title": "《同上一堂课·名师课堂》 20200713 小学四年级下册 数学 曹芸（史家教育集团）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e566dd960c1d49d78408bd6efb69e66a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4493,
+          "checkedAt": "2026-12-29T07:13:44.135411+00:00",
+          "validUntil": "2026-12-29T19:13:44.135397+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e566dd960c1d49d78408bd6efb69e66a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "34512eafe233438caf63a13e0b869ebe",
+      "title": "《同上一堂课·名师课堂》 20200716 小学四年级下册 数学 曹翰麟（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/34512eafe233438caf63a13e0b869ebe/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3532,
+          "checkedAt": "2026-12-29T07:13:43.173585+00:00",
+          "validUntil": "2026-12-29T19:13:43.173570+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "34512eafe233438caf63a13e0b869ebe"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cedc22daf946456c99d62967670537a4",
+      "title": "《同上一堂课·名师课堂》 20200716 小学四年级下册 数学 赵娣（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cedc22daf946456c99d62967670537a4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3851,
+          "checkedAt": "2026-12-29T07:13:47.112321+00:00",
+          "validUntil": "2026-12-29T19:13:47.112306+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cedc22daf946456c99d62967670537a4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1b644c8c9aa64e1a9070aa207d3211be",
+      "title": "《同上一堂课·名师课堂》 20200721 小学四年级下册 数学 曹翰麟（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1b644c8c9aa64e1a9070aa207d3211be/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4997,
+          "checkedAt": "2026-12-29T07:13:49.035986+00:00",
+          "validUntil": "2026-12-29T19:13:49.035972+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1b644c8c9aa64e1a9070aa207d3211be"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23488042c0b74501ad0dd7de34c29bec",
+      "title": "《同上一堂课·名师课堂》 20200724 小学四年级下册 数学 刘伟男（史家教育集团）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "probe-timeout",
+      "candidateCount": 1,
+      "probeErrors": [
+        "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      ],
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "id": "ed9a43c34b5049ee8b0456fdd0e891c9",
+      "title": "《同上一堂课·名师课堂》 20200729 小学四年级下册 数学 孙博（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ed9a43c34b5049ee8b0456fdd0e891c9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6744,
+          "checkedAt": "2026-12-29T07:13:52.501061+00:00",
+          "validUntil": "2026-12-29T19:13:52.501046+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ed9a43c34b5049ee8b0456fdd0e891c9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e010a9f4a3b044cda26303df28aa3d68",
+      "title": "《同上一堂课·名师课堂》 20200803 小学四年级下册 数学 孙伟娜（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e010a9f4a3b044cda26303df28aa3d68/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3770,
+          "checkedAt": "2026-12-29T07:13:50.979808+00:00",
+          "validUntil": "2026-12-29T19:13:50.979795+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e010a9f4a3b044cda26303df28aa3d68"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bc66bcd428834cdb89b0880120923762",
+      "title": "《同上一堂课·名师课堂》 20200803 小学四年级下册 数学 周腾（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bc66bcd428834cdb89b0880120923762/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4492,
+          "checkedAt": "2026-12-29T07:13:53.617689+00:00",
+          "validUntil": "2026-12-29T19:13:53.617676+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bc66bcd428834cdb89b0880120923762"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8262a617997349ca8786ce3109cb39ea",
+      "title": "《同上一堂课·名师课堂》 20200811 小学四年级下册 数学 陈艳青（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8262a617997349ca8786ce3109cb39ea/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4300,
+          "checkedAt": "2026-12-29T07:13:55.367563+00:00",
+          "validUntil": "2026-12-29T19:13:55.367548+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8262a617997349ca8786ce3109cb39ea"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "04e2e8be373c426e8918bb56deb143f0",
+      "title": "《同上一堂课·名师课堂》 20200811 小学四年级下册 数学 高雪艳（史家教育集团）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04e2e8be373c426e8918bb56deb143f0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3476,
+          "checkedAt": "2026-12-29T07:13:55.003152+00:00",
+          "validUntil": "2026-12-29T19:13:55.003138+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04e2e8be373c426e8918bb56deb143f0"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "97ed255ca4d34c29814da2b18ac1ca68",
+      "title": "《同上一堂课·名师课堂》 20200814 小学四年级下册 数学 赵俊强（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/97ed255ca4d34c29814da2b18ac1ca68/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5559,
+          "checkedAt": "2026-12-29T07:13:58.148431+00:00",
+          "validUntil": "2026-12-29T19:13:58.148417+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "97ed255ca4d34c29814da2b18ac1ca68"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bb448f079cfe49c6b7da040b86fdd4db",
+      "title": "《同上一堂课·名师课堂》 20200819 小学四年级下册 数学 聂晓（上海市黄浦区卢湾一中心小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bb448f079cfe49c6b7da040b86fdd4db/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4529,
+          "checkedAt": "2026-12-29T07:13:58.237515+00:00",
+          "validUntil": "2026-12-29T19:13:58.237501+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bb448f079cfe49c6b7da040b86fdd4db"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b68089876b8e4365970a57692f8c6059",
+      "title": "《同上一堂课·名师课堂》 20200819 小学四年级下册 数学 杨叶舟（上海市浦东新区华高小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b68089876b8e4365970a57692f8c6059/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5944,
+          "checkedAt": "2026-12-29T07:14:01.037269+00:00",
+          "validUntil": "2026-12-29T19:14:01.037255+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b68089876b8e4365970a57692f8c6059"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3024edfae520485ba33039035c838cbe",
+      "title": "《同上一堂课·名师课堂》 20200824 小学四年级下册 数学 胡倩（上海市浦东新区华高小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3024edfae520485ba33039035c838cbe/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3356,
+          "checkedAt": "2026-12-29T07:13:58.812624+00:00",
+          "validUntil": "2026-12-29T19:13:58.812610+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3024edfae520485ba33039035c838cbe"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d52f4d357f2c473a8da5ba7ddd4a65fd",
+      "title": "《同上一堂课·名师课堂》 20200824 小学四年级下册 数学 黄梅露（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d52f4d357f2c473a8da5ba7ddd4a65fd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5099,
+          "checkedAt": "2026-12-29T07:14:03.336513+00:00",
+          "validUntil": "2026-12-29T19:14:03.336499+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d52f4d357f2c473a8da5ba7ddd4a65fd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

@@ -1,0 +1,457 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7cc25d57eb2f490697e0b56a61372504",
+      "title": "《同上一堂课·直播课堂》 20200225 小学五年级下 英语 孙琳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7cc25d57eb2f490697e0b56a61372504/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3551,
+          "checkedAt": "2026-12-29T21:49:01.792409+00:00",
+          "validUntil": "2026-12-30T09:49:01.792395+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7cc25d57eb2f490697e0b56a61372504"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7b9e70a320f04c1392e70f471844d837",
+      "title": "《同上一堂课·直播课堂》 20200303 小学五年级下 英语 孙钰莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7b9e70a320f04c1392e70f471844d837/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3353,
+          "checkedAt": "2026-12-29T21:49:01.618566+00:00",
+          "validUntil": "2026-12-30T09:49:01.618557+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7b9e70a320f04c1392e70f471844d837"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b84f92be7396421f8dc4eaf01673a5b8",
+      "title": "《同上一堂课·直播课堂》 20200310 小学五年级下 英语 王洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b84f92be7396421f8dc4eaf01673a5b8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3355,
+          "checkedAt": "2026-12-29T21:49:01.616330+00:00",
+          "validUntil": "2026-12-30T09:49:01.616310+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b84f92be7396421f8dc4eaf01673a5b8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ab53fdba364e4a21ad57a4c75eabc078",
+      "title": "《同上一堂课·直播课堂》 20200318 小学五年级下 英语 王丹彤（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ab53fdba364e4a21ad57a4c75eabc078/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3379,
+          "checkedAt": "2026-12-29T21:49:01.663942+00:00",
+          "validUntil": "2026-12-30T09:49:01.663928+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ab53fdba364e4a21ad57a4c75eabc078"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "63a709028af84e258dbd95a24fe23eb9",
+      "title": "《同上一堂课·直播课堂》 20200324 小学五年级下 英语 谢天（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/63a709028af84e258dbd95a24fe23eb9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3507,
+          "checkedAt": "2026-12-29T21:49:05.229808+00:00",
+          "validUntil": "2026-12-30T09:49:05.229798+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "63a709028af84e258dbd95a24fe23eb9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "355c91b0b43c45b5aee249c90c59b43f",
+      "title": "《同上一堂课·直播课堂》 20200402 小学五年级下 英语 薛雅芹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/355c91b0b43c45b5aee249c90c59b43f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3318,
+          "checkedAt": "2026-12-29T21:49:05.045775+00:00",
+          "validUntil": "2026-12-30T09:49:05.045759+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "355c91b0b43c45b5aee249c90c59b43f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "905a050ee8bf4960b32702a93036fbaa",
+      "title": "《同上一堂课·直播课堂》 20200410 小学五年级下 英语 段昭彤（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/905a050ee8bf4960b32702a93036fbaa/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3448,
+          "checkedAt": "2026-12-29T21:49:05.218943+00:00",
+          "validUntil": "2026-12-30T09:49:05.218924+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "905a050ee8bf4960b32702a93036fbaa"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "30e1c0f0cb0b4c29ba18d607cd954dce",
+      "title": "《同上一堂课·直播课堂》 20200416 小学五年级下 英语 齐琪（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/30e1c0f0cb0b4c29ba18d607cd954dce/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3439,
+          "checkedAt": "2026-12-29T21:49:05.449932+00:00",
+          "validUntil": "2026-12-30T09:49:05.449917+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "30e1c0f0cb0b4c29ba18d607cd954dce"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3f2a497103324366bb295dca58776031",
+      "title": "《同上一堂课·直播课堂》 20200424 小学五年级下 英语 王洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3f2a497103324366bb295dca58776031/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3333,
+          "checkedAt": "2026-12-29T21:49:08.483860+00:00",
+          "validUntil": "2026-12-30T09:49:08.483847+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3f2a497103324366bb295dca58776031"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5ca85eff58e44689bff2b4c1dbc17c5e",
+      "title": "《同上一堂课·直播课堂》 20200427 小学五年级下 英语 王丹彤（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5ca85eff58e44689bff2b4c1dbc17c5e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3254,
+          "checkedAt": "2026-12-29T21:49:08.584697+00:00",
+          "validUntil": "2026-12-30T09:49:08.584684+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5ca85eff58e44689bff2b4c1dbc17c5e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "2b8fd80ede32453897f621d33a603918",
+      "title": "《同上一堂课·直播课堂》 20200508 小学五年级下 英语 孙琳（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2b8fd80ede32453897f621d33a603918/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3392,
+          "checkedAt": "2026-12-29T21:49:08.728239+00:00",
+          "validUntil": "2026-12-30T09:49:08.728224+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2b8fd80ede32453897f621d33a603918"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ce56ca14886b4cbfaaeee0f2c179c69b",
+      "title": "《同上一堂课·直播课堂》 20200519 小学五年级下 英语 崔丽（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ce56ca14886b4cbfaaeee0f2c179c69b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3407,
+          "checkedAt": "2026-12-29T21:49:08.961718+00:00",
+          "validUntil": "2026-12-30T09:49:08.961704+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ce56ca14886b4cbfaaeee0f2c179c69b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "173261f39ab3455a91f89a491effd2f3",
+      "title": "《同上一堂课·直播课堂》 20200525 小学五年级下 英语 孙钰莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/173261f39ab3455a91f89a491effd2f3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3419,
+          "checkedAt": "2026-12-29T21:49:12.014962+00:00",
+          "validUntil": "2026-12-30T09:49:12.014947+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "173261f39ab3455a91f89a491effd2f3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ae63561e50c14b03934cd56ff9cc5316",
+      "title": "《同上一堂课·直播课堂》 20200601 小学五年级下 英语 王洁（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ae63561e50c14b03934cd56ff9cc5316/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3329,
+          "checkedAt": "2026-12-29T21:49:12.021705+00:00",
+          "validUntil": "2026-12-30T09:49:12.021695+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ae63561e50c14b03934cd56ff9cc5316"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8590d13b13394880a2988b26a5b14516",
+      "title": "《同上一堂课·直播课堂》 20200608 小学五年级下 英语 王丹彤（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8590d13b13394880a2988b26a5b14516/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3496,
+          "checkedAt": "2026-12-29T21:49:12.328953+00:00",
+          "validUntil": "2026-12-30T09:49:12.328938+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8590d13b13394880a2988b26a5b14516"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

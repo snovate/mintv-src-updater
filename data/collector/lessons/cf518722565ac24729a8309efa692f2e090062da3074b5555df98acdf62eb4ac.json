@@ -1,0 +1,167 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c84ebc5a2d274b268ad02bf181bf7b82",
+      "title": "《同上一堂课》 20200901 小学三年级 英语 兰欣桐（北京市八一学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDE9O4zrR4h99RtxJ8m060v200901.shtml",
+      "publishedAt": "2020-09-01 17:24:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c84ebc5a2d274b268ad02bf181bf7b82/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3354,
+          "checkedAt": "2026-12-29T21:56:34.552773+00:00",
+          "validUntil": "2026-12-30T09:56:34.552761+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c84ebc5a2d274b268ad02bf181bf7b82"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cf6b567cfdcc45b59c375d90ad430638",
+      "title": "《同上一堂课》 20200902 小学三年级 英语 袁元（北京市第二十中学附属实验学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEHlE0M0ajj9DfCGSp2o3q200902.shtml",
+      "publishedAt": "2020-09-02 14:12:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cf6b567cfdcc45b59c375d90ad430638/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3257,
+          "checkedAt": "2026-12-29T21:56:34.436003+00:00",
+          "validUntil": "2026-12-30T09:56:34.435984+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cf6b567cfdcc45b59c375d90ad430638"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d40995f2092949cb813eefa8870b7818",
+      "title": "《同上一堂课》 20200903 小学三年级 英语 袁元（北京市第二十中学附属实验学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/03/VIDEdne4EXryrJAgBrk6rcJF200903.shtml",
+      "publishedAt": "2020-09-03 16:29:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d40995f2092949cb813eefa8870b7818/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3321,
+          "checkedAt": "2026-12-29T21:56:34.533283+00:00",
+          "validUntil": "2026-12-30T09:56:34.533270+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d40995f2092949cb813eefa8870b7818"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "76c15978dff049e89b3d26f4181d1a0f",
+      "title": "《同上一堂课》 20200907 三年级 英语 王晴月（北京市海淀区中关村第三小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEQ8BZtMls6hRK80PjtjCF200908.shtml",
+      "publishedAt": "2020-09-08 01:23:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/76c15978dff049e89b3d26f4181d1a0f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3297,
+          "checkedAt": "2026-12-29T21:56:34.505449+00:00",
+          "validUntil": "2026-12-30T09:56:34.505432+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "76c15978dff049e89b3d26f4181d1a0f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c99dfb9f5fcf42b5964f0816a56837d3",
+      "title": "《同上一堂课》 20200908 三年级 英语 郑野（首都师范大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDENHrpzBrtD0MuG4KsbmLc200908.shtml",
+      "publishedAt": "2020-09-08 23:32:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c99dfb9f5fcf42b5964f0816a56837d3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3249,
+          "checkedAt": "2026-12-29T21:56:37.803582+00:00",
+          "validUntil": "2026-12-30T09:56:37.803568+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c99dfb9f5fcf42b5964f0816a56837d3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

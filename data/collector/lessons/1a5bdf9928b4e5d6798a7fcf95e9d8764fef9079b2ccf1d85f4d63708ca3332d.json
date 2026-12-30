@@ -1,0 +1,411 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "3298b9439fdf4b4da2b91e9f793b9cab",
+      "title": "《同上一堂课》 20200901 小学三年级 数学 傅蔷（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3298b9439fdf4b4da2b91e9f793b9cab/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3077,
+          "checkedAt": "2026-12-29T02:03:34.740768+00:00",
+          "validUntil": "2026-12-29T14:03:34.740750+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3298b9439fdf4b4da2b91e9f793b9cab"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a402b670801c44c9acbcb9db8d0be068",
+      "title": "《同上一堂课》 20200902 小学三年级 数学 张晶（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a402b670801c44c9acbcb9db8d0be068/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3011,
+          "checkedAt": "2026-12-29T02:03:34.693618+00:00",
+          "validUntil": "2026-12-29T14:03:34.693604+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a402b670801c44c9acbcb9db8d0be068"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bf687ec2c5ea4804944be30d02206720",
+      "title": "《同上一堂课》 20200907 三年级 数学 刘蕴（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bf687ec2c5ea4804944be30d02206720/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2946,
+          "checkedAt": "2026-12-29T02:03:34.621346+00:00",
+          "validUntil": "2026-12-29T14:03:34.621328+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bf687ec2c5ea4804944be30d02206720"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4766ebe7b13149a8bdf26e678e108939",
+      "title": "《同上一堂课》 20200908 三年级 数学 张佳丽（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4766ebe7b13149a8bdf26e678e108939/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2834,
+          "checkedAt": "2026-12-29T02:03:34.497267+00:00",
+          "validUntil": "2026-12-29T14:03:34.497254+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4766ebe7b13149a8bdf26e678e108939"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "3138d7dee8334c0a85ce2badc4ea27c9",
+      "title": "《同上一堂课》 20200910 人教版三年级数学《万以内加减法（一）》（第2课时） 吴敏（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3138d7dee8334c0a85ce2badc4ea27c9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2718,
+          "checkedAt": "2026-12-29T02:03:37.448950+00:00",
+          "validUntil": "2026-12-29T14:03:37.448937+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3138d7dee8334c0a85ce2badc4ea27c9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "04479a4558764059965d86400fa15c75",
+      "title": "《同上一堂课》 20200911 数学三年级《两位数乘一位数的口算乘法》 杨晓英（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04479a4558764059965d86400fa15c75/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2924,
+          "checkedAt": "2026-12-29T02:03:37.659410+00:00",
+          "validUntil": "2026-12-29T14:03:37.659396+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04479a4558764059965d86400fa15c75"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "37d88e21fe484004abbc489829c7dd11",
+      "title": "《同上一堂课》 20200911 人教版三年级数学《万以内加减法（一）》（第三课时） 朱莹（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/37d88e21fe484004abbc489829c7dd11/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2898,
+          "checkedAt": "2026-12-29T02:03:37.688725+00:00",
+          "validUntil": "2026-12-29T14:03:37.688712+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "37d88e21fe484004abbc489829c7dd11"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "88ff932ce2b04d96b22f41f095fad113",
+      "title": "《同上一堂课》 20200914 人教版三年级数学《万以内加减法（一）》解决问题 李凡（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/88ff932ce2b04d96b22f41f095fad113/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2996,
+          "checkedAt": "2026-12-29T02:03:37.825012+00:00",
+          "validUntil": "2026-12-29T14:03:37.824998+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "88ff932ce2b04d96b22f41f095fad113"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9dcfef59c30f459da21fa515f2fcdce0",
+      "title": "《同上一堂课》 20200915 人教版三年级数学《万以内加减法（一）整理与复习》 束艳（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9dcfef59c30f459da21fa515f2fcdce0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2858,
+          "checkedAt": "2026-12-29T02:03:40.402416+00:00",
+          "validUntil": "2026-12-29T14:03:40.402402+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9dcfef59c30f459da21fa515f2fcdce0"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d9de9ecc83a5432bbaad07e7c2da8583",
+      "title": "《同上一堂课》 20200917 人教版三年级数学《毫米的认识》 周轶玲（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d9de9ecc83a5432bbaad07e7c2da8583/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2944,
+          "checkedAt": "2026-12-29T02:03:40.694292+00:00",
+          "validUntil": "2026-12-29T14:03:40.694275+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d9de9ecc83a5432bbaad07e7c2da8583"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "634ba011b0504f8dae4fd676bf87fac1",
+      "title": "《同上一堂课》 20200918 人教版三年级数学《分米的认识》 刘鹏（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/634ba011b0504f8dae4fd676bf87fac1/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2779,
+          "checkedAt": "2026-12-29T02:03:40.559990+00:00",
+          "validUntil": "2026-12-29T14:03:40.559976+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "634ba011b0504f8dae4fd676bf87fac1"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "c7247cfbebfc4687babb8b748655db13",
+      "title": "《同上一堂课》 20200921 人教版三年级数学《千米的认识》（第1课时） 杜星（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c7247cfbebfc4687babb8b748655db13/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2861,
+          "checkedAt": "2026-12-29T02:03:40.776105+00:00",
+          "validUntil": "2026-12-29T14:03:40.776091+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c7247cfbebfc4687babb8b748655db13"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "586c5b5f1f224250b2d7501a7a0cd48b",
+      "title": "《同上一堂课》 20200922 人教版三年级数学《千米的认识》（第2课时） 刘卉（北京市西城区展览路第一小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/586c5b5f1f224250b2d7501a7a0cd48b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2786,
+          "checkedAt": "2026-12-29T02:03:43.279290+00:00",
+          "validUntil": "2026-12-29T14:03:43.279277+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "586c5b5f1f224250b2d7501a7a0cd48b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6f5c4606318141dd9b48c7b1a56fa339",
+      "title": "《同上一堂课》 20200924 人教版三年级数学《吨的认识》（第1课时） 周莹（北京市西城区西单小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6f5c4606318141dd9b48c7b1a56fa339/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2710,
+          "checkedAt": "2026-12-29T02:03:43.360240+00:00",
+          "validUntil": "2026-12-29T14:03:43.360223+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6f5c4606318141dd9b48c7b1a56fa339"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

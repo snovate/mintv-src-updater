@@ -1,0 +1,96 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "3887d7b9-502d-9d1e-0772-f8f0d8def2a7",
+      "title": "1 奥林匹克圣火传友谊",
+      "unit": "第一单元 体育文化与体育精神 / 1 奥林匹克圣火传友谊",
+      "chapterIds": [
+        "71b3edca-04de-49f7-bbd2-06bafceb94dc",
+        "36d4cba8-baf0-40fe-aff1-114551b85e7a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "deaa4cf7-a4f1-c4ed-e061-c4f1178d4fda",
+      "title": "2 迎难而上我最棒",
+      "unit": "第一单元 体育文化与体育精神 / 2 迎难而上我最棒",
+      "chapterIds": [
+        "71b3edca-04de-49f7-bbd2-06bafceb94dc",
+        "86dcb5ab-a0e6-4097-9567-0d893bd290a3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "36d4cba8-baf0-40fe-aff1-114551b85e7a",
+      "title": "1 奥林匹克圣火传友谊",
+      "path": "第一单元 体育文化与体育精神 / 1 奥林匹克圣火传友谊"
+    },
+    {
+      "id": "86dcb5ab-a0e6-4097-9567-0d893bd290a3",
+      "title": "2 迎难而上我最棒",
+      "path": "第一单元 体育文化与体育精神 / 2 迎难而上我最棒"
+    },
+    {
+      "id": "9d74b39f-9ce6-497b-9002-42ae3aabec07",
+      "title": "3 团结协作力量大",
+      "path": "第一单元 体育文化与体育精神 / 3 团结协作力量大"
+    },
+    {
+      "id": "f0bd2cb6-31c0-4262-b13f-9ba83ccb008f",
+      "title": "4 体育锻炼讲科学",
+      "path": "第二单元 健康行为与生活方式 / 4 体育锻炼讲科学"
+    },
+    {
+      "id": "ac17dd2d-3c0c-41b7-b93d-8ec35d4929ee",
+      "title": "5 规律作息好习惯",
+      "path": "第二单元 健康行为与生活方式 / 5 规律作息好习惯"
+    },
+    {
+      "id": "9c1d5ba1-fb91-44d8-8938-979e2f2822c3",
+      "title": "6 近视了怎么办",
+      "path": "第二单元 健康行为与生活方式 / 6 近视了怎么办"
+    },
+    {
+      "id": "811e9eca-db60-44a3-bdd3-e1ef353c2b12",
+      "title": "7 远离烟草危害",
+      "path": "第二单元 健康行为与生活方式 / 7 远离烟草危害"
+    },
+    {
+      "id": "b1ce9b79-e32f-43f1-b855-10f493d4d542",
+      "title": "8 青春期变化早知道",
+      "path": "第三单元 生长发育与心理健康 / 8 青春期变化早知道"
+    },
+    {
+      "id": "8f1d96e0-41ab-4aa5-b6ef-64eaddebe6ab",
+      "title": "9 学会处理扭伤和挫伤",
+      "path": "第四单元 疾病预防与安全应急 / 9 学会处理扭伤和挫伤"
+    },
+    {
+      "id": "de033f08-750f-4d26-b0f5-dc3fed82a2ef",
+      "title": "10 冻伤的预防与处理",
+      "path": "第四单元 疾病预防与安全应急 / 10 冻伤的预防与处理"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ea1ea6be-ebd4-4713-850c-6d82dc0b5a0f.json"
+}

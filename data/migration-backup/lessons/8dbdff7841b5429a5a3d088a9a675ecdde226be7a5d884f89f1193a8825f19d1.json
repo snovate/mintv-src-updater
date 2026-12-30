@@ -1,0 +1,167 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ae525fd9a4c64ecc9207c23fb85414da",
+      "title": "《同上一堂课》 20200901 小学三年级 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDEpPFCAFwCySRlxBORZeni200901.shtml",
+      "publishedAt": "2020-09-01 16:46:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ae525fd9a4c64ecc9207c23fb85414da/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3474,
+          "checkedAt": "2026-12-29T21:45:26.382561+00:00",
+          "validUntil": "2026-12-30T09:45:26.382545+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ae525fd9a4c64ecc9207c23fb85414da"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "19ab436c9a314568994a8d3d2483709c",
+      "title": "《同上一堂课》 20200902 小学三年级 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEJ6hpFuoFQkh24kmf7LB4200902.shtml",
+      "publishedAt": "2020-09-02 12:04:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/19ab436c9a314568994a8d3d2483709c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3418,
+          "checkedAt": "2026-12-29T21:45:26.329518+00:00",
+          "validUntil": "2026-12-30T09:45:26.329501+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "19ab436c9a314568994a8d3d2483709c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23c4a4d140c145c1b8941581bf22ea51",
+      "title": "《同上一堂课》 20200903 小学三年级 语文 薛晨（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/03/VIDEooafsfX7Ru2FZgpkhWSz200903.shtml",
+      "publishedAt": "2020-09-03 14:09:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/23c4a4d140c145c1b8941581bf22ea51/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3406,
+          "checkedAt": "2026-12-29T21:45:26.315443+00:00",
+          "validUntil": "2026-12-30T09:45:26.315425+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "23c4a4d140c145c1b8941581bf22ea51"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "af272f833dff4a0189a346ba18a72c6e",
+      "title": "《同上一堂课》 20200908 三年级 语文 胡兰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDE7MPrUxTUjOIVw2yz2vmR200908.shtml",
+      "publishedAt": "2020-09-08 12:46:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/af272f833dff4a0189a346ba18a72c6e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3385,
+          "checkedAt": "2026-12-29T21:45:29.829611+00:00",
+          "validUntil": "2026-12-30T09:45:29.829593+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "af272f833dff4a0189a346ba18a72c6e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "fb1710cc58e34af5988b582d1be363cd",
+      "title": "《同上一堂课》 20200909 小学三年级 语文 于杰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/09/VIDE07nsj2Utm1hb8JowHaxy200909.shtml",
+      "publishedAt": "2020-09-09 11:40:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/fb1710cc58e34af5988b582d1be363cd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3442,
+          "checkedAt": "2026-12-29T21:45:29.902602+00:00",
+          "validUntil": "2026-12-30T09:45:29.902585+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "fb1710cc58e34af5988b582d1be363cd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

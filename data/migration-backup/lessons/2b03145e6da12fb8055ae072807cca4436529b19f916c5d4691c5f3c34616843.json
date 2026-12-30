@@ -1,0 +1,443 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "aad62a48-2f22-df92-3a9c-da5bc6901343",
+      "title": "主题3人口合理容量",
+      "unit": "第1单元 人口 / 主题3人口合理容量",
+      "chapterIds": [
+        "5bd292c7-af18-3b6c-b09e-66747a86be74",
+        "15f09f6c-1616-37b7-8c24-29c75883a174"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f89b047f-42b4-b26c-52a2-7f8aab37f83f",
+      "title": "第1单元人口分布复习指导",
+      "unit": "第1单元 人口 / 第1单元人口分布复习指导",
+      "chapterIds": [
+        "5bd292c7-af18-3b6c-b09e-66747a86be74",
+        "6ede796b-57e4-36bd-a633-f95107a38d96"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a2628add-c196-7ad7-fa9c-f7bacc5b2732",
+      "title": "第1单元人口分布习题讲解",
+      "unit": "第1单元 人口 / 第1单元人口分布习题讲解",
+      "chapterIds": [
+        "5bd292c7-af18-3b6c-b09e-66747a86be74",
+        "66e25583-24c6-3a58-98d5-b6b604ba3cc9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "adb5bf48-a2e5-ad81-d48b-1226cca98949",
+      "title": "第2单元城镇和乡村复习指导",
+      "unit": "第2单元 城镇和乡村 / 第2单元城镇和乡村复习指导",
+      "chapterIds": [
+        "089003ea-495b-305f-a8ec-4661aa01ac1b",
+        "e83f2e1b-e15f-386d-918c-1b4c96106993"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8d836fc3-837e-fd5a-5083-a32a7aeb3601",
+      "title": "主题8工业区位",
+      "unit": "第3单元 产业区位选择 / 主题8工业区位",
+      "chapterIds": [
+        "b31f6af5-4afb-3c83-aa67-046ddc112fa0",
+        "e571f93d-bc6a-3645-a798-b7df9a187be3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bb251571-eba5-fb15-b28d-95b6160ccb2e",
+      "title": "主题9服务业区位",
+      "unit": "第3单元 产业区位选择 / 主题9服务业区位",
+      "chapterIds": [
+        "b31f6af5-4afb-3c83-aa67-046ddc112fa0",
+        "34632372-66ff-3691-aabb-9a4e77346a02"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "66da2f2e-ea3f-69fd-0814-51b7e1b1bb83",
+      "title": "第3单元产业区位选择实践活动",
+      "unit": "第3单元 产业区位选择 / 第3单元产业区位选择实践活动",
+      "chapterIds": [
+        "b31f6af5-4afb-3c83-aa67-046ddc112fa0",
+        "56c9fe8a-deca-335a-adf8-d164e102a4c2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b7692533-1875-7f68-7aa1-5f65d8d347ed",
+      "title": "第3单元产业区位选择复习指导",
+      "unit": "第3单元 产业区位选择 / 第3单元产业区位选择复习指导",
+      "chapterIds": [
+        "b31f6af5-4afb-3c83-aa67-046ddc112fa0",
+        "76442a5c-d5cd-3078-9d73-0abffdc65f64"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "df25c3e0-605b-be3f-fd7e-1ce9041b2018",
+      "title": "主题11重大发展战略及其地理背景",
+      "unit": "第4单元 区域发展战略 / 主题11重大发展战略及其地理背景",
+      "chapterIds": [
+        "74980b3f-dcec-36b6-8132-d4a32b76248b",
+        "35871d24-440b-3856-939a-6fac27e658cd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "946506bc-4679-204a-3681-5130616a64fa",
+      "title": "主题12海洋权益与海洋发展战略",
+      "unit": "第4单元 区域发展战略 / 主题12海洋权益与海洋发展战略",
+      "chapterIds": [
+        "74980b3f-dcec-36b6-8132-d4a32b76248b",
+        "196423e6-ac8a-35d8-8c78-d9de3868fb6a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "33d5179d-a6be-37c6-0cc9-fc7d00466e78",
+      "title": "第4单元区域发展战略实践活动",
+      "unit": "第4单元 区域发展战略 / 第4单元区域发展战略实践活动",
+      "chapterIds": [
+        "74980b3f-dcec-36b6-8132-d4a32b76248b",
+        "ce28dcdd-51c7-3f6b-b57d-ea15b07e021f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d67243b5-9a30-6ae6-3706-04a4e8e53674",
+      "title": "主题13人类面临的主要环境问题",
+      "unit": "第5单元 环境问题与可持续发展 / 主题13人类面临的主要环境问题",
+      "chapterIds": [
+        "0b9b0b4f-c372-37cd-b325-8cfd1e9bd171",
+        "6ed00dbc-7dd6-37ce-9d63-d4a73e7c90e3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d99f66ec-5af3-169c-7cc7-7ece65afd8d4",
+      "title": "第5单元环境问题与可持续发展复习指导",
+      "unit": "第5单元 环境问题与可持续发展 / 第5单元环境问题与可持续发展复习指导",
+      "chapterIds": [
+        "0b9b0b4f-c372-37cd-b325-8cfd1e9bd171",
+        "e52e612b-b605-3bdb-90f7-f2fbbba84c8e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5be96598-3e99-bab8-7321-55827278aee6",
+      "title": "第5单元环境问题与可持续发展习题讲解",
+      "unit": "第5单元 环境问题与可持续发展 / 第5单元环境问题与可持续发展习题讲解",
+      "chapterIds": [
+        "0b9b0b4f-c372-37cd-b325-8cfd1e9bd171",
+        "e1337297-1568-3a69-9213-150fb166b477"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e57c026b-3a78-0ab7-dad5-abde28e578f9",
+      "title": "必修第二册复习",
+      "unit": "分册复习 / 必修第二册复习",
+      "chapterIds": [
+        "8e414f39-f2d3-3641-afd6-d9fc365a8c05",
+        "e1893af8-8ce2-3307-81c2-d6b0d674e513"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "df236e5e-970e-3cdb-a10f-be0956836f9b",
+      "title": "主题1人口分布",
+      "path": "第1单元 人口 / 主题1人口分布"
+    },
+    {
+      "id": "772cd1f3-8f73-3ec1-9fa4-3a3be5c073fd",
+      "title": "主题2人口迁移",
+      "path": "第1单元 人口 / 主题2人口迁移"
+    },
+    {
+      "id": "15f09f6c-1616-37b7-8c24-29c75883a174",
+      "title": "主题3人口合理容量",
+      "path": "第1单元 人口 / 主题3人口合理容量"
+    },
+    {
+      "id": "0955553c-1eca-3f99-b719-ba1be8b09d22",
+      "title": "第1单元人口分布实践活动",
+      "path": "第1单元 人口 / 第1单元人口分布实践活动"
+    },
+    {
+      "id": "6ede796b-57e4-36bd-a633-f95107a38d96",
+      "title": "第1单元人口分布复习指导",
+      "path": "第1单元 人口 / 第1单元人口分布复习指导"
+    },
+    {
+      "id": "66e25583-24c6-3a58-98d5-b6b604ba3cc9",
+      "title": "第1单元人口分布习题讲解",
+      "path": "第1单元 人口 / 第1单元人口分布习题讲解"
+    },
+    {
+      "id": "ab8fc187-48c7-3f4b-af30-7d0df9394f53",
+      "title": "主题4城乡空间",
+      "path": "第2单元 城镇和乡村 / 主题4城乡空间"
+    },
+    {
+      "id": "b2e32ae2-b710-3918-9f5c-e9968e8c8e2e",
+      "title": "主题5城乡景观与地域文化",
+      "path": "第2单元 城镇和乡村 / 主题5城乡景观与地域文化"
+    },
+    {
+      "id": "79160d42-bb13-38b3-9171-f50f766c9cf5",
+      "title": "主题6城镇化",
+      "path": "第2单元 城镇和乡村 / 主题6城镇化"
+    },
+    {
+      "id": "445cf11c-c053-3560-8b70-4d6f8d4e63e7",
+      "title": "第2单元城镇和乡村实践活动",
+      "path": "第2单元 城镇和乡村 / 第2单元城镇和乡村实践活动"
+    },
+    {
+      "id": "e83f2e1b-e15f-386d-918c-1b4c96106993",
+      "title": "第2单元城镇和乡村复习指导",
+      "path": "第2单元 城镇和乡村 / 第2单元城镇和乡村复习指导"
+    },
+    {
+      "id": "a8b0d9d9-e466-33b3-9d6e-bf8c61096848",
+      "title": "第2单元城镇和乡村习题讲解",
+      "path": "第2单元 城镇和乡村 / 第2单元城镇和乡村习题讲解"
+    },
+    {
+      "id": "68167d64-59eb-3217-a68b-6cea99e5ac00",
+      "title": "主题7农业区位",
+      "path": "第3单元 产业区位选择 / 主题7农业区位"
+    },
+    {
+      "id": "e571f93d-bc6a-3645-a798-b7df9a187be3",
+      "title": "主题8工业区位",
+      "path": "第3单元 产业区位选择 / 主题8工业区位"
+    },
+    {
+      "id": "34632372-66ff-3691-aabb-9a4e77346a02",
+      "title": "主题9服务业区位",
+      "path": "第3单元 产业区位选择 / 主题9服务业区位"
+    },
+    {
+      "id": "56c9fe8a-deca-335a-adf8-d164e102a4c2",
+      "title": "第3单元产业区位选择实践活动",
+      "path": "第3单元 产业区位选择 / 第3单元产业区位选择实践活动"
+    },
+    {
+      "id": "76442a5c-d5cd-3078-9d73-0abffdc65f64",
+      "title": "第3单元产业区位选择复习指导",
+      "path": "第3单元 产业区位选择 / 第3单元产业区位选择复习指导"
+    },
+    {
+      "id": "3b980d13-8c65-34fd-9b16-9fecbe3cba13",
+      "title": "第3单元产业区位选择习题讲解",
+      "path": "第3单元 产业区位选择 / 第3单元产业区位选择习题讲解"
+    },
+    {
+      "id": "a0651428-69bd-378e-b041-346b34fd52f6",
+      "title": "主题10交通运输与区域发展",
+      "path": "第4单元 区域发展战略 / 主题10交通运输与区域发展"
+    },
+    {
+      "id": "35871d24-440b-3856-939a-6fac27e658cd",
+      "title": "主题11重大发展战略及其地理背景",
+      "path": "第4单元 区域发展战略 / 主题11重大发展战略及其地理背景"
+    },
+    {
+      "id": "196423e6-ac8a-35d8-8c78-d9de3868fb6a",
+      "title": "主题12海洋权益与海洋发展战略",
+      "path": "第4单元 区域发展战略 / 主题12海洋权益与海洋发展战略"
+    },
+    {
+      "id": "ce28dcdd-51c7-3f6b-b57d-ea15b07e021f",
+      "title": "第4单元区域发展战略实践活动",
+      "path": "第4单元 区域发展战略 / 第4单元区域发展战略实践活动"
+    },
+    {
+      "id": "3254d23b-51e9-3dcc-a12a-f6fca0f8867f",
+      "title": "第4单元区域发展战略复习指导",
+      "path": "第4单元 区域发展战略 / 第4单元区域发展战略复习指导"
+    },
+    {
+      "id": "2e2b057f-7a75-3bc8-a2d0-32381eb1deb6",
+      "title": "第4单元区域发展战略习题讲解",
+      "path": "第4单元 区域发展战略 / 第4单元区域发展战略习题讲解"
+    },
+    {
+      "id": "6ed00dbc-7dd6-37ce-9d63-d4a73e7c90e3",
+      "title": "主题13人类面临的主要环境问题",
+      "path": "第5单元 环境问题与可持续发展 / 主题13人类面临的主要环境问题"
+    },
+    {
+      "id": "b21d3d8b-93a7-39c3-8762-3680f0470942",
+      "title": "主题14协调人地关系，走可持续发展之路",
+      "path": "第5单元 环境问题与可持续发展 / 主题14协调人地关系，走可持续发展之路"
+    },
+    {
+      "id": "2e5d9bbe-baff-3cce-bae6-c565c70316ee",
+      "title": "第5单元环境问题与可持续发展实践活动",
+      "path": "第5单元 环境问题与可持续发展 / 第5单元环境问题与可持续发展实践活动"
+    },
+    {
+      "id": "e52e612b-b605-3bdb-90f7-f2fbbba84c8e",
+      "title": "第5单元环境问题与可持续发展复习指导",
+      "path": "第5单元 环境问题与可持续发展 / 第5单元环境问题与可持续发展复习指导"
+    },
+    {
+      "id": "e1337297-1568-3a69-9213-150fb166b477",
+      "title": "第5单元环境问题与可持续发展习题讲解",
+      "path": "第5单元 环境问题与可持续发展 / 第5单元环境问题与可持续发展习题讲解"
+    },
+    {
+      "id": "e1893af8-8ce2-3307-81c2-d6b0d674e513",
+      "title": "必修第二册复习",
+      "path": "分册复习 / 必修第二册复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/8089719c-3f4b-3c28-80ae-702dbc8f1b96.json"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "862a0d63-3b4b-353f-46c2-8f6a915b4bed",
+      "title": "1.尝试使用插入排序法实现商品销量排序",
+      "unit": "第五单元  排序与查找 / 项目八 模拟实现商品排序——常用排序算法及其比较 / 1.尝试使用插入排序法实现商品销量排序",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 50,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "8c3bfa0c-5cb4-6462-a8f3-ad77a78ac417",
+      "title": "2.体验使用二分查找法查找商品",
+      "unit": "第五单元  排序与查找 / 项目九 实现查找指定商品——查找算法的应用及数据结构的选择 / 2.体验使用二分查找法查找商品",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 57,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "916f9e23-c3a4-f4a9-ed2b-bda433f290ce",
+      "title": "2.1 线性表结构及其实现",
+      "unit": "第2单元 线性表及其应用 / 2.1 线性表结构及其实现",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "e85755ab-d575-74a1-f8df-08c65bce1754",
+      "title": "3.1 迭代与递归",
+      "unit": "第3单元 数据的排序与查找 / 3.1 迭代与递归",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "3c2c21d6-0cb0-7da4-838c-ec944eb40632",
+      "title": "4.1 队列结构及其实现",
+      "unit": "第4单元 队列及其应用 / 4.1 队列结构及其实现",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

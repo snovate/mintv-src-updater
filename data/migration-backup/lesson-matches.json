@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-30T08:25:22.828979+00:00",
+  "mediaAssociations": [
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "43f0726d6c904e1899ddb78257cbb1a2"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "43f0726d6c904e1899ddb78257cbb1a2"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "5660d39b7a924dc6a6505718bad57367"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "5660d39b7a924dc6a6505718bad57367"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "76ec0f3bb2f742b7917894214a66f6b6"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "76ec0f3bb2f742b7917894214a66f6b6"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "a7fdf78eeeae4a1f8db9f1112a57f71d"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "a7fdf78eeeae4a1f8db9f1112a57f71d"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "ce6f380924c64dc4b038db66fedcf5e0"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "ce6f380924c64dc4b038db66fedcf5e0"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次",
+          "lesson": "e50a148f1a45483796b3a642c5960ebb"
+        },
+        {
+          "course": "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次",
+          "lesson": "e50a148f1a45483796b3a642c5960ebb"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-九年级-未标注册次",
+          "lesson": "eddcfc7aa793416f9875276d2ab93118"
+        },
+        {
+          "course": "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次",
+          "lesson": "eddcfc7aa793416f9875276d2ab93118"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    },
+    {
+      "basis": "identical-media-identity",
+      "members": [
+        {
+          "course": "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
+          "lesson": "e4681a808d4d4a808470f87544458528"
+        },
+        {
+          "course": "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次-人美版",
+          "lesson": "e4681a808d4d4a808470f87544458528"
+        }
+      ],
+      "claim": "same-media-not-textbook-equivalence"
+    }
+  ],
+  "reviewedAssociations": [],
+  "rejectedMappings": [],
+  "policy": "No inferred textbook adoption or title-only merge; media alternatives require reviewed evidence and fresh verification",
+  "mergedMediaReferences": 0
+}

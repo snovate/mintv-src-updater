@@ -1,0 +1,817 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "56a6d253acf046ff9452bc145d6e177c",
+      "title": "《同上一堂课·直播课堂》 20200219 小学四年级下 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/56a6d253acf046ff9452bc145d6e177c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3176,
+          "checkedAt": "2026-12-29T02:46:52.929114+00:00",
+          "validUntil": "2026-12-29T14:46:52.929097+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "56a6d253acf046ff9452bc145d6e177c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "58704685051245e2bd3531c5a9cb6f18",
+      "title": "《同上一堂课·直播课堂》 20200226 小学四年级下 英语 王靖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/58704685051245e2bd3531c5a9cb6f18/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3151,
+          "checkedAt": "2026-12-29T02:46:52.900490+00:00",
+          "validUntil": "2026-12-29T14:46:52.900469+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "58704685051245e2bd3531c5a9cb6f18"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "7b3a058de6d94d63a65b87f4628a1f92",
+      "title": "《同上一堂课·直播课堂》 20200304 小学四年级下 英语 王婧（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7b3a058de6d94d63a65b87f4628a1f92/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3161,
+          "checkedAt": "2026-12-29T02:46:52.916905+00:00",
+          "validUntil": "2026-12-29T14:46:52.916884+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7b3a058de6d94d63a65b87f4628a1f92"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "dfde2d188294472287667ad4594c114d",
+      "title": "《同上一堂课·直播课堂》 20200311 小学四年级下 英语 范敏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/dfde2d188294472287667ad4594c114d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3182,
+          "checkedAt": "2026-12-29T02:46:52.931909+00:00",
+          "validUntil": "2026-12-29T14:46:52.931901+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "dfde2d188294472287667ad4594c114d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6e2132f6b5e24070af7b1e589a07a3c2",
+      "title": "《同上一堂课·直播课堂》 20200320 小学四年级下 英语 王靖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6e2132f6b5e24070af7b1e589a07a3c2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4196,
+          "checkedAt": "2026-12-29T02:46:57.170300+00:00",
+          "validUntil": "2026-12-29T14:46:57.170285+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6e2132f6b5e24070af7b1e589a07a3c2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "349289a21ed34cd881c144bbb578d63e",
+      "title": "《同上一堂课·直播课堂》 20200326 小学四年级下 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/349289a21ed34cd881c144bbb578d63e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3529,
+          "checkedAt": "2026-12-29T02:46:56.523432+00:00",
+          "validUntil": "2026-12-29T14:46:56.523414+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "349289a21ed34cd881c144bbb578d63e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "39562eb5c2c44c3196b4d4b64eab670d",
+      "title": "《同上一堂课·直播课堂》 20200331 小学四年级下 英语 隋敏方（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/39562eb5c2c44c3196b4d4b64eab670d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3124,
+          "checkedAt": "2026-12-29T02:46:56.131925+00:00",
+          "validUntil": "2026-12-29T14:46:56.131911+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "39562eb5c2c44c3196b4d4b64eab670d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "0330a487302142eda2fc01c3f3a6fde2",
+      "title": "《同上一堂课·直播课堂》 20200408 小学四年级下 英语 满运欣（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0330a487302142eda2fc01c3f3a6fde2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3154,
+          "checkedAt": "2026-12-29T02:46:56.165660+00:00",
+          "validUntil": "2026-12-29T14:46:56.165644+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0330a487302142eda2fc01c3f3a6fde2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "351aa147eec14292822d1b3428364cff",
+      "title": "《同上一堂课·直播课堂》 20200414 小学四年级下 英语 王靖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/351aa147eec14292822d1b3428364cff/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3239,
+          "checkedAt": "2026-12-29T02:46:59.448671+00:00",
+          "validUntil": "2026-12-29T14:46:59.448655+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "351aa147eec14292822d1b3428364cff"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b140b7f6ec654d70b2c39235bc857ed4",
+      "title": "《同上一堂课·直播课堂》 20200423 小学四年级下 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b140b7f6ec654d70b2c39235bc857ed4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3232,
+          "checkedAt": "2026-12-29T02:46:59.478642+00:00",
+          "validUntil": "2026-12-29T14:46:59.478626+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b140b7f6ec654d70b2c39235bc857ed4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "e8c378705d804a37a38949c6d208033d",
+      "title": "《同上一堂课·直播课堂》 20200428 小学四年级下 英语 隋敏方（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e8c378705d804a37a38949c6d208033d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3552,
+          "checkedAt": "2026-12-29T02:47:00.154692+00:00",
+          "validUntil": "2026-12-29T14:47:00.154676+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e8c378705d804a37a38949c6d208033d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23ef7739b6aa4cdea245ad8f3da1dc26",
+      "title": "《同上一堂课·直播课堂》 20200508 小学四年级下 英语 王婧（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/23ef7739b6aa4cdea245ad8f3da1dc26/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3173,
+          "checkedAt": "2026-12-29T02:47:00.422898+00:00",
+          "validUntil": "2026-12-29T14:47:00.422881+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "23ef7739b6aa4cdea245ad8f3da1dc26"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "681b85019c9e4ea985160d1eefd401f9",
+      "title": "《同上一堂课·直播课堂》 20200514 小学四年级下 英语 孙钰莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/681b85019c9e4ea985160d1eefd401f9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3221,
+          "checkedAt": "2026-12-29T02:47:02.752636+00:00",
+          "validUntil": "2026-12-29T14:47:02.752619+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "681b85019c9e4ea985160d1eefd401f9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d7e0ff02fb4a4851ab583795c6b5b0f3",
+      "title": "《同上一堂课·直播课堂》 20200521 小学四年级下 英语 满运欣（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d7e0ff02fb4a4851ab583795c6b5b0f3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3131,
+          "checkedAt": "2026-12-29T02:47:02.691047+00:00",
+          "validUntil": "2026-12-29T14:47:02.691027+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d7e0ff02fb4a4851ab583795c6b5b0f3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4b645ceb98564f7e9c63b0e85b4d6fa4",
+      "title": "《同上一堂课·直播课堂》 20200527 小学四年级下 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4b645ceb98564f7e9c63b0e85b4d6fa4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3131,
+          "checkedAt": "2026-12-29T02:47:03.362477+00:00",
+          "validUntil": "2026-12-29T14:47:03.362461+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4b645ceb98564f7e9c63b0e85b4d6fa4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "93954665a4e74f3fa1ea651883dc4dfd",
+      "title": "《同上一堂课·直播课堂》 20200603 小学四年级下 英语 范敏（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/93954665a4e74f3fa1ea651883dc4dfd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3108,
+          "checkedAt": "2026-12-29T02:47:03.610073+00:00",
+          "validUntil": "2026-12-29T14:47:03.610057+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "93954665a4e74f3fa1ea651883dc4dfd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b62dc6713772493c854ed1dd87fb2844",
+      "title": "《同上一堂课·直播课堂》 20200610 小学四年级下 英语 赵若冰（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b62dc6713772493c854ed1dd87fb2844/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3181,
+          "checkedAt": "2026-12-29T02:47:05.952726+00:00",
+          "validUntil": "2026-12-29T14:47:05.952709+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b62dc6713772493c854ed1dd87fb2844"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5ebcc931356d41f78f6f1f875cd40fb8",
+      "title": "《同上一堂课·名师课堂》 20200701 小学四年级下册 英语 张宏光（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5ebcc931356d41f78f6f1f875cd40fb8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3126,
+          "checkedAt": "2026-12-29T02:47:05.957146+00:00",
+          "validUntil": "2026-12-29T14:47:05.957135+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5ebcc931356d41f78f6f1f875cd40fb8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ec498b35af2e4921bba153561fa421e2",
+      "title": "《同上一堂课·名师课堂》 20200706 小学四年级下册 英语 张婷婷（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ec498b35af2e4921bba153561fa421e2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3195,
+          "checkedAt": "2026-12-29T02:47:06.635798+00:00",
+          "validUntil": "2026-12-29T14:47:06.635782+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ec498b35af2e4921bba153561fa421e2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8f7eba4189e14b9d91b3698466ae56df",
+      "title": "《同上一堂课·名师课堂》 20200709 小学四年级下册 英语 李琳（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8f7eba4189e14b9d91b3698466ae56df/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4304,
+          "checkedAt": "2026-12-29T02:47:07.992754+00:00",
+          "validUntil": "2026-12-29T14:47:07.992737+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8f7eba4189e14b9d91b3698466ae56df"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "724e4126b9d248de8d7501cd696a212c",
+      "title": "《同上一堂课·名师课堂》 20200714 小学四年级下册 英语 李琳（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/724e4126b9d248de8d7501cd696a212c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3143,
+          "checkedAt": "2026-12-29T02:47:09.176471+00:00",
+          "validUntil": "2026-12-29T14:47:09.176454+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "724e4126b9d248de8d7501cd696a212c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "77e9defd02b146b09e16f8c1f0c8ff9a",
+      "title": "《同上一堂课·名师课堂》 20200717 小学四年级下册 英语 高佳（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/77e9defd02b146b09e16f8c1f0c8ff9a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3101,
+          "checkedAt": "2026-12-29T02:47:09.141464+00:00",
+          "validUntil": "2026-12-29T14:47:09.141443+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "77e9defd02b146b09e16f8c1f0c8ff9a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cfc5544b157a45239d3f5952e19ac4be",
+      "title": "《同上一堂课·名师课堂》 20200730 小学四年级下册 英语 闫晖（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cfc5544b157a45239d3f5952e19ac4be/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4523,
+          "checkedAt": "2026-12-29T02:47:11.240443+00:00",
+          "validUntil": "2026-12-29T14:47:11.240426+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cfc5544b157a45239d3f5952e19ac4be"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "b32c27dd5fd7488c9e6f748302b6d83a",
+      "title": "《同上一堂课·名师课堂》 20200807 小学四年级下册 英语 张婷婷（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b32c27dd5fd7488c9e6f748302b6d83a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3141,
+          "checkedAt": "2026-12-29T02:47:11.212795+00:00",
+          "validUntil": "2026-12-29T14:47:11.212777+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b32c27dd5fd7488c9e6f748302b6d83a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "eee93723c667465597e5c82c72b0f028",
+      "title": "《同上一堂课·名师课堂》 20200812 小学四年级下册 英语 马婧（史家教育集团）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/eee93723c667465597e5c82c72b0f028/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3125,
+          "checkedAt": "2026-12-29T02:47:12.350395+00:00",
+          "validUntil": "2026-12-29T14:47:12.350377+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "eee93723c667465597e5c82c72b0f028"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09a05f94a4384180a5079e1d77bc9f01",
+      "title": "《同上一堂课·名师课堂》 20200812 小学四年级下册 英语 高佳（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09a05f94a4384180a5079e1d77bc9f01/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3132,
+          "checkedAt": "2026-12-29T02:47:12.390716+00:00",
+          "validUntil": "2026-12-29T14:47:12.390700+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "09a05f94a4384180a5079e1d77bc9f01"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "56f194b71bc84b9e8195dad81ee72e97",
+      "title": "《同上一堂课·名师课堂》 20200820 小学四年级下册 英语 张帆（上海市黄浦区卢湾一中心小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/56f194b71bc84b9e8195dad81ee72e97/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3229,
+          "checkedAt": "2026-12-29T02:47:14.530867+00:00",
+          "validUntil": "2026-12-29T14:47:14.530850+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "56f194b71bc84b9e8195dad81ee72e97"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ae3f17588a204c3dbb5e78f6b8dc1d50",
+      "title": "《同上一堂课·名师课堂》 20200828 小学四年级下册 英语 徐继红（上海市黄浦区卢湾一中心小学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ae3f17588a204c3dbb5e78f6b8dc1d50/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3176,
+          "checkedAt": "2026-12-29T02:47:14.500320+00:00",
+          "validUntil": "2026-12-29T14:47:14.500300+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ae3f17588a204c3dbb5e78f6b8dc1d50"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

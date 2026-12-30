@@ -1,0 +1,127 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6d61bf2d-f238-a5ac-e47a-2970ee6229c9",
+      "title": "二、DNA是遗传物质",
+      "unit": "第一章 遗传信息主要编码在 DNA 分子上 / 第一节 DNA 是主要的遗传物质 / 二、DNA是遗传物质",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "dd9c2bdd-4dbf-0ac9-c24c-87b428cd8dcb",
+      "title": "二、DNA 分子具双螺旋结构",
+      "unit": "第一章 遗传信息主要编码在 DNA 分子上 / 第二节 DNA分子结构 / 二、DNA 分子具双螺旋结构",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "d267f79c-92a5-e3e0-747e-5040e41aea60",
+      "title": "一、DNA 分子的复制是半保留式的",
+      "unit": "第一章 遗传信息主要编码在 DNA 分子上 / 第三节 DNA分子的复制 / 一、DNA 分子的复制是半保留式的",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "ffebf5da-217e-5fc2-cba1-449a21b20ef5",
+      "title": "三、表观遗传现象",
+      "unit": "第一章 遗传信息主要编码在 DNA 分子上 / 第五节 基因与性状的关系 / 三、表观遗传现象",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 5,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "2aa4d532-2cfe-98c8-6d16-bfd34d2fccca",
+      "title": "一、精细胞的形成过程",
+      "unit": "第二章 有性生殖中的染色体变化 / 第一节 减数分裂产生染色体数量减半的生殖细胞 / 一、精细胞的形成过程",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 6,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "377b0b4b-3357-a12c-7be3-8e6b178bf70a",
+      "title": "二、卵细胞的形成过程",
+      "unit": "第二章 有性生殖中的染色体变化 / 第一节 减数分裂产生染色体数量减半的生殖细胞 / 二、卵细胞的形成过程",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "0ae56a9e-a3f9-3a82-5568-3c0858ecf735",
+      "title": "二、染色体数量变异对生物性状的影响",
+      "unit": "第四章 生物的可遗传变异 / 第二节 染色体变异 / 二、染色体数量变异对生物性状的影响",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 48,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "51e1e86a-45e8-033b-80a1-f45079b5f0d8",
+      "title": "一、遗传病概述",
+      "unit": "第四章 生物的可遗传变异 / 第三节 人类遗传病 / 一、遗传病概述",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 50,
+      "lessonOrder": 7,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    }
+  ]
+}

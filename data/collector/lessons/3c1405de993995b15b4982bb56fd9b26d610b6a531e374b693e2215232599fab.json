@@ -1,0 +1,34 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "eddcfc7aa793416f9875276d2ab93118",
+      "title": "《同上一堂课·直播课堂》 20200224 初三英语知识点串讲 朱晓琳（北京市第五中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/eddcfc7aa793416f9875276d2ab93118/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3913,
+          "checkedAt": "2026-12-28T08:57:32.938027+00:00",
+          "validUntil": "2026-12-28T20:57:32.938012+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "eddcfc7aa793416f9875276d2ab93118"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

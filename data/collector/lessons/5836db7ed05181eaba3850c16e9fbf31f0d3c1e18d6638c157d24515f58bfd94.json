@@ -1,0 +1,27 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "dadee941-49c9-7b70-d142-f5b1f404b55d",
+      "title": "知识链接",
+      "unit": "第四单元 物联网与“互联网+” / 项目十 体验“互联网+”应用——了解创新网络服务 / 知识链接",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 59,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

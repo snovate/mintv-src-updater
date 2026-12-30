@@ -1,0 +1,59 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a5e9e9f0479a424cbf3bb4f89832b800",
+      "title": "《同上一堂课》 20200213 中考精讲 数学 张钦（清华大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a5e9e9f0479a424cbf3bb4f89832b800/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3505,
+          "checkedAt": "2026-12-28T08:40:51.665130+00:00",
+          "validUntil": "2026-12-28T20:40:51.665117+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "68c2da16e2154ec4a91b418983287a20",
+      "title": "《同上一堂课》 20200214 中考精讲 数学 张钦（清华大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/68c2da16e2154ec4a91b418983287a20/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4585,
+          "checkedAt": "2026-12-28T08:40:56.351574+00:00",
+          "validUntil": "2026-12-28T20:40:56.351560+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

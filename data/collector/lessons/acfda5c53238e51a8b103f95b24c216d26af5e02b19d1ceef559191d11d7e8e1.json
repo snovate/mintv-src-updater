@@ -1,0 +1,364 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e70559dc-7606-c14f-c9e9-69e2ff2682ae",
+      "title": "第1课 大树的模样",
+      "unit": "第一单元 走进自然 / 第1课 大树的模样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e70559dc-7606-c14f-c9e9-69e2ff2682ae.json",
+      "publishedAt": "2026-06-03T18:29:01.218+0800",
+      "chapterIds": [
+        "a36bb46b-e96c-422b-983f-cb1fe0f3bab9",
+        "fd93b591-8dd8-4c93-bfa8-22ff386ff4fa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "372fe7ea-e497-d34b-e63c-876b44679bb3",
+      "title": "第3课 可爱的小鸟",
+      "unit": "第一单元 走进自然 / 第3课 可爱的小鸟",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/372fe7ea-e497-d34b-e63c-876b44679bb3.json",
+      "publishedAt": "2026-06-03T18:29:01.332+0800",
+      "chapterIds": [
+        "a36bb46b-e96c-422b-983f-cb1fe0f3bab9",
+        "ccfdf859-a5d5-4718-86d9-d2ac00bf1788"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ad40795-939b-c84f-85af-ba743d817644",
+      "title": "第4课 我家的窗帘",
+      "unit": "第二单元 我爱我家 / 第4课 我家的窗帘",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ad40795-939b-c84f-85af-ba743d817644.json",
+      "publishedAt": "2026-06-03T18:29:01.452+0800",
+      "chapterIds": [
+        "728ea36c-cf97-4d3b-8ecc-9352eedf4972",
+        "cd2cef33-b6e5-4fb9-8fc1-fc29132da879"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "33c56145-37bd-bce3-713a-351e8410f7af",
+      "title": "第1课 小蜗牛慢慢爬",
+      "unit": "第三单元 动物故事 / 第1课 小蜗牛慢慢爬",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/33c56145-37bd-bce3-713a-351e8410f7af.json",
+      "publishedAt": "2026-06-03T18:29:01.565+0800",
+      "chapterIds": [
+        "f3a85168-b3e0-4a7f-a4e5-8d7ae1d555b8",
+        "e328c678-006e-4c55-9ffe-96b933de0d9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f2bca334-a580-29b3-e911-81618e29d225",
+      "title": "第2课 动物回家",
+      "unit": "第三单元 动物故事 / 第2课 动物回家",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f2bca334-a580-29b3-e911-81618e29d225.json",
+      "publishedAt": "2026-06-03T18:29:01.687+0800",
+      "chapterIds": [
+        "f3a85168-b3e0-4a7f-a4e5-8d7ae1d555b8",
+        "43d2d3a8-e0f7-42e3-a39e-a6a42271b554"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0d50ab2b-97dc-82ff-f930-a9129f1ede39",
+      "title": "第3课 美猴王",
+      "unit": "第三单元 动物故事 / 第3课 美猴王",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0d50ab2b-97dc-82ff-f930-a9129f1ede39.json",
+      "publishedAt": "2026-11-06T16:01:43.143+0800",
+      "chapterIds": [
+        "f3a85168-b3e0-4a7f-a4e5-8d7ae1d555b8",
+        "f44ea841-3b55-4a40-a85b-85f1eafea57a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "953da41c-477d-251a-4682-9646b8519383",
+      "title": "第4课 地下王国",
+      "unit": "第三单元 动物故事 / 第4课 地下王国",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/953da41c-477d-251a-4682-9646b8519383.json",
+      "publishedAt": "2026-06-03T18:29:01.811+0800",
+      "chapterIds": [
+        "f3a85168-b3e0-4a7f-a4e5-8d7ae1d555b8",
+        "03ab9414-ef73-4606-af21-a65868ba500f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "10a9f04f-7dc8-1f46-6714-498cbd0ab276",
+      "title": "第2课 跳舞吧",
+      "unit": "第四单元 快乐的时光 / 第2课 跳舞吧",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/10a9f04f-7dc8-1f46-6714-498cbd0ab276.json",
+      "publishedAt": "2026-06-03T18:29:01.918+0800",
+      "chapterIds": [
+        "4d2876f0-235e-418c-af10-30460ba8f16e",
+        "21142184-10bc-44a9-8082-db942e07f656"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "160366f3-7b5e-50d5-b6ee-8a38ae6cf20d",
+      "title": "第4课 比赛开始了",
+      "unit": "第四单元 快乐的时光 / 第4课 比赛开始了",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/160366f3-7b5e-50d5-b6ee-8a38ae6cf20d.json",
+      "publishedAt": "2026-06-03T18:29:02.025+0800",
+      "chapterIds": [
+        "4d2876f0-235e-418c-af10-30460ba8f16e",
+        "840e8b6c-40be-4539-ba90-f2aaac5eea8a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b154f681-f511-c30f-6851-1b625210ccb8",
+      "title": "第5课 面具游戏",
+      "unit": "第四单元 快乐的时光 / 第5课 面具游戏",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b154f681-f511-c30f-6851-1b625210ccb8.json",
+      "publishedAt": "2026-06-03T18:29:02.198+0800",
+      "chapterIds": [
+        "4d2876f0-235e-418c-af10-30460ba8f16e",
+        "5953d22d-2f92-42b4-9384-9ea7cd467553"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "95cd0e4a-676b-7a11-6eee-abe46d71050f",
+      "title": "第2课 白天黑夜",
+      "unit": "第五单元 生活的变化 / 第2课 白天黑夜",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/95cd0e4a-676b-7a11-6eee-abe46d71050f.json",
+      "publishedAt": "2026-06-03T18:29:02.316+0800",
+      "chapterIds": [
+        "0cb8ae4d-2fb7-487f-8f5d-6d4c2178b743",
+        "0b738519-d990-4598-86a7-e65139efc850"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "fd93b591-8dd8-4c93-bfa8-22ff386ff4fa",
+      "title": "第1课 大树的模样",
+      "path": "第一单元 走进自然 / 第1课 大树的模样"
+    },
+    {
+      "id": "366774b7-0511-4307-a76d-caf3c28f2788",
+      "title": "第2课 花朵之美",
+      "path": "第一单元 走进自然 / 第2课 花朵之美"
+    },
+    {
+      "id": "ccfdf859-a5d5-4718-86d9-d2ac00bf1788",
+      "title": "第3课 可爱的小鸟",
+      "path": "第一单元 走进自然 / 第3课 可爱的小鸟"
+    },
+    {
+      "id": "4d6bd774-1f87-487e-9656-c8494302ddf6",
+      "title": "第4课 对称的鱼形",
+      "path": "第一单元 走进自然 / 第4课 对称的鱼形"
+    },
+    {
+      "id": "71e76a3b-c8d6-4fce-8b28-a571a835fa1d",
+      "title": "第5课 自然趣事",
+      "path": "第一单元 走进自然 / 第5课 自然趣事"
+    },
+    {
+      "id": "56ea4ef9-7306-477a-86e4-5425f0545f52",
+      "title": "第1课 送你一束花",
+      "path": "第二单元 我爱我家 / 第1课 送你一束花"
+    },
+    {
+      "id": "6af7375f-3215-47eb-b018-6a031f2caa75",
+      "title": "第2课 小小挂饰",
+      "path": "第二单元 我爱我家 / 第2课 小小挂饰"
+    },
+    {
+      "id": "63b76ed8-1d12-437f-9435-22e769798fa8",
+      "title": "第3课 打扮相框",
+      "path": "第二单元 我爱我家 / 第3课 打扮相框"
+    },
+    {
+      "id": "cd2cef33-b6e5-4fb9-8fc1-fc29132da879",
+      "title": "第4课 我家的窗帘",
+      "path": "第二单元 我爱我家 / 第4课 我家的窗帘"
+    },
+    {
+      "id": "b78eb603-60af-439c-b95e-1f6f501a9c62",
+      "title": "第5课 我的小世界",
+      "path": "第二单元 我爱我家 / 第5课 我的小世界"
+    },
+    {
+      "id": "e328c678-006e-4c55-9ffe-96b933de0d9c",
+      "title": "第1课 小蜗牛慢慢爬",
+      "path": "第三单元 动物故事 / 第1课 小蜗牛慢慢爬"
+    },
+    {
+      "id": "43d2d3a8-e0f7-42e3-a39e-a6a42271b554",
+      "title": "第2课 动物回家",
+      "path": "第三单元 动物故事 / 第2课 动物回家"
+    },
+    {
+      "id": "f44ea841-3b55-4a40-a85b-85f1eafea57a",
+      "title": "第3课 美猴王",
+      "path": "第三单元 动物故事 / 第3课 美猴王"
+    },
+    {
+      "id": "03ab9414-ef73-4606-af21-a65868ba500f",
+      "title": "第4课 地下王国",
+      "path": "第三单元 动物故事 / 第4课 地下王国"
+    },
+    {
+      "id": "64cd96d4-3b3b-4101-8144-70887a95f34b",
+      "title": "第5课 小小故事会",
+      "path": "第三单元 动物故事 / 第5课 小小故事会"
+    },
+    {
+      "id": "bd84aa3c-e889-47f0-aeb4-90bbbb556ccc",
+      "title": "第1课 生日蛋糕",
+      "path": "第四单元 快乐的时光 / 第1课 生日蛋糕"
+    },
+    {
+      "id": "21142184-10bc-44a9-8082-db942e07f656",
+      "title": "第2课 跳舞吧",
+      "path": "第四单元 快乐的时光 / 第2课 跳舞吧"
+    },
+    {
+      "id": "4936617f-ddda-41be-be58-a6df6886cae4",
+      "title": "第3课 杂技高手",
+      "path": "第四单元 快乐的时光 / 第3课 杂技高手"
+    },
+    {
+      "id": "840e8b6c-40be-4539-ba90-f2aaac5eea8a",
+      "title": "第4课 比赛开始了",
+      "path": "第四单元 快乐的时光 / 第4课 比赛开始了"
+    },
+    {
+      "id": "5953d22d-2f92-42b4-9384-9ea7cd467553",
+      "title": "第5课 面具游戏",
+      "path": "第四单元 快乐的时光 / 第5课 面具游戏"
+    },
+    {
+      "id": "28788ed1-ab57-462c-acf4-a6978ee54346",
+      "title": "第1课 软绵绵的云",
+      "path": "第五单元 生活的变化 / 第1课 软绵绵的云"
+    },
+    {
+      "id": "0b738519-d990-4598-86a7-e65139efc850",
+      "title": "第2课 白天黑夜",
+      "path": "第五单元 生活的变化 / 第2课 白天黑夜"
+    },
+    {
+      "id": "693ea571-6ed6-42a9-8b31-a42ebed5fc2d",
+      "title": "第3课 我长高了",
+      "path": "第五单元 生活的变化 / 第3课 我长高了"
+    },
+    {
+      "id": "3a632e61-7642-49f6-a5ab-3d3fc8ec139a",
+      "title": "第4课 换衣裳",
+      "path": "第五单元 生活的变化 / 第4课 换衣裳"
+    },
+    {
+      "id": "b075eb96-0417-4f48-b98f-7057d6d8480b",
+      "title": "第5课 手形添画",
+      "path": "第五单元 生活的变化 / 第5课 手形添画"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a5275a07-b570-4f67-858c-afca1e3ff9cb.json"
+}

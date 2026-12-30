@@ -1,0 +1,95 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "0b100f06-b711-f04b-76f4-dafaa328bd26",
+      "title": "1 体育运动助力精彩人生",
+      "unit": "第一单元 体育文化与体育精神 / 1 体育运动助力精彩人生",
+      "chapterIds": [
+        "fbfbc97b-7d3d-4c1c-8a50-37e9d119790d",
+        "52536ae6-7923-4977-aab0-d0c9d389a352"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "da416c85-1c8e-7221-2f90-72bf8750285b",
+      "title": "2 好视力护航职业发展",
+      "unit": "第二单元 健康行为与生活方式 / 2 好视力护航职业发展",
+      "chapterIds": [
+        "1bd0c330-f2fc-43b8-a762-a9ea44ae3f46",
+        "884d507d-d8b9-4813-80f0-5774bc21bed0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "919b06a1-c629-6d07-2041-734fdbfb7f0f",
+      "title": "3 知法守法 防毒拒毒",
+      "unit": "第二单元 健康行为与生活方式 / 3 知法守法  防毒拒毒",
+      "chapterIds": [
+        "1bd0c330-f2fc-43b8-a762-a9ea44ae3f46",
+        "7e3e7837-9090-4448-9c0b-5e21e9fde63e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "52536ae6-7923-4977-aab0-d0c9d389a352",
+      "title": "1 体育运动助力精彩人生",
+      "path": "第一单元 体育文化与体育精神 / 1 体育运动助力精彩人生"
+    },
+    {
+      "id": "884d507d-d8b9-4813-80f0-5774bc21bed0",
+      "title": "2 好视力护航职业发展",
+      "path": "第二单元 健康行为与生活方式 / 2 好视力护航职业发展"
+    },
+    {
+      "id": "7e3e7837-9090-4448-9c0b-5e21e9fde63e",
+      "title": "3 知法守法  防毒拒毒",
+      "path": "第二单元 健康行为与生活方式 / 3 知法守法  防毒拒毒"
+    },
+    {
+      "id": "3462c070-272e-46e2-a0a9-0f56a1604ecc",
+      "title": "4 主动管理情绪",
+      "path": "第三单元 心理健康与社会适应 / 4 主动管理情绪"
+    },
+    {
+      "id": "2cb699a1-d8e2-4759-896c-ad28f0e1b6c7",
+      "title": "5 空气污染与防护",
+      "path": "第四单元 疾病预防与安全应急 / 5 空气污染与防护"
+    },
+    {
+      "id": "0a8aa80a-7a1b-4d45-9c30-231771604a96",
+      "title": "6 认识突发公共卫生事件",
+      "path": "第四单元 疾病预防与安全应急 / 6 认识突发公共卫生事件"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/7699989d-370c-4042-abb5-90cbac1f19ab.json"
+}

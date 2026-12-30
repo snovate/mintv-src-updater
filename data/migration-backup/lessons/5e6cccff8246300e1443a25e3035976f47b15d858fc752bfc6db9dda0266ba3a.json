@@ -1,0 +1,92 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "1dea6e72cc9c41c099bb0dfa45f7b048",
+      "title": "《同上一堂课·直播课堂》 20200211 高三生物知识点串讲 杜军（中国人民大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1dea6e72cc9c41c099bb0dfa45f7b048/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3588,
+          "checkedAt": "2026-12-29T02:54:14.823934+00:00",
+          "validUntil": "2026-12-29T14:54:14.823916+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1dea6e72cc9c41c099bb0dfa45f7b048"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "01ef89b6fc51404dbc443fb9957897dd",
+      "title": "《同上一堂课·直播课堂》 20200217 高三生物知识点串讲 杜军（中国人民大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/01ef89b6fc51404dbc443fb9957897dd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3518,
+          "checkedAt": "2026-12-29T02:54:14.753956+00:00",
+          "validUntil": "2026-12-29T14:54:14.753939+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "01ef89b6fc51404dbc443fb9957897dd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "cc00ace8a5244bafb431fc99cc5580e9",
+      "title": "《同上一堂课·直播课堂》 20200221 高三生物知识点串讲 杜军（中国人民大学附属中学）",
+      "unit": "同上一堂课",
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/cc00ace8a5244bafb431fc99cc5580e9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3703,
+          "checkedAt": "2026-12-29T02:54:14.936891+00:00",
+          "validUntil": "2026-12-29T14:54:14.936873+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "cc00ace8a5244bafb431fc99cc5580e9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ]
+}

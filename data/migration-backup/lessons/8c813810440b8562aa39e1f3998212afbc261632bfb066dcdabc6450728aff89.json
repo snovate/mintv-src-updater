@@ -1,0 +1,88 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "fd89e98b-d427-ceb5-e6aa-547c338f9813",
+      "title": "1.分析公交IC卡收费系统的功能和整体结构",
+      "unit": "第一单元 走进“全新”信息社会 / 项目二 “走进”公交 IC 卡收费系统——初识信息系统 / 1.分析公交IC卡收费系统的功能和整体结构",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "a3e706c2-e683-c7ae-5273-a23d6c0f3918",
+      "title": "2.探究公交IC卡收费系统的组成要素",
+      "unit": "第一单元 走进“全新”信息社会 / 项目二 “走进”公交 IC 卡收费系统——初识信息系统 / 2.探究公交IC卡收费系统的组成要素",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "977e4ed4-3861-a700-2748-7c24ee4d4232",
+      "title": "2.规划数字家庭系统网络",
+      "unit": "第三单元 信息系统的网络 / 项目五 规划并连接数字家庭系统的网络——组建小型信息系统网络（一） / 2.规划数字家庭系统网络",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "1f7ed3a2-8796-c797-bbec-ebdc64507bb1",
+      "title": "1.规划IP地址",
+      "unit": "第三单元 信息系统的网络 / 项目六 配置并测试数字家庭系统网络——组建小型信息系统网络（二） / 1.规划IP地址",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "199bac3f-a117-83d8-6944-25ba116b2c80",
+      "title": "1.探索智能花卉养护系统的工作过程",
+      "unit": "第三单元 信息系统的网络 / 项目七 探究智能花卉养护系统——了解物联网 / 1.探索智能花卉养护系统的工作过程",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    }
+  ]
+}

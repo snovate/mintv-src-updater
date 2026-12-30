@@ -1,0 +1,83 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "080313c9-4421-b893-b6b5-899bbfefa7f9",
+      "title": "机械传动及机械臂的设计与制作",
+      "unit": "第二章 让机器人动起来",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "4c703d5d-7c91-b85f-327d-8c3be332d79b",
+      "title": "一、探析机械传动（一）",
+      "unit": "第二章 让机器人动起来 / 一、探析机械传动（一）",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "ffe2e7b6-4388-2b43-829c-3d6a02f92152",
+      "title": "二、探析机械传动（二）",
+      "unit": "第二章 让机器人动起来 / 二、探析机械传动（二）",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "0971616c-05ed-377e-138f-c2ee65269568",
+      "title": "传感器及机器人循线设计与制作",
+      "unit": "第三章 让机器人聪明起来",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 1,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "9508f6af-f04f-2183-4beb-9d44a9aeb884",
+      "title": "设计制作具有分拣、巡线、倒水功能的机器人",
+      "unit": "第四章 设计制作服务机器人",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "40ed3cea-e91d-35cf-29dc-6e843cf4954e",
+      "title": "一、设计制作分拣搬运机器人",
+      "unit": "第四章 设计制作服务机器人 / 一、设计制作分拣搬运机器人",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 5,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    }
+  ]
+}

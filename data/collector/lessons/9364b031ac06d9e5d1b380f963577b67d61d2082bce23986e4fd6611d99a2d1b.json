@@ -1,0 +1,127 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "f416d394-58e8-bf9e-1ee5-354bee8d53b2",
+      "title": "1.2 人工智能的起源和发展",
+      "unit": "第1单元 初识人工智能 / 1.2 人工智能的起源和发展",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 4,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "bf0d3053-5caf-555e-55df-f5d58832cc7e",
+      "title": "2.2 知识的状态-过程表示",
+      "unit": "第2单元 知识表示及其应用 / 2.2 知识的状态-过程表示",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 5,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "4f3e3174-097a-073b-b5da-54f38b0a68f0",
+      "title": "3.2 机器学习的原理、分类与内涵",
+      "unit": "第3单元 机器学习与深度学习 / 3.2 机器学习的原理、分类与内涵",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 0,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "60cc39e3-21f3-eafc-d390-aa1025d33f7c",
+      "title": "4.1 体验人工智能开放平台",
+      "unit": "第4单元 体验人工智能应用 / 4.1 体验人工智能开放平台",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 6,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "52299f71-3e82-1041-1bc0-c8e08639ac07",
+      "title": "4.2 体验中文文本挖掘",
+      "unit": "第4单元 体验人工智能应用 / 4.2 体验中文文本挖掘",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 2,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "10a8152f-9c50-8ad8-072f-f4e350bb9597",
+      "title": "4.2 体验中文文本挖掘",
+      "unit": "第4单元 体验人工智能应用 / 4.2 体验中文文本挖掘",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 3,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "d7d0a51c-9a5f-561a-fd9f-69d0a1362be0",
+      "title": "4.3 字符识别及其应用",
+      "unit": "第4单元 体验人工智能应用 / 4.3 字符识别及其应用",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 7,
+      "diagnosticCode": "no-public-media",
+      "candidateCount": 0,
+      "probeErrors": [],
+      "reason": "No verified public media"
+    },
+    {
+      "id": "30afebfb-763f-2601-831f-1c98c36c8657",
+      "title": "4.4 人脸识别及其应用",
+      "unit": "第4单元 体验人工智能应用 / 4.4 人脸识别及其应用",
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 1,
+      "diagnosticCode": "access-restricted",
+      "candidateCount": 8,
+      "probeErrors": [
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized",
+        "HTTP Error 401: Unauthorized"
+      ],
+      "reason": "HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized; HTTP Error 401: Unauthorized"
+    }
+  ]
+}

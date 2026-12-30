@@ -1,0 +1,188 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a60e949c-41a9-6892-c88d-64c458bafd87",
+      "title": "画中有话：最可爱的人",
+      "unit": "新学期  第1课 / 画中有话：最可爱的人",
+      "chapterIds": [
+        "2732369c-99d3-4990-aba4-177eaeb3c99b",
+        "42f079cc-3d85-4a07-b5e6-ef054cd0fbb3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4ea3bd69-657b-72dd-352e-67a2bec13849",
+      "title": "第7课 创想候车亭",
+      "unit": "第二单元 创意新驿站 / 第7课 创想候车亭",
+      "chapterIds": [
+        "7faad348-489a-4aae-94c9-d62bd05fd0a6",
+        "a4051606-5fe2-4f8e-8d2e-35facf5ef995"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8c769849-e612-51b5-59d7-170e5147e682",
+      "title": "第9课 一桥飞架连天堑",
+      "unit": "第三单元 天堑变通途 / 第9课 一桥飞架连天堑",
+      "chapterIds": [
+        "a3b73875-3ccb-4eaf-9807-f9dd070f0364",
+        "e81e95d3-3e08-4437-95ec-4f67351679ad"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "eca51df4-63a0-02b6-b70f-ea00864dd544",
+      "title": "第12课 鱼纹话吉祥",
+      "unit": "第五单元 象形会意传文脉——鱼 / 第12课 鱼纹话吉祥",
+      "chapterIds": [
+        "e6231c2c-ecab-473f-93c2-143520db43a6",
+        "7607b7b4-656d-4196-9f3c-ba0cd37f54f6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5bdf0c39-9946-7647-ee11-3df9c4fd826b",
+      "title": "第15课 白描人物摹神韵",
+      "unit": "第六单元 笔墨丹青寄我心 / 第15课 白描人物摹神韵",
+      "chapterIds": [
+        "6b6ddd4c-8d05-4fa4-a219-283410a61c30",
+        "c9e263a3-fa17-49e3-bace-c2d45f03829d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "42f079cc-3d85-4a07-b5e6-ef054cd0fbb3",
+      "title": "画中有话：最可爱的人",
+      "path": "新学期  第1课 / 画中有话：最可爱的人"
+    },
+    {
+      "id": "d817d2c1-1f18-48c4-8be3-6156013f605d",
+      "title": "第2课 制茶具明茶礼",
+      "path": "第一单元“礼”行天下 / 第2课 制茶具明茶礼"
+    },
+    {
+      "id": "f35c3cdb-e323-4f93-804f-00c1ef36d698",
+      "title": "第3课 赏服饰知礼仪",
+      "path": "第一单元“礼”行天下 / 第3课 赏服饰知礼仪"
+    },
+    {
+      "id": "8de461c9-0a72-4bf2-ab62-b5607161393a",
+      "title": "第4课 品美食守礼节",
+      "path": "第一单元“礼”行天下 / 第4课 品美食守礼节"
+    },
+    {
+      "id": "dea5da5b-6ddb-4df2-badf-0f2beeef0007",
+      "title": "第5课“老字号”伴手礼",
+      "path": "第一单元“礼”行天下 / 第5课“老字号”伴手礼"
+    },
+    {
+      "id": "fe56804a-418b-40e2-b725-bcff17fcd260",
+      "title": "第6课 都市公共建筑",
+      "path": "第二单元 创意新驿站 / 第6课 都市公共建筑"
+    },
+    {
+      "id": "a4051606-5fe2-4f8e-8d2e-35facf5ef995",
+      "title": "第7课 创想候车亭",
+      "path": "第二单元 创意新驿站 / 第7课 创想候车亭"
+    },
+    {
+      "id": "f55f0d43-c67d-4e51-b506-56f713d13584",
+      "title": "第8课 日新月异通四方",
+      "path": "第三单元 天堑变通途 / 第8课 日新月异通四方"
+    },
+    {
+      "id": "e81e95d3-3e08-4437-95ec-4f67351679ad",
+      "title": "第9课 一桥飞架连天堑",
+      "path": "第三单元 天堑变通途 / 第9课 一桥飞架连天堑"
+    },
+    {
+      "id": "f7ab9a85-b431-443e-b7b5-55189ed96245",
+      "title": "第10课 天人合一古园林",
+      "path": "第四单元 经典永流传 / 第10课 天人合一古园林"
+    },
+    {
+      "id": "9ebc73fb-da6d-4eb7-af10-e3aa6179786e",
+      "title": "第11课 生态和谐新景观",
+      "path": "第四单元 经典永流传 / 第11课 生态和谐新景观"
+    },
+    {
+      "id": "7607b7b4-656d-4196-9f3c-ba0cd37f54f6",
+      "title": "第12课 鱼纹话吉祥",
+      "path": "第五单元 象形会意传文脉——鱼 / 第12课 鱼纹话吉祥"
+    },
+    {
+      "id": "ea6d1423-77e9-4899-a665-31ed3819f22e",
+      "title": "第13课 鱼意融生活",
+      "path": "第五单元 象形会意传文脉——鱼 / 第13课 鱼意融生活"
+    },
+    {
+      "id": "927f1966-2346-4cbb-9504-1893773f4a99",
+      "title": "第14课 鱼形启巧思",
+      "path": "第五单元 象形会意传文脉——鱼 / 第14课 鱼形启巧思"
+    },
+    {
+      "id": "c9e263a3-fa17-49e3-bace-c2d45f03829d",
+      "title": "第15课 白描人物摹神韵",
+      "path": "第六单元 笔墨丹青寄我心 / 第15课 白描人物摹神韵"
+    },
+    {
+      "id": "7ce3fd72-b47d-4966-92af-86fbfffbaa8f",
+      "title": "第16课 白描花卉妙笔生",
+      "path": "第六单元 笔墨丹青寄我心 / 第16课 白描花卉妙笔生"
+    },
+    {
+      "id": "103bd45c-925e-46be-830b-2e29bc08dae2",
+      "title": "第17课 松鹤延年笔随心",
+      "path": "第六单元 笔墨丹青寄我心 / 第17课 松鹤延年笔随心"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/64d4f25f-342a-43fc-86f0-cf87b22a0eb5.json"
+}
