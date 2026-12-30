@@ -5,6 +5,8 @@ import datetime as dt
 import json
 from pathlib import Path
 import re
+import time
+import urllib.error
 import urllib.parse
 
 from collect_textbooks import collect_book, BASE
@@ -17,7 +19,19 @@ def enumerate_books(transport=fetch):
         if parsed.scheme != "https" or parsed.hostname not in (
                 "s-file-1.ykt.cbern.com.cn", "s-file-2.ykt.cbern.com.cn"):
             raise ValueError("Unexpected textbook catalog host")
-        return json.loads(transport(url)[0])
+        last_error = None
+        for attempt in range(3):
+            try:
+                return json.loads(transport(url)[0])
+            except (OSError, TimeoutError, urllib.error.URLError,
+                    json.JSONDecodeError) as error:
+                if isinstance(error, urllib.error.HTTPError) and (
+                        error.code != 429 and error.code < 500):
+                    raise
+                last_error = error
+                if attempt < 2:
+                    time.sleep(attempt + 1)
+        raise last_error
     version = read(BASE + "/ndrs/national_lesson/teachingmaterials/version/data_version.json")
     urls = version["urls"]
     if isinstance(urls, str):

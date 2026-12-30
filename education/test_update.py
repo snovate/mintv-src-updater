@@ -133,6 +133,24 @@ class EducationTests(unittest.TestCase):
                                      collector=collector)["selected"], 0)
             self.assertEqual(len(calls), 1)
 
+    def test_textbook_catalog_read_retries_transient_timeout(self):
+        from textbook_task import enumerate_books, BASE
+        shard = BASE + "/catalog.json"
+        row = {"id": "00000000-0000-0000-0000-000000000001",
+               "title": "Book", "status": "ONLINE",
+               "tag_list": [{"tag_dimension_id": "zxxxd", "tag_name": "小学"}]}
+        calls = {}
+        def transport(url):
+            calls[url] = calls.get(url, 0) + 1
+            if calls[url] == 1:
+                raise TimeoutError("temporary timeout")
+            return json.dumps({"urls": [shard]} if url.endswith("data_version.json")
+                              else [row]).encode(), url, 1
+        with patch("textbook_task.time.sleep"):
+            books = enumerate_books(transport)
+        self.assertEqual(len(books), 1)
+        self.assertEqual(calls[shard], 2)
+
     def test_textbook_bundle_requires_all_shards_and_rejects_duplicate_resources(self):
         from record_textbook import record_bundle
         course = {**self.course(), "id": "smartedu:book"}
