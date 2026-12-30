@@ -1,0 +1,986 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b3a7e842-3a63-079f-cfb9-0c6d459c3115",
+      "title": "5.1从实际问题到方程",
+      "unit": "第5章 一元一次方程 / 5.1从实际问题到方程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b3a7e842-3a63-079f-cfb9-0c6d459c3115.json",
+      "publishedAt": "2026-04-07T09:32:10.164+0800",
+      "chapterIds": [
+        "58a7c03a-75a4-47bf-87ac-3e9f39a5cc1f",
+        "44426ec9-3502-498a-b649-febc9a441946"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "76a86316-9b26-589b-3d2c-ec6f1deb76de",
+      "title": "5.2.1等式的性质与方程的简单变形",
+      "unit": "第5章 一元一次方程 / 5.2解一元一次方程 / 1.等式的性质与方程的简单变形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/76a86316-9b26-589b-3d2c-ec6f1deb76de.json",
+      "publishedAt": "2026-07-06T13:18:24.914+0800",
+      "chapterIds": [
+        "58a7c03a-75a4-47bf-87ac-3e9f39a5cc1f",
+        "44d0ab47-17d3-402c-8006-3aa2364db495",
+        "ab615bd8-1696-4da4-9abc-40dfda1e1701"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f800a9ef-b7d3-5497-ec11-8b77b3006c90",
+      "title": "5.2.2解一元一次方程",
+      "unit": "第5章 一元一次方程 / 5.2解一元一次方程 / 2.解一元一次方程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f800a9ef-b7d3-5497-ec11-8b77b3006c90.json",
+      "publishedAt": "2026-02-04T09:56:09.108+0800",
+      "chapterIds": [
+        "58a7c03a-75a4-47bf-87ac-3e9f39a5cc1f",
+        "44d0ab47-17d3-402c-8006-3aa2364db495",
+        "3c37991d-c291-42b3-a494-ae12487535a1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b5ba70c0-634b-1aa9-b67c-f722f78648ee",
+      "title": "5.3实践与探索",
+      "unit": "第5章 一元一次方程 / 5.3实践与探索",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b5ba70c0-634b-1aa9-b67c-f722f78648ee.json",
+      "publishedAt": "2026-01-28T16:45:33.217+0800",
+      "chapterIds": [
+        "58a7c03a-75a4-47bf-87ac-3e9f39a5cc1f",
+        "380656fc-0c76-4404-a360-7485e93e8598"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cc1170e0-f470-751e-0147-a9b26142c28a",
+      "title": "小结与复习",
+      "unit": "第5章 一元一次方程 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cc1170e0-f470-751e-0147-a9b26142c28a.json",
+      "publishedAt": "2026-01-28T15:21:25.962+0800",
+      "chapterIds": [
+        "58a7c03a-75a4-47bf-87ac-3e9f39a5cc1f",
+        "9481aca2-53a4-4447-a4eb-33bc21101d3c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "16f849ee-a68b-fdf7-4973-a31a44b8cf2f",
+      "title": "6.1二元一次方程组和它的解",
+      "unit": "第6章 一次方程组 / 6.1二元一次方程组和它的解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/16f849ee-a68b-fdf7-4973-a31a44b8cf2f.json",
+      "publishedAt": "2026-01-28T16:45:33.681+0800",
+      "chapterIds": [
+        "1de9a221-63b8-4870-b29d-ecf8a227e44c",
+        "fe3be089-cd10-4682-87c4-cea031a6a464"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "299ae079-9549-dd52-fb0a-6f4a4b2d927b",
+      "title": "6.2二元一次方程组的解法",
+      "unit": "第6章 一次方程组 / 6.2二元一次方程组的解法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/299ae079-9549-dd52-fb0a-6f4a4b2d927b.json",
+      "publishedAt": "2026-01-28T16:45:34.176+0800",
+      "chapterIds": [
+        "1de9a221-63b8-4870-b29d-ecf8a227e44c",
+        "b5f94e63-6545-4964-a53a-a65aafd7bae3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "13d9dfe1-ba60-a1a6-bfd7-2c277fc9bc40",
+      "title": "*6.3三元一次方程组及其解法",
+      "unit": "第6章 一次方程组 / *6.3三元一次方程组及其解法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/13d9dfe1-ba60-a1a6-bfd7-2c277fc9bc40.json",
+      "publishedAt": "2026-01-28T16:45:34.676+0800",
+      "chapterIds": [
+        "1de9a221-63b8-4870-b29d-ecf8a227e44c",
+        "d66b9537-2817-4ab4-9b23-203f336545e1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7a83bb13-90f7-c58f-ff5a-38a75c492100",
+      "title": "6.4实践与探索",
+      "unit": "第6章 一次方程组 / 6.4实践与探索",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7a83bb13-90f7-c58f-ff5a-38a75c492100.json",
+      "publishedAt": "2026-01-28T16:45:35.173+0800",
+      "chapterIds": [
+        "1de9a221-63b8-4870-b29d-ecf8a227e44c",
+        "9c621e9d-11de-4f2f-9110-8daa1bb0a8dc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "80a888f1-cbf4-dff7-cc61-4dfd9af9fdee",
+      "title": "小结与复习",
+      "unit": "第6章 一次方程组 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/80a888f1-cbf4-dff7-cc61-4dfd9af9fdee.json",
+      "publishedAt": "2026-01-28T16:45:36.210+0800",
+      "chapterIds": [
+        "1de9a221-63b8-4870-b29d-ecf8a227e44c",
+        "d28c0bd5-38ce-496d-b93a-063691b73f7c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "292538fc-3e89-1d98-7bac-6581b683ee63",
+      "title": "7.1.1不等式",
+      "unit": "第7章 一元一次不等式 / 7.1认识不等式 / 1.不等式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/292538fc-3e89-1d98-7bac-6581b683ee63.json",
+      "publishedAt": "2026-01-21T23:39:33.835+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "f30ac306-c8be-4e8d-ab41-8cf86322dd82",
+        "88015a29-5c18-47c8-977b-dc8f8f21d81c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e505ad67-85a8-5772-4d14-ac93864daf28",
+      "title": "7.1.2不等式的解集",
+      "unit": "第7章 一元一次不等式 / 7.1认识不等式 / 2.不等式的解集",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e505ad67-85a8-5772-4d14-ac93864daf28.json",
+      "publishedAt": "2026-01-28T16:45:36.750+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "f30ac306-c8be-4e8d-ab41-8cf86322dd82",
+        "1bf9faa5-fa03-4508-aa4a-0154cdb72bb6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fc211381-593d-c7bf-8d1e-f3f3075c0232",
+      "title": "7.2不等式的基本性质",
+      "unit": "第7章 一元一次不等式 / 7.2不等式的基本性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fc211381-593d-c7bf-8d1e-f3f3075c0232.json",
+      "publishedAt": "2026-01-28T16:29:35.295+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "19c23e0f-399e-42c4-a44d-cfa0756c289d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "85911589-513a-524a-6558-6d04e828ebd4",
+      "title": "7.3解一元一次不等式",
+      "unit": "第7章 一元一次不等式 / 7.3解一元一次不等式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/85911589-513a-524a-6558-6d04e828ebd4.json",
+      "publishedAt": "2026-01-28T16:29:35.795+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "115312d8-325e-4e85-8039-d668e3d546c0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "576a8c05-5352-d674-eaaf-537118790692",
+      "title": "7.4解一元一次不等式组",
+      "unit": "第7章 一元一次不等式 / 7.4解一元一次不等式组",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/576a8c05-5352-d674-eaaf-537118790692.json",
+      "publishedAt": "2026-01-21T23:39:33.810+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "066025ac-5ad1-45f0-87fa-a5f7b157cb79"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "419647ea-382d-e2fe-4916-79a49cf7e8d8",
+      "title": "小结与复习",
+      "unit": "第7章 一元一次不等式 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/419647ea-382d-e2fe-4916-79a49cf7e8d8.json",
+      "publishedAt": "2026-01-21T23:39:33.366+0800",
+      "chapterIds": [
+        "980e40fe-e2d9-47c4-a185-7c8268c1f8f5",
+        "22ab8e1f-4a60-4dcf-becb-9dd5fe246f76"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "624c9daa-9426-a2f8-48ee-3caef1c6d0cf",
+      "title": "8.1.1.认识三角形",
+      "unit": "第8章 三角形 / 8.1与三角形有关的边和角 / 1.认识三角形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/624c9daa-9426-a2f8-48ee-3caef1c6d0cf.json",
+      "publishedAt": "2026-01-21T23:39:33.805+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "dbff219c-6a8e-4956-9290-06b7dbf57ecc",
+        "4e3bebdc-3b3c-4bc7-859d-1a1b4bf27d39"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "00e68a5a-23f9-5045-f875-ea389a5a838b",
+      "title": "8.1.2.三角形的内角和与外角和",
+      "unit": "第8章 三角形 / 8.1与三角形有关的边和角 / 2.三角形的内角和与外角和",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/00e68a5a-23f9-5045-f875-ea389a5a838b.json",
+      "publishedAt": "2026-01-21T23:39:33.796+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "dbff219c-6a8e-4956-9290-06b7dbf57ecc",
+        "8a40d5be-93c2-442b-8c9a-771d6db30eb8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "58c79682-3fb5-6c1e-4701-8d6fd9e1aacb",
+      "title": "8.1.3.三角形的三边关系",
+      "unit": "第8章 三角形 / 8.1与三角形有关的边和角 / 3.三角形的三边关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/58c79682-3fb5-6c1e-4701-8d6fd9e1aacb.json",
+      "publishedAt": "2026-01-21T23:39:33.802+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "dbff219c-6a8e-4956-9290-06b7dbf57ecc",
+        "f7c88af4-db96-44a1-909e-35fb13a499a3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8a616198-4de2-c143-6695-a08393835eb2",
+      "title": "8.2多边形的内角和与外角和",
+      "unit": "第8章 三角形 / 8.2多边形的内角和与外角和",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8a616198-4de2-c143-6695-a08393835eb2.json",
+      "publishedAt": "2026-01-21T23:39:33.723+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "7e84949d-6aa9-48a7-b57c-92cb651db096"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "32030ee1-1738-6997-530a-b71e329fc841",
+      "title": "8.3.1.用相同的正多边形",
+      "unit": "第8章 三角形 / 8.3用正多边形铺设地面 / 1.用相同的正多边形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/32030ee1-1738-6997-530a-b71e329fc841.json",
+      "publishedAt": "2026-01-21T23:39:33.685+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "c5467e90-66f0-4d51-98fb-b90e1635dfd7",
+        "b0dddd15-0b28-464e-a3db-12652dbd5d0b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d7c1e8b3-b9ff-2fea-0862-352942029c25",
+      "title": "8.3.2.用多种正多边形",
+      "unit": "第8章 三角形 / 8.3用正多边形铺设地面 / 2.用多种正多边形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d7c1e8b3-b9ff-2fea-0862-352942029c25.json",
+      "publishedAt": "2026-01-21T23:39:33.687+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "c5467e90-66f0-4d51-98fb-b90e1635dfd7",
+        "4a8fb563-f3db-4204-8d1a-ccc702e6d6b0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d9058d60-d443-ab7b-53c2-2dd9944118f3",
+      "title": "小结与复习",
+      "unit": "第8章 三角形 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d9058d60-d443-ab7b-53c2-2dd9944118f3.json",
+      "publishedAt": "2026-01-28T16:29:36.263+0800",
+      "chapterIds": [
+        "f6eebbf3-190c-4040-8929-1eb705848cb1",
+        "5f0c3cf8-9666-4c07-acbe-4b45ed9eb85b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "df48a115-03bc-f2cc-25de-7f7d1cbe1d7f",
+      "title": "9.1.1生活中的轴对称",
+      "unit": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 1.生活中的轴对称",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/df48a115-03bc-f2cc-25de-7f7d1cbe1d7f.json",
+      "publishedAt": "2026-01-21T23:39:33.685+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "de545b00-782a-47d3-9d97-f13462a53a95",
+        "333bb3b8-bd09-4316-9131-fdddddac9a86"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "51f7545c-55c9-c8fc-9be2-810ab2254267",
+      "title": "9.1.2轴对称的再认识",
+      "unit": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 2.轴对称的再认识",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/51f7545c-55c9-c8fc-9be2-810ab2254267.json",
+      "publishedAt": "2026-01-28T16:45:37.295+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "de545b00-782a-47d3-9d97-f13462a53a95",
+        "3f66580f-035f-4a8c-9dd0-2261aa509186"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "69aac641-edfd-c945-df28-8aa2833c0d5f",
+      "title": "9.1.3作轴对称图形",
+      "unit": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 3.作轴对称图形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/69aac641-edfd-c945-df28-8aa2833c0d5f.json",
+      "publishedAt": "2026-01-28T16:29:37.181+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "de545b00-782a-47d3-9d97-f13462a53a95",
+        "61bf07a7-975e-4e25-90dc-c75f89098f25"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "390ca55f-2aa0-6973-aae7-bd361550907e",
+      "title": "9.1.4设计轴对称图案",
+      "unit": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 4.设计轴对称图案",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/390ca55f-2aa0-6973-aae7-bd361550907e.json",
+      "publishedAt": "2026-01-21T23:39:33.712+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "de545b00-782a-47d3-9d97-f13462a53a95",
+        "acbf0da0-55ec-428d-ae8f-31ab89589d3f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 36,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0a730d73-b850-f888-fd8b-1d14c3e37b7a",
+      "title": "9.2.1图形的平移",
+      "unit": "第9章 轴对称、平移与旋转 / 9.2平移 / 1.图形的平移",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0a730d73-b850-f888-fd8b-1d14c3e37b7a.json",
+      "publishedAt": "2026-01-28T16:45:37.835+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "3779af7b-6f8a-4eca-8a6f-53b86bbeb8f0",
+        "4ec45642-9ad5-45a5-b3da-0cc1b15d3fc0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f7e6a612-b622-c838-c14d-3e097ddd4d2f",
+      "title": "9.2.2平移的特征",
+      "unit": "第9章 轴对称、平移与旋转 / 9.2平移 / 2.平移的特征",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f7e6a612-b622-c838-c14d-3e097ddd4d2f.json",
+      "publishedAt": "2026-01-21T23:39:33.685+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "3779af7b-6f8a-4eca-8a6f-53b86bbeb8f0",
+        "c6f7a753-3162-449e-bea7-c52d81c07b8a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c3d00a3b-f755-b993-3f12-0d148a1ccf08",
+      "title": "9.3.1图形的旋转",
+      "unit": "第9章 轴对称、平移与旋转 / 9.3旋转 / 1.图形的旋转",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c3d00a3b-f755-b993-3f12-0d148a1ccf08.json",
+      "publishedAt": "2026-01-21T23:39:33.684+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "61446e60-bb49-4ea9-a083-8d2ef5cbc570",
+        "776f8052-0d51-4969-ae7f-98d948d2aefb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 41,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a762fe8e-d5cd-91ad-2424-c196887b1c68",
+      "title": "9.3.2旋转的特征",
+      "unit": "第9章 轴对称、平移与旋转 / 9.3旋转 / 2.旋转的特征",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a762fe8e-d5cd-91ad-2424-c196887b1c68.json",
+      "publishedAt": "2026-01-28T16:29:37.603+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "61446e60-bb49-4ea9-a083-8d2ef5cbc570",
+        "1a2b6f96-5dc4-44fe-aec6-8f0e75fd8b67"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "55b66e5a-24b2-de10-28d5-d6679ae110a1",
+      "title": "9.3.3旋转对称图形",
+      "unit": "第9章 轴对称、平移与旋转 / 9.3旋转 / 3.旋转对称图形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/55b66e5a-24b2-de10-28d5-d6679ae110a1.json",
+      "publishedAt": "2026-01-28T16:29:38.102+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "61446e60-bb49-4ea9-a083-8d2ef5cbc570",
+        "85acc54b-6638-4b49-b86a-9c22cd616710"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9e81305c-4bca-9a39-1cc2-88cbcf6afd6e",
+      "title": "9.4中心对称",
+      "unit": "第9章 轴对称、平移与旋转 / 9.4中心对称",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9e81305c-4bca-9a39-1cc2-88cbcf6afd6e.json",
+      "publishedAt": "2026-01-21T23:39:33.651+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "e8ad64ea-0348-4cb0-8035-2cbed68d5143"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 44,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "114d4a09-54dd-4443-39b7-07728895cef2",
+      "title": "9.5图形的全等",
+      "unit": "第9章 轴对称、平移与旋转 / 9.5图形的全等",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/114d4a09-54dd-4443-39b7-07728895cef2.json",
+      "publishedAt": "2026-01-28T15:21:26.871+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "40fd2859-455c-449e-a6fb-52384d9a2fd1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 45,
+      "lessonOrder": 33,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8e63902c-242d-09ce-8456-6589e3fc5632",
+      "title": "第9章轴对称、平移与旋转小结与复习",
+      "unit": "第9章 轴对称、平移与旋转 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8e63902c-242d-09ce-8456-6589e3fc5632.json",
+      "publishedAt": "2026-01-28T16:29:38.578+0800",
+      "chapterIds": [
+        "76fe8311-9bf9-473c-bdf5-3aa5f7dbcb5f",
+        "a2277783-0381-471b-a852-25173519e371"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 46,
+      "lessonOrder": 34,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b8916fd0-43ba-58cd-f378-e9d1cb80e823",
+      "title": "项目学习3体育比赛计分",
+      "unit": "项目学习3 体育比赛计分",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b8916fd0-43ba-58cd-f378-e9d1cb80e823.json",
+      "publishedAt": "2026-01-21T23:39:33.363+0800",
+      "chapterIds": [
+        "a58e60e1-366d-441d-b931-e72355be2470"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 47,
+      "lessonOrder": 35,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d7165371-320b-c27c-b233-c6acd51c8c5b",
+      "title": "项目学习4生活中的密铺",
+      "unit": "项目学习4 生活中的密铺",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d7165371-320b-c27c-b233-c6acd51c8c5b.json",
+      "publishedAt": "2026-01-28T16:29:39.030+0800",
+      "chapterIds": [
+        "4e2b6bdd-f254-45c7-9824-6df64556599b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 48,
+      "lessonOrder": 36,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "44426ec9-3502-498a-b649-febc9a441946",
+      "title": "5.1从实际问题到方程",
+      "path": "第5章 一元一次方程 / 5.1从实际问题到方程"
+    },
+    {
+      "id": "ab615bd8-1696-4da4-9abc-40dfda1e1701",
+      "title": "1.等式的性质与方程的简单变形",
+      "path": "第5章 一元一次方程 / 5.2解一元一次方程 / 1.等式的性质与方程的简单变形"
+    },
+    {
+      "id": "3c37991d-c291-42b3-a494-ae12487535a1",
+      "title": "2.解一元一次方程",
+      "path": "第5章 一元一次方程 / 5.2解一元一次方程 / 2.解一元一次方程"
+    },
+    {
+      "id": "380656fc-0c76-4404-a360-7485e93e8598",
+      "title": "5.3实践与探索",
+      "path": "第5章 一元一次方程 / 5.3实践与探索"
+    },
+    {
+      "id": "9481aca2-53a4-4447-a4eb-33bc21101d3c",
+      "title": "小结与复习",
+      "path": "第5章 一元一次方程 / 小结与复习"
+    },
+    {
+      "id": "fe3be089-cd10-4682-87c4-cea031a6a464",
+      "title": "6.1二元一次方程组和它的解",
+      "path": "第6章 一次方程组 / 6.1二元一次方程组和它的解"
+    },
+    {
+      "id": "b5f94e63-6545-4964-a53a-a65aafd7bae3",
+      "title": "6.2二元一次方程组的解法",
+      "path": "第6章 一次方程组 / 6.2二元一次方程组的解法"
+    },
+    {
+      "id": "d66b9537-2817-4ab4-9b23-203f336545e1",
+      "title": "*6.3三元一次方程组及其解法",
+      "path": "第6章 一次方程组 / *6.3三元一次方程组及其解法"
+    },
+    {
+      "id": "9c621e9d-11de-4f2f-9110-8daa1bb0a8dc",
+      "title": "6.4实践与探索",
+      "path": "第6章 一次方程组 / 6.4实践与探索"
+    },
+    {
+      "id": "d28c0bd5-38ce-496d-b93a-063691b73f7c",
+      "title": "小结与复习",
+      "path": "第6章 一次方程组 / 小结与复习"
+    },
+    {
+      "id": "88015a29-5c18-47c8-977b-dc8f8f21d81c",
+      "title": "1.不等式",
+      "path": "第7章 一元一次不等式 / 7.1认识不等式 / 1.不等式"
+    },
+    {
+      "id": "1bf9faa5-fa03-4508-aa4a-0154cdb72bb6",
+      "title": "2.不等式的解集",
+      "path": "第7章 一元一次不等式 / 7.1认识不等式 / 2.不等式的解集"
+    },
+    {
+      "id": "19c23e0f-399e-42c4-a44d-cfa0756c289d",
+      "title": "7.2不等式的基本性质",
+      "path": "第7章 一元一次不等式 / 7.2不等式的基本性质"
+    },
+    {
+      "id": "115312d8-325e-4e85-8039-d668e3d546c0",
+      "title": "7.3解一元一次不等式",
+      "path": "第7章 一元一次不等式 / 7.3解一元一次不等式"
+    },
+    {
+      "id": "066025ac-5ad1-45f0-87fa-a5f7b157cb79",
+      "title": "7.4解一元一次不等式组",
+      "path": "第7章 一元一次不等式 / 7.4解一元一次不等式组"
+    },
+    {
+      "id": "22ab8e1f-4a60-4dcf-becb-9dd5fe246f76",
+      "title": "小结与复习",
+      "path": "第7章 一元一次不等式 / 小结与复习"
+    },
+    {
+      "id": "4e3bebdc-3b3c-4bc7-859d-1a1b4bf27d39",
+      "title": "1.认识三角形",
+      "path": "第8章 三角形 / 8.1与三角形有关的边和角 / 1.认识三角形"
+    },
+    {
+      "id": "8a40d5be-93c2-442b-8c9a-771d6db30eb8",
+      "title": "2.三角形的内角和与外角和",
+      "path": "第8章 三角形 / 8.1与三角形有关的边和角 / 2.三角形的内角和与外角和"
+    },
+    {
+      "id": "f7c88af4-db96-44a1-909e-35fb13a499a3",
+      "title": "3.三角形的三边关系",
+      "path": "第8章 三角形 / 8.1与三角形有关的边和角 / 3.三角形的三边关系"
+    },
+    {
+      "id": "7e84949d-6aa9-48a7-b57c-92cb651db096",
+      "title": "8.2多边形的内角和与外角和",
+      "path": "第8章 三角形 / 8.2多边形的内角和与外角和"
+    },
+    {
+      "id": "b0dddd15-0b28-464e-a3db-12652dbd5d0b",
+      "title": "1.用相同的正多边形",
+      "path": "第8章 三角形 / 8.3用正多边形铺设地面 / 1.用相同的正多边形"
+    },
+    {
+      "id": "4a8fb563-f3db-4204-8d1a-ccc702e6d6b0",
+      "title": "2.用多种正多边形",
+      "path": "第8章 三角形 / 8.3用正多边形铺设地面 / 2.用多种正多边形"
+    },
+    {
+      "id": "5f0c3cf8-9666-4c07-acbe-4b45ed9eb85b",
+      "title": "小结与复习",
+      "path": "第8章 三角形 / 小结与复习"
+    },
+    {
+      "id": "333bb3b8-bd09-4316-9131-fdddddac9a86",
+      "title": "1.生活中的轴对称",
+      "path": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 1.生活中的轴对称"
+    },
+    {
+      "id": "3f66580f-035f-4a8c-9dd0-2261aa509186",
+      "title": "2.轴对称的再认识",
+      "path": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 2.轴对称的再认识"
+    },
+    {
+      "id": "61bf07a7-975e-4e25-90dc-c75f89098f25",
+      "title": "3.作轴对称图形",
+      "path": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 3.作轴对称图形"
+    },
+    {
+      "id": "acbf0da0-55ec-428d-ae8f-31ab89589d3f",
+      "title": "4.设计轴对称图案",
+      "path": "第9章 轴对称、平移与旋转 / 9.1轴对称 / 4.设计轴对称图案"
+    },
+    {
+      "id": "4ec45642-9ad5-45a5-b3da-0cc1b15d3fc0",
+      "title": "1.图形的平移",
+      "path": "第9章 轴对称、平移与旋转 / 9.2平移 / 1.图形的平移"
+    },
+    {
+      "id": "c6f7a753-3162-449e-bea7-c52d81c07b8a",
+      "title": "2.平移的特征",
+      "path": "第9章 轴对称、平移与旋转 / 9.2平移 / 2.平移的特征"
+    },
+    {
+      "id": "776f8052-0d51-4969-ae7f-98d948d2aefb",
+      "title": "1.图形的旋转",
+      "path": "第9章 轴对称、平移与旋转 / 9.3旋转 / 1.图形的旋转"
+    },
+    {
+      "id": "1a2b6f96-5dc4-44fe-aec6-8f0e75fd8b67",
+      "title": "2.旋转的特征",
+      "path": "第9章 轴对称、平移与旋转 / 9.3旋转 / 2.旋转的特征"
+    },
+    {
+      "id": "85acc54b-6638-4b49-b86a-9c22cd616710",
+      "title": "3.旋转对称图形",
+      "path": "第9章 轴对称、平移与旋转 / 9.3旋转 / 3.旋转对称图形"
+    },
+    {
+      "id": "e8ad64ea-0348-4cb0-8035-2cbed68d5143",
+      "title": "9.4中心对称",
+      "path": "第9章 轴对称、平移与旋转 / 9.4中心对称"
+    },
+    {
+      "id": "40fd2859-455c-449e-a6fb-52384d9a2fd1",
+      "title": "9.5图形的全等",
+      "path": "第9章 轴对称、平移与旋转 / 9.5图形的全等"
+    },
+    {
+      "id": "a2277783-0381-471b-a852-25173519e371",
+      "title": "小结与复习",
+      "path": "第9章 轴对称、平移与旋转 / 小结与复习"
+    },
+    {
+      "id": "a58e60e1-366d-441d-b931-e72355be2470",
+      "title": "项目学习3 体育比赛计分",
+      "path": "项目学习3 体育比赛计分"
+    },
+    {
+      "id": "4e2b6bdd-f254-45c7-9824-6df64556599b",
+      "title": "项目学习4 生活中的密铺",
+      "path": "项目学习4 生活中的密铺"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ac5733e2-c672-4f22-b5bc-e8746f7822ec.json"
+}

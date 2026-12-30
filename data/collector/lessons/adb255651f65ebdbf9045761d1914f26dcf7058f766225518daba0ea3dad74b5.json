@@ -1,0 +1,845 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6a4b03ad-a4d4-6093-64b1-0da24c206c34",
+      "title": "走进物理世界",
+      "unit": "走进物理世界",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6a4b03ad-a4d4-6093-64b1-0da24c206c34.json",
+      "publishedAt": "2026-07-22T09:16:20.044+0800",
+      "chapterIds": [
+        "14e76960-7830-4fde-8002-f7c9abfa5162"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "18dded6e-ce47-3ecc-4669-bec45a3da7cf",
+      "title": "第一节 物态变化 温度",
+      "unit": "第一章 物态及其变化 / 第一节 物态变化 温度",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/18dded6e-ce47-3ecc-4669-bec45a3da7cf.json",
+      "publishedAt": "2026-07-22T09:11:50.725+0800",
+      "chapterIds": [
+        "b654d9b3-45be-41f6-b7a7-0d303ba86eb3",
+        "2ede3e49-dbf6-4589-989d-0a1a5b8699d2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f9bc9488-8698-4265-6a3b-ed5ef8056fda",
+      "title": "第二节 熔化和凝固",
+      "unit": "第一章 物态及其变化 / 第二节 熔化和凝固",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f9bc9488-8698-4265-6a3b-ed5ef8056fda.json",
+      "publishedAt": "2026-07-22T09:11:44.884+0800",
+      "chapterIds": [
+        "b654d9b3-45be-41f6-b7a7-0d303ba86eb3",
+        "529cb687-0179-4c86-a772-9b1af33031f7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a3444c07-f421-846c-8a37-03ea8cdc19af",
+      "title": "第三节 汽化和液化",
+      "unit": "第一章 物态及其变化 / 第三节 汽化和液化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a3444c07-f421-846c-8a37-03ea8cdc19af.json",
+      "publishedAt": "2026-07-22T09:11:10.817+0800",
+      "chapterIds": [
+        "b654d9b3-45be-41f6-b7a7-0d303ba86eb3",
+        "a6e9ddd2-f02a-4a8c-b921-6bfdac1cf852"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e4bd180d-6bd2-f937-ef0f-0b918ac2ded0",
+      "title": "第四节 升华和凝华",
+      "unit": "第一章 物态及其变化 / 第四节 升华和凝华",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e4bd180d-6bd2-f937-ef0f-0b918ac2ded0.json",
+      "publishedAt": "2026-07-22T09:07:39.671+0800",
+      "chapterIds": [
+        "b654d9b3-45be-41f6-b7a7-0d303ba86eb3",
+        "263601f0-0d80-4651-82d2-34bb844e16a5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d5a028f7-05c3-2838-96d3-2c30cabf9435",
+      "title": "第五节 设计海水淡化装置",
+      "unit": "第一章 物态及其变化 / 第五节 设计海水淡化装置",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d5a028f7-05c3-2838-96d3-2c30cabf9435.json",
+      "publishedAt": "2026-07-22T09:16:13.207+0800",
+      "chapterIds": [
+        "b654d9b3-45be-41f6-b7a7-0d303ba86eb3",
+        "4ab1bd60-4acd-49c9-a788-6bda3232e2fe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d3d0369d-06fe-c2c0-8461-3f39ae6ed450",
+      "title": "第一节 运动与静止",
+      "unit": "第二章 机械运动 / 第一节 运动与静止",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d3d0369d-06fe-c2c0-8461-3f39ae6ed450.json",
+      "publishedAt": "2026-03-04T17:51:00.943+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "51b3d306-77ed-4839-bd95-6f4ad0980225"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e0d6518b-d2fb-ac3f-7a07-4e57a1144997",
+      "title": "第一节 运动与静止",
+      "unit": "第二章 机械运动 / 第一节 运动与静止",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e0d6518b-d2fb-ac3f-7a07-4e57a1144997.json",
+      "publishedAt": "2026-07-22T09:16:38.739+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "51b3d306-77ed-4839-bd95-6f4ad0980225"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "08533428-8599-7115-8266-7105441e429d",
+      "title": "第二节 长度及其测量",
+      "unit": "第二章 机械运动 / 第二节 长度及其测量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/08533428-8599-7115-8266-7105441e429d.json",
+      "publishedAt": "2026-03-04T17:53:32.454+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "256a3c1a-eb74-4d51-8c4a-c3fe188b0508"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f7e8e466-deb0-f352-2fe5-8d494a97dfdc",
+      "title": "第三节 比较物体运动的快慢",
+      "unit": "第二章 机械运动 / 第三节 比较物体运动的快慢",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f7e8e466-deb0-f352-2fe5-8d494a97dfdc.json",
+      "publishedAt": "2026-03-04T17:53:32.445+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "30cbdd1e-899a-4dba-a45f-0ea0f1e18552"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b48bb40f-cbbc-11e6-46e1-5d4d6e9f332c",
+      "title": "第三节 比较物体运动的快慢",
+      "unit": "第二章 机械运动 / 第三节 比较物体运动的快慢",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b48bb40f-cbbc-11e6-46e1-5d4d6e9f332c.json",
+      "publishedAt": "2026-07-22T09:11:07.337+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "30cbdd1e-899a-4dba-a45f-0ea0f1e18552"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d3521af5-eaa9-f388-8605-4b0560b9035b",
+      "title": "第四节 平均速度",
+      "unit": "第二章 机械运动 / 第四节 平均速度",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d3521af5-eaa9-f388-8605-4b0560b9035b.json",
+      "publishedAt": "2026-03-04T17:49:00.410+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "30319ae7-6873-41c4-ad86-fd5aedcc31d1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "28c09493-95b0-527e-efc9-3ae9e86a16ad",
+      "title": "第五节 平均速度的测量",
+      "unit": "第二章 机械运动 / 第五节 平均速度的测量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/28c09493-95b0-527e-efc9-3ae9e86a16ad.json",
+      "publishedAt": "2026-03-04T17:53:32.467+0800",
+      "chapterIds": [
+        "b8454a1f-8d08-46d1-bbc5-a734b16e7de0",
+        "ae3a5677-88f3-46f0-ac9e-37a4252098c4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b754e4d1-5c3c-6d2c-5877-670b98920588",
+      "title": "第一节 声音的产生与传播",
+      "unit": "第三章 声现象 / 第一节 声音的产生与传播",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b754e4d1-5c3c-6d2c-5877-670b98920588.json",
+      "publishedAt": "2026-03-04T17:53:32.456+0800",
+      "chapterIds": [
+        "65c737c5-ef45-4c48-ad09-533058aeec4a",
+        "74642962-c4eb-4a5d-a053-072f1e1bb9bc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "312c168d-fe50-fab0-e106-b1c106a8c2c5",
+      "title": "第二节 声音的特性",
+      "unit": "第三章 声现象 / 第二节 声音的特性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/312c168d-fe50-fab0-e106-b1c106a8c2c5.json",
+      "publishedAt": "2026-03-04T17:53:32.462+0800",
+      "chapterIds": [
+        "65c737c5-ef45-4c48-ad09-533058aeec4a",
+        "f7361c70-40cd-419e-ab6a-78c9246dad28"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e0e14dd6-d659-320b-2da3-199c54e78406",
+      "title": "第三节 制作隔音箱",
+      "unit": "第三章 声现象 / 第三节 制作隔音箱",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e0e14dd6-d659-320b-2da3-199c54e78406.json",
+      "publishedAt": "2026-03-04T17:53:32.476+0800",
+      "chapterIds": [
+        "65c737c5-ef45-4c48-ad09-533058aeec4a",
+        "1701d253-1b73-4cf7-9ed4-06eeeddd8324"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "06953267-278b-0693-3892-7a6a4ef6f07b",
+      "title": "第三节 制作隔音箱",
+      "unit": "第三章 声现象 / 第三节 制作隔音箱",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/06953267-278b-0693-3892-7a6a4ef6f07b.json",
+      "publishedAt": "2026-07-22T09:06:41.578+0800",
+      "chapterIds": [
+        "65c737c5-ef45-4c48-ad09-533058aeec4a",
+        "1701d253-1b73-4cf7-9ed4-06eeeddd8324"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b82663df-27f6-f905-d7f1-52741f64179d",
+      "title": "第四节 声波的应用",
+      "unit": "第三章 声现象 / 第四节 声波的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b82663df-27f6-f905-d7f1-52741f64179d.json",
+      "publishedAt": "2026-03-04T17:53:32.456+0800",
+      "chapterIds": [
+        "65c737c5-ef45-4c48-ad09-533058aeec4a",
+        "0bf198b5-f635-46e9-bc14-5f129aad2a5a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3c40df3f-be06-712f-32b2-93f7f7782220",
+      "title": "第一节 光的传播",
+      "unit": "第四章 光现象 / 第一节 光的传播",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3c40df3f-be06-712f-32b2-93f7f7782220.json",
+      "publishedAt": "2026-03-04T17:46:59.970+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "eed11bd0-f214-4cf7-ba26-618c8602f873"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6f443aae-9015-3f32-08c5-39faadfaba02",
+      "title": "第二节 光的反射",
+      "unit": "第四章 光现象 / 第二节 光的反射",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6f443aae-9015-3f32-08c5-39faadfaba02.json",
+      "publishedAt": "2026-03-04T17:46:59.973+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "8545d308-588b-4569-825f-174f73a45fb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4e9b24a4-4594-969c-9e28-76f76047cb87",
+      "title": "第二节 光的反射",
+      "unit": "第四章 光现象 / 第二节 光的反射",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4e9b24a4-4594-969c-9e28-76f76047cb87.json",
+      "publishedAt": "2026-07-22T09:06:45.701+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "8545d308-588b-4569-825f-174f73a45fb7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "81061e4a-d1ab-0e8d-228a-bb04a2ff82ae",
+      "title": "第三节 平面镜成像的特点",
+      "unit": "第四章 光现象 / 第三节 平面镜成像的特点",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/81061e4a-d1ab-0e8d-228a-bb04a2ff82ae.json",
+      "publishedAt": "2026-03-04T17:53:32.460+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "88a32074-4aee-4b81-b1dc-db98029e85e8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9df96bc4-b796-4f27-9d9b-3626a896c906",
+      "title": "第三节 平面镜成像的特点",
+      "unit": "第四章 光现象 / 第三节 平面镜成像的特点",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9df96bc4-b796-4f27-9d9b-3626a896c906.json",
+      "publishedAt": "2026-07-22T09:10:05.517+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "88a32074-4aee-4b81-b1dc-db98029e85e8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "932f2c35-f3bf-21c7-e800-3367229123fd",
+      "title": "第四节 光的折射",
+      "unit": "第四章 光现象 / 第四节 光的折射",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/932f2c35-f3bf-21c7-e800-3367229123fd.json",
+      "publishedAt": "2026-03-04T17:53:32.477+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "af35bd2c-48af-483f-9d25-cff71a173afe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f7f8b10a-1666-9d0d-acf2-c17e4739794b",
+      "title": "第四节 光的折射",
+      "unit": "第四章 光现象 / 第四节 光的折射",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f7f8b10a-1666-9d0d-acf2-c17e4739794b.json",
+      "publishedAt": "2026-07-22T09:06:27.387+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "af35bd2c-48af-483f-9d25-cff71a173afe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "378a357a-7323-9aef-23c4-5c79e2f51acd",
+      "title": "第五节 设计舞台灯光秀",
+      "unit": "第四章 光现象 / 第五节 设计舞台灯光秀",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/378a357a-7323-9aef-23c4-5c79e2f51acd.json",
+      "publishedAt": "2026-03-04T17:58:50.373+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "95bf27a6-4b7c-4c3f-a53c-20a2006437f1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7f8ef7c1-55af-5836-5464-20a7fc6e6888",
+      "title": "整理与复习",
+      "unit": "第四章 光现象 / 整理与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7f8ef7c1-55af-5836-5464-20a7fc6e6888.json",
+      "publishedAt": "2026-07-22T09:07:57.591+0800",
+      "chapterIds": [
+        "90e286b6-9dc9-4c0c-bf62-4a3f5044b1fe",
+        "24a668d9-cbb7-45a7-aad1-d041020589c1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "805a97c8-d99a-e6dd-91b3-bebeb5c3b50c",
+      "title": "第一节 透镜",
+      "unit": "第五章 透镜及其应用 / 第一节 透镜",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/805a97c8-d99a-e6dd-91b3-bebeb5c3b50c.json",
+      "publishedAt": "2026-03-04T17:49:00.398+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "233dec1c-1962-477b-8c78-7706b7a6041a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "68cd4ea3-dc7e-2ebd-275d-5a8ecca145f2",
+      "title": "第一节 透镜",
+      "unit": "第五章 透镜及其应用 / 第一节 透镜",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/68cd4ea3-dc7e-2ebd-275d-5a8ecca145f2.json",
+      "publishedAt": "2026-07-22T09:10:17.151+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "233dec1c-1962-477b-8c78-7706b7a6041a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "55ad4ee4-084a-11e7-25fc-13c999594f7e",
+      "title": "第二节 凸透镜成像的规律",
+      "unit": "第五章 透镜及其应用 / 第二节 凸透镜成像的规律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/55ad4ee4-084a-11e7-25fc-13c999594f7e.json",
+      "publishedAt": "2026-03-04T17:58:50.395+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "821f7313-0886-4426-b8d6-e8ddd08f2b86"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bd37827b-05f0-a185-8a4f-eba560bb8114",
+      "title": "第三节 生活中的透镜",
+      "unit": "第五章 透镜及其应用 / 第三节 生活中的透镜",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bd37827b-05f0-a185-8a4f-eba560bb8114.json",
+      "publishedAt": "2026-03-04T17:53:32.475+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "46321bc6-f66d-4015-8ba0-697a63adab98"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a0c332e2-1ffd-caf1-72a5-6432c26e5c84",
+      "title": "第四节 爱眼宣传公益行",
+      "unit": "第五章 透镜及其应用 / 第四节 爱眼宣传公益行",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a0c332e2-1ffd-caf1-72a5-6432c26e5c84.json",
+      "publishedAt": "2026-03-20T16:36:08.951+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "c70b09ca-0555-4c42-9dc4-72b040d8656a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "87e9cb2b-9833-09b8-2ebb-00d1f3e1e607",
+      "title": "第四节 爱眼宣传公益行",
+      "unit": "第五章 透镜及其应用 / 第四节 爱眼宣传公益行",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/87e9cb2b-9833-09b8-2ebb-00d1f3e1e607.json",
+      "publishedAt": "2026-07-22T09:16:01.858+0800",
+      "chapterIds": [
+        "5ed207e6-79f7-422f-9dd3-d482bddb5c32",
+        "c70b09ca-0555-4c42-9dc4-72b040d8656a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "14e76960-7830-4fde-8002-f7c9abfa5162",
+      "title": "走进物理世界",
+      "path": "走进物理世界"
+    },
+    {
+      "id": "2ede3e49-dbf6-4589-989d-0a1a5b8699d2",
+      "title": "第一节 物态变化 温度",
+      "path": "第一章 物态及其变化 / 第一节 物态变化 温度"
+    },
+    {
+      "id": "529cb687-0179-4c86-a772-9b1af33031f7",
+      "title": "第二节 熔化和凝固",
+      "path": "第一章 物态及其变化 / 第二节 熔化和凝固"
+    },
+    {
+      "id": "a6e9ddd2-f02a-4a8c-b921-6bfdac1cf852",
+      "title": "第三节 汽化和液化",
+      "path": "第一章 物态及其变化 / 第三节 汽化和液化"
+    },
+    {
+      "id": "263601f0-0d80-4651-82d2-34bb844e16a5",
+      "title": "第四节 升华和凝华",
+      "path": "第一章 物态及其变化 / 第四节 升华和凝华"
+    },
+    {
+      "id": "4ab1bd60-4acd-49c9-a788-6bda3232e2fe",
+      "title": "第五节 设计海水淡化装置",
+      "path": "第一章 物态及其变化 / 第五节 设计海水淡化装置"
+    },
+    {
+      "id": "2604cf05-8702-4d50-8182-3ec907a5c8fc",
+      "title": "整理与复习",
+      "path": "第一章 物态及其变化 / 整理与复习"
+    },
+    {
+      "id": "51b3d306-77ed-4839-bd95-6f4ad0980225",
+      "title": "第一节 运动与静止",
+      "path": "第二章 机械运动 / 第一节 运动与静止"
+    },
+    {
+      "id": "256a3c1a-eb74-4d51-8c4a-c3fe188b0508",
+      "title": "第二节 长度及其测量",
+      "path": "第二章 机械运动 / 第二节 长度及其测量"
+    },
+    {
+      "id": "30cbdd1e-899a-4dba-a45f-0ea0f1e18552",
+      "title": "第三节 比较物体运动的快慢",
+      "path": "第二章 机械运动 / 第三节 比较物体运动的快慢"
+    },
+    {
+      "id": "30319ae7-6873-41c4-ad86-fd5aedcc31d1",
+      "title": "第四节 平均速度",
+      "path": "第二章 机械运动 / 第四节 平均速度"
+    },
+    {
+      "id": "ae3a5677-88f3-46f0-ac9e-37a4252098c4",
+      "title": "第五节 平均速度的测量",
+      "path": "第二章 机械运动 / 第五节 平均速度的测量"
+    },
+    {
+      "id": "a83219c5-6207-4658-a4d2-fb8efbac1caa",
+      "title": "整理与复习",
+      "path": "第二章 机械运动 / 整理与复习"
+    },
+    {
+      "id": "74642962-c4eb-4a5d-a053-072f1e1bb9bc",
+      "title": "第一节 声音的产生与传播",
+      "path": "第三章 声现象 / 第一节 声音的产生与传播"
+    },
+    {
+      "id": "f7361c70-40cd-419e-ab6a-78c9246dad28",
+      "title": "第二节 声音的特性",
+      "path": "第三章 声现象 / 第二节 声音的特性"
+    },
+    {
+      "id": "1701d253-1b73-4cf7-9ed4-06eeeddd8324",
+      "title": "第三节 制作隔音箱",
+      "path": "第三章 声现象 / 第三节 制作隔音箱"
+    },
+    {
+      "id": "0bf198b5-f635-46e9-bc14-5f129aad2a5a",
+      "title": "第四节 声波的应用",
+      "path": "第三章 声现象 / 第四节 声波的应用"
+    },
+    {
+      "id": "9e47de7b-9bab-4732-b8aa-ae7b3f08f4e1",
+      "title": "整理与复习",
+      "path": "第三章 声现象 / 整理与复习"
+    },
+    {
+      "id": "eed11bd0-f214-4cf7-ba26-618c8602f873",
+      "title": "第一节 光的传播",
+      "path": "第四章 光现象 / 第一节 光的传播"
+    },
+    {
+      "id": "8545d308-588b-4569-825f-174f73a45fb7",
+      "title": "第二节 光的反射",
+      "path": "第四章 光现象 / 第二节 光的反射"
+    },
+    {
+      "id": "88a32074-4aee-4b81-b1dc-db98029e85e8",
+      "title": "第三节 平面镜成像的特点",
+      "path": "第四章 光现象 / 第三节 平面镜成像的特点"
+    },
+    {
+      "id": "af35bd2c-48af-483f-9d25-cff71a173afe",
+      "title": "第四节 光的折射",
+      "path": "第四章 光现象 / 第四节 光的折射"
+    },
+    {
+      "id": "95bf27a6-4b7c-4c3f-a53c-20a2006437f1",
+      "title": "第五节 设计舞台灯光秀",
+      "path": "第四章 光现象 / 第五节 设计舞台灯光秀"
+    },
+    {
+      "id": "24a668d9-cbb7-45a7-aad1-d041020589c1",
+      "title": "整理与复习",
+      "path": "第四章 光现象 / 整理与复习"
+    },
+    {
+      "id": "233dec1c-1962-477b-8c78-7706b7a6041a",
+      "title": "第一节 透镜",
+      "path": "第五章 透镜及其应用 / 第一节 透镜"
+    },
+    {
+      "id": "821f7313-0886-4426-b8d6-e8ddd08f2b86",
+      "title": "第二节 凸透镜成像的规律",
+      "path": "第五章 透镜及其应用 / 第二节 凸透镜成像的规律"
+    },
+    {
+      "id": "46321bc6-f66d-4015-8ba0-697a63adab98",
+      "title": "第三节 生活中的透镜",
+      "path": "第五章 透镜及其应用 / 第三节 生活中的透镜"
+    },
+    {
+      "id": "c70b09ca-0555-4c42-9dc4-72b040d8656a",
+      "title": "第四节 爱眼宣传公益行",
+      "path": "第五章 透镜及其应用 / 第四节 爱眼宣传公益行"
+    },
+    {
+      "id": "68d3d5b7-af33-42bf-8eaf-389fb33858df",
+      "title": "整理与复习",
+      "path": "第五章 透镜及其应用 / 整理与复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/8d581379-59af-44ec-83b4-36e734bb556f.json"
+}

@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-30T10:49:56.585517+00:00",
+  "generatedAt": "2026-12-30T11:10:47.174437+00:00",
   "identity": "source course ID and lesson ID; not inferred cross-source equivalence",
-  "before": 795,
-  "after": 788,
-  "added": [],
-  "removed": [
+  "before": 788,
+  "after": 793,
+  "added": [
     {
       "course": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次",
       "lesson": "ffbf06d1079f47b6a65f7d6717e7d9cf",
@@ -20,15 +19,6 @@
       "title": "《同上一堂课》 20200219 高中语文阅读专题 呐喊（一） 王志彬（北京市第四中学）",
       "grade": "高中",
       "subject": "语文",
-      "edition": "未标注版本",
-      "term": "未标注册次"
-    },
-    {
-      "course": "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次",
-      "lesson": "eddcfc7aa793416f9875276d2ab93118",
-      "title": "《同上一堂课·直播课堂》 20200224 初三英语知识点串讲 朱晓琳（北京市第五中学）",
-      "grade": "未标注年级",
-      "subject": "英语",
       "edition": "未标注版本",
       "term": "未标注册次"
     },
@@ -58,20 +48,12 @@
       "subject": "英语",
       "edition": "未标注版本",
       "term": "下学期"
-    },
-    {
-      "course": "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
-      "lesson": "e4681a808d4d4a808470f87544458528",
-      "title": "《同上一堂课》 20200909 人美版二年级美术《小花猫在睡觉》 郝岩（北京市海淀区中关村第二小学）",
-      "grade": "二年级",
-      "subject": "美术",
-      "edition": "未标注版本",
-      "term": "未标注册次"
     }
   ],
+  "removed": [],
   "routeUpdated": [],
   "excluded": {
     "courses": 2843,
-    "lessons": 12306
+    "lessons": 12301
   }
 }

@@ -1,0 +1,104 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a49f1c03-7357-af90-6037-647e26f338da",
+      "title": "《卡玛林斯卡娅幻想曲》",
+      "unit": "第四单元 家国情怀的民族乐派 / 《卡玛林斯卡娅幻想曲》",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a49f1c03-7357-af90-6037-647e26f338da.json",
+      "publishedAt": "2026-01-21T22:21:22.962+0800",
+      "chapterIds": [
+        "0995e863-a48d-4f6a-bcb5-f90ca98b3dc0",
+        "75297900-a94f-11ed-9308-446c4e446c4f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "7529782e-a94f-11ed-9308-446c4e446c4f",
+      "title": "复调音乐的巡礼",
+      "path": "第一单元 复调音乐的巡礼 / 复调音乐的巡礼"
+    },
+    {
+      "id": "75297874-a94f-11ed-9308-446c4e446c4f",
+      "title": "莫扎特和他的《费加罗的婚礼》",
+      "path": "第二单元 古典音乐的殿堂 / 莫扎特和他的《费加罗的婚礼》"
+    },
+    {
+      "id": "75297888-a94f-11ed-9308-446c4e446c4f",
+      "title": "贝多芬和他的《第九交响曲》I",
+      "path": "第二单元 古典音乐的殿堂 / 贝多芬和他的《第九交响曲》I"
+    },
+    {
+      "id": "7529789c-a94f-11ed-9308-446c4e446c4f",
+      "title": "贝多芬和他的《第九交响曲》II",
+      "path": "第二单元 古典音乐的殿堂 / 贝多芬和他的《第九交响曲》II"
+    },
+    {
+      "id": "752978b0-a94f-11ed-9308-446c4e446c4f",
+      "title": "舒伯特和他的艺术歌曲",
+      "path": "第三单元 自由幻想的浪漫乐派 / 舒伯特和他的艺术歌曲"
+    },
+    {
+      "id": "752978c4-a94f-11ed-9308-446c4e446c4f",
+      "title": "钢琴诗人-肖邦",
+      "path": "第三单元 自由幻想的浪漫乐派 / 钢琴诗人-肖邦"
+    },
+    {
+      "id": "752978d8-a94f-11ed-9308-446c4e446c4f",
+      "title": "威尔第和他的《凯旋进行曲》",
+      "path": "第三单元 自由幻想的浪漫乐派 / 威尔第和他的《凯旋进行曲》"
+    },
+    {
+      "id": "752978ec-a94f-11ed-9308-446c4e446c4f",
+      "title": "《捷克的原野和森林》",
+      "path": "第四单元 家国情怀的民族乐派 / 《捷克的原野和森林》"
+    },
+    {
+      "id": "75297900-a94f-11ed-9308-446c4e446c4f",
+      "title": "《卡玛林斯卡娅幻想曲》",
+      "path": "第四单元 家国情怀的民族乐派 / 《卡玛林斯卡娅幻想曲》"
+    },
+    {
+      "id": "75297914-a94f-11ed-9308-446c4e446c4f",
+      "title": "德彪西和他的《大海》",
+      "path": "第五单元 色彩斑斓的印象派 / 德彪西和他的《大海》"
+    },
+    {
+      "id": "75297928-a94f-11ed-9308-446c4e446c4f",
+      "title": "异域风情-世界民族音乐",
+      "path": "第六单元 异域风情-世界民族音乐 / 异域风情-世界民族音乐"
+    },
+    {
+      "id": "7529793c-a94f-11ed-9308-446c4e446c4f",
+      "title": "独唱曲",
+      "path": "第七单元 诗乐相彰—歌曲艺术 / 独唱曲"
+    },
+    {
+      "id": "75297946-a94f-11ed-9308-446c4e446c4f",
+      "title": "合唱曲",
+      "path": "第七单元 诗乐相彰—歌曲艺术 / 合唱曲"
+    },
+    {
+      "id": "7529795a-a94f-11ed-9308-446c4e446c4f",
+      "title": "外国影视音乐撷英",
+      "path": "第八单元 音画交响—影视音乐 / 外国影视音乐撷英"
+    },
+    {
+      "id": "7529796e-a94f-11ed-9308-446c4e446c4f",
+      "title": "中国影视音乐撷英",
+      "path": "第八单元 音画交响—影视音乐 / 中国影视音乐撷英"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a0d35657-acfe-4287-b390-078b20392980.json"
+}
