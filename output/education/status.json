@@ -1,11 +1,7 @@
 {
-  "checkedAt": "2026-12-30T07:04:48.334773+00:00",
+  "checkedAt": "2026-12-30T08:25:26.210620+00:00",
   "courses": 2934,
   "failures": [
-    {
-      "course": "4cc5aa84-b688-4a03-ba52-49920b9bd3f3",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
     {
       "catalog": "smartedu-public-index",
       "error": "Public discovery incomplete",
@@ -23,7 +19,15 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-110000",
+      "catalog": "registry-province-120000",
+      "error": "Public discovery incomplete",
+      "errorCount": 1,
+      "paginationTruncated": false,
+      "budgetExhausted": false,
+      "linkLimitReached": false
+    },
+    {
+      "catalog": "registry-province-130000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -97,10 +101,10 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:05b44c1b-a7b3-4a7d-bdfc-4666e0e0c59c",
-        "smartedu:05d6252b-e590-4a6b-81d1-c554cd10d55f",
-        "smartedu:05e1e5ff-ed6d-4897-895e-454c5e70f3a9",
-        "smartedu:06db958a-0219-4a8c-8095-9a9a559254f2"
+        "smartedu:0785f71b-5288-46d5-bd64-daefb9bc6bf0",
+        "smartedu:0806a005-734d-4db1-8ec0-f8adcaae9753",
+        "smartedu:09322279-3a46-4984-acc7-b00bedac6095",
+        "smartedu:0950ee38-88ea-4da9-8da9-bafb9dade3e1"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -113,29 +117,24 @@
         "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 758
+      "remainingCompletedCourses": 753
     },
     "moduleVersion": 57461745,
-    "parserRevision": "public-detail-4",
+    "parserRevision": "public-detail-5",
     "eligible": 2832,
     "selected": 64,
-    "collected": 63,
+    "collected": 64,
     "metadata": 2832,
-    "completed": 63,
+    "completed": 64,
     "incomplete": 0,
-    "failed": 1,
-    "remaining": 2705,
-    "errors": [
-      {
-        "course": "4cc5aa84-b688-4a03-ba52-49920b9bd3f3",
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      }
-    ],
+    "failed": 0,
+    "remaining": 2768,
+    "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 2540,
+      "protected": 3091,
       "deferred": 0,
       "detailFailures": 0
     },
