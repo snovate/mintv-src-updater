@@ -132,8 +132,31 @@ discovery. `mode=discover` only reports links; opt-in `mode=collect` additionall
 requires explicit course metadata and a lesson title rule. Nothing bypasses
 access requirements. `coverage-audit.json` separates unique video identities,
 lesson associations, official tree-node gaps and evidence-backed textbook
-coverage. `textbook-baseline.json` is empty until reviewed evidence is available;
-an empty baseline must never be presented as complete coverage.
+coverage. `textbook-baseline.json` now records the official tree of one
+national-reference grade-seven mathematics upper-volume textbook:
+54 leaf nodes, 42 with explicit video-resource associations (45 associations).
+Its official tree and resource-shard hashes are retained. This is neither
+Hubei adoption evidence nor complete multi-grade coverage. No node is considered
+playable merely because it has an advertised resource association.
+An empty baseline must never be presented as complete coverage.
+
+`record_textbook.py` records explicitly downloaded official tree and resource
+evidence against an existing course identity. It maps only the source's
+`chapter_ids`, never title similarity, and validates textbook membership and
+duplicate IDs. It preserves exact titles/paths and creates scoped `resourceRefs`.
+Unassociated nodes remain in the denominator. It does not fetch or decrypt media,
+assign a current academic year, or create regional adoption assignments.
+
+```text
+python education/record_textbook.py --index SNAPSHOT/education.json --course-id smartedu:BOOK_ID --tree TREE.json --resources RESOURCE_SHARD.json --tree-url OFFICIAL_TREE_URL --resources-url OFFICIAL_SHARD_URL --baseline education/textbook-baseline.json
+```
+
+The publisher retains a baseline book's expected nodes even when its course has
+not been collected in the current catalog. Those nodes remain unmatched and the
+course is reported in `absentBaselineCourses`; an absent course cannot shrink
+the denominator or prevent unrelated education resources from being published.
+Standalone coverage validation remains strict unless this explicit behavior is
+requested.
 
 `backfill-jobs.json` lists missing official curriculum nodes with their
 course, grade, subject, edition, volume and public tree evidence URL. It is a

@@ -1,4 +1,570 @@
 {
   "policy": "Only evidence-backed textbook lesson lists; empty means coverage is not measurable.",
-  "textbooks": []
+  "textbooks": [
+    {
+      "id": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+      "title": "初中数学人教版七年级上册",
+      "grade": "七年级",
+      "subject": "数学",
+      "edition": "人教版",
+      "term": "上册",
+      "scope": "National reference, not evidence of local adoption or current academic year",
+      "courseIds": [
+        "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6"
+      ],
+      "evidenceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/921f145d-f79f-4ef4-91ee-4565622c95c6.json",
+      "evidenceSha256": "dc255f30011fa65f354629803b760ddec9c1bb0dd72fcf98cdd4b125ad6eb44a",
+      "resourceEvidenceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/national_lesson/teachingmaterials/921f145d-f79f-4ef4-91ee-4565622c95c6/resources/part_100.json",
+      "resourceEvidenceSha256": "9295dfa05a34d7a19c4b011dfdd76f4046d3bf2d1a41c284f6b5b98d72b77c76",
+      "denominator": "Official tree leaf nodes, not school timetable periods",
+      "lessons": [
+        {
+          "id": "6f201b00-3484-34b3-b14d-c05f628195d6",
+          "title": "章前引言",
+          "path": "第一章 有理数 / 章前引言",
+          "resourceRefs": []
+        },
+        {
+          "id": "aaff39a9-880a-3cda-8328-d6db9fe16252",
+          "title": "正数和负数的概念",
+          "path": "第一章 有理数 / 1.1 正数和负数 / 正数和负数的概念",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "ce5c36d7-c7d9-451f-b5fc-50600c2b1fda"
+            }
+          ]
+        },
+        {
+          "id": "4628942d-16a5-376d-8fbb-7c4a71f68b5e",
+          "title": "正数、负数以及0的意义",
+          "path": "第一章 有理数 / 1.1 正数和负数 / 正数、负数以及0的意义",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "7596b2f5-bc4c-2f55-06fd-186ac7aa052d"
+            }
+          ]
+        },
+        {
+          "id": "b8d01195-fefa-3a73-bfc7-1e08b8d34df9",
+          "title": "1.2.1有理数",
+          "path": "第一章 有理数 / 1.2 有理数 / 1.2.1有理数",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "9fde1b6a-8448-4bc1-b74d-4519b8e8db33"
+            }
+          ]
+        },
+        {
+          "id": "f3aea3e2-cb71-38ca-8082-c464c3ba823d",
+          "title": "1.2.2数轴",
+          "path": "第一章 有理数 / 1.2 有理数 / 1.2.2数轴",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "ab761c25-7325-4a6d-8de0-e6c9854ce5be"
+            }
+          ]
+        },
+        {
+          "id": "7c56332b-5190-318c-b215-40c835986715",
+          "title": "1.2.3相反数",
+          "path": "第一章 有理数 / 1.2 有理数 / 1.2.3相反数",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "9e626226-8e91-4178-a4de-abfcce3431f9"
+            }
+          ]
+        },
+        {
+          "id": "8be3cdb9-e616-3252-ab41-a2ffdc057f55",
+          "title": "1.2.4绝对值",
+          "path": "第一章 有理数 / 1.2 有理数 / 1.2.4绝对值",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "e27282ef-af88-4d67-bfbd-296d8861c711"
+            }
+          ]
+        },
+        {
+          "id": "38264459-f64e-3b5e-a2da-d112a9b6429f",
+          "title": "1.3.1有理数的加法",
+          "path": "第一章 有理数 / 1.3 有理数的加减法 / 1.3.1有理数的加法",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "63cc6586-8098-4c6d-a030-eb23b987fbfd"
+            }
+          ]
+        },
+        {
+          "id": "edf4cd92-3bc7-355a-904e-d11666838e13",
+          "title": "1.3.2有理数的减法",
+          "path": "第一章 有理数 / 1.3 有理数的加减法 / 1.3.2有理数的减法",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "7bcfa852-b179-488e-a631-29490486182c"
+            }
+          ]
+        },
+        {
+          "id": "00530177-782f-3512-bb2e-ecec4237e05a",
+          "title": "1.4.1有理数的乘法",
+          "path": "第一章 有理数 / 1.4 有理数的乘除法 / 1.4.1有理数的乘法",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "1f48d169-7662-4300-8151-4c63a3ad333c"
+            }
+          ]
+        },
+        {
+          "id": "548f4e93-e373-3bcf-b4e0-5e34fbe61e18",
+          "title": "1.4.2有理数的除法",
+          "path": "第一章 有理数 / 1.4 有理数的乘除法 / 1.4.2有理数的除法",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "cae9c7f9-8348-4aa6-b42e-a851e79009f1"
+            }
+          ]
+        },
+        {
+          "id": "02ff3e58-0f58-3edd-9445-ee5a61800cb4",
+          "title": "1.5.1乘方",
+          "path": "第一章 有理数 / 1.5 有理数的乘方 / 1.5.1乘方",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "f026b720-9e0e-4cf2-a2bf-4bdbd041f7dc"
+            },
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "018582a8-7ccc-4fc0-93df-43a2065fe2c6"
+            }
+          ]
+        },
+        {
+          "id": "1bce108c-b533-3bbf-89a3-7ccbd59bae8d",
+          "title": "1.5.2科学记数法",
+          "path": "第一章 有理数 / 1.5 有理数的乘方 / 1.5.2科学记数法",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "9a71bb3b-154c-4290-beed-e9d84cae8afa"
+            }
+          ]
+        },
+        {
+          "id": "b038dd95-45b8-3265-9344-abc04d47d670",
+          "title": "1.5.3近似数",
+          "path": "第一章 有理数 / 1.5 有理数的乘方 / 1.5.3近似数",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "8ae7e4aa-8388-6b34-0183-cb22571e2293"
+            }
+          ]
+        },
+        {
+          "id": "cad16981-5ae5-34f9-ad06-f026b8c679af",
+          "title": "数学活动",
+          "path": "第一章 有理数 / 数学活动",
+          "resourceRefs": []
+        },
+        {
+          "id": "3a250922-6dc8-382e-bc6b-3932ae9a135e",
+          "title": "构建知识体系",
+          "path": "第一章 有理数 / 小结 / 构建知识体系",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "fe565617-5307-3bf7-8522-ec6b49e367cd"
+            }
+          ]
+        },
+        {
+          "id": "34512afb-f2d0-34a3-9c0c-11924b3d9928",
+          "title": "习题训练",
+          "path": "第一章 有理数 / 小结 / 习题训练",
+          "resourceRefs": []
+        },
+        {
+          "id": "cee41ab3-35d0-3f4e-a510-9588ba29c8af",
+          "title": "复习题1",
+          "path": "第一章 有理数 / 复习题1",
+          "resourceRefs": []
+        },
+        {
+          "id": "4e92fcba-6091-3524-98e7-016171daa39b",
+          "title": "章前引言及列代数式",
+          "path": "第二章　整式的加减 / 2.1 整式 / 章前引言及列代数式",
+          "resourceRefs": []
+        },
+        {
+          "id": "8303d74b-9d5d-3a20-a083-273ea5ac0048",
+          "title": "单项式",
+          "path": "第二章　整式的加减 / 2.1 整式 / 单项式",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "6bae9218-94f4-4ebd-bcf7-e9f9b4eb84cf"
+            }
+          ]
+        },
+        {
+          "id": "fcae9b36-18d7-3ab7-a8cc-83e24cd351b0",
+          "title": "多项式",
+          "path": "第二章　整式的加减 / 2.1 整式 / 多项式",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "d05cd378-b7bd-c48d-ff6b-368b0641ed67"
+            }
+          ]
+        },
+        {
+          "id": "fd9db6c2-11cd-3ac5-a39f-323791403853",
+          "title": "同类项",
+          "path": "第二章　整式的加减 / 2.2 整式的加减 / 同类项",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "1d3ed65e-ac39-40d5-9bfe-8e4c7813502a"
+            }
+          ]
+        },
+        {
+          "id": "519e9e81-d6cd-33ba-95bb-1f99d989c8b2",
+          "title": "合并同类项",
+          "path": "第二章　整式的加减 / 2.2 整式的加减 / 合并同类项",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "8ae7e491-83f9-d07c-0184-0f2774ab236f"
+            }
+          ]
+        },
+        {
+          "id": "d3949c7d-db3f-3183-a1b7-2ba2415e098f",
+          "title": "去括号",
+          "path": "第二章　整式的加减 / 2.2 整式的加减 / 去括号",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "c648af0a-1492-07ed-3924-9e50c11ca284"
+            },
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "2d4bbc27-0ba2-cb9b-5cd7-f654cab121bd"
+            }
+          ]
+        },
+        {
+          "id": "2d2d455e-e670-3e43-8b2a-3018522e91f8",
+          "title": "整式的加减运算",
+          "path": "第二章　整式的加减 / 2.2 整式的加减 / 整式的加减运算",
+          "resourceRefs": []
+        },
+        {
+          "id": "964b05e8-82ac-35f5-bd5f-d0e76293d0aa",
+          "title": "数学活动",
+          "path": "第二章　整式的加减 / 数学活动",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "f01cfeb3-12c8-42f2-a4db-8fd7fcf1aeb6"
+            }
+          ]
+        },
+        {
+          "id": "12977ec8-c3b9-33df-be1d-e5cfd17d4d4e",
+          "title": "构建知识体系和应用",
+          "path": "第二章　整式的加减 / 小结 / 构建知识体系和应用",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "ef1c376f-2e50-7696-39c9-2bdebb67bc1b"
+            }
+          ]
+        },
+        {
+          "id": "fe89aa88-73e1-33ea-92ea-cd5bb72c0307",
+          "title": "复习题2",
+          "path": "第二章　整式的加减 / 复习题2",
+          "resourceRefs": []
+        },
+        {
+          "id": "c6c9883f-82f6-38bd-8c14-6d4be6c29b1d",
+          "title": "章前引言",
+          "path": "第三章 一元一次方程 / 章前引言",
+          "resourceRefs": []
+        },
+        {
+          "id": "6cd5d510-a7d8-308d-9209-ca69801a90d5",
+          "title": "3.1.1一元一次方程",
+          "path": "第三章 一元一次方程 / 3.1 从算式到方程 / 3.1.1一元一次方程",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "30c1c5bb-1932-4ec6-9d89-56e3428311d6"
+            }
+          ]
+        },
+        {
+          "id": "68fea895-fcf0-3095-b73c-e8d2faace8e9",
+          "title": "3.1.2等式的性质",
+          "path": "第三章 一元一次方程 / 3.1 从算式到方程 / 3.1.2等式的性质",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "94dc839c-751d-493b-82ef-f16e3d3fe01d"
+            }
+          ]
+        },
+        {
+          "id": "368aa0fd-0e4b-31fd-b356-acf78f09935d",
+          "title": "3.2 解一元一次方程（一）——合并同类项与移项",
+          "path": "第三章 一元一次方程 / 3.2 解一元一次方程（一）——合并同类项与移项",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "e590f894-9d03-4b38-a7b9-3516a7ada2e8"
+            },
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "fecdf631-67d3-49ab-9198-3f23df718b09"
+            }
+          ]
+        },
+        {
+          "id": "8537f123-59ff-3d79-a35b-a9e9479eb748",
+          "title": "3.3.1解一元一次方程（二）——去括号",
+          "path": "第三章 一元一次方程 / 3.3 解一元一次方程（二）——去括号与去分母 / 3.3.1解一元一次方程（二）——去括号",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "2aa27062-a1d0-e4b1-ce93-a2290bac18fa"
+            }
+          ]
+        },
+        {
+          "id": "42104c87-b03c-3c4c-92bc-0ff983e76484",
+          "title": "3.3.2解一元一次方程（二）——去分母",
+          "path": "第三章 一元一次方程 / 3.3 解一元一次方程（二）——去括号与去分母 / 3.3.2解一元一次方程（二）——去分母",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "fd52a40c-87b5-1713-8eb1-164f61ec793c"
+            }
+          ]
+        },
+        {
+          "id": "1fecd954-792d-37f9-8e3c-ac42cd97ffbb",
+          "title": "3.4.1实际问题与一元一次方程",
+          "path": "第三章 一元一次方程 / 3.4 实际问题与一元一次方程 / 3.4.1实际问题与一元一次方程",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "1e18f6c2-ee3f-b25b-87d0-b183582e7b35"
+            }
+          ]
+        },
+        {
+          "id": "d4aba7cd-f98f-36cb-9727-d72de6ac6552",
+          "title": "3.4.2探究实际问题与一元一次方程",
+          "path": "第三章 一元一次方程 / 3.4 实际问题与一元一次方程 / 3.4.2探究实际问题与一元一次方程",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "e2500072-7ecb-0f0e-bd7a-feaa4c20afe7"
+            }
+          ]
+        },
+        {
+          "id": "6cb2a059-34e3-3d9c-a74d-810d06f44dbb",
+          "title": "数学活动",
+          "path": "第三章 一元一次方程 / 数学活动",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "d4fdf521-3e11-42b7-9d07-ace3df24e0c2"
+            }
+          ]
+        },
+        {
+          "id": "d0a8a4d2-5f8b-3438-bcfe-4f89eac436b4",
+          "title": "构建知识体系",
+          "path": "第三章 一元一次方程 / 小结 / 构建知识体系",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "51c744e5-235c-beb8-75bd-125ae896cda7"
+            }
+          ]
+        },
+        {
+          "id": "a7fd2884-db28-3391-8275-61dacf16fd7f",
+          "title": "习题训练",
+          "path": "第三章 一元一次方程 / 小结 / 习题训练",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "9911df8f-1d50-fbad-ab2e-16778b63b57c"
+            }
+          ]
+        },
+        {
+          "id": "9d4386a3-f603-3f58-bfb8-7064716fd33a",
+          "title": "复习题3",
+          "path": "第三章 一元一次方程 / 复习题3",
+          "resourceRefs": []
+        },
+        {
+          "id": "c3e8c614-8b6f-3cc2-a2e7-4f1842aa68aa",
+          "title": "4.1.1立体图形与平面图形",
+          "path": "第四章　几何图形初步 / 4.1 几何图形 / 4.1.1立体图形与平面图形",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "1cd1b214-f6b4-4d87-b76d-9a30048653f4"
+            }
+          ]
+        },
+        {
+          "id": "de7b063a-b2be-38e7-8290-d54f0d614bd3",
+          "title": "4.1.2点、线、面、体",
+          "path": "第四章　几何图形初步 / 4.1 几何图形 / 4.1.2点、线、面、体",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "8ae7e4ab-7cde-8366-017c-ef678659041b"
+            }
+          ]
+        },
+        {
+          "id": "235593ca-719d-3ac2-8599-50db7ae9ebe3",
+          "title": "直线、射线、线段的概念",
+          "path": "第四章　几何图形初步 / 4.2 直线、射线、线段 / 直线、射线、线段的概念",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "26a9ac04-79b3-46f8-8140-6969b70e4600"
+            }
+          ]
+        },
+        {
+          "id": "255799a2-11e1-3a0b-bb45-383f06d05fe3",
+          "title": "比较线段的大小",
+          "path": "第四章　几何图形初步 / 4.2 直线、射线、线段 / 比较线段的大小",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "bdc83f23-08ca-0287-5f2c-4b50b95336b5"
+            }
+          ]
+        },
+        {
+          "id": "238d5ffa-4a4c-3273-b92a-50e0bd1fb414",
+          "title": "线段的性质",
+          "path": "第四章　几何图形初步 / 4.2 直线、射线、线段 / 线段的性质",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "13189c72-f931-6271-a710-9b89352f85f8"
+            }
+          ]
+        },
+        {
+          "id": "b38ed45b-390a-32b4-88e1-06c7fb85de2a",
+          "title": "4.3.1角",
+          "path": "第四章　几何图形初步 / 4.3 角 / 4.3.1角",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "d970f338-7633-405b-807c-37dab38f2bac"
+            }
+          ]
+        },
+        {
+          "id": "5d3cf68d-2467-3328-93ee-da7ac2a98b1d",
+          "title": "4.3.2角的比较与运算",
+          "path": "第四章　几何图形初步 / 4.3 角 / 4.3.2角的比较与运算",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "8ae7e494-7cde-8237-017c-f2e907d80463"
+            }
+          ]
+        },
+        {
+          "id": "ae3a02a5-e1e6-36d2-aa38-4352dfcd9cf9",
+          "title": "4.3.3余角和补角（方位角）",
+          "path": "第四章　几何图形初步 / 4.3 角 / 4.3.3余角和补角（方位角）",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "214a3287-eed1-43b7-f065-712f2c6b226e"
+            }
+          ]
+        },
+        {
+          "id": "a85dc3cf-e14b-37ba-80a0-ef14447906b9",
+          "title": "4.3.3余角和补角",
+          "path": "第四章　几何图形初步 / 4.3 角 / 4.3.3余角和补角",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "8ae7e4a5-7ca4-8f1f-017c-a6013d9d00c8"
+            }
+          ]
+        },
+        {
+          "id": "d3439d10-a599-3f68-a68b-f4c2a531a5d8",
+          "title": "4.4 课题学习　 设计制作长方体形状的包装纸盒",
+          "path": "第四章　几何图形初步 / 4.4 课题学习　 设计制作长方体形状的包装纸盒",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "37afb9f5-ef8d-49e6-a328-23565dcb6225"
+            }
+          ]
+        },
+        {
+          "id": "14c4abb0-3b37-3c87-beba-fe80ba36c2c1",
+          "title": "数学活动",
+          "path": "第四章　几何图形初步 / 数学活动",
+          "resourceRefs": [
+            {
+              "course": "smartedu:921f145d-f79f-4ef4-91ee-4565622c95c6",
+              "lesson": "0f5a2681-3faa-4613-a404-e77148a6bf82"
+            }
+          ]
+        },
+        {
+          "id": "4b6e7570-0d9e-3470-b406-f2b2e1109901",
+          "title": "构建知识体系",
+          "path": "第四章　几何图形初步 / 小结 / 构建知识体系",
+          "resourceRefs": []
+        },
+        {
+          "id": "bf1c8fda-036f-39d7-8e2a-b63f393e0cee",
+          "title": "习题训练",
+          "path": "第四章　几何图形初步 / 小结 / 习题训练",
+          "resourceRefs": []
+        },
+        {
+          "id": "45edd9f9-4fb7-3899-b9a6-fc5beec2c54f",
+          "title": "复习题4",
+          "path": "第四章　几何图形初步 / 复习题4",
+          "resourceRefs": []
+        }
+      ]
+    }
+  ]
 }

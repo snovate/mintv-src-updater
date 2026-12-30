@@ -3,7 +3,7 @@ from classification import GRADES, applicable_grades
 from matching import https_evidence
 
 
-def summarize(courses, documents, baseline):
+def summarize(courses, documents, baseline, allow_absent_courses=False):
     grades = {g: {"catalogs": 0, "lessonAssociations": 0, "uniquePlayableVideos": 0}
               for g in GRADES}
     sources, unique, gaps = {}, set(), []
@@ -69,7 +69,7 @@ def summarize(courses, documents, baseline):
                 gaps.append({"course": course["id"], "curriculumNode": node["id"],
                              "title": node["title"], "reason": "no-verified-chapter-resource"})
     expected, matched = 0, 0
-    book_ids = set()
+    book_ids, absent_courses = set(), set()
     known_courses = {course["id"] for course in courses}
     for book in baseline.get("textbooks", []):
         if not https_evidence(book.get("evidenceUrl")) or not book.get("id"):
@@ -78,8 +78,9 @@ def summarize(courses, documents, baseline):
             raise ValueError("Duplicate textbook baseline ID")
         book_ids.add(book["id"])
         course_ids = set(book.get("courseIds", []))
-        if not course_ids or not course_ids <= known_courses:
+        if not course_ids or (not allow_absent_courses and not course_ids <= known_courses):
             raise ValueError("Textbook baseline requires existing scoped courses")
+        absent_courses.update(course_ids - known_courses)
         available = {(course["id"], lesson["id"])
                      for course in courses if course["id"] in course_ids
                      for lesson in documents.get(course["id"], []) if lesson.get("media")}
@@ -122,6 +123,7 @@ def summarize(courses, documents, baseline):
             "uniquePlayableVideos": len(unique),
             "baselineStatus": "evidenced" if expected else "missing-evidenced-lesson-baseline",
             "expectedLessons": expected, "matchedLessons": matched,
+            "absentBaselineCourses": sorted(absent_courses),
             "advertisedCurriculumNodes": tree_nodes, "matchedCurriculumNodes": matched_nodes,
             "coverageRatio": matched / expected if expected else None, "gaps": gaps}
 

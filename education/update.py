@@ -727,7 +727,7 @@ def publish_locked(config, output):
         documents[course["id"]] = document["lessons"]
         audit_courses.append({**course, "curriculum": document.get("curriculum", []),
                               "curriculumEvidence": document.get("curriculumEvidence", "")})
-    audit = summarize(audit_courses, documents, baseline)
+    audit = summarize(audit_courses, documents, baseline, allow_absent_courses=True)
     from matching import associate
     matches = associate(audit_courses, documents, config.get("lessonMappings", []))
     matches["mergedMediaReferences"] = merge_report["mergedMediaReferences"]

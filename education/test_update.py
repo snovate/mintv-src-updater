@@ -16,6 +16,52 @@ spec.loader.exec_module(module)
 
 
 class EducationTests(unittest.TestCase):
+    def test_textbook_evidence_uses_only_explicit_leaf_resource_relations(self):
+        from record_textbook import record
+        book = {**self.course(), "id": "smartedu:book"}
+        tree = [{"id": "parent", "title": "Chapter", "tree_id": "book",
+                 "child_nodes": [
+                     {"id": "a", "title": "Lesson", "tree_id": "book"},
+                     {"id": "b", "title": "Lesson", "tree_id": "book"}]}]
+        resource = {"id": "r", "status": "ONLINE", "teachmeterial_ids": ["book"],
+                    "chapter_ids": ["parent", "a"],
+                    "relations": {"national_course_resource": [
+                        {"resource_type_code": "micro_lesson_video"}]}}
+        tree_url = "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/book.json"
+        resources_url = ("https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/"
+                         "national_lesson/teachingmaterials/book/resources/part_100.json")
+        result = record(book, tree, [resource], tree_url, resources_url,
+                        {"tree": "a" * 64, "resources": "b" * 64})
+        self.assertEqual(len(result["lessons"]), 2)
+        self.assertEqual(result["lessons"][0]["resourceRefs"],
+                         [{"course": "smartedu:book", "lesson": "r"}])
+        self.assertEqual(result["lessons"][1]["resourceRefs"], [])
+        self.assertNotIn("schoolYear", result)
+        for bad in ([resource, resource],
+                    [{**resource, "teachmeterial_ids": ["other"]}],
+                    [{**resource, "chapter_ids": ["other"]}]):
+            with self.assertRaises(ValueError):
+                record(book, tree, bad, tree_url, resources_url,
+                       {"tree": "a" * 64, "resources": "b" * 64})
+        with self.assertRaises(ValueError):
+            record(book, tree, [resource], tree_url.replace("book.json", "other.json"),
+                   resources_url, {"tree": "a" * 64, "resources": "b" * 64})
+
+    def test_absent_baseline_courses_remain_explicit_unmatched_denominator(self):
+        from coverage_audit import summarize
+        book = {"id": "book", "evidenceUrl": "https://example.org/book",
+                "courseIds": ["not-yet-collected"],
+                "lessons": [{"id": "chapter", "title": "Chapter", "resourceRefs": [
+                    {"course": "not-yet-collected", "lesson": "one"}]}]}
+        with self.assertRaises(ValueError):
+            summarize([], {}, {"textbooks": [book]})
+        result = summarize([], {}, {"textbooks": [book]}, allow_absent_courses=True)
+        self.assertEqual(result["expectedLessons"], 1)
+        self.assertEqual(result["matchedLessons"], 0)
+        self.assertEqual(result["coverageRatio"], 0)
+        self.assertEqual(result["absentBaselineCourses"], ["not-yet-collected"])
+        self.assertTrue(any(gap.get("textbook") == "book" for gap in result["gaps"]))
+
     def test_remote_mapped_directory_flows_through_publisher(self):
         course = {**self.course(), "lessons": [],
                   "lessonsSource": "https://example.org/directory.json",
@@ -392,6 +438,10 @@ class EducationTests(unittest.TestCase):
             self.assertEqual(report["readableCourseReferences"], 1)
             self.assertEqual(report["readableLessonDocuments"], 1)
             self.assertEqual(report["freshVerifiedMediaReferences"], 1)
+            self.assertEqual(report["integrityStatus"], "passed")
+            self.assertEqual(report["temporalStatus"], "passed")
+            self.assertEqual(report["coverageStatus"], "not-certified")
+            self.assertIsNotNone(report["coverage"])
             catalog["generatedAt"] = "2026-12-29T00:00:00+00:00"
             catalog["courses"].extend([
                 {"id": "missing", "lessonsUrl": "missing.json"},
@@ -399,9 +449,40 @@ class EducationTests(unittest.TestCase):
             index.write_text(json.dumps(catalog), encoding="utf-8")
             report = audit(index, reference)
             self.assertEqual(report["status"], "failed")
+            self.assertEqual(report["integrityStatus"], "failed")
+            self.assertEqual(report["temporalStatus"], "failed")
             self.assertEqual({issue["reason"] for issue in report["issues"]}, {
                 "snapshot-time-after-reference", "outside-snapshot",
                 "unreadable-or-invalid-lesson-document"})
+
+    def test_baseline_separates_reference_counts_from_unique_media(self):
+        from baseline_audit import audit
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "lesson.json").write_text(json.dumps({"lessons": [
+                {"id": "one", "media": [{
+                    "url": "https://example.org/video.mp4",
+                    "checkedAt": "2026-12-18T00:00:00Z",
+                    "validUntil": "2026-12-20T00:00:00Z",
+                    "verification": "bounded-video-frame"}]}]}), encoding="utf-8")
+            index = root / "education.json"
+            index.write_text(json.dumps({
+                "generatedAt": "2026-12-18T00:00:00Z",
+                "courses": [
+                    {"id": "a", "lessonsUrl": "lesson.json", "source": "public"},
+                    {"id": "b", "lessonsUrl": "lesson.json", "source": "public"}
+                ]}), encoding="utf-8")
+            report = audit(index, dt.datetime(2026, 12, 17, tzinfo=dt.timezone.utc))
+            self.assertEqual(report["integrityStatus"], "passed")
+            self.assertEqual(report["temporalStatus"], "failed")
+            self.assertEqual(report["publishedMediaAssociations"], 2)
+            self.assertEqual(report["readableLessonDocuments"], 1)
+            self.assertEqual(report["coverage"]["sources"]["public"]["uniquePlayableVideos"], 1)
+            self.assertEqual(report["freshVerifiedMediaReferences"], 0)
+            invalid = audit(index, dt.datetime(2026, 12, 19, tzinfo=dt.timezone.utc),
+                            {"textbooks": [{"id": "unsubstantiated"}]})
+            self.assertEqual(invalid["status"], "failed")
+            self.assertIsNotNone(invalid["coverageError"])
 
     def test_baseline_rejects_stale_media_and_incorrect_counts(self):
         from baseline_audit import audit

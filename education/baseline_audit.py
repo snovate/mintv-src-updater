@@ -5,8 +5,10 @@ import hashlib
 import json
 from pathlib import Path
 
+from coverage_audit import summarize
 
-def audit(index_path, reference):
+
+def audit(index_path, reference, baseline=None):
     if reference.tzinfo is None:
         raise ValueError("Reference time must include a timezone")
     index_path = Path(index_path).resolve()
@@ -26,6 +28,7 @@ def audit(index_path, reference):
     if not isinstance(courses, list):
         raise ValueError("Catalog courses must be a list")
     associations, readable_references = 0, 0
+    course_documents = {}
     fresh_media = 0
     for course in courses:
         ident = course.get("id")
@@ -83,9 +86,25 @@ def audit(index_path, reference):
             associations += sum(bool(lesson.get("media")) for lesson in lessons)
             readable_references += 1
             documents[relative] = hashlib.sha256(content).hexdigest()
+            course_documents[ident] = lessons
         except (OSError, ValueError, KeyError, TypeError) as error:
             issues.append({"course": ident, "reason": "unreadable-or-invalid-lesson-document",
                            "errorType": type(error).__name__})
+    temporal_reasons = {
+        "snapshot-time-after-reference", "invalid-snapshot-time",
+        "media-verification-after-reference", "media-verification-expired",
+        "invalid-media-verification-time",
+    }
+    integrity_issues = [issue for issue in issues
+                        if issue["reason"] not in temporal_reasons]
+    temporal_issues = [issue for issue in issues
+                       if issue["reason"] in temporal_reasons]
+    coverage = None
+    coverage_error = None
+    try:
+        coverage = summarize(courses, course_documents, baseline or {"textbooks": []})
+    except (ValueError, KeyError, TypeError) as error:
+        coverage_error = str(error)
     return {"referenceTime": reference.isoformat(),
             "snapshotTime": index.get("generatedAt"),
             "indexSha256": hashlib.sha256(raw).hexdigest(),
@@ -93,8 +112,16 @@ def audit(index_path, reference):
             "readableLessonDocuments": len(documents),
             "publishedMediaAssociations": associations,
             "freshVerifiedMediaReferences": fresh_media,
+            "integrityStatus": "failed" if integrity_issues else "passed",
+            "temporalStatus": "failed" if temporal_issues else "passed",
+            "coverageStatus": "not-certified",
+            "coverage": coverage,
+            "coverageError": coverage_error,
+            "coverageScope": (
+                "Published resource inventory, not independently verified playback; "
+                "an empty textbook baseline cannot establish curriculum completeness"),
             "lessonDocumentHashes": documents, "issues": issues,
-            "status": "passed" if not issues else "failed",
+            "status": "passed" if not issues and coverage_error is None else "failed",
             "scope": "Local snapshot integrity only; not current playback or curriculum completeness"}
 
 
@@ -103,9 +130,12 @@ def main():
     parser.add_argument("--index", required=True, type=Path)
     parser.add_argument("--reference-time", required=True)
     parser.add_argument("--report", required=True, type=Path)
+    parser.add_argument("--textbook-baseline", type=Path)
     args = parser.parse_args()
     reference = dt.datetime.fromisoformat(args.reference_time.replace("Z", "+00:00"))
-    report = audit(args.index, reference)
+    baseline = (json.loads(args.textbook_baseline.read_text(encoding="utf-8-sig"))
+                if args.textbook_baseline else None)
+    report = audit(args.index, reference, baseline)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({key: report[key] for key in (
