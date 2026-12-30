@@ -1,0 +1,1824 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2df37eef-5367-08bf-c2d4-34db319cfab0",
+      "title": "集合的概念与表示",
+      "unit": "第一章 预备知识 / 1 集合 / 1.1 集合的概念与表示",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2df37eef-5367-08bf-c2d4-34db319cfab0.json",
+      "publishedAt": "2026-01-21T23:43:23.157+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "30eb43fd-cc1f-3e10-b77f-714cdce2c442",
+        "3c3e68ea-342c-3d2a-b81a-190361b589e7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "113d2ce4-1f12-62c8-1e2f-20b02e116271",
+      "title": "集合的基本关系",
+      "unit": "第一章 预备知识 / 1 集合 / 1.2 集合的基本关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/113d2ce4-1f12-62c8-1e2f-20b02e116271.json",
+      "publishedAt": "2026-01-21T23:43:33.075+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "30eb43fd-cc1f-3e10-b77f-714cdce2c442",
+        "4505744b-4610-3e94-afe4-11fc6ed58a48"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "863f2536-0e5d-9383-9871-db2b2cd16bc2",
+      "title": "集合的基本运算",
+      "unit": "第一章 预备知识 / 1 集合 / 1.3 集合的基本运算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/863f2536-0e5d-9383-9871-db2b2cd16bc2.json",
+      "publishedAt": "2026-07-17T09:07:51.944+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "30eb43fd-cc1f-3e10-b77f-714cdce2c442",
+        "eab12d26-d1e9-3bed-809a-d42c773ee1e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "73315464-ac7b-5a24-e850-0f7d161e4c76",
+      "title": "阅读材料 康托尔与集合论",
+      "unit": "第一章 预备知识 / 1 集合 / 阅读材料 康托尔与集合论",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/73315464-ac7b-5a24-e850-0f7d161e4c76.json",
+      "publishedAt": "2026-06-03T18:31:20.715+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "30eb43fd-cc1f-3e10-b77f-714cdce2c442",
+        "a425934f-5633-3526-9900-f93bc09112c4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 54,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "898cbad9-f6e1-1fc0-1173-1672f16fde02",
+      "title": "必要条件与充分条件",
+      "unit": "第一章 预备知识 / 2 常用逻辑用语 / 2.1 必要条件与充分条件",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/898cbad9-f6e1-1fc0-1173-1672f16fde02.json",
+      "publishedAt": "2026-01-21T23:42:09.477+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "5c4285f7-ce74-34a2-9fb2-3db603af93e4",
+        "5f5f4202-810b-3b47-804b-76825c2b7c97"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dac3df66-49dd-f3b8-82a2-8f3060450c45",
+      "title": "全称量词与存在量词",
+      "unit": "第一章 预备知识 / 2 常用逻辑用语 / 2.2 全称量词与存在量词",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/dac3df66-49dd-f3b8-82a2-8f3060450c45.json",
+      "publishedAt": "2026-01-21T23:41:32.074+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "5c4285f7-ce74-34a2-9fb2-3db603af93e4",
+        "f3a3fdfd-6455-3f64-a9e4-b66c1798458e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "36ed6642-a33f-a23c-25c8-9d7b6be10035",
+      "title": "不等式的性质",
+      "unit": "第一章 预备知识 / 3 不等式 / 3.1 不等式的性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/36ed6642-a33f-a23c-25c8-9d7b6be10035.json",
+      "publishedAt": "2026-01-21T23:42:57.513+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "94e6ed1e-fbc6-3bda-bcdf-5cb0b3838fee",
+        "d2cafa68-d43b-34af-bc6f-93af23f2ff84"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ccaffb24-8f62-3324-f292-5242d57cf709",
+      "title": "基本不等式",
+      "unit": "第一章 预备知识 / 3 不等式 / 3.2 基本不等式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ccaffb24-8f62-3324-f292-5242d57cf709.json",
+      "publishedAt": "2026-01-21T23:41:42.266+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "94e6ed1e-fbc6-3bda-bcdf-5cb0b3838fee",
+        "9a4283e0-2ff9-3b3f-b899-4054eb0088e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "684bf040-624f-8025-6912-0510720add8e",
+      "title": "阅读材料 弦图",
+      "unit": "第一章 预备知识 / 3 不等式 / 阅读材料 弦图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/684bf040-624f-8025-6912-0510720add8e.json",
+      "publishedAt": "2026-01-21T22:22:35.939+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "94e6ed1e-fbc6-3bda-bcdf-5cb0b3838fee",
+        "9a77d8f2-79d0-3d43-8cb1-bdc1be368f9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 49,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a9206a60-b5e4-d63a-fd89-b4a9e0bd1728",
+      "title": "一元二次函数",
+      "unit": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.1 一元二次函数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a9206a60-b5e4-d63a-fd89-b4a9e0bd1728.json",
+      "publishedAt": "2026-01-21T23:40:57.010+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "72eafdc0-7fac-3710-aa69-f65af8d4eba6",
+        "a4e76982-c45a-33e4-a217-0b6dc6d6705c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2b46e53e-3579-dd51-4816-5492140ab9d1",
+      "title": "一元二次不等式及其解法",
+      "unit": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.2 一元二次不等式及其解法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2b46e53e-3579-dd51-4816-5492140ab9d1.json",
+      "publishedAt": "2026-01-21T23:43:23.736+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "72eafdc0-7fac-3710-aa69-f65af8d4eba6",
+        "c4d40609-5985-39d1-9995-5055da7e6dd4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d1c170d0-5d66-4e50-f506-e3a2949f1796",
+      "title": "一元二次不等式的应用",
+      "unit": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.3 一元二次不等式的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d1c170d0-5d66-4e50-f506-e3a2949f1796.json",
+      "publishedAt": "2026-01-21T23:41:35.430+0800",
+      "chapterIds": [
+        "9485985a-af8a-3aa7-afa0-13d1921271be",
+        "72eafdc0-7fac-3710-aa69-f65af8d4eba6",
+        "302b61dd-2860-32f1-b9b0-b54552a83f26"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1bde26c2-03e6-0706-d48a-0986245d34cb",
+      "title": "生活中的变量关系",
+      "unit": "第二章 函数 / 1 生活中的变量关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1bde26c2-03e6-0706-d48a-0986245d34cb.json",
+      "publishedAt": "2026-01-21T23:43:29.628+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "39920a03-b18d-3d69-8f29-34dcc3bb07e1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8501537c-2c62-0400-63fc-e5776655300f",
+      "title": "函数概念",
+      "unit": "第二章 函数 / 2 函数 / 2.1 函数概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8501537c-2c62-0400-63fc-e5776655300f.json",
+      "publishedAt": "2026-01-21T23:42:10.738+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "a7ff08d3-41f8-3e9b-9ecc-e2484126d864",
+        "cd30d7ee-e2ba-3bb1-8164-2becb86e516e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e5296436-65ba-8407-3ff6-d01771de9e09",
+      "title": "函数的表示法",
+      "unit": "第二章 函数 / 2 函数 / 2.2 函数的表示法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e5296436-65ba-8407-3ff6-d01771de9e09.json",
+      "publishedAt": "2026-01-21T23:41:28.572+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "a7ff08d3-41f8-3e9b-9ecc-e2484126d864",
+        "1f84a5ca-d5cb-38bd-8d8b-3b93025b2543"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dd2059e5-76d9-084c-0ecd-04a25b8a73f6",
+      "title": "阅读材料 函数概念的起源",
+      "unit": "第二章 函数 / 2 函数 / 阅读材料 函数概念的起源",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/dd2059e5-76d9-084c-0ecd-04a25b8a73f6.json",
+      "publishedAt": "2026-11-06T16:02:33.508+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "a7ff08d3-41f8-3e9b-9ecc-e2484126d864",
+        "a9f27763-40d8-35b6-947e-887348ed63c8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 57,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5f997b23-b186-67c3-4b4f-4f01b997cb3b",
+      "title": "阅读材料 函数概念的起源",
+      "unit": "第二章 函数 / 2 函数 / 阅读材料 函数概念的起源",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5f997b23-b186-67c3-4b4f-4f01b997cb3b.json",
+      "publishedAt": "2026-11-06T16:02:33.754+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "a7ff08d3-41f8-3e9b-9ecc-e2484126d864",
+        "a9f27763-40d8-35b6-947e-887348ed63c8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 58,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9e1464cc-979c-a629-647e-79309066b60b",
+      "title": "函数的单调性和最值",
+      "unit": "第二章 函数 / 3 函数的单调性和最值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9e1464cc-979c-a629-647e-79309066b60b.json",
+      "publishedAt": "2026-01-21T23:42:01.698+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "51d39c20-9a7d-30f6-a427-0792975a8acf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "051082a7-564c-ab31-78d0-c8f6c2ab85b2",
+      "title": "函数的奇偶性与简单的幂函数",
+      "unit": "第二章 函数 / 4 函数的奇偶性与简单的幂函数 / 4.1 函数的奇偶性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/051082a7-564c-ab31-78d0-c8f6c2ab85b2.json",
+      "publishedAt": "2026-01-21T23:43:37.249+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "dde0d8c5-97f6-38ba-8a2b-fa5f6a3fa3f8",
+        "ce08254c-458f-3a58-8936-b782931a32ee"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d9b4db30-7440-f4ec-b594-856e900459a6",
+      "title": "4.2 简单幂函数的图象和性质",
+      "unit": "第二章 函数 / 4 函数的奇偶性与简单的幂函数 / 4.2 简单幂函数的图象和性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d9b4db30-7440-f4ec-b594-856e900459a6.json",
+      "publishedAt": "2026-01-21T22:22:04.540+0800",
+      "chapterIds": [
+        "fcb7c341-7802-3ad1-9f39-7f5f7c183d85",
+        "dde0d8c5-97f6-38ba-8a2b-fa5f6a3fa3f8",
+        "3b288ed7-1b75-3f78-b1fb-ee7f8680771c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 51,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e497d087-72d3-027c-50ea-c9528fbfd890",
+      "title": "指数幂的拓展",
+      "unit": "第三章 指数运算与指数函数 / 1 指数幂的拓展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e497d087-72d3-027c-50ea-c9528fbfd890.json",
+      "publishedAt": "2026-01-21T23:41:28.671+0800",
+      "chapterIds": [
+        "b568d6da-09d2-3796-bc82-beb12aecd195",
+        "84b517b3-2f21-37c8-86e7-3493d09e309e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "00ca8fdb-eaf6-a1eb-0e6f-298934fa2553",
+      "title": "指数幂的运算性质",
+      "unit": "第三章 指数运算与指数函数 / 2 指数幂的运算性质 / 习题3-2",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/00ca8fdb-eaf6-a1eb-0e6f-298934fa2553.json",
+      "publishedAt": "2026-01-21T23:43:39.001+0800",
+      "chapterIds": [
+        "b568d6da-09d2-3796-bc82-beb12aecd195",
+        "8269e9ae-1867-37fe-81cb-025689c1256a",
+        "846a54c9-340d-355e-9c25-3c630762502d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "57d4d9d4-1a6e-c367-4c98-9ebce5c5c4f0",
+      "title": "指数函数的图象和性质",
+      "unit": "第三章 指数运算与指数函数 / 3 指数函数 / 3.1 指数函数的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/57d4d9d4-1a6e-c367-4c98-9ebce5c5c4f0.json",
+      "publishedAt": "2026-01-21T23:42:34.467+0800",
+      "chapterIds": [
+        "b568d6da-09d2-3796-bc82-beb12aecd195",
+        "8e1b887a-abca-3f0c-848d-d0649f56c10f",
+        "da28e350-bb5d-33a5-bf2a-c314a7e875f2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 45,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ec62054b-cb0f-5109-4a9f-5be9c54411c8",
+      "title": "3.2 指数函数的图象和性质",
+      "unit": "第三章 指数运算与指数函数 / 3 指数函数 / 3.2 指数函数的图象和性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ec62054b-cb0f-5109-4a9f-5be9c54411c8.json",
+      "publishedAt": "2026-01-21T22:22:12.295+0800",
+      "chapterIds": [
+        "b568d6da-09d2-3796-bc82-beb12aecd195",
+        "8e1b887a-abca-3f0c-848d-d0649f56c10f",
+        "77606ed3-2f8b-3228-9950-dc6adc856e9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 46,
+      "lessonOrder": 50,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "299c81fa-ebda-c471-6fea-64b95863a5f8",
+      "title": "对数的概念",
+      "unit": "第四章 对数运算与对数函数 / 1 对数 / 对数的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/299c81fa-ebda-c471-6fea-64b95863a5f8.json",
+      "publishedAt": "2026-06-03T18:31:21.667+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "c296211e-85d3-3e96-8d56-6ed3e3fddbcb",
+        "c3b5053c-1145-43a5-8f53-6c277c97f6e9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 52,
+      "lessonOrder": 55,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "277b1838-ab94-045b-e2ae-899113260baa",
+      "title": "对数的概念",
+      "unit": "第四章 对数运算与对数函数 / 1 对数 / 习题4-1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/277b1838-ab94-045b-e2ae-899113260baa.json",
+      "publishedAt": "2026-01-21T23:43:25.073+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "c296211e-85d3-3e96-8d56-6ed3e3fddbcb",
+        "07739dd6-355f-3241-9fac-88d6db00efdf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 53,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "885b225a-2dda-4c35-7cc7-4b29da565f78",
+      "title": "阅读材料 对数的起源",
+      "unit": "第四章 对数运算与对数函数 / 1 对数 / 阅读材料 对数的起源",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/885b225a-2dda-4c35-7cc7-4b29da565f78.json",
+      "publishedAt": "2026-06-03T18:31:21.777+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "c296211e-85d3-3e96-8d56-6ed3e3fddbcb",
+        "b78cd332-a0ef-3ece-8327-7b32f0579104"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 54,
+      "lessonOrder": 56,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "088c64c2-6a45-deff-0380-7373023a077c",
+      "title": "对数的运算性质",
+      "unit": "第四章 对数运算与对数函数 / 2 对数的运算 / 2.1 对数的运算性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/088c64c2-6a45-deff-0380-7373023a077c.json",
+      "publishedAt": "2026-02-27T12:34:08.761+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "2791d966-dda0-3f18-895e-909260912fa9",
+        "4fc5edcb-42da-3606-bd53-222affe6d825"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 56,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "141d8021-d1cc-ef9a-bcde-2212297e6e91",
+      "title": "换底公式",
+      "unit": "第四章 对数运算与对数函数 / 2 对数的运算 / 2.2 换底公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/141d8021-d1cc-ef9a-bcde-2212297e6e91.json",
+      "publishedAt": "2026-01-21T23:43:31.871+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "2791d966-dda0-3f18-895e-909260912fa9",
+        "4a7d8373-0596-3013-8265-fbf80696e3cc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 57,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "66cd4c1c-a2b5-95b8-926d-942b300e4ce8",
+      "title": "对数函数的概念",
+      "unit": "第四章 对数运算与对数函数 / 3 对数函数 / 3.1 对数函数的概念",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/66cd4c1c-a2b5-95b8-926d-942b300e4ce8.json",
+      "publishedAt": "2026-01-21T23:42:29.625+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "ab20c047-139e-3fa3-95f3-1f3845279407",
+        "74987aaa-26fb-3ea1-b832-080203556ec7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 61,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e7dfc295-50d5-a7f8-79a2-a7b63fc70860",
+      "title": "对数函数y=log2x的图象和性质",
+      "unit": "第四章 对数运算与对数函数 / 3 对数函数 / 3.2 对数函数y=log2x的图象和性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e7dfc295-50d5-a7f8-79a2-a7b63fc70860.json",
+      "publishedAt": "2026-01-21T23:41:27.254+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "ab20c047-139e-3fa3-95f3-1f3845279407",
+        "36223748-03f7-3117-b0e7-ace9aeff167d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 62,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8664a32c-6b9f-75f6-bd72-c522b7a0571c",
+      "title": "对数函数y=logax的图象和性质",
+      "unit": "第四章 对数运算与对数函数 / 3 对数函数 / 3.3 对数函数y=logax的图象和性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8664a32c-6b9f-75f6-bd72-c522b7a0571c.json",
+      "publishedAt": "2026-01-21T23:42:10.104+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "ab20c047-139e-3fa3-95f3-1f3845279407",
+        "6bec0c49-cdd4-3e10-b969-4a5cd24cbb94"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 63,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "792c0f78-dd79-fb6d-0743-e84746c05499",
+      "title": "信息技术应用 参数a对函数y=logax图象的影响",
+      "unit": "第四章 对数运算与对数函数 / 3 对数函数 / 信息技术应用 参数a对函数y=logax图象的影响",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/792c0f78-dd79-fb6d-0743-e84746c05499.json",
+      "publishedAt": "2026-11-06T16:02:34.020+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "ab20c047-139e-3fa3-95f3-1f3845279407",
+        "39a3c03a-e63f-3a30-9613-2fc4a3790ad6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 65,
+      "lessonOrder": 59,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0fd94da2-15b0-fb91-6a36-0ec6f8c2b6a0",
+      "title": "指数函数、幂函数、对数函数增长的比较",
+      "unit": "第四章 对数运算与对数函数 / 4 指数函数、幂函数、对数函数增长的比较",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0fd94da2-15b0-fb91-6a36-0ec6f8c2b6a0.json",
+      "publishedAt": "2026-01-21T23:43:33.378+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "8dbfa68d-bd15-3af3-b22b-73e2c39ef162"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 67,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "18fea5ca-fd44-5e23-534f-b0892876e588",
+      "title": "信息技术支持的函数研究",
+      "unit": "第四章 对数运算与对数函数 / *5 信息技术支持的函数研究",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/18fea5ca-fd44-5e23-534f-b0892876e588.json",
+      "publishedAt": "2026-01-21T23:43:30.226+0800",
+      "chapterIds": [
+        "bcfd8410-7147-3683-8a28-1fb3c08d0e19",
+        "726f607c-61eb-3437-90d8-129165f3ce19"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 68,
+      "lessonOrder": 48,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9648a880-ff8b-0bf7-e2b1-6cbb7912da2c",
+      "title": "利用函数性质判定方程解的存在性",
+      "unit": "第五章 函数应用 / 1 方程解的存在性及方程的近似解 / 1.1 利用函数性质判定方程解的存在性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9648a880-ff8b-0bf7-e2b1-6cbb7912da2c.json",
+      "publishedAt": "2026-01-21T23:42:04.582+0800",
+      "chapterIds": [
+        "83ad0311-a6e1-3cf4-9732-c0a948eca5df",
+        "69316a43-0d3c-3bea-9a1d-ee7eff909d8b",
+        "8dca41a7-c94b-381d-ad8c-fa32f3c6411b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 74,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3343c2ed-edcf-2ea6-af5a-7747ff95d5fd",
+      "title": "利用二分法求方程的近似解",
+      "unit": "第五章 函数应用 / 1 方程解的存在性及方程的近似解 / 1.2 利用二分法求方程的近似解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3343c2ed-edcf-2ea6-af5a-7747ff95d5fd.json",
+      "publishedAt": "2026-01-21T23:42:58.888+0800",
+      "chapterIds": [
+        "83ad0311-a6e1-3cf4-9732-c0a948eca5df",
+        "69316a43-0d3c-3bea-9a1d-ee7eff909d8b",
+        "80d7a8b2-0f5d-31b8-a383-df6ff18c3f80"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 75,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2392c91a-903c-aed5-9ab1-89d0647a857a",
+      "title": "实际问题的函数刻画",
+      "unit": "第五章 函数应用 / 2 实际问题中的函数模型 / 2.1 实际问题的函数刻画",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2392c91a-903c-aed5-9ab1-89d0647a857a.json",
+      "publishedAt": "2026-01-21T23:43:26.501+0800",
+      "chapterIds": [
+        "83ad0311-a6e1-3cf4-9732-c0a948eca5df",
+        "eef22cd3-6a0a-38f8-91d3-1ee081c78517",
+        "6d4483e7-a657-37c8-8fb4-94a6f2056452"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 78,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "807f4a03-b320-0586-d1cd-24c0afc5fa1e",
+      "title": "用函数模型解决实际问题",
+      "unit": "第五章 函数应用 / 2 实际问题中的函数模型 / 2.2 用函数模型解决实际问题",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/807f4a03-b320-0586-d1cd-24c0afc5fa1e.json",
+      "publishedAt": "2026-01-21T23:42:20.574+0800",
+      "chapterIds": [
+        "83ad0311-a6e1-3cf4-9732-c0a948eca5df",
+        "eef22cd3-6a0a-38f8-91d3-1ee081c78517",
+        "c26e356c-d506-3adf-a87d-9ee59dcad1d4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 79,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "15cfa095-aaf5-f499-0de9-1f06e71557a9",
+      "title": "直接获取与间接获取数据 普查和抽查",
+      "unit": "第六章 统计 / 1 获取数据的途径 / 1.1 直接获取与间接获取数据",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/15cfa095-aaf5-f499-0de9-1f06e71557a9.json",
+      "publishedAt": "2026-01-21T23:43:31.565+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "d0e23018-25f2-3dbd-bc92-24fc977c4cf9",
+        "9b7fa18e-aeb1-3769-bdb9-036779095194"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 85,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "26045e90-8ad4-fb5e-bfcf-e640cce93a4f",
+      "title": "总体和样本",
+      "unit": "第六章 统计 / 1 获取数据的途径 / 1.3 总体和样本",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/26045e90-8ad4-fb5e-bfcf-e640cce93a4f.json",
+      "publishedAt": "2026-03-09T14:41:14.593+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "d0e23018-25f2-3dbd-bc92-24fc977c4cf9",
+        "5620f936-8ab8-32ad-802b-8f2b85d3df18"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 87,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7a046ba6-ff4e-cb0d-1570-e536c588731c",
+      "title": "简单随机抽样",
+      "unit": "第六章 统计 / 2 抽样的基本方法 / 2.1 简单随机抽样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7a046ba6-ff4e-cb0d-1570-e536c588731c.json",
+      "publishedAt": "2026-01-21T23:42:22.533+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "d682c9fe-611f-358f-8b8a-e1e577a016dd",
+        "5ec39a96-8b36-305f-8777-4e7dad8f0077"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 91,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d4afd05f-31c9-aca1-12f9-7d19eb176b6d",
+      "title": "信息技术应用  随机数的产生",
+      "unit": "第六章 统计 / 2 抽样的基本方法 / 信息技术应用  随机数的产生",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d4afd05f-31c9-aca1-12f9-7d19eb176b6d.json",
+      "publishedAt": "2026-01-21T22:21:37.386+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "d682c9fe-611f-358f-8b8a-e1e577a016dd",
+        "b6714a02-8569-35ab-8506-329f13d4e24e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 92,
+      "lessonOrder": 53,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "12eaf21b-c564-1a09-8a2a-ffa8f2c4c6c5",
+      "title": "分层随机抽样",
+      "unit": "第六章 统计 / 2 抽样的基本方法 / 2.2 分层随机抽样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/12eaf21b-c564-1a09-8a2a-ffa8f2c4c6c5.json",
+      "publishedAt": "2026-03-09T15:11:47.520+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "d682c9fe-611f-358f-8b8a-e1e577a016dd",
+        "a3173e7c-2dfc-3bad-b7c9-6ca4a498cf60"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 93,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9034c917-fc62-bcc8-37af-aafad6da8799",
+      "title": "从频数到频率",
+      "unit": "第六章 统计 / 3 用样本估计总体分布 / 3.1 从频数到频率",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9034c917-fc62-bcc8-37af-aafad6da8799.json",
+      "publishedAt": "2026-01-21T23:42:06.671+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "e9a2d6e3-5dac-3d2c-8569-1f7d2169ea91",
+        "7458b0a0-2cc7-38ed-9c2f-dac220b70607"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 96,
+      "lessonOrder": 33,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "737c288c-38a5-6cfb-a2a1-9f680c7ad064",
+      "title": "频率分布直方图",
+      "unit": "第六章 统计 / 3 用样本估计总体分布 / 3.2 频率分布直方图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/737c288c-38a5-6cfb-a2a1-9f680c7ad064.json",
+      "publishedAt": "2026-01-21T23:42:25.015+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "e9a2d6e3-5dac-3d2c-8569-1f7d2169ea91",
+        "d0242169-bdab-30aa-90f1-ba2f3ec4f976"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 97,
+      "lessonOrder": 34,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cf03c84d-60dd-b462-068a-e953bbf68361",
+      "title": "样本的数字特征",
+      "unit": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.1 样本的数字特征",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cf03c84d-60dd-b462-068a-e953bbf68361.json",
+      "publishedAt": "2026-01-21T23:41:41.706+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "094e1504-2bb4-38d8-9541-8adcaa3671f5",
+        "6523a109-7ccb-33b8-ba2d-3fdc56384914"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 100,
+      "lessonOrder": 35,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "10d111a6-cd10-1286-685f-27d8dbf236a8",
+      "title": "分层随机抽样的均值与方差",
+      "unit": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.2 分层随机抽样的均值与方差",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/10d111a6-cd10-1286-685f-27d8dbf236a8.json",
+      "publishedAt": "2026-03-04T11:08:35.165+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "094e1504-2bb4-38d8-9541-8adcaa3671f5",
+        "e91dba99-379e-3712-90e2-764ced602d2b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 101,
+      "lessonOrder": 36,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2e44da87-f9f7-6950-314c-115fcf232e97",
+      "title": "百分位数",
+      "unit": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.3 百分位数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2e44da87-f9f7-6950-314c-115fcf232e97.json",
+      "publishedAt": "2026-01-21T23:43:23.150+0800",
+      "chapterIds": [
+        "06392f5c-8363-3a19-9fc7-ea01ffd4d5b2",
+        "094e1504-2bb4-38d8-9541-8adcaa3671f5",
+        "e847debe-ac93-33b8-a4e1-8d0fc762bb36"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 102,
+      "lessonOrder": 37,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8380f6e8-7266-6bfd-1a52-d7eddaaa6f1b",
+      "title": "随机现象 样本空间",
+      "unit": "第七章 概率 / 1 随机现象与随机事件 / 1.1 随机现象",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8380f6e8-7266-6bfd-1a52-d7eddaaa6f1b.json",
+      "publishedAt": "2026-01-21T23:42:11.073+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "af1298d8-285c-3687-bb43-987c7d721974",
+        "48c280f2-e418-3529-b999-7190f0c2f636"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 108,
+      "lessonOrder": 38,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "98ab5256-f421-27ae-188c-cd4538fc7938",
+      "title": "随机事件",
+      "unit": "第七章 概率 / 1 随机现象与随机事件 / 1.3 随机事件",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/98ab5256-f421-27ae-188c-cd4538fc7938.json",
+      "publishedAt": "2026-01-21T23:42:03.464+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "af1298d8-285c-3687-bb43-987c7d721974",
+        "2c9ce6c3-cbf8-3979-8fb4-3299a36440d8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 110,
+      "lessonOrder": 39,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b0f1a218-0f5d-3ddb-d1c2-250ac95c7bee",
+      "title": "随机事件的运算",
+      "unit": "第七章 概率 / 1 随机现象与随机事件 / 1.4 随机事件的运算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b0f1a218-0f5d-3ddb-d1c2-250ac95c7bee.json",
+      "publishedAt": "2026-01-21T23:41:52.713+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "af1298d8-285c-3687-bb43-987c7d721974",
+        "288feabb-a7fd-300c-a7fb-28d3d5727bb0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 111,
+      "lessonOrder": 40,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7380fd22-5a28-3ede-e20a-4492c8481cc7",
+      "title": "古典概型的概率计算公式",
+      "unit": "第七章 概率 / 2 古典概型 / 2.1 古典概型的概率计算公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7380fd22-5a28-3ede-e20a-4492c8481cc7.json",
+      "publishedAt": "2026-01-21T23:42:24.919+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "c1972eb5-3f24-3e1a-a53a-3fab22705fe8",
+        "d3aae754-292c-3540-a8a6-15e90310d93d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 114,
+      "lessonOrder": 41,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1ac548bf-51b9-1105-ca37-4563a8a298dd",
+      "title": "古典概型的应用",
+      "unit": "第七章 概率 / 2 古典概型 / 2.2 古典概型的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1ac548bf-51b9-1105-ca37-4563a8a298dd.json",
+      "publishedAt": "2026-01-21T23:43:29.917+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "c1972eb5-3f24-3e1a-a53a-3fab22705fe8",
+        "62206f89-0412-3a16-8339-cb79114430a9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 115,
+      "lessonOrder": 42,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1eb548f7-40e7-4f7f-a9c8-037f6f1c7115",
+      "title": "频率与概率",
+      "unit": "第七章 概率 / 3 频率与概率 / 习题7-3",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1eb548f7-40e7-4f7f-a9c8-037f6f1c7115.json",
+      "publishedAt": "2026-01-21T23:43:28.326+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "e198b9c8-b994-34ff-86c0-01110e3f542a",
+        "7257d58a-b8d9-3550-ab69-77c93e5ffc19"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 119,
+      "lessonOrder": 43,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ffe854cc-df2b-e76e-e2b0-9bfb0e59b4e6",
+      "title": "阅读材料 布丰投针问题",
+      "unit": "第七章 概率 / 3 频率与概率 / 阅读材料 布丰投针问题",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ffe854cc-df2b-e76e-e2b0-9bfb0e59b4e6.json",
+      "publishedAt": "2026-01-21T22:21:43.576+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "e198b9c8-b994-34ff-86c0-01110e3f542a",
+        "3ddaf8aa-ef5b-3479-b364-524787a7719d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 120,
+      "lessonOrder": 52,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "50fcefba-872c-b1f9-9bee-ea361a409e70",
+      "title": "事件的独立性",
+      "unit": "第七章 概率 / 4 事件的独立性",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/50fcefba-872c-b1f9-9bee-ea361a409e70.json",
+      "publishedAt": "2026-01-21T23:42:37.215+0800",
+      "chapterIds": [
+        "a3419407-17e0-316a-b562-cc6400a9c68a",
+        "875b1c7d-1be8-3825-88cc-2a8d6c1fc97c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 121,
+      "lessonOrder": 44,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d7f749b6-bf3a-7159-3f4f-e602c0b3e047",
+      "title": "走近数学建模",
+      "unit": "第八章 数学建模活动（一） / 1 走近数学建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d7f749b6-bf3a-7159-3f4f-e602c0b3e047.json",
+      "publishedAt": "2026-01-21T23:41:33.110+0800",
+      "chapterIds": [
+        "a19f7ac4-586d-316f-abf4-edc8335d01d8",
+        "8a9f04ab-7756-3c81-934e-a517c45711c2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 125,
+      "lessonOrder": 45,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e9d112af-14e3-6c8d-2105-431f7077a101",
+      "title": "数学建模的主要步骤",
+      "unit": "第八章 数学建模活动（一） / 2 数学建模的主要步骤",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e9d112af-14e3-6c8d-2105-431f7077a101.json",
+      "publishedAt": "2026-01-21T23:41:26.913+0800",
+      "chapterIds": [
+        "a19f7ac4-586d-316f-abf4-edc8335d01d8",
+        "fdc8355c-904b-3d2e-a910-b90c60e7d149"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 126,
+      "lessonOrder": 46,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "da08949c-c394-970d-186a-529b6a39f4ed",
+      "title": "数学建模活动的主要过程",
+      "unit": "第八章 数学建模活动（一） / 3 数学建模活动的主要过程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/da08949c-c394-970d-186a-529b6a39f4ed.json",
+      "publishedAt": "2026-01-21T23:41:32.771+0800",
+      "chapterIds": [
+        "a19f7ac4-586d-316f-abf4-edc8335d01d8",
+        "23893781-8630-3574-9be7-9caf784db977"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 127,
+      "lessonOrder": 47,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "3c3e68ea-342c-3d2a-b81a-190361b589e7",
+      "title": "1.1 集合的概念与表示",
+      "path": "第一章 预备知识 / 1 集合 / 1.1 集合的概念与表示"
+    },
+    {
+      "id": "4505744b-4610-3e94-afe4-11fc6ed58a48",
+      "title": "1.2 集合的基本关系",
+      "path": "第一章 预备知识 / 1 集合 / 1.2 集合的基本关系"
+    },
+    {
+      "id": "eab12d26-d1e9-3bed-809a-d42c773ee1e0",
+      "title": "1.3 集合的基本运算",
+      "path": "第一章 预备知识 / 1 集合 / 1.3 集合的基本运算"
+    },
+    {
+      "id": "906efcfc-8e61-3e66-b510-aec022218b5e",
+      "title": "习题1-1",
+      "path": "第一章 预备知识 / 1 集合 / 习题1-1"
+    },
+    {
+      "id": "a425934f-5633-3526-9900-f93bc09112c4",
+      "title": "阅读材料 康托尔与集合论",
+      "path": "第一章 预备知识 / 1 集合 / 阅读材料 康托尔与集合论"
+    },
+    {
+      "id": "5f5f4202-810b-3b47-804b-76825c2b7c97",
+      "title": "2.1 必要条件与充分条件",
+      "path": "第一章 预备知识 / 2 常用逻辑用语 / 2.1 必要条件与充分条件"
+    },
+    {
+      "id": "f3a3fdfd-6455-3f64-a9e4-b66c1798458e",
+      "title": "2.2 全称量词与存在量词",
+      "path": "第一章 预备知识 / 2 常用逻辑用语 / 2.2 全称量词与存在量词"
+    },
+    {
+      "id": "452713e6-83c1-3588-903d-95ee1c523849",
+      "title": "习题1-2",
+      "path": "第一章 预备知识 / 2 常用逻辑用语 / 习题1-2"
+    },
+    {
+      "id": "d2cafa68-d43b-34af-bc6f-93af23f2ff84",
+      "title": "3.1 不等式的性质",
+      "path": "第一章 预备知识 / 3 不等式 / 3.1 不等式的性质"
+    },
+    {
+      "id": "9a4283e0-2ff9-3b3f-b899-4054eb0088e0",
+      "title": "3.2 基本不等式",
+      "path": "第一章 预备知识 / 3 不等式 / 3.2 基本不等式"
+    },
+    {
+      "id": "6108e48a-d10f-35ad-a60b-45a922ce36f8",
+      "title": "习题1-3",
+      "path": "第一章 预备知识 / 3 不等式 / 习题1-3"
+    },
+    {
+      "id": "9a77d8f2-79d0-3d43-8cb1-bdc1be368f9c",
+      "title": "阅读材料 弦图",
+      "path": "第一章 预备知识 / 3 不等式 / 阅读材料 弦图"
+    },
+    {
+      "id": "a4e76982-c45a-33e4-a217-0b6dc6d6705c",
+      "title": "4.1 一元二次函数",
+      "path": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.1 一元二次函数"
+    },
+    {
+      "id": "c4d40609-5985-39d1-9995-5055da7e6dd4",
+      "title": "4.2 一元二次不等式及其解法",
+      "path": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.2 一元二次不等式及其解法"
+    },
+    {
+      "id": "302b61dd-2860-32f1-b9b0-b54552a83f26",
+      "title": "4.3 一元二次不等式的应用",
+      "path": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 4.3 一元二次不等式的应用"
+    },
+    {
+      "id": "216649c7-052f-3085-a375-4013012060de",
+      "title": "习题1-4",
+      "path": "第一章 预备知识 / 4 一元二次函数与一元二次不等式 / 习题1-4"
+    },
+    {
+      "id": "8740189f-91cc-3b1d-9453-8fdffdbeee94",
+      "title": "本章小结",
+      "path": "第一章 预备知识 / 本章小结"
+    },
+    {
+      "id": "bfcd2327-9349-33ff-bf4d-941c0af73f98",
+      "title": "复习题一",
+      "path": "第一章 预备知识 / 复习题一"
+    },
+    {
+      "id": "24a7c51e-2392-3201-ab35-6170a01014f2",
+      "title": "学习指导 数学文化",
+      "path": "第一章 预备知识 / 学习指导 数学文化"
+    },
+    {
+      "id": "39920a03-b18d-3d69-8f29-34dcc3bb07e1",
+      "title": "1 生活中的变量关系",
+      "path": "第二章 函数 / 1 生活中的变量关系"
+    },
+    {
+      "id": "cd30d7ee-e2ba-3bb1-8164-2becb86e516e",
+      "title": "2.1 函数概念",
+      "path": "第二章 函数 / 2 函数 / 2.1 函数概念"
+    },
+    {
+      "id": "1f84a5ca-d5cb-38bd-8d8b-3b93025b2543",
+      "title": "2.2 函数的表示法",
+      "path": "第二章 函数 / 2 函数 / 2.2 函数的表示法"
+    },
+    {
+      "id": "1a932375-7b52-32a9-8150-4e96dae98c38",
+      "title": "习题2-2",
+      "path": "第二章 函数 / 2 函数 / 习题2-2"
+    },
+    {
+      "id": "a9f27763-40d8-35b6-947e-887348ed63c8",
+      "title": "阅读材料 函数概念的起源",
+      "path": "第二章 函数 / 2 函数 / 阅读材料 函数概念的起源"
+    },
+    {
+      "id": "51d39c20-9a7d-30f6-a427-0792975a8acf",
+      "title": "3 函数的单调性和最值",
+      "path": "第二章 函数 / 3 函数的单调性和最值"
+    },
+    {
+      "id": "ce08254c-458f-3a58-8936-b782931a32ee",
+      "title": "4.1 函数的奇偶性",
+      "path": "第二章 函数 / 4 函数的奇偶性与简单的幂函数 / 4.1 函数的奇偶性"
+    },
+    {
+      "id": "3b288ed7-1b75-3f78-b1fb-ee7f8680771c",
+      "title": "4.2 简单幂函数的图象和性质",
+      "path": "第二章 函数 / 4 函数的奇偶性与简单的幂函数 / 4.2 简单幂函数的图象和性质"
+    },
+    {
+      "id": "5d83fb91-0546-3e1f-a3e1-21d89950dae9",
+      "title": "习题2-4",
+      "path": "第二章 函数 / 4 函数的奇偶性与简单的幂函数 / 习题2-4"
+    },
+    {
+      "id": "e0ef63ef-7073-3f06-be33-70e33e81b3bc",
+      "title": "本章小结",
+      "path": "第二章 函数 / 本章小结"
+    },
+    {
+      "id": "d35a31f9-8458-321d-9bfa-1b6ebf1ac2eb",
+      "title": "复习题二",
+      "path": "第二章 函数 / 复习题二"
+    },
+    {
+      "id": "84b517b3-2f21-37c8-86e7-3493d09e309e",
+      "title": "1 指数幂的拓展",
+      "path": "第三章 指数运算与指数函数 / 1 指数幂的拓展"
+    },
+    {
+      "id": "7d7d12a7-b969-41bb-999f-5a719371a66a",
+      "title": "指数幂的几个运算性质",
+      "path": "第三章 指数运算与指数函数 / 2 指数幂的运算性质 / 指数幂的几个运算性质"
+    },
+    {
+      "id": "846a54c9-340d-355e-9c25-3c630762502d",
+      "title": "习题3-2",
+      "path": "第三章 指数运算与指数函数 / 2 指数幂的运算性质 / 习题3-2"
+    },
+    {
+      "id": "dc199cba-5404-36de-bc7b-70d3d1cccea7",
+      "title": "阅读材料 利用科学计算器计算函数值的近似值",
+      "path": "第三章 指数运算与指数函数 / 2 指数幂的运算性质 / 阅读材料 利用科学计算器计算函数值的近似值"
+    },
+    {
+      "id": "da28e350-bb5d-33a5-bf2a-c314a7e875f2",
+      "title": "3.1 指数函数的概念",
+      "path": "第三章 指数运算与指数函数 / 3 指数函数 / 3.1 指数函数的概念"
+    },
+    {
+      "id": "77606ed3-2f8b-3228-9950-dc6adc856e9c",
+      "title": "3.2 指数函数的图象和性质",
+      "path": "第三章 指数运算与指数函数 / 3 指数函数 / 3.2 指数函数的图象和性质"
+    },
+    {
+      "id": "f89c6ca6-37ac-3d01-a6c3-07402118f44e",
+      "title": "习题3-3",
+      "path": "第三章 指数运算与指数函数 / 3 指数函数 / 习题3-3"
+    },
+    {
+      "id": "43daa12c-8dc2-35d3-a82e-5743ddb22d42",
+      "title": "本章小结",
+      "path": "第三章 指数运算与指数函数 / 本章小结"
+    },
+    {
+      "id": "1ad9327e-7916-36dc-a119-147e0f861763",
+      "title": "复习题三",
+      "path": "第三章 指数运算与指数函数 / 复习题三"
+    },
+    {
+      "id": "c3b5053c-1145-43a5-8f53-6c277c97f6e9",
+      "title": "对数的概念",
+      "path": "第四章 对数运算与对数函数 / 1 对数 / 对数的概念"
+    },
+    {
+      "id": "07739dd6-355f-3241-9fac-88d6db00efdf",
+      "title": "习题4-1",
+      "path": "第四章 对数运算与对数函数 / 1 对数 / 习题4-1"
+    },
+    {
+      "id": "b78cd332-a0ef-3ece-8327-7b32f0579104",
+      "title": "阅读材料 对数的起源",
+      "path": "第四章 对数运算与对数函数 / 1 对数 / 阅读材料 对数的起源"
+    },
+    {
+      "id": "4fc5edcb-42da-3606-bd53-222affe6d825",
+      "title": "2.1 对数的运算性质",
+      "path": "第四章 对数运算与对数函数 / 2 对数的运算 / 2.1 对数的运算性质"
+    },
+    {
+      "id": "4a7d8373-0596-3013-8265-fbf80696e3cc",
+      "title": "2.2 换底公式",
+      "path": "第四章 对数运算与对数函数 / 2 对数的运算 / 2.2 换底公式"
+    },
+    {
+      "id": "e00e291b-be6d-32d2-b769-79e0c0bc286b",
+      "title": "习题4-2",
+      "path": "第四章 对数运算与对数函数 / 2 对数的运算 / 习题4-2"
+    },
+    {
+      "id": "b66e3a04-91aa-30ae-800f-c21d566ff376",
+      "title": "阅读材料 指数的换底公式",
+      "path": "第四章 对数运算与对数函数 / 2 对数的运算 / 阅读材料 指数的换底公式"
+    },
+    {
+      "id": "74987aaa-26fb-3ea1-b832-080203556ec7",
+      "title": "3.1 对数函数的概念",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 3.1 对数函数的概念"
+    },
+    {
+      "id": "36223748-03f7-3117-b0e7-ace9aeff167d",
+      "title": "3.2 对数函数y=log2x的图象和性质",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 3.2 对数函数y=log2x的图象和性质"
+    },
+    {
+      "id": "6bec0c49-cdd4-3e10-b969-4a5cd24cbb94",
+      "title": "3.3 对数函数y=logax的图象和性质",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 3.3 对数函数y=logax的图象和性质"
+    },
+    {
+      "id": "0b45ee1d-5c1d-3ab8-b475-b57a18445e80",
+      "title": "习题4-3",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 习题4-3"
+    },
+    {
+      "id": "39a3c03a-e63f-3a30-9613-2fc4a3790ad6",
+      "title": "信息技术应用 参数a对函数y=logax图象的影响",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 信息技术应用 参数a对函数y=logax图象的影响"
+    },
+    {
+      "id": "cd11ee8d-65fb-3acb-be8f-e377f7dc9b12",
+      "title": "阅读材料 数学软件GeoGebra",
+      "path": "第四章 对数运算与对数函数 / 3 对数函数 / 阅读材料 数学软件GeoGebra"
+    },
+    {
+      "id": "8dbfa68d-bd15-3af3-b22b-73e2c39ef162",
+      "title": "4 指数函数、幂函数、对数函数增长的比较",
+      "path": "第四章 对数运算与对数函数 / 4 指数函数、幂函数、对数函数增长的比较"
+    },
+    {
+      "id": "726f607c-61eb-3437-90d8-129165f3ce19",
+      "title": "*5 信息技术支持的函数研究",
+      "path": "第四章 对数运算与对数函数 / *5 信息技术支持的函数研究"
+    },
+    {
+      "id": "9e3d82b0-456b-3719-a291-0f05f9656d7b",
+      "title": "本章小结",
+      "path": "第四章 对数运算与对数函数 / 本章小结"
+    },
+    {
+      "id": "5d8586dc-c27a-3349-8673-2dd3a2f87b43",
+      "title": "复习题四",
+      "path": "第四章 对数运算与对数函数 / 复习题四"
+    },
+    {
+      "id": "7cef6c97-b02b-35d3-8f06-bcd2211002c9",
+      "title": "学习指导 利用信息技术学习数学",
+      "path": "第四章 对数运算与对数函数 / 学习指导 利用信息技术学习数学"
+    },
+    {
+      "id": "8dca41a7-c94b-381d-ad8c-fa32f3c6411b",
+      "title": "1.1 利用函数性质判定方程解的存在性",
+      "path": "第五章 函数应用 / 1 方程解的存在性及方程的近似解 / 1.1 利用函数性质判定方程解的存在性"
+    },
+    {
+      "id": "80d7a8b2-0f5d-31b8-a383-df6ff18c3f80",
+      "title": "1.2 利用二分法求方程的近似解",
+      "path": "第五章 函数应用 / 1 方程解的存在性及方程的近似解 / 1.2 利用二分法求方程的近似解"
+    },
+    {
+      "id": "145fb335-ad1d-3d2a-a480-ce976bda32d9",
+      "title": "习题5-1",
+      "path": "第五章 函数应用 / 1 方程解的存在性及方程的近似解 / 习题5-1"
+    },
+    {
+      "id": "6d4483e7-a657-37c8-8fb4-94a6f2056452",
+      "title": "2.1 实际问题的函数刻画",
+      "path": "第五章 函数应用 / 2 实际问题中的函数模型 / 2.1 实际问题的函数刻画"
+    },
+    {
+      "id": "c26e356c-d506-3adf-a87d-9ee59dcad1d4",
+      "title": "2.2 用函数模型解决实际问题",
+      "path": "第五章 函数应用 / 2 实际问题中的函数模型 / 2.2 用函数模型解决实际问题"
+    },
+    {
+      "id": "bc73b7ec-0c95-3e95-af2f-ac9be602daac",
+      "title": "习题5-2",
+      "path": "第五章 函数应用 / 2 实际问题中的函数模型 / 习题5-2"
+    },
+    {
+      "id": "0e21ab53-86b3-38a2-9ab4-56da3c3537b5",
+      "title": "本章小结",
+      "path": "第五章 函数应用 / 本章小结"
+    },
+    {
+      "id": "b4deac01-d488-3c7d-a876-35d4dfddd1a2",
+      "title": "复习题五",
+      "path": "第五章 函数应用 / 复习题五"
+    },
+    {
+      "id": "9b7fa18e-aeb1-3769-bdb9-036779095194",
+      "title": "1.1 直接获取与间接获取数据",
+      "path": "第六章 统计 / 1 获取数据的途径 / 1.1 直接获取与间接获取数据"
+    },
+    {
+      "id": "74d4056a-2c03-3d1d-a848-e7bb1c775fb8",
+      "title": "1.2 普查和抽查",
+      "path": "第六章 统计 / 1 获取数据的途径 / 1.2 普查和抽查"
+    },
+    {
+      "id": "5620f936-8ab8-32ad-802b-8f2b85d3df18",
+      "title": "1.3 总体和样本",
+      "path": "第六章 统计 / 1 获取数据的途径 / 1.3 总体和样本"
+    },
+    {
+      "id": "1f71d4bf-96ff-3fc6-b1d0-199e4f698aaa",
+      "title": "习题 6-1",
+      "path": "第六章 统计 / 1 获取数据的途径 / 习题 6-1"
+    },
+    {
+      "id": "caae9c97-bbaf-35fe-98fd-aaab577c5284",
+      "title": "阅读材料  选举的预测",
+      "path": "第六章 统计 / 1 获取数据的途径 / 阅读材料  选举的预测"
+    },
+    {
+      "id": "5ec39a96-8b36-305f-8777-4e7dad8f0077",
+      "title": "2.1 简单随机抽样",
+      "path": "第六章 统计 / 2 抽样的基本方法 / 2.1 简单随机抽样"
+    },
+    {
+      "id": "b6714a02-8569-35ab-8506-329f13d4e24e",
+      "title": "信息技术应用  随机数的产生",
+      "path": "第六章 统计 / 2 抽样的基本方法 / 信息技术应用  随机数的产生"
+    },
+    {
+      "id": "a3173e7c-2dfc-3bad-b7c9-6ca4a498cf60",
+      "title": "2.2 分层随机抽样",
+      "path": "第六章 统计 / 2 抽样的基本方法 / 2.2 分层随机抽样"
+    },
+    {
+      "id": "b91d776c-9417-34aa-a9f3-acd411d4ffde",
+      "title": "习题 6-2",
+      "path": "第六章 统计 / 2 抽样的基本方法 / 习题 6-2"
+    },
+    {
+      "id": "7458b0a0-2cc7-38ed-9c2f-dac220b70607",
+      "title": "3.1 从频数到频率",
+      "path": "第六章 统计 / 3 用样本估计总体分布 / 3.1 从频数到频率"
+    },
+    {
+      "id": "d0242169-bdab-30aa-90f1-ba2f3ec4f976",
+      "title": "3.2 频率分布直方图",
+      "path": "第六章 统计 / 3 用样本估计总体分布 / 3.2 频率分布直方图"
+    },
+    {
+      "id": "61f230a7-3f56-3475-9da7-30b93c9c011d",
+      "title": "习题6-3",
+      "path": "第六章 统计 / 3 用样本估计总体分布 / 习题6-3"
+    },
+    {
+      "id": "6523a109-7ccb-33b8-ba2d-3fdc56384914",
+      "title": "4.1 样本的数字特征",
+      "path": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.1 样本的数字特征"
+    },
+    {
+      "id": "e91dba99-379e-3712-90e2-764ced602d2b",
+      "title": "4.2 分层随机抽样的均值与方差",
+      "path": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.2 分层随机抽样的均值与方差"
+    },
+    {
+      "id": "e847debe-ac93-33b8-a4e1-8d0fc762bb36",
+      "title": "4.3 百分位数",
+      "path": "第六章 统计 / 4 用样本估计总体的数字特征 / 4.3 百分位数"
+    },
+    {
+      "id": "7c302fc7-ba98-307a-bfc1-fe5a6f59b7f8",
+      "title": "习题6-4",
+      "path": "第六章 统计 / 4 用样本估计总体的数字特征 / 习题6-4"
+    },
+    {
+      "id": "3db68e68-02b8-3cab-be03-557fd233a5ff",
+      "title": "本章小结",
+      "path": "第六章 统计 / 本章小结"
+    },
+    {
+      "id": "1cb1407d-354b-39f8-a94f-0aa87c8a3d19",
+      "title": "复习题六",
+      "path": "第六章 统计 / 复习题六"
+    },
+    {
+      "id": "48c280f2-e418-3529-b999-7190f0c2f636",
+      "title": "1.1 随机现象",
+      "path": "第七章 概率 / 1 随机现象与随机事件 / 1.1 随机现象"
+    },
+    {
+      "id": "0480397a-096e-39c2-9a95-fce51fe61fbe",
+      "title": "1.2 样本空间",
+      "path": "第七章 概率 / 1 随机现象与随机事件 / 1.2 样本空间"
+    },
+    {
+      "id": "2c9ce6c3-cbf8-3979-8fb4-3299a36440d8",
+      "title": "1.3 随机事件",
+      "path": "第七章 概率 / 1 随机现象与随机事件 / 1.3 随机事件"
+    },
+    {
+      "id": "288feabb-a7fd-300c-a7fb-28d3d5727bb0",
+      "title": "1.4 随机事件的运算",
+      "path": "第七章 概率 / 1 随机现象与随机事件 / 1.4 随机事件的运算"
+    },
+    {
+      "id": "23f4f6b7-b1c2-30cf-88d3-9d93a0e614d4",
+      "title": "习题7-1",
+      "path": "第七章 概率 / 1 随机现象与随机事件 / 习题7-1"
+    },
+    {
+      "id": "d3aae754-292c-3540-a8a6-15e90310d93d",
+      "title": "2.1 古典概型的概率计算公式",
+      "path": "第七章 概率 / 2 古典概型 / 2.1 古典概型的概率计算公式"
+    },
+    {
+      "id": "62206f89-0412-3a16-8339-cb79114430a9",
+      "title": "2.2 古典概型的应用",
+      "path": "第七章 概率 / 2 古典概型 / 2.2 古典概型的应用"
+    },
+    {
+      "id": "045d4f0a-fdab-3af6-a2d8-3fdf74f1bd7d",
+      "title": "习题7-2",
+      "path": "第七章 概率 / 2 古典概型 / 习题7-2"
+    },
+    {
+      "id": "65efe973-9295-449b-9339-cdcadad4ca96",
+      "title": "频率与概率的关系",
+      "path": "第七章 概率 / 3 频率与概率 / 频率与概率的关系"
+    },
+    {
+      "id": "7257d58a-b8d9-3550-ab69-77c93e5ffc19",
+      "title": "习题7-3",
+      "path": "第七章 概率 / 3 频率与概率 / 习题7-3"
+    },
+    {
+      "id": "3ddaf8aa-ef5b-3479-b364-524787a7719d",
+      "title": "阅读材料 布丰投针问题",
+      "path": "第七章 概率 / 3 频率与概率 / 阅读材料 布丰投针问题"
+    },
+    {
+      "id": "875b1c7d-1be8-3825-88cc-2a8d6c1fc97c",
+      "title": "4 事件的独立性",
+      "path": "第七章 概率 / 4 事件的独立性"
+    },
+    {
+      "id": "6629fea4-8551-3047-aee7-d7eb0f7916ab",
+      "title": "本章小结",
+      "path": "第七章 概率 / 本章小结"
+    },
+    {
+      "id": "60063226-ffd6-33f5-a687-994ef037f8fe",
+      "title": "复习题七",
+      "path": "第七章 概率 / 复习题七"
+    },
+    {
+      "id": "8a9f04ab-7756-3c81-934e-a517c45711c2",
+      "title": "1 走近数学建模",
+      "path": "第八章 数学建模活动（一） / 1 走近数学建模"
+    },
+    {
+      "id": "fdc8355c-904b-3d2e-a910-b90c60e7d149",
+      "title": "2 数学建模的主要步骤",
+      "path": "第八章 数学建模活动（一） / 2 数学建模的主要步骤"
+    },
+    {
+      "id": "23893781-8630-3574-9be7-9caf784db977",
+      "title": "3 数学建模活动的主要过程",
+      "path": "第八章 数学建模活动（一） / 3 数学建模活动的主要过程"
+    },
+    {
+      "id": "a37c8ea4-a801-38a1-abec-95d07b40dd34",
+      "title": "##附录 部分数学专业词汇中英文对照表",
+      "path": "##附录 部分数学专业词汇中英文对照表"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/8ae7e58b-6f18-3fe2-016f-643ccba30014.json"
+}

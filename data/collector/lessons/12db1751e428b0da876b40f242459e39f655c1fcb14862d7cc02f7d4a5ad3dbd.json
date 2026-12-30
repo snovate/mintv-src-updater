@@ -1,0 +1,135 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "818a993855ad40d897fb3a935dc3115c",
+      "title": "《同上一堂课》 20200901 小学一年级 数学 梁凝（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDEuyeI9NqbnjJZbyzUcTZz200901.shtml",
+      "publishedAt": "2020-09-01 16:46:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/818a993855ad40d897fb3a935dc3115c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5475,
+          "checkedAt": "2026-12-30T10:46:43.063944+00:00",
+          "validUntil": "2026-12-30T22:46:43.063929+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "818a993855ad40d897fb3a935dc3115c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "9cef0549940548deb2157b7a7f7a7c1c",
+      "title": "《同上一堂课》 20200902 小学一年级 数学 郭雯砚（北京市第一实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDE1rez2Kbzj0oJUF5pFCeH200902.shtml",
+      "publishedAt": "2020-09-02 11:02:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9cef0549940548deb2157b7a7f7a7c1c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3788,
+          "checkedAt": "2026-12-30T10:46:41.376077+00:00",
+          "validUntil": "2026-12-30T22:46:41.376063+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9cef0549940548deb2157b7a7f7a7c1c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "35bf8d9ebbfd45d991625102e6ff9b34",
+      "title": "《同上一堂课》 20200904 小学一年级 数学 李明荃（北京市西城区三里河第三小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDESNTlpx8m1Ct4rCIne6kX200904.shtml",
+      "publishedAt": "2020-09-04 15:46:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/35bf8d9ebbfd45d991625102e6ff9b34/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3624,
+          "checkedAt": "2026-12-30T10:46:41.213456+00:00",
+          "validUntil": "2026-12-30T22:46:41.213442+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "35bf8d9ebbfd45d991625102e6ff9b34"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a77f2a974b8945a8b59a1a0093403851",
+      "title": "《同上一堂课》 20200908 一年级 数学 赵漫（北京市西城区西单小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEqzj7gSrF5Gaa0zFBIiAR200908.shtml",
+      "publishedAt": "2020-09-08 11:18:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a77f2a974b8945a8b59a1a0093403851/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4520,
+          "checkedAt": "2026-12-30T10:46:42.109094+00:00",
+          "validUntil": "2026-12-30T22:46:42.109080+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a77f2a974b8945a8b59a1a0093403851"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

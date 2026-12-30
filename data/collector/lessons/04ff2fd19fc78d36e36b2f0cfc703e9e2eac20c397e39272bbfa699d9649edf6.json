@@ -1,0 +1,732 @@
+{
+  "kind": "education-lessons",
+  "lessons": [],
+  "curriculum": [
+    {
+      "id": "4295fac2-8bd0-4ac7-a970-97a13784bc95",
+      "title": "P.19 Vocabulaire-Lecon 1",
+      "path": "Unite 1 / Lecon 1 / P.19 Vocabulaire-Lecon 1"
+    },
+    {
+      "id": "d699a0ed-71a1-43c1-ba9f-c127152434ef",
+      "title": "P.4 精读语料",
+      "path": "Unite 1 / Lecon 1 / P.4 精读语料"
+    },
+    {
+      "id": "f8e5e518-0346-4954-a346-63a663c6f6e5",
+      "title": "P.5 Comprehension-1",
+      "path": "Unite 1 / Lecon 1 / P.5 Comprehension-1"
+    },
+    {
+      "id": "799642a3-bfec-48c2-9eac-e9bfd34e763c",
+      "title": "P.6 Phonetique-1-2",
+      "path": "Unite 1 / Lecon 1 / P.6 Phonetique-1-2"
+    },
+    {
+      "id": "5fd063c0-0d5e-4faa-82f1-e05a7149e9c3",
+      "title": "P.6 Phonetique-1-3",
+      "path": "Unite 1 / Lecon 1 / P.6 Phonetique-1-3"
+    },
+    {
+      "id": "0e6d9239-df06-4a83-9477-c905e40a769e",
+      "title": "P.6 Phonetique",
+      "path": "Unite 1 / Lecon 1 / P.6 Phonetique"
+    },
+    {
+      "id": "016706a7-2e9a-47af-870b-d757ea512f02",
+      "title": "P.19 Vocabulaire-Lecon 2",
+      "path": "Unite 1 / Lecon 2 / P.19 Vocabulaire-Lecon 2"
+    },
+    {
+      "id": "c0455aec-ae23-4ef7-9343-e45eba104ad9",
+      "title": "P.8 Comprehension-1",
+      "path": "Unite 1 / Lecon 2 / P.8 Comprehension-1"
+    },
+    {
+      "id": "fe418f09-04c5-4d3c-944c-0cb01876057b",
+      "title": "P.8 精读语料",
+      "path": "Unite 1 / Lecon 2 / P.8 精读语料"
+    },
+    {
+      "id": "90f19d9b-06fa-4d22-8e4f-c2f0e09f2a32",
+      "title": "P.9 Phonetique-1-2",
+      "path": "Unite 1 / Lecon 2 / P.9 Phonetique-1-2"
+    },
+    {
+      "id": "0066d2f5-3a3f-40b9-ad0a-0c398ffadc52",
+      "title": "P.9 Phonetique",
+      "path": "Unite 1 / Lecon 2 / P.9 Phonetique"
+    },
+    {
+      "id": "59e80f86-1981-4094-a6e2-95492c408cde",
+      "title": "P.12 Comprehension-1",
+      "path": "Unite 1 / Lecon 3 / P.12 Comprehension-1"
+    },
+    {
+      "id": "3d76db89-0b59-44fa-9675-1b9fb9ac402c",
+      "title": "P.12 精读语料",
+      "path": "Unite 1 / Lecon 3 / P.12 精读语料"
+    },
+    {
+      "id": "97572e7f-d751-4f23-8415-5479b2f18662",
+      "title": "P.13 Phonetique 1-2",
+      "path": "Unite 1 / Lecon 3 / P.13 Phonetique 1-2"
+    },
+    {
+      "id": "e0f4d5e6-5503-45a0-b266-ade691abcbcf",
+      "title": "P.13 Phonetique",
+      "path": "Unite 1 / Lecon 3 / P.13 Phonetique"
+    },
+    {
+      "id": "258ae4bb-9165-49e6-8a9c-54547338b89c",
+      "title": "P.20 Vocabulaire-Lecon 3",
+      "path": "Unite 1 / Lecon 3 / P.20 Vocabulaire-Lecon 3"
+    },
+    {
+      "id": "a6f0f2a6-6e61-49a9-ad09-4705b34f6920",
+      "title": "P.15 Alphabet-1",
+      "path": "Unite 1 / Lecon 4 / P.15 Alphabet-1"
+    },
+    {
+      "id": "90e5631e-1e08-4754-8f19-18e28219845c",
+      "title": "P.15 Alphabet-2",
+      "path": "Unite 1 / Lecon 4 / P.15 Alphabet-2"
+    },
+    {
+      "id": "7d19aa85-e076-4f2a-8ca6-2e5e4c5cc996",
+      "title": "P.16 Evaluation-1",
+      "path": "Unite 1 / Lecon 4 / P.16 Evaluation-1"
+    },
+    {
+      "id": "bf760db2-df3c-4a37-a7d3-e3371131134f",
+      "title": "P.16 Evaluation-2",
+      "path": "Unite 1 / Lecon 4 / P.16 Evaluation-2"
+    },
+    {
+      "id": "9015b96f-94e2-4843-915c-06aee5f2d257",
+      "title": "P.20 Vocabulaire-Lecon 4",
+      "path": "Unite 1 / Lecon 4 / P.20 Vocabulaire-Lecon 4"
+    },
+    {
+      "id": "6286ff4a-bd04-4f91-be33-af863303eef2",
+      "title": "P.19 Savoir-dire",
+      "path": "Unite 1 / P.19 Savoir-dire"
+    },
+    {
+      "id": "fb6d085c-2c26-40f6-a479-0e2d168123fb",
+      "title": "P.20 Noms propres",
+      "path": "Unite 1 / P.20 Noms propres"
+    },
+    {
+      "id": "37fd7e7d-1dde-4f38-9fc1-655dedffacaf",
+      "title": "P.22 Comprehension-2",
+      "path": "Unite 2 / Lecon 5 / P.22 Comprehension-2"
+    },
+    {
+      "id": "4b4ffd2d-f4df-440e-9ba6-6f322e3d09c3",
+      "title": "P.22 精读语料",
+      "path": "Unite 2 / Lecon 5 / P.22 精读语料"
+    },
+    {
+      "id": "eb3712b0-426c-470f-832a-6ae7f37fa4bd",
+      "title": "P.24 Phonetique 1-2",
+      "path": "Unite 2 / Lecon 5 / P.24 Phonetique 1-2"
+    },
+    {
+      "id": "1e90a4c4-36a6-4b69-bda8-0581ae04916b",
+      "title": "P.24 Phonetique",
+      "path": "Unite 2 / Lecon 5 / P.24 Phonetique"
+    },
+    {
+      "id": "4290742f-bf10-46a4-9bcd-7261e864d1e3",
+      "title": "P.25 Production",
+      "path": "Unite 2 / Lecon 5 / P.25 Production"
+    },
+    {
+      "id": "fd334bd9-8f29-4efd-8c2f-fd6259ffc839",
+      "title": "P.41 Vocabulaire-Lecon 5",
+      "path": "Unite 2 / Lecon 5 / P.41 Vocabulaire-Lecon 5"
+    },
+    {
+      "id": "5376db6b-b7f0-459d-8fc3-13e881ca80c0",
+      "title": "P.26 精读语料",
+      "path": "Unite 2 / Lecon 6 / P.26 精读语料"
+    },
+    {
+      "id": "0face963-5214-4044-8097-eb0e88da829a",
+      "title": "P.27 Comprehension-2",
+      "path": "Unite 2 / Lecon 6 / P.27 Comprehension-2"
+    },
+    {
+      "id": "21cb96a4-2732-4944-9079-0b08d907a812",
+      "title": "P.30 Production-1",
+      "path": "Unite 2 / Lecon 6 / P.30 Production-1"
+    },
+    {
+      "id": "afdbcacd-5340-458f-88db-0c2357f8679a",
+      "title": "P.41 Vocabulaire-Lecon 6",
+      "path": "Unite 2 / Lecon 6 / P.41 Vocabulaire-Lecon 6"
+    },
+    {
+      "id": "5cb98229-b265-404a-bfd7-2666036b23aa",
+      "title": "P29 Phonetique 1-2",
+      "path": "Unite 2 / Lecon 6 / P29 Phonetique 1-2"
+    },
+    {
+      "id": "c2d629e3-7df2-43b6-822d-289175b24236",
+      "title": "P29 Phonetique",
+      "path": "Unite 2 / Lecon 6 / P29 Phonetique"
+    },
+    {
+      "id": "cb5e5cb0-dc88-4a46-9e16-d4497f713620",
+      "title": "P.31 精读语料",
+      "path": "Unite 2 / Lecon 7 / P.31 精读语料"
+    },
+    {
+      "id": "e09fd43b-e55d-4f30-9fe0-4bdce76a8a0c",
+      "title": "P.32 Comprehension-1",
+      "path": "Unite 2 / Lecon 7 / P.32 Comprehension-1"
+    },
+    {
+      "id": "503cf2cb-01e8-48c4-a391-208e0ead4db5",
+      "title": "P.34 Phonetique 1-2",
+      "path": "Unite 2 / Lecon 7 / P.34 Phonetique 1-2"
+    },
+    {
+      "id": "843a8a6a-09d0-4da0-9bd0-30d9d04c29a3",
+      "title": "P.34 Phonetique",
+      "path": "Unite 2 / Lecon 7 / P.34 Phonetique"
+    },
+    {
+      "id": "9351771a-0927-42e5-9862-a1fdc723b1d1",
+      "title": "P.35 Production-1",
+      "path": "Unite 2 / Lecon 7 / P.35 Production-1"
+    },
+    {
+      "id": "23972ea5-e1ae-487b-835f-e8ebeeb23ca7",
+      "title": "P.42 Vocabulaire-Lecon 7",
+      "path": "Unite 2 / Lecon 7 / P.42 Vocabulaire-Lecon 7"
+    },
+    {
+      "id": "9fb9e394-7a5f-4869-bec1-9af77d5b5194",
+      "title": "P.37 Nombres-1",
+      "path": "Unite 2 / Lecon 8 / P.37 Nombres-1"
+    },
+    {
+      "id": "20c7c246-9c28-46db-bba9-3f793faed5fd",
+      "title": "P.37 Nombres-2",
+      "path": "Unite 2 / Lecon 8 / P.37 Nombres-2"
+    },
+    {
+      "id": "734a8628-8d82-48e1-9ddf-259ac032a7d7",
+      "title": "P.38 Evaluation-1",
+      "path": "Unite 2 / Lecon 8 / P.38 Evaluation-1"
+    },
+    {
+      "id": "aad1feea-abe0-41cc-8add-dc082ca0d07c",
+      "title": "P.38 Evaluation-2",
+      "path": "Unite 2 / Lecon 8 / P.38 Evaluation-2"
+    },
+    {
+      "id": "04598cfb-611d-4bdf-b9ea-08407a12b6cc",
+      "title": "P.43 Vocabulaire-Lecon 8",
+      "path": "Unite 2 / Lecon 8 / P.43 Vocabulaire-Lecon 8"
+    },
+    {
+      "id": "0c54c76f-5c3d-48f8-80fd-520add97d0e1",
+      "title": "P.41 Savoir-dire",
+      "path": "Unite 2 / P.41 Savoir-dire"
+    },
+    {
+      "id": "3de7012d-654f-4216-802e-5551d12e181d",
+      "title": "P.44 Noms propres",
+      "path": "Unite 2 / P.44 Noms propres"
+    },
+    {
+      "id": "ab2a0372-7bc8-4463-9820-959cd2f0bb61",
+      "title": "P.46 精读语料",
+      "path": "Unite 3 / Lecon 9 / P.46 精读语料"
+    },
+    {
+      "id": "4dfc351d-2e6b-4260-aa3a-d80e394ad826",
+      "title": "P.49 Phonetique 1-1",
+      "path": "Unite 3 / Lecon 9 / P.49 Phonetique 1-1"
+    },
+    {
+      "id": "94eca854-2b93-4fe5-b0f4-a546009788de",
+      "title": "P.49 Phonetique",
+      "path": "Unite 3 / Lecon 9 / P.49 Phonetique"
+    },
+    {
+      "id": "3f1dbd0d-95a2-490f-b1b4-35419470ac64",
+      "title": "P.49 Phonetique1-2",
+      "path": "Unite 3 / Lecon 9 / P.49 Phonetique1-2"
+    },
+    {
+      "id": "0f33a2fb-713d-42eb-a041-1e733c90b406",
+      "title": "P.50 Production",
+      "path": "Unite 3 / Lecon 9 / P.50 Production"
+    },
+    {
+      "id": "fdc54f45-dc26-492b-8a09-faa974f3e4c1",
+      "title": "P.67 Vocabualre-Lecon  9",
+      "path": "Unite 3 / Lecon 9 / P.67 Vocabualre-Lecon  9"
+    },
+    {
+      "id": "efc13ab2-40ce-4417-ab6f-454e0e92f3c0",
+      "title": "P.51 精读语料",
+      "path": "Unite 3 / Lecon 10 / P.51 精读语料"
+    },
+    {
+      "id": "268ace63-68a7-42e8-b6b2-8ccdadd35005",
+      "title": "P.52 Comprehension-2",
+      "path": "Unite 3 / Lecon 10 / P.52 Comprehension-2"
+    },
+    {
+      "id": "51b61700-f816-498a-87a7-1b90d2613598",
+      "title": "P.54 Phonetique 1-1",
+      "path": "Unite 3 / Lecon 10 / P.54 Phonetique 1-1"
+    },
+    {
+      "id": "1bfe7fcb-d70e-4e92-97c0-2cace34f8044",
+      "title": "P.54 Phonetique",
+      "path": "Unite 3 / Lecon 10 / P.54 Phonetique"
+    },
+    {
+      "id": "889173f5-72ca-4519-a0b1-0338c9347b5f",
+      "title": "P.67 Vocabualre-Lecon 10",
+      "path": "Unite 3 / Lecon 10 / P.67 Vocabualre-Lecon 10"
+    },
+    {
+      "id": "9592d355-cd33-49dd-a9fb-2edf137cf6f6",
+      "title": "P.56 精读语料",
+      "path": "Unite 3 / Lecon 11 / P.56 精读语料"
+    },
+    {
+      "id": "ec7aa54c-2a18-449e-aaef-cd3c9f630281",
+      "title": "P.57 Comprehension-2",
+      "path": "Unite 3 / Lecon 11 / P.57 Comprehension-2"
+    },
+    {
+      "id": "f4480c97-f042-4cbe-abb7-8f533528390b",
+      "title": "P.59 Phonetique 1-1",
+      "path": "Unite 3 / Lecon 11 / P.59 Phonetique 1-1"
+    },
+    {
+      "id": "c9289cf0-654c-4357-9a15-6e34e3a06b6b",
+      "title": "P.59 Phonetique 1-2",
+      "path": "Unite 3 / Lecon 11 / P.59 Phonetique 1-2"
+    },
+    {
+      "id": "2efc9ab3-38f3-4442-a93a-d29707e0a361",
+      "title": "P.59 Phonetique",
+      "path": "Unite 3 / Lecon 11 / P.59 Phonetique"
+    },
+    {
+      "id": "23d4cb4e-7a9b-402f-9d2d-41fb0e645e7f",
+      "title": "P.60 Production-1",
+      "path": "Unite 3 / Lecon 11 / P.60 Production-1"
+    },
+    {
+      "id": "44188dc8-9d24-49ce-a9e9-cf53ccc4e78d",
+      "title": "P.68 Vocabualre-Lecon 11",
+      "path": "Unite 3 / Lecon 11 / P.68 Vocabualre-Lecon 11"
+    },
+    {
+      "id": "67f67fb6-dd49-4154-ae3e-7f34ae89c7b0",
+      "title": "P.61 精读语料",
+      "path": "Unite 3 / Lecon 12 / P.61 精读语料"
+    },
+    {
+      "id": "b4fc4dcf-af00-4714-b4e0-a20d776c9d94",
+      "title": "P.63 Evaluation-1",
+      "path": "Unite 3 / Lecon 12 / P.63 Evaluation-1"
+    },
+    {
+      "id": "6ec64fe1-f2ba-43e1-a6e0-415abb5ee98b",
+      "title": "P.63 Evaluation-6",
+      "path": "Unite 3 / Lecon 12 / P.63 Evaluation-6"
+    },
+    {
+      "id": "6f8435c7-a2bb-4e15-9550-4ac7bfbee95b",
+      "title": "P.63 Nombres-1",
+      "path": "Unite 3 / Lecon 12 / P.63 Nombres-1"
+    },
+    {
+      "id": "06988890-6df9-4d2b-bbe7-e03844fce0d1",
+      "title": "P.63 Nombres-2",
+      "path": "Unite 3 / Lecon 12 / P.63 Nombres-2"
+    },
+    {
+      "id": "b390050e-c96a-45fd-903d-e5e86e38cc48",
+      "title": "P.68 Vocabualre-Lecon 12",
+      "path": "Unite 3 / Lecon 12 / P.68 Vocabualre-Lecon 12"
+    },
+    {
+      "id": "7cb21881-18c5-48ae-bb93-b5cbf3bb6eec",
+      "title": "P.67 Savoir-dire",
+      "path": "Unite 3 / P.67 Savoir-dire"
+    },
+    {
+      "id": "d24a9629-53db-4eac-89a0-fa33baf8bb0a",
+      "title": "P.68 Noms propres",
+      "path": "Unite 3 / P.68 Noms propres"
+    },
+    {
+      "id": "65b75fa8-c0cf-4a03-82de-1060a50b85a0",
+      "title": "P.70 Decouverte",
+      "path": "Unite 4 / Lecon 13 / P.70 Decouverte"
+    },
+    {
+      "id": "fb7b25da-1913-44c7-b6dc-b8b8a5ea3bee",
+      "title": "P.70 精读语料",
+      "path": "Unite 4 / Lecon 13 / P.70 精读语料"
+    },
+    {
+      "id": "a59afc5e-2782-4031-8c24-4b055a4964f0",
+      "title": "P.71 Comprehension-2",
+      "path": "Unite 4 / Lecon 13 / P.71 Comprehension-2"
+    },
+    {
+      "id": "248195f1-53e9-4757-8c41-09ba734b1892",
+      "title": "P.75 Phonetique",
+      "path": "Unite 4 / Lecon 13 / P.75 Phonetique"
+    },
+    {
+      "id": "bd4edc16-c95f-4bc8-9151-00e83ebb7ca6",
+      "title": "P.75 Production-1",
+      "path": "Unite 4 / Lecon 13 / P.75 Production-1"
+    },
+    {
+      "id": "5bc7bdfe-fbb0-4a1f-977f-22564fbc4f90",
+      "title": "P.93 Vocabulaire-Lecon 13",
+      "path": "Unite 4 / Lecon 13 / P.93 Vocabulaire-Lecon 13"
+    },
+    {
+      "id": "145aead4-cce2-4a9e-8302-1541b4df1504",
+      "title": "P.76 Decouverte",
+      "path": "Unite 4 / Lecon 14 / P.76 Decouverte"
+    },
+    {
+      "id": "21d32383-9137-47cd-938a-11baa1cf501a",
+      "title": "P.76 精读语料",
+      "path": "Unite 4 / Lecon 14 / P.76 精读语料"
+    },
+    {
+      "id": "4e3da266-4305-400d-8c50-db9d57938e76",
+      "title": "P.77 Comprehension-2",
+      "path": "Unite 4 / Lecon 14 / P.77 Comprehension-2"
+    },
+    {
+      "id": "690bc9df-f36f-4c89-a82f-b10fd8e87310",
+      "title": "P.79 Phonetique",
+      "path": "Unite 4 / Lecon 14 / P.79 Phonetique"
+    },
+    {
+      "id": "8430d835-3aa5-4ac3-8ed9-79df8f62c548",
+      "title": "P.93 Vocabulaire-Lecon 14",
+      "path": "Unite 4 / Lecon 14 / P.93 Vocabulaire-Lecon 14"
+    },
+    {
+      "id": "e82269f3-d3e5-429c-b01d-d6445514224d",
+      "title": "P.80精读语料",
+      "path": "Unite 4 / Lecon 15 / P.80精读语料"
+    },
+    {
+      "id": "623f67e6-bb15-4f6f-b311-2afca78ebceb",
+      "title": "P.81 Comprehension-2",
+      "path": "Unite 4 / Lecon 15 / P.81 Comprehension-2"
+    },
+    {
+      "id": "5679ca78-a91c-4af9-b11c-dbf1e68f0de8",
+      "title": "P.82 Grammaire-3",
+      "path": "Unite 4 / Lecon 15 / P.82 Grammaire-3"
+    },
+    {
+      "id": "01325ccd-7d45-4620-852c-4a7875cf6435",
+      "title": "P.84 Phonetique",
+      "path": "Unite 4 / Lecon 15 / P.84 Phonetique"
+    },
+    {
+      "id": "c0a666fb-ddd1-47d5-ac31-cc6bfe45d2ee",
+      "title": "P.84 Production-1",
+      "path": "Unite 4 / Lecon 15 / P.84 Production-1"
+    },
+    {
+      "id": "b4f94b01-44e7-439a-aa83-16714b6333b1",
+      "title": "P.94 Vocabulaire-Lecon 15",
+      "path": "Unite 4 / Lecon 15 / P.94 Vocabulaire-Lecon 15"
+    },
+    {
+      "id": "35d8f4d3-cc41-4258-8ea5-2c92deeb308a",
+      "title": "P.85 精读语料",
+      "path": "Unite 4 / Lecon 16 / P.85 精读语料"
+    },
+    {
+      "id": "4d8edc07-993a-4382-bad4-81f549cdb433",
+      "title": "P.86 Comprehension-1",
+      "path": "Unite 4 / Lecon 16 / P.86 Comprehension-1"
+    },
+    {
+      "id": "b8f239e6-05c1-4863-98f7-1f35bc8ca930",
+      "title": "P.87 Evaluation-1",
+      "path": "Unite 4 / Lecon 16 / P.87 Evaluation-1"
+    },
+    {
+      "id": "0d43bcf2-a801-4ac3-8757-52af46fcf789",
+      "title": "P.94 Vocabulaire-Lecon 16",
+      "path": "Unite 4 / Lecon 16 / P.94 Vocabulaire-Lecon 16"
+    },
+    {
+      "id": "251f21fc-6b3c-4254-babc-958658e245b8",
+      "title": "P.93 Savoir-dire",
+      "path": "Unite 4 / P.93 Savoir-dire"
+    },
+    {
+      "id": "8de41bcf-ef1c-4f51-ad56-757654e08477",
+      "title": "P.95 Noms propres",
+      "path": "Unite 4 / P.95 Noms propres"
+    },
+    {
+      "id": "89216cc9-7c9a-4737-a62e-0d8b5266e577",
+      "title": "P.100 Grammaire-3",
+      "path": "Unite 5 / Lecon 17 / P.100 Grammaire-3"
+    },
+    {
+      "id": "62e76859-2c19-4509-b33a-79868c6b469c",
+      "title": "P.101 Phonetique",
+      "path": "Unite 5 / Lecon 17 / P.101 Phonetique"
+    },
+    {
+      "id": "7d3aed45-3075-4fd5-bd7e-7cddc82c4411",
+      "title": "P.101 Production-2",
+      "path": "Unite 5 / Lecon 17 / P.101 Production-2"
+    },
+    {
+      "id": "71c99e3c-8466-41b4-a67d-92ce8908a85c",
+      "title": "P.118 Vocabulaire-Lecon 17",
+      "path": "Unite 5 / Lecon 17 / P.118 Vocabulaire-Lecon 17"
+    },
+    {
+      "id": "b257158a-f0ff-4e0a-95c3-8ba60f69a530",
+      "title": "P.98 精读语料",
+      "path": "Unite 5 / Lecon 17 / P.98 精读语料"
+    },
+    {
+      "id": "6c18d51f-a90c-4f54-8aa8-8089427ceb6f",
+      "title": "P.103 精读语料",
+      "path": "Unite 5 / Lecon 18 / P.103 精读语料"
+    },
+    {
+      "id": "c938e2d4-cafe-4f1b-a6fd-f2dfac2f503f",
+      "title": "P.106 Grammaire-3",
+      "path": "Unite 5 / Lecon 18 / P.106 Grammaire-3"
+    },
+    {
+      "id": "f2f07b9d-ab54-4790-ae92-241708c30bd5",
+      "title": "P.106 Phonetique",
+      "path": "Unite 5 / Lecon 18 / P.106 Phonetique"
+    },
+    {
+      "id": "a87bcc12-aa0a-42f2-b770-725b80fd953d",
+      "title": "P.107 Production-1,2",
+      "path": "Unite 5 / Lecon 18 / P.107 Production-1,2"
+    },
+    {
+      "id": "36c1cab8-42fc-4057-9ef3-c2541b9a9283",
+      "title": "P.119 Vocabulaire-Lecon 18",
+      "path": "Unite 5 / Lecon 18 / P.119 Vocabulaire-Lecon 18"
+    },
+    {
+      "id": "5f28fe34-82f1-4914-87fd-3d7dfba1b5d9",
+      "title": "P.108 Decouverte",
+      "path": "Unite 5 / Lecon 19 / P.108 Decouverte"
+    },
+    {
+      "id": "a703951d-fb5e-4cdb-aef6-244f03020b88",
+      "title": "P.108 精读语料",
+      "path": "Unite 5 / Lecon 19 / P.108 精读语料"
+    },
+    {
+      "id": "95a975d9-79ed-4be2-ae0d-b9f42419672f",
+      "title": "P.109 Comprehension",
+      "path": "Unite 5 / Lecon 19 / P.109 Comprehension"
+    },
+    {
+      "id": "4b18ec48-1f64-4f44-8742-6c11b7fae79b",
+      "title": "P.111 Phonetique",
+      "path": "Unite 5 / Lecon 19 / P.111 Phonetique"
+    },
+    {
+      "id": "d556b934-b3ca-43a0-abc3-f3e6966c6616",
+      "title": "P.119 Vocabulaire-Lecon 19",
+      "path": "Unite 5 / Lecon 19 / P.119 Vocabulaire-Lecon 19"
+    },
+    {
+      "id": "4f15e519-d095-4dc4-a590-273ac5d8c98a",
+      "title": "P.113 精读语料",
+      "path": "Unite 5 / Lecon 20 / P.113 精读语料"
+    },
+    {
+      "id": "24028ddb-9fb2-4fe1-9775-165f67d13c99",
+      "title": "P.114 Evaluation-1",
+      "path": "Unite 5 / Lecon 20 / P.114 Evaluation-1"
+    },
+    {
+      "id": "5792fb00-fd3b-4824-bcc0-860481738828",
+      "title": "P.116 Evaluation-7",
+      "path": "Unite 5 / Lecon 20 / P.116 Evaluation-7"
+    },
+    {
+      "id": "fa255c90-cd76-4b03-8202-3eae6d4f2678",
+      "title": "P.120 Vocabulaire-Lecon 20",
+      "path": "Unite 5 / Lecon 20 / P.120 Vocabulaire-Lecon 20"
+    },
+    {
+      "id": "beff6322-2326-4523-8b8c-ae94f5687ef3",
+      "title": "P.118 Savoir-dire",
+      "path": "Unite 5 / P.118 Savoir-dire"
+    },
+    {
+      "id": "38a5bc34-e5ff-41d9-a052-30f21ab88ba0",
+      "title": "P.121 Noms propres",
+      "path": "Unite 5 / P.121 Noms propres"
+    },
+    {
+      "id": "d8413983-bd31-4ef0-914a-b62e6902fccd",
+      "title": "acheter",
+      "path": "动词变位 / acheter"
+    },
+    {
+      "id": "b3db8a7e-7b16-4ec9-8119-37956cf0358c",
+      "title": "adorer",
+      "path": "动词变位 / adorer"
+    },
+    {
+      "id": "10e52e16-afb9-41e7-9fd2-40e18e5241bb",
+      "title": "aimer",
+      "path": "动词变位 / aimer"
+    },
+    {
+      "id": "782a3a6e-43f0-4a58-be71-32d6227932c7",
+      "title": "aller",
+      "path": "动词变位 / aller"
+    },
+    {
+      "id": "aa438df7-2c01-44f2-ac9a-419a337ebde1",
+      "title": "apprendre",
+      "path": "动词变位 / apprendre"
+    },
+    {
+      "id": "a6eb6e48-60ce-4c34-b365-bd1141cd2516",
+      "title": "arriver",
+      "path": "动词变位 / arriver"
+    },
+    {
+      "id": "52e8ccad-c99d-494f-8d4d-af58ae7857eb",
+      "title": "avoir",
+      "path": "动词变位 / avoir"
+    },
+    {
+      "id": "45297c83-4b5a-467d-bacf-eab98bbc3c24",
+      "title": "chercher",
+      "path": "动词变位 / chercher"
+    },
+    {
+      "id": "7ad265df-b2fe-4c1e-9117-71d43a4f9fbb",
+      "title": "connaitre",
+      "path": "动词变位 / connaitre"
+    },
+    {
+      "id": "d6062e2d-83a0-4efa-acbb-77ad75cddc4a",
+      "title": "continuer",
+      "path": "动词变位 / continuer"
+    },
+    {
+      "id": "7b75ca14-062f-4257-ab2f-210d6526cb10",
+      "title": "couter",
+      "path": "动词变位 / couter"
+    },
+    {
+      "id": "b9ba6e3a-24f9-488e-86d8-055b123393b7",
+      "title": "devoir",
+      "path": "动词变位 / devoir"
+    },
+    {
+      "id": "d105de03-25c2-490c-a652-9febe7880882",
+      "title": "dire",
+      "path": "动词变位 / dire"
+    },
+    {
+      "id": "bdfef1ca-f503-478e-abf3-2cb28194ad79",
+      "title": "faire",
+      "path": "动词变位 / faire"
+    },
+    {
+      "id": "2e3effcf-49e9-4f5e-b2a1-2a64df1306c4",
+      "title": "manger",
+      "path": "动词变位 / manger"
+    },
+    {
+      "id": "eed6f6ca-41be-450d-a861-781d70d8973d",
+      "title": "passer",
+      "path": "动词变位 / passer"
+    },
+    {
+      "id": "e8477020-04d7-4d9b-8324-a383d58ff9d2",
+      "title": "pouvoir",
+      "path": "动词变位 / pouvoir"
+    },
+    {
+      "id": "9868a34a-9d0b-4d01-9720-5dadd6edcb0e",
+      "title": "prendre",
+      "path": "动词变位 / prendre"
+    },
+    {
+      "id": "355a3191-2d18-44c4-8160-1faa119975c1",
+      "title": "regarder",
+      "path": "动词变位 / regarder"
+    },
+    {
+      "id": "3e3c5faf-4afe-480d-8b99-1e6d7ca56fb2",
+      "title": "s'appeler",
+      "path": "动词变位 / s'appeler"
+    },
+    {
+      "id": "ddce6738-26f4-4a1f-badd-f8e51022764b",
+      "title": "savoir",
+      "path": "动词变位 / savoir"
+    },
+    {
+      "id": "f8a06630-2dc9-4732-b1f2-a277fbf254ce",
+      "title": "travailler",
+      "path": "动词变位 / travailler"
+    },
+    {
+      "id": "2569369b-50a3-4be0-8009-fd77404a1df2",
+      "title": "trouver",
+      "path": "动词变位 / trouver"
+    },
+    {
+      "id": "96122648-761e-444f-8cc0-02f1e689a597",
+      "title": "visiter",
+      "path": "动词变位 / visiter"
+    },
+    {
+      "id": "e2a167d0-4a2c-40d9-96d8-f0a652369663",
+      "title": "voir",
+      "path": "动词变位 / voir"
+    },
+    {
+      "id": "45aa9697-7917-4274-ac4e-4bb6fef6ca30",
+      "title": "vouloir",
+      "path": "动词变位 / vouloir"
+    },
+    {
+      "id": "dd0b6cb3-a4e7-452d-847f-089dbe8c241b",
+      "title": "être",
+      "path": "动词变位 / être"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/113eb532-41b3-440b-83dc-37633bcc3578.json"
+}

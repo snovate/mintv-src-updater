@@ -1,0 +1,542 @@
+{
+  "kind": "education-lessons",
+  "lessons": [],
+  "curriculum": [
+    {
+      "id": "9a563deb-1ecb-4bcb-bfcc-d8eebec77d8f",
+      "title": "1-01",
+      "path": "Unidad 1 / Lección 1 / 1-01"
+    },
+    {
+      "id": "4fbd9115-a946-40a9-b926-442605f135ac",
+      "title": "1-02",
+      "path": "Unidad 1 / Lección 1 / 1-02"
+    },
+    {
+      "id": "2c53b6e5-f68f-4245-aa31-a622cf5e4498",
+      "title": "1-03",
+      "path": "Unidad 1 / Lección 1 / 1-03"
+    },
+    {
+      "id": "32bb3a46-3353-4cd4-9fdb-cea20c8813c5",
+      "title": "1-04",
+      "path": "Unidad 1 / Lección 1 / 1-04"
+    },
+    {
+      "id": "9f8808ce-d67a-4f8e-a624-d8f80442c5b6",
+      "title": "1-05",
+      "path": "Unidad 1 / Lección 1 / 1-05"
+    },
+    {
+      "id": "9b834163-74c3-4cf5-83f3-01818422d844",
+      "title": "1-06",
+      "path": "Unidad 1 / Lección 1 / 1-06"
+    },
+    {
+      "id": "1dffd263-9b56-4dac-9aa9-b87e6a0bf2fd",
+      "title": "1-07",
+      "path": "Unidad 1 / Lección 1 / 1-07"
+    },
+    {
+      "id": "e3866f44-dad0-452e-ae49-85223aebfa9d",
+      "title": "2-01",
+      "path": "Unidad 1 / Lección 2 / 2-01"
+    },
+    {
+      "id": "340cd7f4-a60c-42c5-a67f-f63016d88ff4",
+      "title": "2-02",
+      "path": "Unidad 1 / Lección 2 / 2-02"
+    },
+    {
+      "id": "ee8edfee-3512-42f1-8261-e46a11d9a903",
+      "title": "2-03",
+      "path": "Unidad 1 / Lección 2 / 2-03"
+    },
+    {
+      "id": "421cab5f-2d0f-487f-857d-a00b8ac3b4c3",
+      "title": "2-04",
+      "path": "Unidad 1 / Lección 2 / 2-04"
+    },
+    {
+      "id": "ff721582-c3f6-4b09-a35b-ba4b298c0837",
+      "title": "2-05",
+      "path": "Unidad 1 / Lección 2 / 2-05"
+    },
+    {
+      "id": "3540093d-98fe-4a62-a3c8-631342d5dab2",
+      "title": "2-06",
+      "path": "Unidad 1 / Lección 2 / 2-06"
+    },
+    {
+      "id": "08371c7a-0154-4a25-9182-5044744bd91e",
+      "title": "3-01",
+      "path": "Unidad 1 / Lección 3 / 3-01"
+    },
+    {
+      "id": "3e714664-9397-4764-a1d7-254266a35549",
+      "title": "3-02",
+      "path": "Unidad 1 / Lección 3 / 3-02"
+    },
+    {
+      "id": "34c9f04b-9666-434d-b489-82cdc39d2c56",
+      "title": "3-03",
+      "path": "Unidad 1 / Lección 3 / 3-03"
+    },
+    {
+      "id": "d13238fe-affc-473b-a23b-9842173e6a3e",
+      "title": "3-04",
+      "path": "Unidad 1 / Lección 3 / 3-04"
+    },
+    {
+      "id": "378eec42-525a-4ca0-839a-44d9a6393220",
+      "title": "3-05",
+      "path": "Unidad 1 / Lección 3 / 3-05"
+    },
+    {
+      "id": "1592c53f-94e5-4f1a-ab33-c6909497df23",
+      "title": "3-06",
+      "path": "Unidad 1 / Lección 3 / 3-06"
+    },
+    {
+      "id": "6273a091-65e1-4844-a8c9-d9ae4a0960c8",
+      "title": "4-01",
+      "path": "Unidad 1 / Lección 4 / 4-01"
+    },
+    {
+      "id": "a43682b3-0ae1-474a-9f3d-64a64944d587",
+      "title": "4-02",
+      "path": "Unidad 1 / Lección 4 / 4-02"
+    },
+    {
+      "id": "788ec9de-2645-44f8-8801-c6607536957a",
+      "title": "4-03",
+      "path": "Unidad 1 / Lección 4 / 4-03"
+    },
+    {
+      "id": "c8ec9746-fb3d-4a43-ad33-93281db2d25b",
+      "title": "4-04",
+      "path": "Unidad 1 / Lección 4 / 4-04"
+    },
+    {
+      "id": "6ddeb69e-cb73-4beb-a7b5-1940b4b6c066",
+      "title": "4-05",
+      "path": "Unidad 1 / Lección 4 / 4-05"
+    },
+    {
+      "id": "2738bb8c-e989-4709-b746-0e0c381c4529",
+      "title": "4-06",
+      "path": "Unidad 1 / Lección 4 / 4-06"
+    },
+    {
+      "id": "6de6ad3f-963e-4708-9ad1-985ffdd96dce",
+      "title": "5-01",
+      "path": "Unidad 2 / Lección 5 / 5-01"
+    },
+    {
+      "id": "a4a919d6-cdef-4075-a617-8c117db83bee",
+      "title": "5-02",
+      "path": "Unidad 2 / Lección 5 / 5-02"
+    },
+    {
+      "id": "7efdfb21-55c2-44b1-a094-08131e62e203",
+      "title": "5-03",
+      "path": "Unidad 2 / Lección 5 / 5-03"
+    },
+    {
+      "id": "583ed4ee-6309-42c0-94c1-c13437e15e2d",
+      "title": "5-04",
+      "path": "Unidad 2 / Lección 5 / 5-04"
+    },
+    {
+      "id": "3116095c-27c4-41f5-a889-821ac9d3985a",
+      "title": "5-05",
+      "path": "Unidad 2 / Lección 5 / 5-05"
+    },
+    {
+      "id": "ee07b12a-acd7-4f17-8595-1b5bf1d1b060",
+      "title": "5-06",
+      "path": "Unidad 2 / Lección 5 / 5-06"
+    },
+    {
+      "id": "44b49a60-313f-4590-8383-1bb8b508d777",
+      "title": "5-07",
+      "path": "Unidad 2 / Lección 5 / 5-07"
+    },
+    {
+      "id": "8ad9ac8e-f7ff-4e59-af5c-2c6ea2615f87",
+      "title": "6-01",
+      "path": "Unidad 2 / Lección 6 / 6-01"
+    },
+    {
+      "id": "d6b7435b-7ee2-4228-b685-1dd5f935a0e5",
+      "title": "6-02",
+      "path": "Unidad 2 / Lección 6 / 6-02"
+    },
+    {
+      "id": "60fb625e-ac43-4977-ad89-cc3303fc919c",
+      "title": "6-03",
+      "path": "Unidad 2 / Lección 6 / 6-03"
+    },
+    {
+      "id": "521dbda7-75c2-42c5-a819-aadd0371e1a1",
+      "title": "6-04",
+      "path": "Unidad 2 / Lección 6 / 6-04"
+    },
+    {
+      "id": "c6102cd8-0dae-4dd1-87d2-e2a484d8d1d7",
+      "title": "6-05",
+      "path": "Unidad 2 / Lección 6 / 6-05"
+    },
+    {
+      "id": "2715e83d-b32a-4e4e-97ce-e0e6a9f800b3",
+      "title": "6-06",
+      "path": "Unidad 2 / Lección 6 / 6-06"
+    },
+    {
+      "id": "82cefeb2-01ca-4fd5-9fba-c4a263505674",
+      "title": "6-07",
+      "path": "Unidad 2 / Lección 6 / 6-07"
+    },
+    {
+      "id": "17e97b60-c756-4da1-87b9-7e4f2cc59f62",
+      "title": "7-01",
+      "path": "Unidad 2 / Lección 7 / 7-01"
+    },
+    {
+      "id": "a288f1e0-6879-42c4-8c91-efffc8c39ea6",
+      "title": "7-02",
+      "path": "Unidad 2 / Lección 7 / 7-02"
+    },
+    {
+      "id": "0ede0f89-1908-404e-9c20-7ed6d4e568d7",
+      "title": "7-03",
+      "path": "Unidad 2 / Lección 7 / 7-03"
+    },
+    {
+      "id": "647d0d54-1b66-4fd3-a9b6-24ee7c9fdea7",
+      "title": "7-04",
+      "path": "Unidad 2 / Lección 7 / 7-04"
+    },
+    {
+      "id": "b2450321-4211-450c-b8be-aa675d864a91",
+      "title": "7-05",
+      "path": "Unidad 2 / Lección 7 / 7-05"
+    },
+    {
+      "id": "19fb352e-1894-4ebe-adf8-7f39a9f91fe1",
+      "title": "7-06",
+      "path": "Unidad 2 / Lección 7 / 7-06"
+    },
+    {
+      "id": "bdb90614-5260-42e2-a548-a1e15b4ece42",
+      "title": "7-07",
+      "path": "Unidad 2 / Lección 7 / 7-07"
+    },
+    {
+      "id": "e4379038-dc3e-4348-a30f-029dc4602671",
+      "title": "8-01",
+      "path": "Unidad 2 / Lección 8 / 8-01"
+    },
+    {
+      "id": "cbbb5d54-d36e-4cca-8fa5-f7efc0c94e60",
+      "title": "8-02",
+      "path": "Unidad 2 / Lección 8 / 8-02"
+    },
+    {
+      "id": "5162f2c8-5db7-4f52-9d5a-c9e6dda4484c",
+      "title": "8-03",
+      "path": "Unidad 2 / Lección 8 / 8-03"
+    },
+    {
+      "id": "9829cf2f-4805-413f-ba4b-2a38c7de32c5",
+      "title": "8-04",
+      "path": "Unidad 2 / Lección 8 / 8-04"
+    },
+    {
+      "id": "eeb0a860-309a-48fb-8aed-997ea70c8dbd",
+      "title": "8-05",
+      "path": "Unidad 2 / Lección 8 / 8-05"
+    },
+    {
+      "id": "6975a171-6883-41f7-812a-83dfe8a42841",
+      "title": "8-06",
+      "path": "Unidad 2 / Lección 8 / 8-06"
+    },
+    {
+      "id": "2da8c1ec-2c74-4d34-af5d-29391c6d19dc",
+      "title": "8-07",
+      "path": "Unidad 2 / Lección 8 / 8-07"
+    },
+    {
+      "id": "5f0f27ae-2ed1-457f-8011-366141f77b94",
+      "title": "9-01",
+      "path": "Unidad 3 / Lección 9 / 9-01"
+    },
+    {
+      "id": "59dc0018-a0dc-487e-96ca-d91b6be9edf4",
+      "title": "9-02",
+      "path": "Unidad 3 / Lección 9 / 9-02"
+    },
+    {
+      "id": "ab68a923-2295-4532-a055-4c67cee94978",
+      "title": "9-03",
+      "path": "Unidad 3 / Lección 9 / 9-03"
+    },
+    {
+      "id": "f0e31a8e-68d0-4bdb-bde5-ca47f2755d5f",
+      "title": "9-04",
+      "path": "Unidad 3 / Lección 9 / 9-04"
+    },
+    {
+      "id": "bb3f608f-73cd-456c-b195-89d99c06908f",
+      "title": "9-05",
+      "path": "Unidad 3 / Lección 9 / 9-05"
+    },
+    {
+      "id": "49f96bf0-3366-4239-809c-a4e3104c5292",
+      "title": "9-06",
+      "path": "Unidad 3 / Lección 9 / 9-06"
+    },
+    {
+      "id": "f052261c-eb64-40eb-82f4-51f394a92ea2",
+      "title": "9-07",
+      "path": "Unidad 3 / Lección 9 / 9-07"
+    },
+    {
+      "id": "e9d626f3-d0c6-42f6-b6ce-de8b065af7a4",
+      "title": "10-01",
+      "path": "Unidad 3 / Lección 10 / 10-01"
+    },
+    {
+      "id": "350aa74e-7455-4018-bab4-5ffc659f59b7",
+      "title": "10-02",
+      "path": "Unidad 3 / Lección 10 / 10-02"
+    },
+    {
+      "id": "14aa8c8d-1a87-40fe-b2b4-e15278d7a84b",
+      "title": "10-03",
+      "path": "Unidad 3 / Lección 10 / 10-03"
+    },
+    {
+      "id": "719c0555-74fb-4a39-95d7-9d12335ae2f0",
+      "title": "10-04",
+      "path": "Unidad 3 / Lección 10 / 10-04"
+    },
+    {
+      "id": "fcf971cd-d068-48b6-bd71-01792a66b1d1",
+      "title": "10-05",
+      "path": "Unidad 3 / Lección 10 / 10-05"
+    },
+    {
+      "id": "d88f3038-4320-415d-b0fa-b3a6755fca18",
+      "title": "10-06",
+      "path": "Unidad 3 / Lección 10 / 10-06"
+    },
+    {
+      "id": "ecc6084b-415d-4ccf-9160-b94c78db8cd4",
+      "title": "11-01",
+      "path": "Unidad 3 / Lección 11 / 11-01"
+    },
+    {
+      "id": "d194dcb2-ab1b-46d0-b2ce-d2ee018c01ca",
+      "title": "11-02",
+      "path": "Unidad 3 / Lección 11 / 11-02"
+    },
+    {
+      "id": "33166193-88bd-4f06-9a16-cfd4a0823918",
+      "title": "11-03",
+      "path": "Unidad 3 / Lección 11 / 11-03"
+    },
+    {
+      "id": "557efb26-e13c-48f0-804d-31f03c9aa6ec",
+      "title": "11-04",
+      "path": "Unidad 3 / Lección 11 / 11-04"
+    },
+    {
+      "id": "3f74faee-c9af-4a7c-8860-88acbcc4a96b",
+      "title": "11-05",
+      "path": "Unidad 3 / Lección 11 / 11-05"
+    },
+    {
+      "id": "b824788f-c884-4cde-acf4-d956592104f9",
+      "title": "11-06",
+      "path": "Unidad 3 / Lección 11 / 11-06"
+    },
+    {
+      "id": "1e3a6977-e745-40cb-bc20-e556f83fa78c",
+      "title": "11-07",
+      "path": "Unidad 3 / Lección 11 / 11-07"
+    },
+    {
+      "id": "26e2ca4f-d1e3-47ed-9991-7a30a9d2ee69",
+      "title": "12-01",
+      "path": "Unidad 3 / Lección 12 / 12-01"
+    },
+    {
+      "id": "e315a2f6-9a16-4f08-b407-62615b81f203",
+      "title": "12-02",
+      "path": "Unidad 3 / Lección 12 / 12-02"
+    },
+    {
+      "id": "1cb7c281-e6d6-4350-97e0-16b6d12c2fef",
+      "title": "12-03",
+      "path": "Unidad 3 / Lección 12 / 12-03"
+    },
+    {
+      "id": "fe45065b-7bfb-4b25-852f-f52bb4f9a4f0",
+      "title": "12-04",
+      "path": "Unidad 3 / Lección 12 / 12-04"
+    },
+    {
+      "id": "57c05cee-5f40-47d9-92c7-66de5a06dadb",
+      "title": "12-05",
+      "path": "Unidad 3 / Lección 12 / 12-05"
+    },
+    {
+      "id": "da373efe-8dff-4904-9102-852f79ba4006",
+      "title": "12-06",
+      "path": "Unidad 3 / Lección 12 / 12-06"
+    },
+    {
+      "id": "e7404c98-fdf7-4208-9e08-2cc44a7fc73d",
+      "title": "13-01",
+      "path": "Unidad 4 / Lección 13 / 13-01"
+    },
+    {
+      "id": "fd88c15e-bbc1-4e5e-bd41-f946f952a9d8",
+      "title": "13-02",
+      "path": "Unidad 4 / Lección 13 / 13-02"
+    },
+    {
+      "id": "aad20504-0a81-4d09-b235-e431440b9e31",
+      "title": "13-03",
+      "path": "Unidad 4 / Lección 13 / 13-03"
+    },
+    {
+      "id": "e2e9ec63-e8bc-4c7b-9c6a-98778a7c75b8",
+      "title": "13-04",
+      "path": "Unidad 4 / Lección 13 / 13-04"
+    },
+    {
+      "id": "2ee7042c-214c-45c1-8a31-33269e64292d",
+      "title": "13-05",
+      "path": "Unidad 4 / Lección 13 / 13-05"
+    },
+    {
+      "id": "c76ec461-396e-4213-bd7f-6614553f469e",
+      "title": "13-06",
+      "path": "Unidad 4 / Lección 13 / 13-06"
+    },
+    {
+      "id": "88c52c84-9c33-46ba-a69f-a8c5c3460c76",
+      "title": "13-07",
+      "path": "Unidad 4 / Lección 13 / 13-07"
+    },
+    {
+      "id": "4cfcb52a-f068-4090-bc10-abb45e3d1a2c",
+      "title": "14-01",
+      "path": "Unidad 4 / Lección 14 / 14-01"
+    },
+    {
+      "id": "9feb7590-7975-4a27-afc3-cbb640f13a66",
+      "title": "14-02",
+      "path": "Unidad 4 / Lección 14 / 14-02"
+    },
+    {
+      "id": "3d392fe3-32b1-40b5-afd7-307255723d9a",
+      "title": "14-03",
+      "path": "Unidad 4 / Lección 14 / 14-03"
+    },
+    {
+      "id": "921c5513-0c36-4779-a075-9fb7f3e310a1",
+      "title": "14-04",
+      "path": "Unidad 4 / Lección 14 / 14-04"
+    },
+    {
+      "id": "baee99b7-196c-4027-bd66-b4f026c3f422",
+      "title": "14-05",
+      "path": "Unidad 4 / Lección 14 / 14-05"
+    },
+    {
+      "id": "7452bdd2-4713-4898-9784-bd748b51d3d9",
+      "title": "14-06",
+      "path": "Unidad 4 / Lección 14 / 14-06"
+    },
+    {
+      "id": "da4f503d-a8a5-46f2-aa46-47696b703294",
+      "title": "14-07",
+      "path": "Unidad 4 / Lección 14 / 14-07"
+    },
+    {
+      "id": "20144010-02d4-4e35-af6d-5d2e31d8c032",
+      "title": "15-01",
+      "path": "Unidad 4 / Lección 15 / 15-01"
+    },
+    {
+      "id": "ef3acbe3-0783-4f1e-810e-0a9716aa7b5f",
+      "title": "15-02",
+      "path": "Unidad 4 / Lección 15 / 15-02"
+    },
+    {
+      "id": "9aec2615-a1be-4e5a-9573-929fbc93100c",
+      "title": "15-03",
+      "path": "Unidad 4 / Lección 15 / 15-03"
+    },
+    {
+      "id": "c390af39-3cb6-4e36-8429-a874771de64e",
+      "title": "15-04",
+      "path": "Unidad 4 / Lección 15 / 15-04"
+    },
+    {
+      "id": "6cafc865-1fd9-4ee2-9740-161dc2fcf29f",
+      "title": "15-05",
+      "path": "Unidad 4 / Lección 15 / 15-05"
+    },
+    {
+      "id": "92d6fdf5-d6b2-45c6-82b3-2f45c59e2902",
+      "title": "15-06",
+      "path": "Unidad 4 / Lección 15 / 15-06"
+    },
+    {
+      "id": "9e55bbc2-45e9-4829-b854-d60d40d0d408",
+      "title": "15-07",
+      "path": "Unidad 4 / Lección 15 / 15-07"
+    },
+    {
+      "id": "6869e756-98ce-4c83-97f8-b4fb2396e0dc",
+      "title": "16-01",
+      "path": "Unidad 4 / Lección 16 / 16-01"
+    },
+    {
+      "id": "352ac40f-af63-41a2-9b15-a0ac0d677d11",
+      "title": "16-02",
+      "path": "Unidad 4 / Lección 16 / 16-02"
+    },
+    {
+      "id": "110d0dab-4e8d-4423-8b88-1669bb037990",
+      "title": "16-03",
+      "path": "Unidad 4 / Lección 16 / 16-03"
+    },
+    {
+      "id": "622a31e9-0a82-49a8-8510-4f9dec77dd86",
+      "title": "16-04",
+      "path": "Unidad 4 / Lección 16 / 16-04"
+    },
+    {
+      "id": "ef1331fd-624e-4eb4-81c4-8a1aa7ed1185",
+      "title": "16-05",
+      "path": "Unidad 4 / Lección 16 / 16-05"
+    },
+    {
+      "id": "d95071e3-7f19-4d1c-81d5-3c09df6a72b6",
+      "title": "16-06",
+      "path": "Unidad 4 / Lección 16 / 16-06"
+    },
+    {
+      "id": "0cce2e23-ef1e-4911-b6a7-19e17e46daaf",
+      "title": "16-07",
+      "path": "Unidad 4 / Lección 16 / 16-07"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/01ac97fe-a84f-4493-8d12-e3e0d5277c2e.json"
+}

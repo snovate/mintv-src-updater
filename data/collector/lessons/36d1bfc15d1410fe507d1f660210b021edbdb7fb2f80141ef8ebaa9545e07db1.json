@@ -1,0 +1,507 @@
+{
+  "kind": "education-lessons",
+  "lessons": [],
+  "curriculum": [
+    {
+      "id": "24f55e3c-0bcb-4850-9745-36f49875bc8f",
+      "title": "P.2 Decouverte",
+      "path": "Unite 1 / Lecon 1 / P.2 Decouverte"
+    },
+    {
+      "id": "f79cedf7-8440-4dcd-8d90-2d519c347faf",
+      "title": "P.2 精读语料",
+      "path": "Unite 1 / Lecon 1 / P.2 精读语料"
+    },
+    {
+      "id": "b3e70743-ad0e-4fc9-8e13-5cfbf7fc91d9",
+      "title": "P.23 Vocabulaire-Lecon 1",
+      "path": "Unite 1 / Lecon 1 / P.23 Vocabulaire-Lecon 1"
+    },
+    {
+      "id": "f473e1a7-3f99-49ed-982b-8fb23343f08b",
+      "title": "P.5 Amusement sonore-1",
+      "path": "Unite 1 / Lecon 1 / P.5 Amusement sonore-1"
+    },
+    {
+      "id": "8e1b13d2-935b-4ec5-95f9-09e905beab61",
+      "title": "P.5 Amusement sonore-2",
+      "path": "Unite 1 / Lecon 1 / P.5 Amusement sonore-2"
+    },
+    {
+      "id": "503011dd-8d10-4438-865f-b288c287bf5e",
+      "title": "P.6 Production-1",
+      "path": "Unite 1 / Lecon 1 / P.6 Production-1"
+    },
+    {
+      "id": "44575adc-9afb-446f-88da-6a0791258bb6",
+      "title": "P.10 Amusement sonore-1",
+      "path": "Unite 1 / Lecon 2 / P.10 Amusement sonore-1"
+    },
+    {
+      "id": "6a8a3874-92e4-483b-b82e-65cb49620e7f",
+      "title": "P.11 Amusement sonore-2",
+      "path": "Unite 1 / Lecon 2 / P.11 Amusement sonore-2"
+    },
+    {
+      "id": "cb1679ef-3d3b-4272-9b29-dbd2e53b32a8",
+      "title": "P.11 Production-1",
+      "path": "Unite 1 / Lecon 2 / P.11 Production-1"
+    },
+    {
+      "id": "067b3e77-c916-450e-993a-bf0a57cfae1c",
+      "title": "P.23 Vocabulaire-Lecon 2",
+      "path": "Unite 1 / Lecon 2 / P.23 Vocabulaire-Lecon 2"
+    },
+    {
+      "id": "0e78398b-9589-4519-b202-d53385fbc576",
+      "title": "P.7 精读语料",
+      "path": "Unite 1 / Lecon 2 / P.7 精读语料"
+    },
+    {
+      "id": "536fd817-b5cc-4049-8b84-4aa9ef130e6c",
+      "title": "P.12 Decouverte",
+      "path": "Unite 1 / Lecon 3 / P.12 Decouverte"
+    },
+    {
+      "id": "571398a0-69b9-43d5-8ba6-0426207a804c",
+      "title": "P.12 精读语料",
+      "path": "Unite 1 / Lecon 3 / P.12 精读语料"
+    },
+    {
+      "id": "b57e44d6-7d4e-4b6f-9f33-911d0c2031ce",
+      "title": "P.15 Amusement sonore-1",
+      "path": "Unite 1 / Lecon 3 / P.15 Amusement sonore-1"
+    },
+    {
+      "id": "f3ae3eb3-ce77-45ba-9201-333a879c090b",
+      "title": "P.16 Amusement sonore-2",
+      "path": "Unite 1 / Lecon 3 / P.16 Amusement sonore-2"
+    },
+    {
+      "id": "44ccdc99-e513-42eb-a3d3-a1c0e3596b05",
+      "title": "P.16 Production-1",
+      "path": "Unite 1 / Lecon 3 / P.16 Production-1"
+    },
+    {
+      "id": "51d0e74a-65bc-4780-96af-a7018eac8aad",
+      "title": "P.23 Vocabulaire-Lecon 3",
+      "path": "Unite 1 / Lecon 3 / P.23 Vocabulaire-Lecon 3"
+    },
+    {
+      "id": "fe443b6c-736f-4e12-9dee-1e4d6b529897",
+      "title": "P.17 精读语料",
+      "path": "Unite 1 / Lecon 4 / P.17 精读语料"
+    },
+    {
+      "id": "c72d24eb-5396-4482-be09-459f36440dc3",
+      "title": "P.18 Evaluation-1",
+      "path": "Unite 1 / Lecon 4 / P.18 Evaluation-1"
+    },
+    {
+      "id": "13192ef9-a1a3-4a69-9d29-b712f140bed7",
+      "title": "P.18 Evaluation-2",
+      "path": "Unite 1 / Lecon 4 / P.18 Evaluation-2"
+    },
+    {
+      "id": "0c35cf80-6daa-46e7-af07-06318de6dc4d",
+      "title": "P.21 Amusement sonore",
+      "path": "Unite 1 / Lecon 4 / P.21 Amusement sonore"
+    },
+    {
+      "id": "e2f0cfb8-9639-4b8b-8c2b-e41d8aa15df6",
+      "title": "P.24 Vocabulaire-Lecon 4",
+      "path": "Unite 1 / Lecon 4 / P.24 Vocabulaire-Lecon 4"
+    },
+    {
+      "id": "551feed7-df10-4bf9-8c97-27e2fa90ffac",
+      "title": "P.26 Decouverte",
+      "path": "Unite 2 / Lecon 5 / P.26 Decouverte"
+    },
+    {
+      "id": "2e7a1568-9e4b-4358-a892-abef566d8607",
+      "title": "P.26 精读语料",
+      "path": "Unite 2 / Lecon 5 / P.26 精读语料"
+    },
+    {
+      "id": "3a0c5d19-7f43-40b3-a389-f1800c2dbfe8",
+      "title": "P.30 Amusement sonore-1",
+      "path": "Unite 2 / Lecon 5 / P.30 Amusement sonore-1"
+    },
+    {
+      "id": "ad34d25e-b6df-408b-9c50-76cef3c79fd5",
+      "title": "P.30 Amusement sonore-2",
+      "path": "Unite 2 / Lecon 5 / P.30 Amusement sonore-2"
+    },
+    {
+      "id": "ab553e7a-acc1-4860-adee-421016687d91",
+      "title": "P.30 Production-1",
+      "path": "Unite 2 / Lecon 5 / P.30 Production-1"
+    },
+    {
+      "id": "5acb0304-2dac-4f9a-98a8-db95b1a5bfce",
+      "title": "P.47 Vocabulaire-Lecon 5",
+      "path": "Unite 2 / Lecon 5 / P.47 Vocabulaire-Lecon 5"
+    },
+    {
+      "id": "b4fa8e73-498f-4d29-9657-ab2fb5ab7a76",
+      "title": "P.32 Decouverte",
+      "path": "Unite 2 / Lecon 6 / P.32 Decouverte"
+    },
+    {
+      "id": "993374e6-400d-4ee0-8f5e-d350c87c9bac",
+      "title": "P.32 精读语料",
+      "path": "Unite 2 / Lecon 6 / P.32 精读语料"
+    },
+    {
+      "id": "d35d0fdf-44c4-4f29-9cfe-6a97910716f1",
+      "title": "P.36 Amusement sonore-2",
+      "path": "Unite 2 / Lecon 6 / P.36 Amusement sonore-2"
+    },
+    {
+      "id": "7e0f5598-71bb-4c17-8b42-4c8e04a99231",
+      "title": "P.37 Production-1",
+      "path": "Unite 2 / Lecon 6 / P.37 Production-1"
+    },
+    {
+      "id": "4fbc580d-c09d-476d-8ed2-6515474e7c78",
+      "title": "P.47 Vocabulaire-Lecon 6",
+      "path": "Unite 2 / Lecon 6 / P.47 Vocabulaire-Lecon 6"
+    },
+    {
+      "id": "d746c909-6a35-4372-b97d-c3ef2c6648e7",
+      "title": "P.38 精读语料",
+      "path": "Unite 2 / Lecon 7 / P.38 精读语料"
+    },
+    {
+      "id": "5cd27dd4-15e8-4680-ad04-5bd153223a83",
+      "title": "P.40 Amusement sonore-1",
+      "path": "Unite 2 / Lecon 7 / P.40 Amusement sonore-1"
+    },
+    {
+      "id": "4fd06e6b-4bde-412b-bfd2-a9bbef7457c0",
+      "title": "P.41 Amusement sonore-2",
+      "path": "Unite 2 / Lecon 7 / P.41 Amusement sonore-2"
+    },
+    {
+      "id": "d7529d0f-2847-4cbe-aad9-fe5abc45a65f",
+      "title": "P.41 Production-1",
+      "path": "Unite 2 / Lecon 7 / P.41 Production-1"
+    },
+    {
+      "id": "6017be62-9bc0-4586-9374-f5422f9d3a64",
+      "title": "P.47 Vocabulaire-Lecon 7",
+      "path": "Unite 2 / Lecon 7 / P.47 Vocabulaire-Lecon 7"
+    },
+    {
+      "id": "2062d846-7d25-47fd-a180-0725f3d18434",
+      "title": "P.42 精读语料",
+      "path": "Unite 2 / Lecon 8 / P.42 精读语料"
+    },
+    {
+      "id": "aa796041-b7f9-4a4d-beee-6ad0e4377356",
+      "title": "P.43 Evaluation-1",
+      "path": "Unite 2 / Lecon 8 / P.43 Evaluation-1"
+    },
+    {
+      "id": "27d8e2d4-5768-48df-aa3c-297c17f92563",
+      "title": "P.43 Evaluation-2",
+      "path": "Unite 2 / Lecon 8 / P.43 Evaluation-2"
+    },
+    {
+      "id": "0f0e4a77-f902-4155-a82c-e8530b2adc66",
+      "title": "P.46 Amusement sonore",
+      "path": "Unite 2 / Lecon 8 / P.46 Amusement sonore"
+    },
+    {
+      "id": "5667e197-82c5-4a8f-943e-369e7ecb4094",
+      "title": "P.48 Vocabulaire-Lecon 8",
+      "path": "Unite 2 / Lecon 8 / P.48 Vocabulaire-Lecon 8"
+    },
+    {
+      "id": "b6ea59fb-1d2d-4831-bc35-f9ee2e0c2815",
+      "title": "P.50 Decouverte",
+      "path": "Unite 3 / Lecon 9 / P.50 Decouverte"
+    },
+    {
+      "id": "5ae528bb-b25f-45c9-ab45-f2fee33d6db4",
+      "title": "P.50 精读语料",
+      "path": "Unite 3 / Lecon 9 / P.50 精读语料"
+    },
+    {
+      "id": "333bcae2-5e4f-4ade-bbc8-4704f86dcbeb",
+      "title": "P.54 Amusement sonore-1",
+      "path": "Unite 3 / Lecon 9 / P.54 Amusement sonore-1"
+    },
+    {
+      "id": "6ab63d30-6c05-49b1-a30e-24692033b519",
+      "title": "P.54 Amusement sonore-2",
+      "path": "Unite 3 / Lecon 9 / P.54 Amusement sonore-2"
+    },
+    {
+      "id": "f2f6f84a-91df-4f76-bf40-30d11df4f685",
+      "title": "P.54 Production-1",
+      "path": "Unite 3 / Lecon 9 / P.54 Production-1"
+    },
+    {
+      "id": "d76af0c2-8052-4f56-9da1-1de45417939d",
+      "title": "P.73 Vocabulaire-Lecon 9",
+      "path": "Unite 3 / Lecon 9 / P.73 Vocabulaire-Lecon 9"
+    },
+    {
+      "id": "6526c21a-cd8b-402e-9a68-4958bfd490f7",
+      "title": "P.56 精读语料",
+      "path": "Unite 3 / Lecon 10 / P.56 精读语料"
+    },
+    {
+      "id": "6305361e-7dbf-4339-8818-a2fcbbe6edf5",
+      "title": "P.60 Amusement sonore-1",
+      "path": "Unite 3 / Lecon 10 / P.60 Amusement sonore-1"
+    },
+    {
+      "id": "fd9d3e9c-3637-4eea-a42f-cf019c1799f5",
+      "title": "P.60 Amusement sonore-2",
+      "path": "Unite 3 / Lecon 10 / P.60 Amusement sonore-2"
+    },
+    {
+      "id": "b74c0947-3e2f-4599-bfa0-acc26496c1f9",
+      "title": "P.60 Production-1",
+      "path": "Unite 3 / Lecon 10 / P.60 Production-1"
+    },
+    {
+      "id": "0a1763bb-0b11-47f4-8290-757a6f1ae0e9",
+      "title": "P.73 Vocabulaire-Lecon 10",
+      "path": "Unite 3 / Lecon 10 / P.73 Vocabulaire-Lecon 10"
+    },
+    {
+      "id": "0febac8f-cb9a-46c8-96c3-5f6efbd092f5",
+      "title": "P.61 精读语料",
+      "path": "Unite 3 / Lecon 11 / P.61 精读语料"
+    },
+    {
+      "id": "7cdea665-0d4b-4c67-ba7f-93e67ffe41a1",
+      "title": "P.65 Amusement sonore-1",
+      "path": "Unite 3 / Lecon 11 / P.65 Amusement sonore-1"
+    },
+    {
+      "id": "b5fb841d-df08-4bd3-870f-0ad6042de634",
+      "title": "P.65 Amusement sonore-2",
+      "path": "Unite 3 / Lecon 11 / P.65 Amusement sonore-2"
+    },
+    {
+      "id": "94edda23-9cf7-4526-bc91-41da30bced28",
+      "title": "P.65 Production-1",
+      "path": "Unite 3 / Lecon 11 / P.65 Production-1"
+    },
+    {
+      "id": "3d35e931-d460-4f0c-b9b6-962c976c638d",
+      "title": "P.66 Production-2",
+      "path": "Unite 3 / Lecon 11 / P.66 Production-2"
+    },
+    {
+      "id": "436d61e6-8105-49a9-a228-349f3b0ee745",
+      "title": "P.73 Vocabulaire-Lecon 11",
+      "path": "Unite 3 / Lecon 11 / P.73 Vocabulaire-Lecon 11"
+    },
+    {
+      "id": "57533c1b-d323-4c62-bff4-dd16ca858c73",
+      "title": "P.67 精读语料",
+      "path": "Unite 3 / Lecon 12 / P.67 精读语料"
+    },
+    {
+      "id": "65a3e366-ee79-4028-b556-7163599fa850",
+      "title": "P.68 Evaluation-1",
+      "path": "Unite 3 / Lecon 12 / P.68 Evaluation-1"
+    },
+    {
+      "id": "2953fe0d-670b-4f21-a0bb-b7b1d50737df",
+      "title": "P.68 Evaluation-2",
+      "path": "Unite 3 / Lecon 12 / P.68 Evaluation-2"
+    },
+    {
+      "id": "c4325480-8f2a-422b-a4e9-118e61a8090f",
+      "title": "P.71 Amusement sonore",
+      "path": "Unite 3 / Lecon 12 / P.71 Amusement sonore"
+    },
+    {
+      "id": "e06e4f4a-f660-4224-b95c-7cdf5c4355e9",
+      "title": "P.74 Vocabulaire-Lecon 12",
+      "path": "Unite 3 / Lecon 12 / P.74 Vocabulaire-Lecon 12"
+    },
+    {
+      "id": "0ba9ae80-915d-4488-9a44-161515a6a966",
+      "title": "P.102 Vocabulaire-Lecon 13",
+      "path": "Unite 4 / Lecon 13 / P.102 Vocabulaire-Lecon 13"
+    },
+    {
+      "id": "8b4660b6-397c-419e-ad15-63940375298e",
+      "title": "P.76 精读语料",
+      "path": "Unite 4 / Lecon 13 / P.76 精读语料"
+    },
+    {
+      "id": "d2e22da4-04a0-4b35-af5b-c08aff314def",
+      "title": "P.77 Comprehension",
+      "path": "Unite 4 / Lecon 13 / P.77 Comprehension"
+    },
+    {
+      "id": "dcaf37bc-9f97-434a-8e1d-895457532d47",
+      "title": "P.80 Amusement sonore-1",
+      "path": "Unite 4 / Lecon 13 / P.80 Amusement sonore-1"
+    },
+    {
+      "id": "af654e38-a9b9-4291-9546-1a008310c0ca",
+      "title": "P.80 Amusement sonore-2",
+      "path": "Unite 4 / Lecon 13 / P.80 Amusement sonore-2"
+    },
+    {
+      "id": "ee4dddbf-7559-4223-a172-53d285daa1c6",
+      "title": "P.80 Production-1",
+      "path": "Unite 4 / Lecon 13 / P.80 Production-1"
+    },
+    {
+      "id": "4500e551-562f-47de-8e2d-fdb75235e814",
+      "title": "P.80 Production-2",
+      "path": "Unite 4 / Lecon 13 / P.80 Production-2"
+    },
+    {
+      "id": "a89ac469-ee4d-4a11-9ea1-73ca9154739d",
+      "title": "P.102 Vocabulaire-Lecon 14",
+      "path": "Unite 4 / Lecon 14 / P.102 Vocabulaire-Lecon 14"
+    },
+    {
+      "id": "9b466c18-f281-4ee2-9422-9dfbd2d9b5c8",
+      "title": "P.82 精读语料",
+      "path": "Unite 4 / Lecon 14 / P.82 精读语料"
+    },
+    {
+      "id": "ea1b53d7-b0eb-433b-8342-480ae45dc28b",
+      "title": "P.86 Amusement sonore-1",
+      "path": "Unite 4 / Lecon 14 / P.86 Amusement sonore-1"
+    },
+    {
+      "id": "6acdee63-a0e9-426d-918f-33ae28fd0809",
+      "title": "P.86 Amusement sonore-2",
+      "path": "Unite 4 / Lecon 14 / P.86 Amusement sonore-2"
+    },
+    {
+      "id": "5eb37143-afef-4e48-ab62-e949ee66746a",
+      "title": "P.86 Production-1",
+      "path": "Unite 4 / Lecon 14 / P.86 Production-1"
+    },
+    {
+      "id": "a43b555e-9ade-4634-88f2-7e6edba3f7e6",
+      "title": "P.103 Vocabulaire-Lecon 15",
+      "path": "Unite 4 / Lecon 15 / P.103 Vocabulaire-Lecon 15"
+    },
+    {
+      "id": "6b9b84cc-3fc2-4711-a2dc-c09ae5bd034b",
+      "title": "P.89 精读语料",
+      "path": "Unite 4 / Lecon 15 / P.89 精读语料"
+    },
+    {
+      "id": "34681ff2-3572-4524-bf37-5996f33c49d9",
+      "title": "P.93 Amusement sonore-2",
+      "path": "Unite 4 / Lecon 15 / P.93 Amusement sonore-2"
+    },
+    {
+      "id": "3324468f-e7b4-401a-8407-818999832aa9",
+      "title": "P.94 Production-1",
+      "path": "Unite 4 / Lecon 15 / P.94 Production-1"
+    },
+    {
+      "id": "989d9849-ca98-4630-b9f7-f0c5c9bb5952",
+      "title": "P.100 Amusement sonore",
+      "path": "Unite 4 / Lecon 16 / P.100 Amusement sonore"
+    },
+    {
+      "id": "888de8d2-903e-4269-a912-559084cff110",
+      "title": "P.104 Vocabulaire-Lecon 16",
+      "path": "Unite 4 / Lecon 16 / P.104 Vocabulaire-Lecon 16"
+    },
+    {
+      "id": "f0a2e1b7-c692-4915-b873-8286455c7237",
+      "title": "P.95 精读语料",
+      "path": "Unite 4 / Lecon 16 / P.95 精读语料"
+    },
+    {
+      "id": "40833f4e-aff8-471e-8859-189019f094f5",
+      "title": "P.96 Evaluation-1",
+      "path": "Unite 4 / Lecon 16 / P.96 Evaluation-1"
+    },
+    {
+      "id": "1945b150-3215-4b87-b71b-f4201cc347dc",
+      "title": "P.97 Evaluation-3",
+      "path": "Unite 4 / Lecon 16 / P.97 Evaluation-3"
+    },
+    {
+      "id": "46bf9391-999e-4361-b814-b75caca84500",
+      "title": "comprendre",
+      "path": "动词变位 / comprendre"
+    },
+    {
+      "id": "593c69db-cb42-4d7b-b81c-398f91092803",
+      "title": "créer",
+      "path": "动词变位 / créer"
+    },
+    {
+      "id": "0260232d-c15b-4713-8f70-8ecdbde25dbc",
+      "title": "dormir",
+      "path": "动词变位 / dormir"
+    },
+    {
+      "id": "06db24e5-334a-4816-a032-c8641f5ccf66",
+      "title": "découvrir",
+      "path": "动词变位 / découvrir"
+    },
+    {
+      "id": "d6146cf8-46d4-42a2-93cc-651d86b89080",
+      "title": "envoyer",
+      "path": "动词变位 / envoyer"
+    },
+    {
+      "id": "cfc270ca-d35a-4b23-bf96-ce913fc23252",
+      "title": "espérer",
+      "path": "动词变位 / espérer"
+    },
+    {
+      "id": "dadf0248-f0cf-411c-8954-6126cec78ad5",
+      "title": "inquiéter",
+      "path": "动词变位 / inquiéter"
+    },
+    {
+      "id": "5386590c-3f19-4ad2-830f-2ba5f27758ba",
+      "title": "offrir",
+      "path": "动词变位 / offrir"
+    },
+    {
+      "id": "5aebb855-1f62-4701-b83f-db601fcd8bc2",
+      "title": "parcourir",
+      "path": "动词变位 / parcourir"
+    },
+    {
+      "id": "c9c66ca0-2c4b-4fb3-9ff9-620bdeca6b72",
+      "title": "plaire",
+      "path": "动词变位 / plaire"
+    },
+    {
+      "id": "8615a2f3-3ded-4595-83a0-f5d3506f79bd",
+      "title": "revoir",
+      "path": "动词变位 / revoir"
+    },
+    {
+      "id": "9de11995-9f92-4bfd-832e-ba8af3c75c20",
+      "title": "servir",
+      "path": "动词变位 / servir"
+    },
+    {
+      "id": "0a6738e1-297e-4c40-8e22-020fba7beca9",
+      "title": "tenir",
+      "path": "动词变位 / tenir"
+    },
+    {
+      "id": "e682db37-d7d5-428a-b55d-376d7589646b",
+      "title": "écrire",
+      "path": "动词变位 / écrire"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/6fe36f4f-3d94-4d3b-b43a-76619d9de6dd.json"
+}

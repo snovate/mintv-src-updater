@@ -1,0 +1,371 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c90ffbf2-b64d-3078-6000-dab4ff0be72d",
+      "title": "2 Speed up",
+      "unit": "Unit 2 A green life / Speed up",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c90ffbf2-b64d-3078-6000-dab4ff0be72d.json",
+      "publishedAt": "2026-06-03T18:28:25.216+0800",
+      "chapterIds": [
+        "bfebe75b-6768-4df7-ac40-ccd51ce71526",
+        "83be6ecc-c67d-40a9-9299-21598eef94da"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "af0700f4-d9b4-d6c3-4872-cf3e22e2c1c4",
+      "title": "2 Speed up",
+      "unit": "Unit 5 Look into the future / Speed up",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/af0700f4-d9b4-d6c3-4872-cf3e22e2c1c4.json",
+      "publishedAt": "2026-06-03T18:28:25.898+0800",
+      "chapterIds": [
+        "18df8a30-f528-4f81-ac19-fd9fa0d06a7c",
+        "593267e9-56b6-40d2-b91d-cc814293fec9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e34d9a77-3406-5aa9-dc67-bea06c0a1ff1",
+      "title": "2 Speed up",
+      "unit": "Unit 6 Enjoy the festivals / Speed up",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e34d9a77-3406-5aa9-dc67-bea06c0a1ff1.json",
+      "publishedAt": "2026-06-03T18:28:26.262+0800",
+      "chapterIds": [
+        "3582c166-d3cd-4573-9bf8-7e7cf7280ad6",
+        "ddf1ea7c-4d88-45b2-9c82-b2b919205281"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 53,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "f57b93ba-0e33-47f5-a643-0f8bcfdd76bf",
+      "title": "Get ready",
+      "path": "Unit 1 What’s on your plate? / Get ready"
+    },
+    {
+      "id": "69b8e1fb-a283-4ffa-af7d-5ed066adbbf7",
+      "title": "Start up",
+      "path": "Unit 1 What’s on your plate? / Start up"
+    },
+    {
+      "id": "42994d4c-a34a-47ed-b626-a0db3b0b95c6",
+      "title": "Speed up",
+      "path": "Unit 1 What’s on your plate? / Speed up"
+    },
+    {
+      "id": "7f50559c-94c7-4e1e-a8da-045a1643624f",
+      "title": "Fuel up",
+      "path": "Unit 1 What’s on your plate? / Fuel up"
+    },
+    {
+      "id": "edbe2b5f-0ff0-4f90-b7fe-9231b52c1b58",
+      "title": "Hit it big",
+      "path": "Unit 1 What’s on your plate? / Hit it big"
+    },
+    {
+      "id": "cf4baa63-7ba1-4a3a-9f9b-bccd9872c21b",
+      "title": "Wrap up",
+      "path": "Unit 1 What’s on your plate? / Wrap up"
+    },
+    {
+      "id": "538d8f82-7726-44d8-82ed-3a0a4e10a21b",
+      "title": "Check it",
+      "path": "Unit 1 What’s on your plate? / Check it"
+    },
+    {
+      "id": "63029912-17b2-48e3-bb9f-bac377095ecb",
+      "title": "Let's explore",
+      "path": "Unit 1 What’s on your plate? / Let's explore"
+    },
+    {
+      "id": "ed7e1bac-6527-439b-9d70-bb061a95b2cf",
+      "title": "Words and expressions",
+      "path": "Unit 1 What’s on your plate? / Words and expressions"
+    },
+    {
+      "id": "ddc98c80-2b61-443b-b37a-59cf6d45b848",
+      "title": "Get ready",
+      "path": "Unit 2 A green life / Get ready"
+    },
+    {
+      "id": "84c213d6-d93c-452c-a428-b4777931be8d",
+      "title": "Start up",
+      "path": "Unit 2 A green life / Start up"
+    },
+    {
+      "id": "83be6ecc-c67d-40a9-9299-21598eef94da",
+      "title": "Speed up",
+      "path": "Unit 2 A green life / Speed up"
+    },
+    {
+      "id": "ab54d5b9-8344-4fe3-a93f-7029125555af",
+      "title": "Fuel up",
+      "path": "Unit 2 A green life / Fuel up"
+    },
+    {
+      "id": "0faa4fae-4f49-4688-9727-4e8e1fba12f7",
+      "title": "Hit it big",
+      "path": "Unit 2 A green life / Hit it big"
+    },
+    {
+      "id": "6ef111a8-5fca-41b0-8521-cfa58a8ddb6e",
+      "title": "Wrap up",
+      "path": "Unit 2 A green life / Wrap up"
+    },
+    {
+      "id": "fe485803-0a93-4a0e-95e1-442c21397798",
+      "title": "Check it",
+      "path": "Unit 2 A green life / Check it"
+    },
+    {
+      "id": "f17417b3-d6e3-4a64-b053-fce6f4191cdc",
+      "title": "Let's explore",
+      "path": "Unit 2 A green life / Let's explore"
+    },
+    {
+      "id": "3d83ee70-a154-46a1-b580-191170923729",
+      "title": "Words and expressions",
+      "path": "Unit 2 A green life / Words and expressions"
+    },
+    {
+      "id": "b7722ed4-feb5-4e04-8172-ef05fe11a6d9",
+      "title": "Get ready",
+      "path": "Unit 3 Happy together / Get ready"
+    },
+    {
+      "id": "eecdea2e-12ea-4499-92cf-658fd51f28d3",
+      "title": "Start up",
+      "path": "Unit 3 Happy together / Start up"
+    },
+    {
+      "id": "873b57f7-fee3-47b5-8aea-205ee8fe5423",
+      "title": "Speed up",
+      "path": "Unit 3 Happy together / Speed up"
+    },
+    {
+      "id": "bc5d2d6d-5e4b-4151-81b7-1d805b7b41c4",
+      "title": "Fuel up",
+      "path": "Unit 3 Happy together / Fuel up"
+    },
+    {
+      "id": "3d0ab86a-e43b-4fe4-90d1-9c63753a2958",
+      "title": "Hit it big",
+      "path": "Unit 3 Happy together / Hit it big"
+    },
+    {
+      "id": "7cf01a3f-b854-4450-a371-ba464eb969ed",
+      "title": "Wrap up",
+      "path": "Unit 3 Happy together / Wrap up"
+    },
+    {
+      "id": "023bc3cd-a4c5-4f29-a2ce-99281e19544e",
+      "title": "Check it",
+      "path": "Unit 3 Happy together / Check it"
+    },
+    {
+      "id": "efaa2e01-a13b-4595-ad58-651cee257ae7",
+      "title": "Let's explore",
+      "path": "Unit 3 Happy together / Let's explore"
+    },
+    {
+      "id": "498f167a-f9ae-477f-bbad-014d3a61e042",
+      "title": "Words and expressions",
+      "path": "Unit 3 Happy together / Words and expressions"
+    },
+    {
+      "id": "0f35a342-7547-4e28-bf37-96037c19caed",
+      "title": "Get ready",
+      "path": "Unit 4 A better me / Get ready"
+    },
+    {
+      "id": "41072e4b-1a54-4a67-9208-217e809a65d1",
+      "title": "Start up",
+      "path": "Unit 4 A better me / Start up"
+    },
+    {
+      "id": "49cc08ab-be67-40b7-b6b3-9998ef87efcb",
+      "title": "Speed up",
+      "path": "Unit 4 A better me / Speed up"
+    },
+    {
+      "id": "9308d191-9f05-4731-8c5a-8edeb7143936",
+      "title": "Fuel up",
+      "path": "Unit 4 A better me / Fuel up"
+    },
+    {
+      "id": "e60ae434-0b21-4cf2-87b7-9541d313a2fe",
+      "title": "Hit it big",
+      "path": "Unit 4 A better me / Hit it big"
+    },
+    {
+      "id": "d4f098a9-40e0-40d1-b015-a91232ed2252",
+      "title": "Wrap up",
+      "path": "Unit 4 A better me / Wrap up"
+    },
+    {
+      "id": "eaaf7256-ba46-4338-93d8-a9ae4d074d30",
+      "title": "Check it",
+      "path": "Unit 4 A better me / Check it"
+    },
+    {
+      "id": "9862de2f-24bb-4429-9be2-978df2da0f8a",
+      "title": "Let's explore",
+      "path": "Unit 4 A better me / Let's explore"
+    },
+    {
+      "id": "b6ccc6a0-c378-4df5-9ea4-2dd14a142efd",
+      "title": "Words and expressions",
+      "path": "Unit 4 A better me / Words and expressions"
+    },
+    {
+      "id": "6d5d6110-82b0-4efb-a5cd-401c2260c01f",
+      "title": "Get ready",
+      "path": "Unit 5 Look into the future / Get ready"
+    },
+    {
+      "id": "abfa2c77-0f3e-4417-90c2-2f500439e8d1",
+      "title": "Start up",
+      "path": "Unit 5 Look into the future / Start up"
+    },
+    {
+      "id": "593267e9-56b6-40d2-b91d-cc814293fec9",
+      "title": "Speed up",
+      "path": "Unit 5 Look into the future / Speed up"
+    },
+    {
+      "id": "3921e2bc-96ce-4482-9728-32ef169df463",
+      "title": "Fuel up",
+      "path": "Unit 5 Look into the future / Fuel up"
+    },
+    {
+      "id": "12cce22e-be45-4434-93c6-3cecd65f46b4",
+      "title": "Hit it big",
+      "path": "Unit 5 Look into the future / Hit it big"
+    },
+    {
+      "id": "54424758-003d-4548-810e-b801e1ff1e11",
+      "title": "Wrap up",
+      "path": "Unit 5 Look into the future / Wrap up"
+    },
+    {
+      "id": "a4e08109-1103-4247-a4f6-23694dfb06d5",
+      "title": "Check it",
+      "path": "Unit 5 Look into the future / Check it"
+    },
+    {
+      "id": "6cd8eb21-de07-404e-beb3-8ec40bf52ab4",
+      "title": "Let's explore",
+      "path": "Unit 5 Look into the future / Let's explore"
+    },
+    {
+      "id": "088d7f99-3609-492f-adc0-e9fae572681e",
+      "title": "Words and expressions",
+      "path": "Unit 5 Look into the future / Words and expressions"
+    },
+    {
+      "id": "cb1b4138-7c16-45da-add4-93abf7fef867",
+      "title": "Get ready",
+      "path": "Unit 6 Enjoy the festivals / Get ready"
+    },
+    {
+      "id": "853a6494-69f1-47d4-a648-1ff90ea70e39",
+      "title": "Start up",
+      "path": "Unit 6 Enjoy the festivals / Start up"
+    },
+    {
+      "id": "ddf1ea7c-4d88-45b2-9c82-b2b919205281",
+      "title": "Speed up",
+      "path": "Unit 6 Enjoy the festivals / Speed up"
+    },
+    {
+      "id": "37b692ce-91b9-491e-8bac-831e33d996ea",
+      "title": "Fuel up",
+      "path": "Unit 6 Enjoy the festivals / Fuel up"
+    },
+    {
+      "id": "8e719ec8-9062-4fb2-b4cb-a0c4b5c0a1a6",
+      "title": "Hit it big",
+      "path": "Unit 6 Enjoy the festivals / Hit it big"
+    },
+    {
+      "id": "40e551da-4d22-4da3-9571-08046f471071",
+      "title": "Wrap up",
+      "path": "Unit 6 Enjoy the festivals / Wrap up"
+    },
+    {
+      "id": "1b81738c-b13e-49dd-bdd9-387980bf232d",
+      "title": "Check it",
+      "path": "Unit 6 Enjoy the festivals / Check it"
+    },
+    {
+      "id": "612a391d-357d-46d4-add9-f3af108c5a68",
+      "title": "Let's explore",
+      "path": "Unit 6 Enjoy the festivals / Let's explore"
+    },
+    {
+      "id": "66d1c514-018b-496c-a218-3aaeba8a2a2f",
+      "title": "Words and expressions",
+      "path": "Unit 6 Enjoy the festivals / Words and expressions"
+    },
+    {
+      "id": "7691efd9-04f1-4cbc-a0cc-988b801930fc",
+      "title": "More activities",
+      "path": "Appendices / More activities"
+    },
+    {
+      "id": "196056d8-1f1e-4056-ac19-f7f0429a5d3c",
+      "title": "Plays",
+      "path": "Appendices / Plays"
+    },
+    {
+      "id": "028c7c84-93bb-4e18-9ac7-d18080ff988f",
+      "title": "Words and expressions",
+      "path": "Appendices / Words and expressions"
+    },
+    {
+      "id": "b532befc-8055-4534-87b9-58a81da9c0cb",
+      "title": "Word list",
+      "path": "Appendices / Word list"
+    },
+    {
+      "id": "064a9bc8-e63b-4c35-801e-0a9aee5c1629",
+      "title": "Proper nouns",
+      "path": "Appendices / Proper nouns"
+    },
+    {
+      "id": "0b63d5c6-708e-46da-baba-2869306a1424",
+      "title": "Words and expressions in plays",
+      "path": "Appendices / Words and expressions in plays"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ace20c46-53ed-4e9f-8317-99cf61b1438e.json"
+}
