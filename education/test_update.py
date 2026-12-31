@@ -1047,6 +1047,36 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(courses[0]["lessons"][0]["candidates"][0]["url"],
                          "https://example.org/%E8%AF%BE.mp4")
         self.assertEqual(courses[0]["lessons"][1]["candidates"], [])
+        self.assertTrue(courses[0]["collectionIncomplete"])
+
+    def test_wuhan_bad_row_does_not_discard_following_public_lessons(self):
+        from wuhan import collect, PAGE
+        valid = {"id": "valid", "name": "Lesson", "grade": "1", "subject": "数学",
+                 "startTime": "1581292800", "speUrl":
+                 PAGE + "mp4.html?video=https%3A%2F%2Fexample.org%2Flesson.mp4"}
+        rows = [None, {**valid, "id": "bad-time", "startTime": "unknown"},
+                {**valid, "id": "bad-player", "speUrl": 42}, valid]
+        def fetch(url):
+            return (b'<a index="1" ym="202002">Week</a>' if url == PAGE else
+                    json.dumps({"code": "000000", "list": rows}).encode(), url, 1)
+        courses, report = collect({"maxRequests": 12}, fetch)
+        self.assertEqual(len(courses), 1)
+        self.assertEqual([lesson["id"] for lesson in courses[0]["lessons"]],
+                         ["wuhan-valid"])
+        self.assertEqual(report["invalidRows"], 14)
+        self.assertEqual(report["errors"], [])
+        self.assertTrue(courses[0]["collectionIncomplete"])
+
+    def test_wuhan_explicit_week_selection_remains_partial(self):
+        from wuhan import collect, PAGE
+        row = {"id": "a", "name": "Lesson", "grade": "1", "subject": "数学",
+               "startTime": "1581292800"}
+        def fetch(url):
+            return (b'<a index="1" ym="202002">Week</a>' if url == PAGE else
+                    json.dumps({"code": "000000", "list": [row]}).encode(), url, 1)
+        courses, report = collect({"weeks": [1], "maxRequests": 12}, fetch)
+        self.assertFalse(report["truncated"])
+        self.assertTrue(courses[0]["collectionIncomplete"])
 
     def test_wuhan_failure_is_reported_and_request_budget_is_bounded(self):
         from wuhan import collect, PAGE

@@ -40,7 +40,7 @@ def collect(options, fetch, checkpoint=None):
     start = keys.index(previous) if previous in keys else 0
     selected = (jobs[start:] + jobs[:start])[:budget]
     report = {"attempted": 0, "rows": 0, "instructionalRows": 0,
-              "explicitMedia": 0, "webOnlyRows": 0, "errors": [],
+              "explicitMedia": 0, "webOnlyRows": 0, "invalidRows": 0, "errors": [],
               "archiveYears": [], "truncated": len(jobs) > len(selected),
               "catalogs": [], "remainingCatalogs": max(0, len(jobs) - len(selected)),
               "policy": "Public archive; no inferred current textbook adoption"}
@@ -60,17 +60,33 @@ def collect(options, fetch, checkpoint=None):
                     raise ValueError("Unrecognized public classroom response")
                 for row in payload["list"]:
                     report["rows"] += 1
+                    if not isinstance(row, dict):
+                        report["invalidRows"] += 1
+                        continue
                     if row.get("subject") not in SUBJECTS or not row.get("id") or not row.get("name"):
                         continue
-                    if str(row.get("grade")) != str(grade) or row["id"] in seen:
+                    ident = str(row["id"])
+                    if str(row.get("grade")) != str(grade) or ident in seen:
                         continue
-                    seen.add(row["id"])
+                    try:
+                        timestamp = row["startTime"]
+                        if isinstance(timestamp, bool):
+                            raise ValueError("Invalid classroom timestamp")
+                        year = dt.datetime.fromtimestamp(
+                            int(timestamp), dt.timezone.utc).year
+                        if not isinstance(row["name"], str):
+                            raise ValueError("Invalid classroom title")
+                        player_url = row.get("speUrl") or ""
+                        if not isinstance(player_url, str):
+                            raise ValueError("Invalid classroom player")
+                        player = urllib.parse.urlsplit(player_url)
+                    except (ValueError, TypeError, KeyError, OverflowError, OSError):
+                        report["invalidRows"] += 1
+                        continue
+                    seen.add(ident)
                     report["instructionalRows"] += 1
-                    year = dt.datetime.fromtimestamp(
-                        int(row["startTime"]), dt.timezone.utc).year
                     years.add(year)
                     # Only accept a media URL explicitly supplied in the public player link.
-                    player = urllib.parse.urlsplit(row.get("speUrl") or "")
                     values = urllib.parse.parse_qs(player.query).get("video", [])
                     candidates = []
                     if player.hostname == "sky.wuhaneduyun.cn" and player.path == "/mp4.html":
@@ -112,5 +128,10 @@ def collect(options, fetch, checkpoint=None):
         checkpoint["nextCatalog"] = keys[(start + len(selected)) % len(jobs)]
     else:
         checkpoint.pop("nextCatalog", None)
+    # A bounded archive refresh is not an authoritative replacement of every week.
+    incomplete = bool(requested or report["truncated"] or report["errors"]
+                      or report["invalidRows"])
+    for course in groups.values():
+        course["collectionIncomplete"] = incomplete
     report["archiveYears"] = sorted(years)
     return list(groups.values()), report
