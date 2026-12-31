@@ -1652,6 +1652,92 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(denied_calls, 1)
         self.assertEqual(denied_report["errors"][0]["stage"], "album-page")
 
+    def test_cctv_lesson_page_budget_resumes_then_restarts(self):
+        import cctv_education as collector
+        state, requested = {}, []
+
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(collector.ALBUMS + "?"):
+                result = {"data": {"list": [{"id": "VIDAlong", "title": "同上一堂课数学"}]}}
+            elif url.startswith(collector.LESSONS + "?"):
+                page = int(query["p"])
+                requested.append(page)
+                result = {"data": {"total": 21, "list": [
+                    {"guid": f"{number:032x}", "title": "七年级数学 上册"}
+                    for number in (range(1, 21) if page == 1 else [21])]}}
+            else:
+                result = {"hls_url": "https://example.org/lesson.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        options = {"pages": ["PAGEtest"], "lessonPages": 1}
+        first, report = collector.collect(options, fetch, state)
+        self.assertEqual(report["lessons"], 20)
+        self.assertTrue(first[0]["collectionIncomplete"])
+        self.assertEqual(state["lessonNextPages"]["VIDAlong"], 2)
+        second, _ = collector.collect(options, fetch, state)
+        self.assertEqual(len(second[0]["lessons"]), 1)
+        self.assertEqual(second[0]["lessons"][0]["lessonOrder"], 20)
+        self.assertTrue(second[0]["collectionIncomplete"])
+        self.assertEqual(state["lessonNextPages"]["VIDAlong"], 1)
+        collector.collect(options, fetch, state)
+        self.assertEqual(requested, [1, 2, 1])
+
+    def test_cctv_temporarily_missing_album_does_not_erase_lesson_cursor(self):
+        import cctv_education as collector
+        state = {"lessonNextPages": {"VIDAlong": 11, "invalid": 2, "VIDAbool": True}}
+        collector.collect({"pages": ["PAGEtest"]},
+                          lambda url: (b'{"data":{"list":[]}}', url, 1), state)
+        self.assertEqual(state["lessonNextPages"], {"VIDAlong": 11})
+
+    def test_cctv_failed_later_page_keeps_successful_rows_and_retries_page(self):
+        import cctv_education as collector
+        state = {}
+
+        def fetch(url):
+            query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+            if url.startswith(collector.ALBUMS + "?"):
+                result = {"data": {"list": [{"id": "VIDAlong", "title": "同上一堂课数学"}]}}
+            elif url.startswith(collector.LESSONS + "?"):
+                if query["p"] == "2":
+                    raise urllib.error.HTTPError(url, 403, "forbidden", {}, None)
+                result = {"data": {"total": 21, "list": [
+                    {"guid": "a" * 32, "title": "七年级数学 上册"}]}}
+            else:
+                result = {"hls_url": "https://example.org/lesson.m3u8"}
+            return json.dumps(result).encode(), url, 1
+
+        courses, report = collector.collect({"pages": ["PAGEtest"]}, fetch, state)
+        self.assertEqual(report["lessons"], 1)
+        self.assertEqual(len(courses[0]["lessons"]), 1)
+        self.assertTrue(courses[0]["collectionIncomplete"])
+        self.assertEqual(state["lessonNextPages"]["VIDAlong"], 2)
+        self.assertEqual(report["errors"][0]["page"], 2)
+        self.assertEqual(report["errors"][0]["stage"], "lesson-page")
+
+    def test_partial_course_refresh_keeps_only_fresh_prior_unseen_lessons(self):
+        with tempfile.TemporaryDirectory() as root, patch.object(module, "probe", return_value={
+                "url": "https://example.org/a.mp4", "latencyMs": 5,
+                "verification": "bounded-video-frame",
+                "checkedAt": module.now().isoformat(),
+                "validUntil": (module.now() + dt.timedelta(hours=1)).isoformat()}):
+            output = Path(root)
+            module.publish({"courses": [self.course()]}, output)
+            current = {**self.course(), "collectionIncomplete": True,
+                       "lessons": [{"id": "two", "title": "Lesson 2", "candidates": []}]}
+            module.publish({"courses": [current]}, output)
+            course = json.loads((output / "education.json").read_text(encoding="utf-8"))["courses"][0]
+            lessons = json.loads((output / course["lessonsUrl"]).read_text(encoding="utf-8"))["lessons"]
+            self.assertEqual({row["id"] for row in lessons}, {"one"})
+            self.assertEqual(course["playableCount"], 1)
+            self.assertNotIn("collectionIncomplete", course)
+            prior = next(row for row in lessons if row["id"] == "one")
+            prior["media"][0]["validUntil"] = (module.now() - dt.timedelta(hours=1)).isoformat()
+            module.atomic(output / course["lessonsUrl"], {"lessons": lessons})
+            module.publish({"courses": [current]}, output)
+            self.assertEqual(json.loads(
+                (output / "education.json").read_text(encoding="utf-8"))["courses"], [])
+
     def test_public_resolver_retained_only_after_media_verification(self):
         candidate = {"url": "https://example.org/lesson.m3u8",
                      "resolver": "cctv-public", "resourceId": "a" * 32}

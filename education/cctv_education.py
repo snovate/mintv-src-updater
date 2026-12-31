@@ -259,18 +259,35 @@ def collect(options, fetch, checkpoint=None):
     report["albumLimitTruncated"] = len(selected) < len(eligible)
     report["selected"] = len(selected)
     report["selectedAlbumIds"] = [album["id"] for album, _ in selected]
+    cursors = checkpoint.get("lessonNextPages", {})
+    if not isinstance(cursors, dict):
+        cursors = {}
+    cursors = {ident: page for ident, page in cursors.items()
+               if isinstance(ident, str) and re.fullmatch(r"VIDA[A-Za-z0-9]+", ident)
+               and isinstance(page, int) and not isinstance(page, bool)
+               and page > 0}
 
     def album_courses(item):
         album, subject = item
         if not re.fullmatch(r"VIDA[A-Za-z0-9]+", album["id"]):
             raise ValueError("Invalid CCTV education album")
-        groups, seen, truncated = {}, set(), False
+        groups, seen, truncated, errors = {}, set(), False, []
         lesson_page_limit = max(1, min(int(options.get("lessonPages", 10)), 10))
-        for page in range(1, lesson_page_limit + 1):
-            data = read(LESSONS, id=album["id"], serviceId="pcedu", p=page,
-                        n=LESSON_PAGE_SIZE)["data"]
-            rows = data.get("list", [])
-            for row in rows:
+        start = cursors.get(album["id"], 1)
+        next_page = start
+        for page in range(start, start + lesson_page_limit):
+            try:
+                data = read(LESSONS, id=album["id"], serviceId="pcedu", p=page,
+                            n=LESSON_PAGE_SIZE)["data"]
+                rows = data.get("list", [])
+                if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+                    raise ValueError("CCTV lesson page requires a list of objects")
+            except Exception as error:
+                errors.append({"stage": "lesson-page", "catalog": album["id"],
+                               "page": page, "type": type(error).__name__})
+                next_page, truncated = page, True
+                break
+            for position, row in enumerate(rows):
                 if str(row.get("vip_flag", "0")) != "0":
                     continue
                 title = row.get("title", "")
@@ -314,6 +331,7 @@ def collect(options, fetch, checkpoint=None):
                     }
                 lesson = {"id": guid, "title": title, "unit": "同上一堂课",
                           "sourceUrl": row.get("url", ""), "candidates": [],
+                          "lessonOrder": (page - 1) * LESSON_PAGE_SIZE + position,
                           "publishedAt": row.get("time", "")}
                 try:
                     media = read(VIDEO, pid=guid)
@@ -322,17 +340,27 @@ def collect(options, fetch, checkpoint=None):
                     lesson["discoveryErrors"] = [str(error)]
                 groups[key]["lessons"].append(lesson)
             if not _has_more(data, page, LESSON_PAGE_SIZE, rows):
+                next_page = 1
                 break
-            if page == lesson_page_limit:
+            next_page = page + 1
+            if page == start + lesson_page_limit - 1:
                 truncated = True
-        return list(groups.values()), truncated
+        if start > 1 or truncated:
+            for course in groups.values():
+                course["collectionIncomplete"] = True
+        return list(groups.values()), truncated, next_page, errors, start
 
     courses = []
     report["lessonPaginationTruncated"] = []
+    report["lessonPagination"] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for album, future in zip(selected, [pool.submit(album_courses, item) for item in selected]):
             try:
-                found, truncated = future.result()
+                found, truncated, next_page, errors, start = future.result()
+                cursors[album[0]["id"]] = next_page
+                report["errors"].extend(errors)
+                report["lessonPagination"].append(
+                    {"catalog": album[0]["id"], "startPage": start, "nextPage": next_page})
                 if truncated:
                     report["lessonPaginationTruncated"].append(album[0]["id"])
                 courses.extend(found)
@@ -340,4 +368,5 @@ def collect(options, fetch, checkpoint=None):
                 report["lessons"] += sum(len(c["lessons"]) for c in found)
             except Exception as error:
                 report["errors"].append({"catalog": album[0]["id"], "error": str(error)})
+    checkpoint["lessonNextPages"] = cursors
     return courses, report

@@ -614,6 +614,14 @@ def publish_locked(config, output):
             # Bound total probes, including single-route lessons, and preserve source order.
             with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
                 normalized = list(pool.map(normalize_lesson, enumerate(lessons)))
+            if course.get("collectionIncomplete"):
+                seen_ids = {item["id"] for item in normalized}
+                for ident, prior in old_lessons.items():
+                    if ident in seen_ids:
+                        continue
+                    fresh = [media for media in prior.get("media", []) if _media_is_fresh(media)]
+                    if fresh:
+                        normalized.append({**prior, "media": fresh, "status": "available"})
             normalized.sort(key=lambda item: (item["unitOrder"], item["lessonOrder"]))
             payload = {"kind": "education-lessons", "lessons": normalized,
                        "curriculum": course.get("curriculum", []),
