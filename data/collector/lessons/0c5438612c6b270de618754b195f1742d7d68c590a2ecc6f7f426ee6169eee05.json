@@ -1,0 +1,125 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6b793d18-2785-250a-97f5-60eecc242783",
+      "title": "第三节 金属的冶炼与防护",
+      "unit": "第七章 金属 / 第三节 金属的冶炼与防护",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6b793d18-2785-250a-97f5-60eecc242783.json",
+      "publishedAt": "2026-11-06T16:02:19.031+0800",
+      "chapterIds": [
+        "98c96749-daf9-46c1-b0ba-14f16b7a08db",
+        "25b8392b-472f-4a78-ae8c-7106d84a826c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e1c64e6b-1cd7-dcd9-0f1f-b16f69fb366f",
+      "title": "第四节 溶液的配制",
+      "unit": "第八章 溶液 / 第四节 溶液的配制",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e1c64e6b-1cd7-dcd9-0f1f-b16f69fb366f.json",
+      "publishedAt": "2026-06-03T18:30:21.363+0800",
+      "chapterIds": [
+        "ba26f361-11b8-405a-a13c-50ede4e2d1c8",
+        "86e40f2a-f2bf-4869-aaf7-9cc4d9d0edbb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "13336165-39fe-494f-ad73-42c2560d0e5b",
+      "title": "第一节 常见的材料",
+      "path": "第七章 金属 / 第一节 常见的材料"
+    },
+    {
+      "id": "48fbeb46-6df1-4a16-9cfc-f26bd7383f91",
+      "title": "第二节 金属的性质",
+      "path": "第七章 金属 / 第二节 金属的性质"
+    },
+    {
+      "id": "25b8392b-472f-4a78-ae8c-7106d84a826c",
+      "title": "第三节 金属的冶炼与防护",
+      "path": "第七章 金属 / 第三节 金属的冶炼与防护"
+    },
+    {
+      "id": "4a17da78-66fa-4c9f-8e58-2dfab9bf766f",
+      "title": "第四节 垃圾的分类与回收利用",
+      "path": "第七章 金属 / 第四节 垃圾的分类与回收利用"
+    },
+    {
+      "id": "92b7ceb9-fd6a-457a-aef6-25a93e2e70d3",
+      "title": "第一节 物质的溶解",
+      "path": "第八章 溶液 / 第一节 物质的溶解"
+    },
+    {
+      "id": "fdb281d0-dbc2-4515-839a-ed53ae44274c",
+      "title": "第二节 溶解的限度",
+      "path": "第八章 溶液 / 第二节 溶解的限度"
+    },
+    {
+      "id": "6b3cf04c-a67a-4f57-a66c-6fd5d767bbdb",
+      "title": "第三节 定量表示溶液的组成",
+      "path": "第八章 溶液 / 第三节 定量表示溶液的组成"
+    },
+    {
+      "id": "86e40f2a-f2bf-4869-aaf7-9cc4d9d0edbb",
+      "title": "第四节 溶液的配制",
+      "path": "第八章 溶液 / 第四节 溶液的配制"
+    },
+    {
+      "id": "33bf350a-2219-4daf-87ac-698da64e6626",
+      "title": "第一节 初识酸和碱",
+      "path": "第九章 酸和碱 / 第一节 初识酸和碱"
+    },
+    {
+      "id": "3dabf9cb-8b7a-4f8f-8bfc-b68eeab9848a",
+      "title": "第二节 常见的酸",
+      "path": "第九章 酸和碱 / 第二节 常见的酸"
+    },
+    {
+      "id": "b5021346-9af7-4c03-8541-2fd2e5fd215d",
+      "title": "第三节 常见的碱",
+      "path": "第九章 酸和碱 / 第三节 常见的碱"
+    },
+    {
+      "id": "058a1eab-3e87-40d5-aaa6-d9d1e958960e",
+      "title": "第四节 酸和碱的反应",
+      "path": "第九章 酸和碱 / 第四节 酸和碱的反应"
+    },
+    {
+      "id": "73d414ee-43a8-4e0b-a3bd-04ff2fe16cc9",
+      "title": "第一节 概览海洋资源",
+      "path": "第十章 常见的盐 / 第一节 概览海洋资源"
+    },
+    {
+      "id": "6f1799d6-0a50-4604-a369-69f21c627aae",
+      "title": "第二节 海水提取食盐",
+      "path": "第十章 常见的盐 / 第二节 海水提取食盐"
+    },
+    {
+      "id": "b04d269d-2553-4cdf-86fa-242591e1cca9",
+      "title": "第三节 海水制“碱”",
+      "path": "第十章 常见的盐 / 第三节 海水制“碱”"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b5fb7c86-6ac8-4ea7-90c7-5915389a0154.json"
+}

@@ -528,8 +528,8 @@
         {
           "host": "www.cetv.cn",
           "path": "/contents/dxpp/108.html",
-          "type": "HTTPError",
-          "httpStatus": 405
+          "type": "URLError",
+          "httpStatus": null
         }
       ],
       "jsonPages": 0,
@@ -560,7 +560,7 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-province-410000",
+      "id": "registry-province-430000",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
@@ -584,7 +584,7 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-province-420000",
+      "id": "registry-province-440000",
       "pages": 0,
       "attempted": 1,
       "discovered": [],

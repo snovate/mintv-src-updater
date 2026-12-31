@@ -1,0 +1,220 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "69ff3291-b0fb-4983-d6a7-8f65a0e661dd",
+      "title": "Lesson 11 I’m Sorry",
+      "unit": "Unit Three Be a Nice Person / Lesson 11 I’m Sorry",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/69ff3291-b0fb-4983-d6a7-8f65a0e661dd.json",
+      "publishedAt": "2026-11-06T16:01:57.735+0800",
+      "chapterIds": [
+        "e5999beb-6d12-4454-9847-1c72289a7c93",
+        "daa45667-ea98-45a3-bf14-29af78ee31d1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "be77b2ff-14fc-0089-6e68-b70525a08b73",
+      "title": "Lesson 16 What Would You Like to Have?",
+      "unit": "Unit Five Enjoy Eating / Lesson 16 What Would You Like to Have?",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/be77b2ff-14fc-0089-6e68-b70525a08b73.json",
+      "publishedAt": "2026-06-03T18:28:20.052+0800",
+      "chapterIds": [
+        "8c86a811-6adb-40c6-ac0c-5e0726d6f223",
+        "d26abac3-370e-4fbc-b797-5d2277bee1bd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "6db81dec-7a94-4f64-90a9-587f28b2ba23",
+      "title": "Lesson 1 How do You Feel Today?",
+      "path": "Unit One Share and Care / Lesson 1 How do You Feel Today?"
+    },
+    {
+      "id": "9e1b4b35-1fe8-463a-9489-5b9c0f6905d2",
+      "title": "Lesson 2 What’s the Matter?",
+      "path": "Unit One Share and Care / Lesson 2 What’s the Matter?"
+    },
+    {
+      "id": "181b59e8-9d00-40ba-80d4-da0506b4b307",
+      "title": "Lesson 3 Let’s Take a Walk",
+      "path": "Unit One Share and Care / Lesson 3 Let’s Take a Walk"
+    },
+    {
+      "id": "08b6f62e-f4f0-45a7-85ae-4c2f3c68117c",
+      "title": "Lesson 4 Yoyo and Joe",
+      "path": "Unit One Share and Care / Lesson 4 Yoyo and Joe"
+    },
+    {
+      "id": "892fb58a-3c72-4347-a277-78fbd0649be4",
+      "title": "Letters and Sounds",
+      "path": "Unit One Share and Care / Letters and Sounds"
+    },
+    {
+      "id": "3b903d7b-9aa5-4426-b5bd-8d4106e98432",
+      "title": "Lesson 5 We Can Read It Together",
+      "path": "Unit Two Be Good Friends / Lesson 5 We Can Read It Together"
+    },
+    {
+      "id": "44bfce20-6a1c-455a-af67-a323a5e844ac",
+      "title": "Lesson 6 Let Me Help You",
+      "path": "Unit Two Be Good Friends / Lesson 6 Let Me Help You"
+    },
+    {
+      "id": "75ec2d4d-5e98-4984-96ab-6829e6d66d08",
+      "title": "Lesson 7 You Should Have a Good Rest",
+      "path": "Unit Two Be Good Friends / Lesson 7 You Should Have a Good Rest"
+    },
+    {
+      "id": "0ffef9f8-3257-46e0-be07-a893069ffd8e",
+      "title": "Lesson 8 A Cupcake",
+      "path": "Unit Two Be Good Friends / Lesson 8 A Cupcake"
+    },
+    {
+      "id": "cd13568a-8b4d-4df1-85b6-b2a75876e6bd",
+      "title": "Letters and Sounds",
+      "path": "Unit Two Be Good Friends / Letters and Sounds"
+    },
+    {
+      "id": "842fc8a8-ce21-4f96-96e0-e400e743f631",
+      "title": "Lesson 9 Can You Help Me, Please?",
+      "path": "Unit Three Be a Nice Person / Lesson 9 Can You Help Me, Please?"
+    },
+    {
+      "id": "8ca4a806-00e8-4d56-9615-841429bbc895",
+      "title": "Lesson 10 Excuse Me",
+      "path": "Unit Three Be a Nice Person / Lesson 10 Excuse Me"
+    },
+    {
+      "id": "daa45667-ea98-45a3-bf14-29af78ee31d1",
+      "title": "Lesson 11 I’m Sorry",
+      "path": "Unit Three Be a Nice Person / Lesson 11 I’m Sorry"
+    },
+    {
+      "id": "8c4655ce-8a51-46e1-822e-721e0aefcbc7",
+      "title": "Lesson 12 Could I Have a Banana, Please?",
+      "path": "Unit Three Be a Nice Person / Lesson 12 Could I Have a Banana, Please?"
+    },
+    {
+      "id": "feb7e0c8-608d-4acc-bed8-7a3e29429931",
+      "title": "Letters and Sounds",
+      "path": "Unit Three Be a Nice Person / Letters and Sounds"
+    },
+    {
+      "id": "25c34843-8e3f-47be-9119-efe4f6b4561c",
+      "title": "Lesson 13 Revision A",
+      "path": "Unit Four Revision I / Lesson 13 Revision A"
+    },
+    {
+      "id": "da31200e-1b5a-433a-8278-7049cf7faee2",
+      "title": "Lesson 13 Revision B",
+      "path": "Unit Four Revision I / Lesson 13 Revision B"
+    },
+    {
+      "id": "0cb1dde4-8b89-4b96-9762-2ebcf613f855",
+      "title": "Lesson 15 I’d Like Some Chicken",
+      "path": "Unit Five Enjoy Eating / Lesson 15 I’d Like Some Chicken"
+    },
+    {
+      "id": "d26abac3-370e-4fbc-b797-5d2277bee1bd",
+      "title": "Lesson 16 What Would You Like to Have?",
+      "path": "Unit Five Enjoy Eating / Lesson 16 What Would You Like to Have?"
+    },
+    {
+      "id": "c763a104-a449-400d-9316-c8cec30001e5",
+      "title": "Lesson 17 Please Don’t Play with the Chopsticks",
+      "path": "Unit Five Enjoy Eating / Lesson 17 Please Don’t Play with the Chopsticks"
+    },
+    {
+      "id": "584cf48c-9f46-41a9-bfaf-6a2d16901fb7",
+      "title": "Lesson 18 How to Make Fruit Salad",
+      "path": "Unit Five Enjoy Eating / Lesson 18 How to Make Fruit Salad"
+    },
+    {
+      "id": "77d12927-1abd-4d21-a958-c65e52a76821",
+      "title": "Letters and Sounds",
+      "path": "Unit Five Enjoy Eating / Letters and Sounds"
+    },
+    {
+      "id": "02b74757-cd9d-46fe-892c-7d9bd563686d",
+      "title": "Lesson 19 We Can’t Live Without Nature",
+      "path": "Unit Six Get Close to Nature / Lesson 19 We Can’t Live Without Nature"
+    },
+    {
+      "id": "1c172cca-1421-419c-b836-498951b584c6",
+      "title": "Lesson 20 Feel Nature on the Farm",
+      "path": "Unit Six Get Close to Nature / Lesson 20 Feel Nature on the Farm"
+    },
+    {
+      "id": "42d5fae2-3e12-42db-b92e-80fbbc2a589a",
+      "title": "Lesson 21 Snow Turns into Water",
+      "path": "Unit Six Get Close to Nature / Lesson 21 Snow Turns into Water"
+    },
+    {
+      "id": "7e4976f4-af46-4d50-9156-6c0e032d8c67",
+      "title": "Lesson 22 I Love This Trip",
+      "path": "Unit Six Get Close to Nature / Lesson 22 I Love This Trip"
+    },
+    {
+      "id": "441f79f0-2d01-4bdf-8a1c-716d7925c616",
+      "title": "Letters and Sounds",
+      "path": "Unit Six Get Close to Nature / Letters and Sounds"
+    },
+    {
+      "id": "eaa1bcd8-7976-4c3e-ba45-7eac456a324c",
+      "title": "Lesson 23 Happy New Year!",
+      "path": "Unit Seven Be Together / Lesson 23 Happy New Year!"
+    },
+    {
+      "id": "347e5423-ae9a-44c3-8c59-bf86c28fd7c0",
+      "title": "Lesson 24 Happy Spring Festival!",
+      "path": "Unit Seven Be Together / Lesson 24 Happy Spring Festival!"
+    },
+    {
+      "id": "e483a6c0-b424-4a6c-b15d-094c72a1126f",
+      "title": "Lesson 25 Happy Lantern Festival!",
+      "path": "Unit Seven Be Together / Lesson 25 Happy Lantern Festival!"
+    },
+    {
+      "id": "3eb66911-d17d-479d-a416-86dfbb27d1a4",
+      "title": "Lesson 26 The Story of Nian",
+      "path": "Unit Seven Be Together / Lesson 26 The Story of Nian"
+    },
+    {
+      "id": "f54ed801-2c2e-4eb3-ad0a-cb8281b3e530",
+      "title": "Letters and Sounds",
+      "path": "Unit Seven Be Together / Letters and Sounds"
+    },
+    {
+      "id": "b136f8f0-62dc-492b-9117-1f19cb08f629",
+      "title": "Lesson 27 Revision A",
+      "path": "Unit Eight Revision Ⅱ / Lesson 27 Revision A"
+    },
+    {
+      "id": "34195aa4-9764-462d-8809-ba1d10211bef",
+      "title": "Lesson 27 Revision B",
+      "path": "Unit Eight Revision Ⅱ / Lesson 27 Revision B"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/7312af83-4c98-4882-8658-49f07447f758.json"
+}

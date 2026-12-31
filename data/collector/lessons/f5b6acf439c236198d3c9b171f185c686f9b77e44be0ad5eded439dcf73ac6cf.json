@@ -1,0 +1,88 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "94bc841e-b97c-5268-3beb-18e93e60f268",
+      "title": "第1课 吃饭不挑食",
+      "unit": "第1课 吃饭不挑食",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/94bc841e-b97c-5268-3beb-18e93e60f268.json",
+      "publishedAt": "2026-06-03T18:28:50.962+0800",
+      "chapterIds": [
+        "a4449a76-5663-49e5-b300-7ee16417145f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4e90c159-b399-2377-32c3-b5ce71baf37e",
+      "title": "第3课 安全去运动",
+      "unit": "第3课 安全去运动",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4e90c159-b399-2377-32c3-b5ce71baf37e.json",
+      "publishedAt": "2026-06-03T18:28:51.070+0800",
+      "chapterIds": [
+        "773a06cc-6a32-44d1-86ed-1f8b34aa57d0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "a4449a76-5663-49e5-b300-7ee16417145f",
+      "title": "第1课 吃饭不挑食",
+      "path": "第1课 吃饭不挑食"
+    },
+    {
+      "id": "96ea3002-e728-4e48-aec6-4d804e8c56b0",
+      "title": "第2课 定期查视力",
+      "path": "第2课 定期查视力"
+    },
+    {
+      "id": "773a06cc-6a32-44d1-86ed-1f8b34aa57d0",
+      "title": "第3课 安全去运动",
+      "path": "第3课 安全去运动"
+    },
+    {
+      "id": "ffad6cbc-92e3-4c48-93c2-5e64377ad849",
+      "title": "第4课 北京“双奥”城",
+      "path": "第4课 北京“双奥”城"
+    },
+    {
+      "id": "1f4c10ce-4f43-46cb-8408-2b268e5c8605",
+      "title": "第5课 我从哪里来",
+      "path": "第5课 我从哪里来"
+    },
+    {
+      "id": "a48914bf-b06a-47e3-a901-d9b1509e2322",
+      "title": "第6课 身体真奇妙",
+      "path": "第6课 身体真奇妙"
+    },
+    {
+      "id": "a75b085e-76f2-43a8-98f2-8d7a567c4e26",
+      "title": "第7课 情绪巧识别",
+      "path": "第7课 情绪巧识别"
+    },
+    {
+      "id": "a2a31e68-aef5-4e6e-b368-ab7221cbeacd",
+      "title": "第8课 处理“小外伤”",
+      "path": "第8课 处理“小外伤”"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/4a635c67-0653-4272-8fb6-65187f29b073.json"
+}

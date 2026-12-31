@@ -1,0 +1,176 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "55718474-6dad-3d7e-4683-700a54f0ce1e",
+      "title": "二、滑轮",
+      "unit": "第十一章 简单机械和功 / 二、滑轮",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/55718474-6dad-3d7e-4683-700a54f0ce1e.json",
+      "publishedAt": "2026-11-06T16:02:18.763+0800",
+      "chapterIds": [
+        "86469e06-48f3-498d-b948-a1ce2cc2ac7b",
+        "54ae47cf-6e13-4fae-b042-7298da941b2e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d1eacd6e-dfe5-0759-9945-e3166e1c2150",
+      "title": "跨学科实践：赓续辘轳文明 赋能起重科技",
+      "unit": "第十一章 简单机械和功 / 跨学科实践",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d1eacd6e-dfe5-0759-9945-e3166e1c2150.json",
+      "publishedAt": "2026-06-03T18:30:19.423+0800",
+      "chapterIds": [
+        "86469e06-48f3-498d-b948-a1ce2cc2ac7b",
+        "29384d97-9be8-4492-862d-164a92ce9543"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f72621bc-b68a-025b-c534-e3d964918da5",
+      "title": "一、机械能",
+      "unit": "第十二章 机械能和内能 / 一、机械能",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f72621bc-b68a-025b-c534-e3d964918da5.json",
+      "publishedAt": "2026-06-03T18:30:19.540+0800",
+      "chapterIds": [
+        "abedd9bf-1c0b-4be2-86b0-9b0c34eca2b6",
+        "e2c5062f-1817-46cb-ace4-15f8df6a6587"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "8cafb9df-cdec-41b1-8527-3b2fd34c09f7",
+      "title": "一、杠杆",
+      "path": "第十一章 简单机械和功 / 一、杠杆"
+    },
+    {
+      "id": "54ae47cf-6e13-4fae-b042-7298da941b2e",
+      "title": "二、滑轮",
+      "path": "第十一章 简单机械和功 / 二、滑轮"
+    },
+    {
+      "id": "5d525ca9-fe89-4e96-8b29-9ce2f43aa206",
+      "title": "三、功",
+      "path": "第十一章 简单机械和功 / 三、功"
+    },
+    {
+      "id": "dba55eda-6be8-444d-9023-2e239e59c905",
+      "title": "四、功率",
+      "path": "第十一章 简单机械和功 / 四、功率"
+    },
+    {
+      "id": "44952731-afc6-49ea-82e4-118ea0fb7655",
+      "title": "五、机械效率",
+      "path": "第十一章 简单机械和功 / 五、机械效率"
+    },
+    {
+      "id": "29384d97-9be8-4492-862d-164a92ce9543",
+      "title": "跨学科实践",
+      "path": "第十一章 简单机械和功 / 跨学科实践"
+    },
+    {
+      "id": "e2c5062f-1817-46cb-ace4-15f8df6a6587",
+      "title": "一、机械能",
+      "path": "第十二章 机械能和内能 / 一、机械能"
+    },
+    {
+      "id": "55c3db1e-ccdd-40ee-9e1f-f2c9392fd8a3",
+      "title": "二、内能 热传递",
+      "path": "第十二章 机械能和内能 / 二、内能 热传递"
+    },
+    {
+      "id": "1b5d4d08-9eb1-494c-87d4-94225b84b06f",
+      "title": "三、物质的比热容",
+      "path": "第十二章 机械能和内能 / 三、物质的比热容"
+    },
+    {
+      "id": "9c1721de-6cf5-4063-a100-845fe2f6a119",
+      "title": "四、机械能与内能的相互转化",
+      "path": "第十二章 机械能和内能 / 四、机械能与内能的相互转化"
+    },
+    {
+      "id": "f27d55d0-ce86-4b6f-bc49-e7195eacb557",
+      "title": "一、初识家用电器和电路",
+      "path": "第十三章 简单电路 / 一、初识家用电器和电路"
+    },
+    {
+      "id": "503604c6-fef1-485a-80f0-d487e74cbc67",
+      "title": "二、电路连接的基本方式",
+      "path": "第十三章 简单电路 / 二、电路连接的基本方式"
+    },
+    {
+      "id": "e96eb284-b4a2-4aab-96a4-063e27a28180",
+      "title": "三、电流和电流表",
+      "path": "第十三章 简单电路 / 三、电流和电流表"
+    },
+    {
+      "id": "7ddc0f8f-a934-46be-83db-36a6fc0b64c7",
+      "title": "四、电压和电压表",
+      "path": "第十三章 简单电路 / 四、电压和电压表"
+    },
+    {
+      "id": "0fe37f91-e95a-40f3-bc69-79d75875ccd5",
+      "title": "五、串、并联电路的特点",
+      "path": "第十三章 简单电路 / 五、串、并联电路的特点"
+    },
+    {
+      "id": "44efe593-1e18-4b6f-bcf6-53898e115eda",
+      "title": "跨学科实践",
+      "path": "第十三章 简单电路 / 跨学科实践"
+    },
+    {
+      "id": "cd44bcc0-bb01-47ad-bc9a-ce9b4597f63d",
+      "title": "一、电阻",
+      "path": "第十四章 欧姆定律 / 一、电阻"
+    },
+    {
+      "id": "463e34a4-c62b-47e4-81be-252d91052fcd",
+      "title": "二、变阻器",
+      "path": "第十四章 欧姆定律 / 二、变阻器"
+    },
+    {
+      "id": "5e2f0bec-c05f-494c-82ab-78dd115bc3cd",
+      "title": "三、欧姆定律",
+      "path": "第十四章 欧姆定律 / 三、欧姆定律"
+    },
+    {
+      "id": "5bbf29bd-56b2-4d95-a39c-a381d37c9243",
+      "title": "四、欧姆定律的应用",
+      "path": "第十四章 欧姆定律 / 四、欧姆定律的应用"
+    },
+    {
+      "id": "ea9528d4-4b09-45c2-96b2-be0147592904",
+      "title": "跨学科实践",
+      "path": "第十四章 欧姆定律 / 跨学科实践"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e48e9fb4-7c59-4d66-8d2c-82f4f98f4311.json"
+}

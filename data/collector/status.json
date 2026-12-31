@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T01:30:53.139071+00:00",
+  "checkedAt": "2026-12-31T02:21:47.885372+00:00",
   "courses": 91,
   "failures": [
     {
@@ -19,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-410000",
+      "catalog": "registry-province-430000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -27,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-420000",
+      "catalog": "registry-province-440000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -233,10 +233,10 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:15a8e523-c25b-47d1-a188-5b037264d8e0",
-        "smartedu:15da03b1-482c-42d9-95f0-dd0f07ea3888",
-        "smartedu:15f7a00f-20ab-43d3-8bdb-7c64743ed0cd",
-        "smartedu:167179b5-9498-3c49-86b0-ac7266eeda4f"
+        "smartedu:16730cfc-da39-49bf-8ce8-95e77ec2ed7b",
+        "smartedu:172cdab8-ecae-434d-8886-cb4ab17d9291",
+        "smartedu:17b791ca-7322-45a9-88a1-da0164e7edc4",
+        "smartedu:183a0dfe-f52c-4b81-a87d-156d1666357e"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -251,7 +251,7 @@
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 807
+      "remainingCompletedCourses": 816
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
@@ -262,13 +262,13 @@
     "completed": 64,
     "incomplete": 0,
     "failed": 0,
-    "remaining": 2330,
+    "remaining": 2267,
     "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 621,
+      "protected": 423,
       "deferred": 0,
       "detailFailures": 0
     },
@@ -276,18 +276,18 @@
   },
   "playableLessons": 793,
   "mediaDiagnostics": {
-    "protected-media": 11481,
-    "legacy-unclassified": 1182,
+    "protected-media": 11822,
+    "legacy-unclassified": 995,
     "detail-timeout": 3,
-    "no-public-media": 646,
-    "access-restricted": 52,
+    "no-public-media": 507,
+    "access-restricted": 50,
     "verified": 793,
     "verification-expired": 27
   },
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 13391
+    "lessons": 13404
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }

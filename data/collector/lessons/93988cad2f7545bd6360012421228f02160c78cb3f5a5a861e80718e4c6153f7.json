@@ -1,0 +1,131 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "37b2de9d-b228-7a27-d370-48c369809312",
+      "title": "第1节 物质在水中的溶解",
+      "unit": "第7章  探索溶解现象 / 第1节 物质在水中的溶解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/37b2de9d-b228-7a27-d370-48c369809312.json",
+      "publishedAt": "2026-06-03T18:30:21.695+0800",
+      "chapterIds": [
+        "dc941ad7-aa9e-40a6-992f-28b1cb8faf3c",
+        "5c63babd-6af6-48cd-81c8-df5d72656f22"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "efe5b4b2-13ac-6e7f-6339-354dc04b0e71",
+      "title": "第3节 中和反应",
+      "unit": "第8章 酸、碱、盐及其应用 / 第3节 中和反应",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/efe5b4b2-13ac-6e7f-6339-354dc04b0e71.json",
+      "publishedAt": "2026-06-03T18:30:21.808+0800",
+      "chapterIds": [
+        "149abeb3-8296-40ce-a85a-57de2a55f590",
+        "257ac335-0fbe-47e9-8e1f-aadba8523138"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d3b40b07-0918-0c12-3987-ce9b6bc73071",
+      "title": "第1节 化学与人类健康",
+      "unit": "第9章 化学与社会可持续发展 / 第1节 化学与人类健康",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d3b40b07-0918-0c12-3987-ce9b6bc73071.json",
+      "publishedAt": "2026-06-03T18:30:21.929+0800",
+      "chapterIds": [
+        "0d050dee-d960-48e2-86a9-d2b2fafb551e",
+        "7d7f022d-f711-4382-a1ff-5d5037a4005e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "5c63babd-6af6-48cd-81c8-df5d72656f22",
+      "title": "第1节 物质在水中的溶解",
+      "path": "第7章  探索溶解现象 / 第1节 物质在水中的溶解"
+    },
+    {
+      "id": "ff19c9ca-04ab-44cd-bed9-1ae2b42663b6",
+      "title": "第2节 溶液组成的表示",
+      "path": "第7章  探索溶解现象 / 第2节 溶液组成的表示"
+    },
+    {
+      "id": "61b97baf-8bd7-4974-9e3d-0e2130ef7a3d",
+      "title": "第3节 饱和溶液和不饱和溶液",
+      "path": "第7章  探索溶解现象 / 第3节 饱和溶液和不饱和溶液"
+    },
+    {
+      "id": "a08d2c65-33fb-4d06-9d97-09d4059fcdfe",
+      "title": "第4节 物质的溶解性",
+      "path": "第7章  探索溶解现象 / 第4节 物质的溶解性"
+    },
+    {
+      "id": "a47c31e8-ab60-4bdb-9b00-20891710c11b",
+      "title": "第1节 溶液的酸碱性",
+      "path": "第8章 酸、碱、盐及其应用 / 第1节 溶液的酸碱性"
+    },
+    {
+      "id": "3ae6987c-d1b2-484d-9db4-49b8f97dd67b",
+      "title": "第2节 常见的酸和碱",
+      "path": "第8章 酸、碱、盐及其应用 / 第2节 常见的酸和碱"
+    },
+    {
+      "id": "257ac335-0fbe-47e9-8e1f-aadba8523138",
+      "title": "第3节 中和反应",
+      "path": "第8章 酸、碱、盐及其应用 / 第3节 中和反应"
+    },
+    {
+      "id": "d70d1f43-94df-45c3-88b1-acb5ef73319b",
+      "title": "第4节 几种重要的盐",
+      "path": "第8章 酸、碱、盐及其应用 / 第4节 几种重要的盐"
+    },
+    {
+      "id": "7d7f022d-f711-4382-a1ff-5d5037a4005e",
+      "title": "第1节 化学与人类健康",
+      "path": "第9章 化学与社会可持续发展 / 第1节 化学与人类健康"
+    },
+    {
+      "id": "64fc36cf-6f07-48c0-bed9-eb87ba7929f0",
+      "title": "第2节 能源的综合利用",
+      "path": "第9章 化学与社会可持续发展 / 第2节 能源的综合利用"
+    },
+    {
+      "id": "79835a9d-7b89-4da8-bedb-f11ebf76b84a",
+      "title": "第3节 新型材料的研制",
+      "path": "第9章 化学与社会可持续发展 / 第3节 新型材料的研制"
+    },
+    {
+      "id": "df9ba9ad-3418-4d06-97f8-073bdb4656e8",
+      "title": "第4节 环境污染的防治",
+      "path": "第9章 化学与社会可持续发展 / 第4节 环境污染的防治"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/97d0abb6-e53c-4fe8-abf9-55864ebea07d.json"
+}

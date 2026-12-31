@@ -1,0 +1,442 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "247c4cab-8d11-505e-7100-57165b6e2cc6",
+      "title": "三维打印技术的发展",
+      "unit": "第一章 三维打印原理 / 第一节 三维打印技术的发展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/247c4cab-8d11-505e-7100-57165b6e2cc6.json",
+      "publishedAt": "2026-01-21T23:43:26.127+0800",
+      "chapterIds": [
+        "552e8334-cfa8-3a71-9ff7-445aa97864d2",
+        "bb380a70-d08d-3e5a-9808-2632d681cf86"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d6e28b95-1ae4-b02c-ec2b-5f7a33749d37",
+      "title": "三维打印工艺与材料",
+      "unit": "第一章 三维打印原理 / 第二节 三维打印工艺与材料",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d6e28b95-1ae4-b02c-ec2b-5f7a33749d37.json",
+      "publishedAt": "2026-01-28T16:31:11.713+0800",
+      "chapterIds": [
+        "552e8334-cfa8-3a71-9ff7-445aa97864d2",
+        "6805457b-6acd-35eb-bfb1-bd6b0be4306f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "72ee4863-569c-ec45-9f25-e2980d494bfa",
+      "title": "FDM桌面级三维打印机",
+      "unit": "第一章 三维打印原理 / 第三节 FDM桌面级三维打印机",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/72ee4863-569c-ec45-9f25-e2980d494bfa.json",
+      "publishedAt": "2026-01-28T15:22:04.083+0800",
+      "chapterIds": [
+        "552e8334-cfa8-3a71-9ff7-445aa97864d2",
+        "f5dd6661-4402-3f4b-a628-64d4c218832d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2ce3513f-5f56-2542-d4d3-e7680a7ba802",
+      "title": "三维产品的技术要求",
+      "unit": "第二章 三维产品技术分析 / 第一节 三维产品的技术要求",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2ce3513f-5f56-2542-d4d3-e7680a7ba802.json",
+      "publishedAt": "2026-01-28T15:22:04.539+0800",
+      "chapterIds": [
+        "552ff700-dfea-35b4-8a74-ca54d8e3c933",
+        "62ed4bc3-ab5d-3866-b1e9-25ec37684f16"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "541d0025-d5eb-5365-0a80-e3e221fd8bec",
+      "title": "三维产品技术方案",
+      "unit": "第二章 三维产品技术分析 / 第二节 三维产品技术方案",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/541d0025-d5eb-5365-0a80-e3e221fd8bec.json",
+      "publishedAt": "2026-01-28T15:22:05.438+0800",
+      "chapterIds": [
+        "552ff700-dfea-35b4-8a74-ca54d8e3c933",
+        "6191d716-003f-3487-bb20-bbfa09e7a7a3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "37d950b0-a69b-9ebf-288f-7b9609c98d99",
+      "title": "三维设计方法",
+      "unit": "第三章 三维模型设计 / 第一节 三维设计方法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/37d950b0-a69b-9ebf-288f-7b9609c98d99.json",
+      "publishedAt": "2026-01-21T23:42:57.315+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "93171790-1e21-33f3-8a5e-05296573205c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "309d9c68-bd49-8785-a360-4e47f7c70bec",
+      "title": "三维设计中的三维建模——利用基本体建模",
+      "unit": "第三章 三维模型设计 / 第二节 三维设计中的三维建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/309d9c68-bd49-8785-a360-4e47f7c70bec.json",
+      "publishedAt": "2026-01-28T16:31:12.172+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "67212e24-9296-3487-a2c2-8fcb14b83a46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0a18d316-b84e-7313-16fb-c41196e217f7",
+      "title": "三维设计中的三维建模——实体建模",
+      "unit": "第三章 三维模型设计 / 第二节 三维设计中的三维建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0a18d316-b84e-7313-16fb-c41196e217f7.json",
+      "publishedAt": "2026-01-21T23:43:35.559+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "67212e24-9296-3487-a2c2-8fcb14b83a46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1ec69522-77eb-810f-65a3-a6c9f0df3ea2",
+      "title": "三维设计中的三维建模——曲面建模",
+      "unit": "第三章 三维模型设计 / 第二节 三维设计中的三维建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1ec69522-77eb-810f-65a3-a6c9f0df3ea2.json",
+      "publishedAt": "2026-01-21T23:43:28.314+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "67212e24-9296-3487-a2c2-8fcb14b83a46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f486e6d3-a8e4-6cbc-0c0c-9e62aadd73bd",
+      "title": "三维设计中的三维建模——转换与组合",
+      "unit": "第三章 三维模型设计 / 第二节 三维设计中的三维建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f486e6d3-a8e4-6cbc-0c0c-9e62aadd73bd.json",
+      "publishedAt": "2026-01-21T23:41:23.407+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "67212e24-9296-3487-a2c2-8fcb14b83a46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6974ab21-71a1-b8d0-9660-ab6fa5483077",
+      "title": "复杂形体的设计实践",
+      "unit": "第三章 三维模型设计 / 第二节 三维设计中的三维建模",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6974ab21-71a1-b8d0-9660-ab6fa5483077.json",
+      "publishedAt": "2026-01-21T23:42:28.453+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "67212e24-9296-3487-a2c2-8fcb14b83a46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c22378c2-ba1f-5850-2473-f090f57c2082",
+      "title": "逆向建模技术",
+      "unit": "第三章 三维模型设计 / 第三节 逆向建模技术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c22378c2-ba1f-5850-2473-f090f57c2082.json",
+      "publishedAt": "2026-01-21T23:41:46.171+0800",
+      "chapterIds": [
+        "f0610da4-37d0-3350-82a4-6aaebb399074",
+        "8784a23e-931e-3480-9043-9fc1dc5fb482"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c2e24dec-8e59-1c9d-3125-be500c4b41b0",
+      "title": "产品的技术图样",
+      "unit": "第四章 三维图样设计 / 第一节 产品的技术图样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c2e24dec-8e59-1c9d-3125-be500c4b41b0.json",
+      "publishedAt": "2026-01-28T15:22:05.828+0800",
+      "chapterIds": [
+        "4e70e1c1-339c-355b-b3d3-d36cd7994989",
+        "9cb483d7-b19d-36b2-9824-d65920338c65"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "92eb3ad1-7f10-62a0-095a-fe5a8f0b926a",
+      "title": "图样技术应用",
+      "unit": "第四章 三维图样设计 / 第二节 图样技术应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/92eb3ad1-7f10-62a0-095a-fe5a8f0b926a.json",
+      "publishedAt": "2026-01-21T23:42:05.955+0800",
+      "chapterIds": [
+        "4e70e1c1-339c-355b-b3d3-d36cd7994989",
+        "a288abba-8134-3b7a-9726-4c4a69967a81"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "da555ad8-c7c4-3305-a24d-af1fae2085e8",
+      "title": "一、三维打印概念的形成",
+      "path": "第一章 三维打印原理 / 第一节 三维打印技术的发展 / 一、三维打印概念的形成"
+    },
+    {
+      "id": "69474a6b-758a-38c9-9553-e8fe0f218fc8",
+      "title": "二、三维打印技术的发展历程",
+      "path": "第一章 三维打印原理 / 第一节 三维打印技术的发展 / 二、三维打印技术的发展历程"
+    },
+    {
+      "id": "a1f16571-fa4e-37e8-9c80-5c7190a748bf",
+      "title": "三、三维打印的应用领域",
+      "path": "第一章 三维打印原理 / 第一节 三维打印技术的发展 / 三、三维打印的应用领域"
+    },
+    {
+      "id": "08acf369-0081-346f-becf-3d31ead55013",
+      "title": "一、三维打印工艺原理",
+      "path": "第一章 三维打印原理 / 第二节 三维打印工艺与材料 / 一、三维打印工艺原理"
+    },
+    {
+      "id": "84810657-aee9-346b-8195-c9e7108eece1",
+      "title": "二、三维打印材料性质",
+      "path": "第一章 三维打印原理 / 第二节 三维打印工艺与材料 / 二、三维打印材料性质"
+    },
+    {
+      "id": "1c23a8a8-f2a7-3c5f-a354-09687507e337",
+      "title": "一、影响三维打印机性能的主要因素",
+      "path": "第一章 三维打印原理 / 第三节 FDM桌面级三维打印机 / 一、影响三维打印机性能的主要因素"
+    },
+    {
+      "id": "0a65e244-d8d3-3ba0-a618-b87671b51f56",
+      "title": "二、FDM 桌面级三维打印机",
+      "path": "第一章 三维打印原理 / 第三节 FDM桌面级三维打印机 / 二、FDM 桌面级三维打印机"
+    },
+    {
+      "id": "97e0d45e-1509-3dd0-8a79-c0607e5b0765",
+      "title": "三、FDM 桌面级三维打印机的相关操作",
+      "path": "第一章 三维打印原理 / 第三节 FDM桌面级三维打印机 / 三、FDM 桌面级三维打印机的相关操作"
+    },
+    {
+      "id": "3d3ad45b-14a7-3b1e-ab51-f19d9a4d6519",
+      "title": "一、产品的技术问题概述",
+      "path": "第二章 三维产品技术分析 / 第一节 三维产品的技术要求 / 一、产品的技术问题概述"
+    },
+    {
+      "id": "e0c3ec8c-548c-34ba-9c99-8173d7769e1f",
+      "title": "二、基于 FDM 的产品技术要求",
+      "path": "第二章 三维产品技术分析 / 第一节 三维产品的技术要求 / 二、基于 FDM 的产品技术要求"
+    },
+    {
+      "id": "c819daf9-52c9-3bf6-a88c-60f3c0b44380",
+      "title": "三、三维切片软件与设置",
+      "path": "第二章 三维产品技术分析 / 第一节 三维产品的技术要求 / 三、三维切片软件与设置"
+    },
+    {
+      "id": "d9a70d87-0a19-3405-90c7-dc9a1d09784e",
+      "title": "四、三维打印常见问题的预防",
+      "path": "第二章 三维产品技术分析 / 第一节 三维产品的技术要求 / 四、三维打印常见问题的预防"
+    },
+    {
+      "id": "15f01cfb-f11d-37a9-87ff-0953ff4c3c73",
+      "title": "一、三维打印技术应用方案",
+      "path": "第二章 三维产品技术分析 / 第二节 三维产品技术方案 / 一、三维打印技术应用方案"
+    },
+    {
+      "id": "0dc7ab96-3671-3f3f-9db2-741c5e155225",
+      "title": "二、三维打印技术应用案例",
+      "path": "第二章 三维产品技术分析 / 第二节 三维产品技术方案 / 二、三维打印技术应用案例"
+    },
+    {
+      "id": "5c2d9b20-e2ac-3b37-a75e-84d70ca08cc2",
+      "title": "三、三维打印后处理",
+      "path": "第二章 三维产品技术分析 / 第二节 三维产品技术方案 / 三、三维打印后处理"
+    },
+    {
+      "id": "712b63ac-403d-39c1-81da-ffb3d9173dfa",
+      "title": "一、三维设计的发展",
+      "path": "第三章 三维模型设计 / 第一节 三维设计方法 / 一、三维设计的发展"
+    },
+    {
+      "id": "e2918242-bef6-3020-b94c-9baaa18cb254",
+      "title": "二、几何形体的建模方法",
+      "path": "第三章 三维模型设计 / 第一节 三维设计方法 / 二、几何形体的建模方法"
+    },
+    {
+      "id": "5c42799f-2f5f-3d6d-87e5-f85058138604",
+      "title": "一、利用基本体建模",
+      "path": "第三章 三维模型设计 / 第二节 三维设计中的三维建模 / 一、利用基本体建模"
+    },
+    {
+      "id": "9367cf71-9d07-3918-b13f-260ace871397",
+      "title": "二、实体建模",
+      "path": "第三章 三维模型设计 / 第二节 三维设计中的三维建模 / 二、实体建模"
+    },
+    {
+      "id": "d5a44fbc-4925-36a5-89ca-14570e044ec2",
+      "title": "三、曲面建模",
+      "path": "第三章 三维模型设计 / 第二节 三维设计中的三维建模 / 三、曲面建模"
+    },
+    {
+      "id": "a495bfe4-2dfd-35aa-af24-2981fcd0e649",
+      "title": "四、转换与组合",
+      "path": "第三章 三维模型设计 / 第二节 三维设计中的三维建模 / 四、转换与组合"
+    },
+    {
+      "id": "be2d0779-8ab9-3bb6-b138-3b7c7c998fe7",
+      "title": "一、三维激光扫描技术应用",
+      "path": "第三章 三维模型设计 / 第三节 逆向建模技术 / 一、三维激光扫描技术应用"
+    },
+    {
+      "id": "b94b32e3-62b1-37f1-afc7-822606201be9",
+      "title": "二、影像逆向建模技术",
+      "path": "第三章 三维模型设计 / 第三节 逆向建模技术 / 二、影像逆向建模技术"
+    },
+    {
+      "id": "1b96f0a6-c022-35d8-8a49-f56280db37a3",
+      "title": "一、工程特征的表达",
+      "path": "第四章 三维图样设计 / 第一节 产品的技术图样 / 一、工程特征的表达"
+    },
+    {
+      "id": "bc072d70-432c-3843-af81-d4d92c6fe7a6",
+      "title": "二、装配设计",
+      "path": "第四章 三维图样设计 / 第一节 产品的技术图样 / 二、装配设计"
+    },
+    {
+      "id": "45a50737-93d2-3433-ba86-080347663ba4",
+      "title": "一、结合三维视图的图样表达",
+      "path": "第四章 三维图样设计 / 第二节 图样技术应用 / 一、结合三维视图的图样表达"
+    },
+    {
+      "id": "0e51808d-7cff-3862-a31b-1928f2480b48",
+      "title": "二、二维和三维剖视图",
+      "path": "第四章 三维图样设计 / 第二节 图样技术应用 / 二、二维和三维剖视图"
+    },
+    {
+      "id": "492bd699-5b31-3560-9b9e-21a4273ca803",
+      "title": "三、三维装配图",
+      "path": "第四章 三维图样设计 / 第二节 图样技术应用 / 三、三维装配图"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-86d124c618db.json"
+}

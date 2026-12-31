@@ -1,0 +1,552 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b54c7e1d-c31c-f203-b05e-fdbc42b467e0",
+      "title": "少年放歌",
+      "unit": "第一单元 少年放歌 / 听赏 少年中国说",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b54c7e1d-c31c-f203-b05e-fdbc42b467e0.json",
+      "publishedAt": "2026-03-25T15:31:33.415+0800",
+      "chapterIds": [
+        "f56b74c8-035a-48a9-93c9-6815f87682d6",
+        "0e09348a-2f43-4020-a2e8-0f5750a21602",
+        "f56b74c8-035a-48a9-93c9-6815f87682d6",
+        "4d28640a-204d-45ba-a042-73b5dc0cb6e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "09bc3997-2648-c1c4-c738-50f23392669e",
+      "title": "明日歌",
+      "unit": "第一单元 少年放歌 / 演唱 明日歌",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/09bc3997-2648-c1c4-c738-50f23392669e.json",
+      "publishedAt": "2026-03-25T15:32:16.996+0800",
+      "chapterIds": [
+        "f56b74c8-035a-48a9-93c9-6815f87682d6",
+        "5f1a9014-04d2-4408-9b69-136544594a35"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e7e515b5-252a-3e84-988d-abc229059f03",
+      "title": "幸福少年",
+      "unit": "第一单元 少年放歌 / 演唱 幸福少年",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e7e515b5-252a-3e84-988d-abc229059f03.json",
+      "publishedAt": "2026-03-25T15:32:47.561+0800",
+      "chapterIds": [
+        "f56b74c8-035a-48a9-93c9-6815f87682d6",
+        "0e7dcfc1-34c5-4f43-b001-92d311dca5e0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cb4356c5-6318-3fce-9de9-8d6055d0d270",
+      "title": "中音竖笛练习（一）",
+      "unit": "第一单元 少年放歌 / 演奏 竖笛练习（一）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cb4356c5-6318-3fce-9de9-8d6055d0d270.json",
+      "publishedAt": "2026-04-03T10:50:02.051+0800",
+      "chapterIds": [
+        "f56b74c8-035a-48a9-93c9-6815f87682d6",
+        "fa01dc84-df8d-4f50-aede-438ad10b98ad"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2896226d-a2ca-dfb7-0b4f-413446117468",
+      "title": "我爱你中国",
+      "unit": "第二单元 我是中国人 / 听赏 我爱你，中国",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2896226d-a2ca-dfb7-0b4f-413446117468.json",
+      "publishedAt": "2026-01-21T23:43:24.803+0800",
+      "chapterIds": [
+        "181dd0f2-4c4c-4863-85c7-1e88f6c5bb2e",
+        "01500b4a-9829-41d5-9ec3-8b70e8f62fc1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ceb9dbcc-f5d3-3580-920e-c8224f1eb77f",
+      "title": "我是中国人",
+      "unit": "第二单元 我是中国人 / 演唱 我是中国人",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ceb9dbcc-f5d3-3580-920e-c8224f1eb77f.json",
+      "publishedAt": "2026-01-21T23:41:41.716+0800",
+      "chapterIds": [
+        "181dd0f2-4c4c-4863-85c7-1e88f6c5bb2e",
+        "a5034c84-7dca-4297-9e71-1b4495b8ca8c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "650c315a-a63f-a108-1d76-23b52715a4ed",
+      "title": "中音竖笛练习（二）",
+      "unit": "第二单元 我是中国人 / 演奏 竖笛练习（二）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/650c315a-a63f-a108-1d76-23b52715a4ed.json",
+      "publishedAt": "2026-01-21T23:42:29.968+0800",
+      "chapterIds": [
+        "181dd0f2-4c4c-4863-85c7-1e88f6c5bb2e",
+        "2106eb63-e986-4cb1-a2e2-657595d5d213"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9f78b80f-792b-5d30-1bd7-e3d741439dce",
+      "title": "走绛州",
+      "unit": "第三单元 黄河声情 / 听赏 走绛州",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9f78b80f-792b-5d30-1bd7-e3d741439dce.json",
+      "publishedAt": "2026-03-25T15:34:37.991+0800",
+      "chapterIds": [
+        "af233509-646e-47d7-acd4-a773b8f6297c",
+        "1b1b2b2d-75fc-43a6-8232-723c3d7fe42f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ad881c08-9a53-1325-6f94-c4cfd2a55a45",
+      "title": "山丹丹开花红艳艳",
+      "unit": "第三单元 黄河声情 / 听赏 山丹丹开花红艳艳",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ad881c08-9a53-1325-6f94-c4cfd2a55a45.json",
+      "publishedAt": "2026-01-21T23:41:53.439+0800",
+      "chapterIds": [
+        "af233509-646e-47d7-acd4-a773b8f6297c",
+        "45b748c9-ec20-4478-9ee5-aa1fa938e315"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3a4a0f51-e62c-59d5-ffb5-f89bde52857c",
+      "title": "演唱 黄河船夫曲",
+      "unit": "第三单元 黄河声情 / 演唱 黄河船夫曲",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3a4a0f51-e62c-59d5-ffb5-f89bde52857c.json",
+      "publishedAt": "2026-11-06T16:02:06.641+0800",
+      "chapterIds": [
+        "af233509-646e-47d7-acd4-a773b8f6297c",
+        "3034953a-66eb-4eb4-8159-d24b3b3b20f0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "58bed077-2b84-95c6-f3cd-679f12926710",
+      "title": "中音竖笛练习（三）",
+      "unit": "第三单元 黄河声情 / 演奏 竖笛练习（三）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/58bed077-2b84-95c6-f3cd-679f12926710.json",
+      "publishedAt": "2026-04-03T10:49:22.042+0800",
+      "chapterIds": [
+        "af233509-646e-47d7-acd4-a773b8f6297c",
+        "dd760c42-395b-4038-8f6f-2d0af8bf71e1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f9609c14-7fef-4de4-30f7-aeea250aa031",
+      "title": "儿行千里母担忧",
+      "unit": "第四单元 国粹流芳 / 听赏 儿行千里母担忧",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f9609c14-7fef-4de4-30f7-aeea250aa031.json",
+      "publishedAt": "2026-03-25T15:36:36.404+0800",
+      "chapterIds": [
+        "dec5e709-d103-4200-877e-87a71fc50dcb",
+        "15041d11-d455-420c-83aa-b63c3c75dbb2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5ee7446c-5c10-d298-fde7-29b3add8082a",
+      "title": "猛听得金鼓响",
+      "unit": "第四单元 国粹流芳 / 听赏 猛听得金鼓响",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5ee7446c-5c10-d298-fde7-29b3add8082a.json",
+      "publishedAt": "2026-01-21T23:42:32.251+0800",
+      "chapterIds": [
+        "dec5e709-d103-4200-877e-87a71fc50dcb",
+        "f6da6668-bb6d-4073-a674-e7d7064ec29f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "779db864-531c-e3e9-4647-3d6e70d48a57",
+      "title": "中音竖笛练习（四）",
+      "unit": "第四单元 国粹流芳 / 演奏 竖笛练习（四）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/779db864-531c-e3e9-4647-3d6e70d48a57.json",
+      "publishedAt": "2026-04-03T10:50:46.005+0800",
+      "chapterIds": [
+        "dec5e709-d103-4200-877e-87a71fc50dcb",
+        "2aeb296e-e38a-4c0a-8eff-9eb3f374c033"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "17d4f6c3-0647-5ef6-ff33-ee6da3e1cb62",
+      "title": "让世界充满爱",
+      "unit": "第五单元 欢乐与共 / 演唱 让世界充满爱",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/17d4f6c3-0647-5ef6-ff33-ee6da3e1cb62.json",
+      "publishedAt": "2026-01-21T23:43:31.127+0800",
+      "chapterIds": [
+        "ecd1b85c-2a13-4ee5-8231-e17c91ee6325",
+        "2274905b-893c-4314-a7fb-f860bf131283"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "397df5af-395f-4ee1-36ca-aa0b57ef7fb3",
+      "title": "我和你",
+      "unit": "第五单元 欢乐与共 / 演唱 我和你",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/397df5af-395f-4ee1-36ca-aa0b57ef7fb3.json",
+      "publishedAt": "2026-01-21T23:42:57.018+0800",
+      "chapterIds": [
+        "ecd1b85c-2a13-4ee5-8231-e17c91ee6325",
+        "15e3d835-6fb0-4342-8b38-17922cf33021"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "90f485d8-69b6-4a04-8737-bbee496041b4",
+      "title": "中音竖笛练习（五）",
+      "unit": "第五单元 欢乐与共 / 演奏 竖笛练习（五）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/90f485d8-69b6-4a04-8737-bbee496041b4.json",
+      "publishedAt": "2026-03-25T15:37:47.876+0800",
+      "chapterIds": [
+        "ecd1b85c-2a13-4ee5-8231-e17c91ee6325",
+        "442a1ac2-65fa-45a8-8dc6-1db71afd0fed"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "4d28640a-204d-45ba-a042-73b5dc0cb6e0",
+      "title": "听赏 少年中国说",
+      "path": "第一单元 少年放歌 / 听赏 少年中国说"
+    },
+    {
+      "id": "0e09348a-2f43-4020-a2e8-0f5750a21602",
+      "title": "听赏 在灿烂阳光下",
+      "path": "第一单元 少年放歌 / 听赏 在灿烂阳光下"
+    },
+    {
+      "id": "5f1a9014-04d2-4408-9b69-136544594a35",
+      "title": "演唱 明日歌",
+      "path": "第一单元 少年放歌 / 演唱 明日歌"
+    },
+    {
+      "id": "0e7dcfc1-34c5-4f43-b001-92d311dca5e0",
+      "title": "演唱 幸福少年",
+      "path": "第一单元 少年放歌 / 演唱 幸福少年"
+    },
+    {
+      "id": "fa01dc84-df8d-4f50-aede-438ad10b98ad",
+      "title": "演奏 竖笛练习（一）",
+      "path": "第一单元 少年放歌 / 演奏 竖笛练习（一）"
+    },
+    {
+      "id": "ef9e5a7d-504d-4180-859d-9d7b0303acb8",
+      "title": "听赏 红旗颂",
+      "path": "第二单元 我是中国人 / 听赏 红旗颂"
+    },
+    {
+      "id": "01500b4a-9829-41d5-9ec3-8b70e8f62fc1",
+      "title": "听赏 我爱你，中国",
+      "path": "第二单元 我是中国人 / 听赏 我爱你，中国"
+    },
+    {
+      "id": "a5034c84-7dca-4297-9e71-1b4495b8ca8c",
+      "title": "演唱 我是中国人",
+      "path": "第二单元 我是中国人 / 演唱 我是中国人"
+    },
+    {
+      "id": "1835ef1d-2cca-4bba-965f-98522769d0f9",
+      "title": "演唱 国家",
+      "path": "第二单元 我是中国人 / 演唱 国家"
+    },
+    {
+      "id": "2106eb63-e986-4cb1-a2e2-657595d5d213",
+      "title": "演奏 竖笛练习（二）",
+      "path": "第二单元 我是中国人 / 演奏 竖笛练习（二）"
+    },
+    {
+      "id": "063b8ef1-d4c9-42aa-9c30-ddb1aa9695a2",
+      "title": "小歌舞剧",
+      "path": "第二单元 我是中国人 / 小歌舞剧"
+    },
+    {
+      "id": "f3ccf125-8241-4bae-a74d-5f14d1f4f96a",
+      "title": "听赏 黄河船夫曲",
+      "path": "第三单元 黄河声情 / 听赏 黄河船夫曲"
+    },
+    {
+      "id": "edb637e8-fa6d-40c3-9fb7-8a011ca44d34",
+      "title": "听赏 上去高山望平川",
+      "path": "第三单元 黄河声情 / 听赏 上去高山望平川"
+    },
+    {
+      "id": "1b1b2b2d-75fc-43a6-8232-723c3d7fe42f",
+      "title": "听赏 走绛州",
+      "path": "第三单元 黄河声情 / 听赏 走绛州"
+    },
+    {
+      "id": "45b748c9-ec20-4478-9ee5-aa1fa938e315",
+      "title": "听赏 山丹丹开花红艳艳",
+      "path": "第三单元 黄河声情 / 听赏 山丹丹开花红艳艳"
+    },
+    {
+      "id": "3034953a-66eb-4eb4-8159-d24b3b3b20f0",
+      "title": "演唱 黄河船夫曲",
+      "path": "第三单元 黄河声情 / 演唱 黄河船夫曲"
+    },
+    {
+      "id": "dd760c42-395b-4038-8f6f-2d0af8bf71e1",
+      "title": "演奏 竖笛练习（三）",
+      "path": "第三单元 黄河声情 / 演奏 竖笛练习（三）"
+    },
+    {
+      "id": "a9ce6f66-c99d-4773-b862-a7b0ea9c50ed",
+      "title": "小歌舞剧",
+      "path": "第三单元 黄河声情 / 小歌舞剧"
+    },
+    {
+      "id": "2e8a2f8f-d2b7-4a4c-8dc1-5cf50606524a",
+      "title": "探索发现",
+      "path": "第三单元 黄河声情 / 探索发现"
+    },
+    {
+      "id": "15041d11-d455-420c-83aa-b63c3c75dbb2",
+      "title": "听赏 儿行千里母担忧",
+      "path": "第四单元 国粹流芳 / 听赏 儿行千里母担忧"
+    },
+    {
+      "id": "72d3a6b9-61de-4873-b81c-5fe71ba58005",
+      "title": "听赏 迎来春色换人间",
+      "path": "第四单元 国粹流芳 / 听赏 迎来春色换人间"
+    },
+    {
+      "id": "f6da6668-bb6d-4073-a674-e7d7064ec29f",
+      "title": "听赏 猛听得金鼓响",
+      "path": "第四单元 国粹流芳 / 听赏 猛听得金鼓响"
+    },
+    {
+      "id": "606b95cd-71d2-4817-8e5f-6dc5431d9924",
+      "title": "演唱 唱脸谱",
+      "path": "第四单元 国粹流芳 / 演唱 唱脸谱"
+    },
+    {
+      "id": "2aeb296e-e38a-4c0a-8eff-9eb3f374c033",
+      "title": "演奏 竖笛练习（四）",
+      "path": "第四单元 国粹流芳 / 演奏 竖笛练习（四）"
+    },
+    {
+      "id": "60756ca2-bb99-4a43-87dd-fdb2187ab935",
+      "title": "探索发现",
+      "path": "第四单元 国粹流芳 / 探索发现"
+    },
+    {
+      "id": "2049c1d5-5da8-48a2-992d-5855a088837a",
+      "title": "听赏 第九交响曲第四乐章（选段）",
+      "path": "第五单元 欢乐与共 / 听赏 第九交响曲第四乐章（选段）"
+    },
+    {
+      "id": "9d203c8e-70ca-4d73-800b-441fab3335a2",
+      "title": "听赏 G大调弦乐小夜曲（第一乐章）",
+      "path": "第五单元 欢乐与共 / 听赏 G大调弦乐小夜曲（第一乐章）"
+    },
+    {
+      "id": "2274905b-893c-4314-a7fb-f860bf131283",
+      "title": "演唱 让世界充满爱",
+      "path": "第五单元 欢乐与共 / 演唱 让世界充满爱"
+    },
+    {
+      "id": "15e3d835-6fb0-4342-8b38-17922cf33021",
+      "title": "演唱 我和你",
+      "path": "第五单元 欢乐与共 / 演唱 我和你"
+    },
+    {
+      "id": "442a1ac2-65fa-45a8-8dc6-1db71afd0fed",
+      "title": "演奏 竖笛练习（五）",
+      "path": "第五单元 欢乐与共 / 演奏 竖笛练习（五）"
+    },
+    {
+      "id": "39389582-3aea-49bb-921a-0114b367d1f9",
+      "title": "探索发现",
+      "path": "第五单元 欢乐与共 / 探索发现"
+    },
+    {
+      "id": "a5d232f8-7f38-4762-bade-d9a3a48bd457",
+      "title": "创意实践活动 多彩的艺术·音乐之声",
+      "path": "创意实践活动 多彩的艺术·音乐之声"
+    },
+    {
+      "id": "13113b6b-2297-4c5b-ae46-0f14a504f233",
+      "title": "回音壁 我的采撷",
+      "path": "回音壁 我的采撷"
+    },
+    {
+      "id": "18b13282-8e40-45f3-b663-c2f4e1a0e9fa",
+      "title": "回音壁 我的赏析",
+      "path": "回音壁 我的赏析"
+    },
+    {
+      "id": "6553b259-3d8b-403d-8675-42b0f0538dda",
+      "title": "回音壁 我的表现",
+      "path": "回音壁 我的表现"
+    },
+    {
+      "id": "75fdbeec-65fc-4fcd-bb55-5f97bbfd314f",
+      "title": "回音壁 我的创造",
+      "path": "回音壁 我的创造"
+    },
+    {
+      "id": "3a00decd-c9d8-4546-aa0c-cb0833edf001",
+      "title": "回音壁 我的联系",
+      "path": "回音壁 我的联系"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/570f4ba9-f370-4e28-8382-772a3ac7e75c.json"
+}

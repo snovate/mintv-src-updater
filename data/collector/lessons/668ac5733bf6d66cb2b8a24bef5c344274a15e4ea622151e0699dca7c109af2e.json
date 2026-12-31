@@ -1,0 +1,152 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "94fe2bf4-e7d2-7ea6-066f-909416742b25",
+      "title": "4 人体器官作用大",
+      "unit": "第二单元   认识生命爱身体 / 4 人体器官作用大",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/94fe2bf4-e7d2-7ea6-066f-909416742b25.json",
+      "publishedAt": "2026-11-06T16:01:46.628+0800",
+      "chapterIds": [
+        "103f7626-fbff-4eba-a1c7-a259c3f7c566",
+        "efb38e8d-0fba-4f3e-846a-4b60cb75a764"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c03c3f6c-a3e6-40df-89fa-4d61be6b2a85",
+      "title": "6 适量饮水益处多",
+      "unit": "第三单元   良好习惯促健康 / 6 适量饮水益处多",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c03c3f6c-a3e6-40df-89fa-4d61be6b2a85.json",
+      "publishedAt": "2026-06-03T18:28:51.586+0800",
+      "chapterIds": [
+        "cf04b653-41b6-457a-a5be-12f98e737e71",
+        "ba980ef5-a66d-4c09-baa2-f9edb4a161d0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "296b57bc-4af6-b7b8-e0f5-6708b667cd13",
+      "title": "10 预防溺水会自救",
+      "unit": "第四单元   懂得安全能避险 / 10 预防溺水会自救",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/296b57bc-4af6-b7b8-e0f5-6708b667cd13.json",
+      "publishedAt": "2026-06-03T18:28:51.698+0800",
+      "chapterIds": [
+        "741bd176-ea46-4f49-8431-33e2f55b8dbd",
+        "b258ba46-5278-48fe-8953-680226533ce4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3e30bfe8-c891-35b0-c858-e599bafbd787",
+      "title": "11 动物致伤能处理",
+      "unit": "第四单元   懂得安全能避险 / 11 动物致伤能处理",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3e30bfe8-c891-35b0-c858-e599bafbd787.json",
+      "publishedAt": "2026-06-03T18:28:51.814+0800",
+      "chapterIds": [
+        "741bd176-ea46-4f49-8431-33e2f55b8dbd",
+        "2ec0a73b-1130-4f22-924a-4eb36eb1f762"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "4395a043-0a9c-4149-8a0c-a07d7b41424f",
+      "title": "1 认识体育爱运动",
+      "path": "第一单元   学习体育爱运动 / 1 认识体育爱运动"
+    },
+    {
+      "id": "eaadf568-20fe-4141-9f9d-258bedf494b0",
+      "title": "2 体育运动美如画",
+      "path": "第一单元   学习体育爱运动 / 2 体育运动美如画"
+    },
+    {
+      "id": "d4603aa1-519a-47a7-9619-ec7e02991803",
+      "title": "3 生命孕育真奇妙",
+      "path": "第二单元   认识生命爱身体 / 3 生命孕育真奇妙"
+    },
+    {
+      "id": "efb38e8d-0fba-4f3e-846a-4b60cb75a764",
+      "title": "4 人体器官作用大",
+      "path": "第二单元   认识生命爱身体 / 4 人体器官作用大"
+    },
+    {
+      "id": "8890205f-7fd8-4c58-bc90-3f894b979835",
+      "title": "5 男生女生不一样",
+      "path": "第二单元   认识生命爱身体 / 5 男生女生不一样"
+    },
+    {
+      "id": "ba980ef5-a66d-4c09-baa2-f9edb4a161d0",
+      "title": "6 适量饮水益处多",
+      "path": "第三单元   良好习惯促健康 / 6 适量饮水益处多"
+    },
+    {
+      "id": "0f4c2445-12bf-4059-b257-ded65ae4087a",
+      "title": "7 均衡营养适度吃",
+      "path": "第三单元   良好习惯促健康 / 7 均衡营养适度吃"
+    },
+    {
+      "id": "258369dd-50ef-4a55-b315-91c35f029c1d",
+      "title": "8 卫生文明用餐好",
+      "path": "第三单元   良好习惯促健康 / 8 卫生文明用餐好"
+    },
+    {
+      "id": "267c17c0-39c1-4755-a916-2ab8054a816a",
+      "title": "9 视力检查不可少",
+      "path": "第三单元   良好习惯促健康 / 9 视力检查不可少"
+    },
+    {
+      "id": "b258ba46-5278-48fe-8953-680226533ce4",
+      "title": "10 预防溺水会自救",
+      "path": "第四单元   懂得安全能避险 / 10 预防溺水会自救"
+    },
+    {
+      "id": "2ec0a73b-1130-4f22-924a-4eb36eb1f762",
+      "title": "11 动物致伤能处理",
+      "path": "第四单元   懂得安全能避险 / 11 动物致伤能处理"
+    },
+    {
+      "id": "8e205c2d-1a46-4baf-a99c-9c66de32279f",
+      "title": "12 及时止血有方法",
+      "path": "第四单元   懂得安全能避险 / 12 及时止血有方法"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5d2786b5-2ac2-4996-8a4f-fafa4e9c702a.json"
+}

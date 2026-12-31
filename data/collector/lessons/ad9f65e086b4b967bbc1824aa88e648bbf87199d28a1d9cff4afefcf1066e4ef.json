@@ -1,0 +1,210 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "447f6a59-fe13-eefb-c8db-6ce5b6e98880",
+      "title": "Lesson 3 Where Are They?",
+      "unit": "Unit 1 Hello Again! / Lesson 3 Where Are They?",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/447f6a59-fe13-eefb-c8db-6ce5b6e98880.json",
+      "publishedAt": "2026-01-21T22:21:32.679+0800",
+      "chapterIds": [
+        "199ce787-a3ef-3e64-8e37-bc030922b554",
+        "5cc13f3b-8d31-3417-af4e-07ade51653c3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "03ce16b1-71c6-c57e-82a5-0096e6887e5a",
+      "title": "Lesson 18 Maddy the Monster",
+      "unit": "Unit 3 All about Me / Lesson 18 Maddy the Monster",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/03ce16b1-71c6-c57e-82a5-0096e6887e5a.json",
+      "publishedAt": "2026-01-21T22:23:42.672+0800",
+      "chapterIds": [
+        "949f729a-6c07-382d-8c02-bfe6391cd10d",
+        "bf19ae50-7621-3f5c-a00c-6fa91557afd9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "e4d11f16-6325-344c-a69f-82ac119dde90",
+      "title": "Lesson 1 How Are You?",
+      "path": "Unit 1 Hello Again! / Lesson 1 How Are You?"
+    },
+    {
+      "id": "fe202cc5-4634-3c90-93db-4e4515779c3b",
+      "title": "Lesson 2 Is This Your Pencil?",
+      "path": "Unit 1 Hello Again! / Lesson 2 Is This Your Pencil?"
+    },
+    {
+      "id": "5cc13f3b-8d31-3417-af4e-07ade51653c3",
+      "title": "Lesson 3 Where Are They?",
+      "path": "Unit 1 Hello Again! / Lesson 3 Where Are They?"
+    },
+    {
+      "id": "8313652e-22f7-3f6a-9b71-48efe48823c4",
+      "title": "Lesson 4 How Many Books Are There?",
+      "path": "Unit 1 Hello Again! / Lesson 4 How Many Books Are There?"
+    },
+    {
+      "id": "ddbcf284-dcf3-3daf-b941-d9f74940b3fd",
+      "title": "Lesson 5 Where Is Danny?",
+      "path": "Unit 1 Hello Again! / Lesson 5 Where Is Danny?"
+    },
+    {
+      "id": "b36870cc-8a7c-3f86-a5dc-5dd0f1a485d3",
+      "title": "Lesson 6 Little Zeke",
+      "path": "Unit 1 Hello Again! / Lesson 6 Little Zeke"
+    },
+    {
+      "id": "89da4879-41f8-39f7-9718-99e7c0ae9e60",
+      "title": "Again, Please！",
+      "path": "Unit 1 Hello Again! / Again, Please！"
+    },
+    {
+      "id": "76373d5f-a30b-35da-9760-a912bf632411",
+      "title": "Unit 1 Review",
+      "path": "Unit 1 Hello Again! / Unit 1 Review"
+    },
+    {
+      "id": "3e159e7f-94b3-3776-b2b7-4abf364ae3a7",
+      "title": "Lesson 7 Months of the Year",
+      "path": "Unit 2 Days and Months / Lesson 7 Months of the Year"
+    },
+    {
+      "id": "54f3ad2b-6d99-3c60-8e39-903aa3244dc3",
+      "title": "Lesson 8 First, Second, Third",
+      "path": "Unit 2 Days and Months / Lesson 8 First, Second, Third"
+    },
+    {
+      "id": "1ca57229-e768-3257-9bf9-176ba0c437ff",
+      "title": "Lesson 9 When Is It?",
+      "path": "Unit 2 Days and Months / Lesson 9 When Is It?"
+    },
+    {
+      "id": "2c919d4d-3a80-30b3-8e87-87368e19b21a",
+      "title": "Lesson 10 Rain and Sun",
+      "path": "Unit 2 Days and Months / Lesson 10 Rain and Sun"
+    },
+    {
+      "id": "eb4d55b2-1908-3360-b57b-b453eb1aed06",
+      "title": "Lesson 11 How's the Weather Today?",
+      "path": "Unit 2 Days and Months / Lesson 11 How's the Weather Today?"
+    },
+    {
+      "id": "3f4f1599-0915-3817-97f2-b7e93e768e3a",
+      "title": "Lesson 12 Mr. Moon's Birthday",
+      "path": "Unit 2 Days and Months / Lesson 12 Mr. Moon's Birthday"
+    },
+    {
+      "id": "dba4d25e-0937-3db9-abc5-67933e114c57",
+      "title": "Again, Please！",
+      "path": "Unit 2 Days and Months / Again, Please！"
+    },
+    {
+      "id": "25c66cc0-2ca7-38a6-b5a9-67f563f59297",
+      "title": "Unit 2 Review",
+      "path": "Unit 2 Days and Months / Unit 2 Review"
+    },
+    {
+      "id": "4ba50534-0e5e-37c9-b96b-33312a31bb1e",
+      "title": "Lesson 13 How Old Are You?",
+      "path": "Unit 3 All about Me / Lesson 13 How Old Are You?"
+    },
+    {
+      "id": "f7cb85cc-a6ea-30e8-b60d-9d8c0a7a1c1f",
+      "title": "Lesson 14 Are You Short or Tall?",
+      "path": "Unit 3 All about Me / Lesson 14 Are You Short or Tall?"
+    },
+    {
+      "id": "ec697ff6-9524-303b-992c-88d61e793ef2",
+      "title": "Lesson 15 Where Do You Live?",
+      "path": "Unit 3 All about Me / Lesson 15 Where Do You Live?"
+    },
+    {
+      "id": "f4cc7caf-b06d-397b-9f1a-f6aa3d0e6ecb",
+      "title": "Lesson 16 How Do You Go to School?",
+      "path": "Unit 3 All about Me / Lesson 16 How Do You Go to School?"
+    },
+    {
+      "id": "e91c4ec3-8827-37d2-a259-a87f58050576",
+      "title": "Lesson 17 What Do You Like to Do?",
+      "path": "Unit 3 All about Me / Lesson 17 What Do You Like to Do?"
+    },
+    {
+      "id": "bf19ae50-7621-3f5c-a00c-6fa91557afd9",
+      "title": "Lesson 18 Maddy the Monster",
+      "path": "Unit 3 All about Me / Lesson 18 Maddy the Monster"
+    },
+    {
+      "id": "6a1cf45f-20f1-3339-a4df-19058111141e",
+      "title": "Again, Please！",
+      "path": "Unit 3 All about Me / Again, Please！"
+    },
+    {
+      "id": "f643882a-d8b6-3d11-963a-d81bb721cc5d",
+      "title": "Unit 3 Review",
+      "path": "Unit 3 All about Me / Unit 3 Review"
+    },
+    {
+      "id": "4bed6021-c192-3799-b961-ae7d5d401706",
+      "title": "Lesson 19 My Favourite Colours",
+      "path": "Unit 4 My Favourites / Lesson 19 My Favourite Colours"
+    },
+    {
+      "id": "baf6328e-ad44-37e2-8028-de669d276d35",
+      "title": "Lesson 20 My Favourite Clothes",
+      "path": "Unit 4 My Favourites / Lesson 20 My Favourite Clothes"
+    },
+    {
+      "id": "bbd78906-2363-38ea-8b61-f2bd2b2c3698",
+      "title": "Lesson 21 My Favourite Food",
+      "path": "Unit 4 My Favourites / Lesson 21 My Favourite Food"
+    },
+    {
+      "id": "ae9feb7d-ea7d-3819-8b1c-c62bddac5cc8",
+      "title": "Lesson 22 My Favourite Subject",
+      "path": "Unit 4 My Favourites / Lesson 22 My Favourite Subject"
+    },
+    {
+      "id": "9bb60e61-252d-3c9b-be59-78dbc9c73a47",
+      "title": "Lesson 23 My Favourite School Work",
+      "path": "Unit 4 My Favourites / Lesson 23 My Favourite School Work"
+    },
+    {
+      "id": "54a5f6dd-9710-371c-9ee0-c9eb0d9a66c4",
+      "title": "Lesson 24 The Diffos",
+      "path": "Unit 4 My Favourites / Lesson 24 The Diffos"
+    },
+    {
+      "id": "ca968cb0-f8c4-32de-a441-6193b68cf511",
+      "title": "Again, Please！",
+      "path": "Unit 4 My Favourites / Again, Please！"
+    },
+    {
+      "id": "39b82455-90e4-3caf-8317-5a1026c66cfd",
+      "title": "Unit 4 Review",
+      "path": "Unit 4 My Favourites / Unit 4 Review"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e83f22f0-e953-c09b-cb0d-eb504b86db54.json"
+}

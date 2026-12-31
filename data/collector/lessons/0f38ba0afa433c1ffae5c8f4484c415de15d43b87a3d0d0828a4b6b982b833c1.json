@@ -1,0 +1,170 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "3ffb3271-77f0-0643-1172-efcc296bfead",
+      "title": "12 动物的巢穴",
+      "unit": "第2单元 动物的需求 / 12 动物的巢穴",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3ffb3271-77f0-0643-1172-efcc296bfead.json",
+      "publishedAt": "2026-01-21T22:20:56.604+0800",
+      "chapterIds": [
+        "8842de16-ca43-34d3-b340-5e97bcd41a27",
+        "61e730c9-901c-3701-b376-3c64a323d82b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c79a1372-7b74-64e9-48e1-9b0f6bcc6ca1",
+      "title": "运动的快与慢",
+      "unit": "第3单元 运动与力 / 16 运动的快与慢",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c79a1372-7b74-64e9-48e1-9b0f6bcc6ca1.json",
+      "publishedAt": "2026-01-21T22:20:57.886+0800",
+      "chapterIds": [
+        "621c684d-5c52-3d01-a560-d1c31b5d2265",
+        "b4910e3c-a6db-3e4c-83b0-92a4197a44ad"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "29c16f51-67be-3e10-aa52-796f5c91607d",
+      "title": "1 白兰和银杏",
+      "path": "第1单元 植物大观园 / 1 白兰和银杏"
+    },
+    {
+      "id": "8ddb4587-7870-3149-bc6e-fef9392906fb",
+      "title": "2 月季和茉莉",
+      "path": "第1单元 植物大观园 / 2 月季和茉莉"
+    },
+    {
+      "id": "8a466706-c5df-3c4d-881d-eadb41a2d3a9",
+      "title": "3 凤仙花和狗尾草",
+      "path": "第1单元 植物大观园 / 3 凤仙花和狗尾草"
+    },
+    {
+      "id": "8aed2558-fa94-30f9-804d-1b5e5ecb2170",
+      "title": "4 葡萄和爬墙虎",
+      "path": "第1单元 植物大观园 / 4 葡萄和爬墙虎"
+    },
+    {
+      "id": "da35d791-1572-359d-8536-85ee65857869",
+      "title": "5 睡莲和荷花",
+      "path": "第1单元 植物大观园 / 5 睡莲和荷花"
+    },
+    {
+      "id": "85d7640f-3a94-32d9-a904-221753c13038",
+      "title": "6 校园里的植物",
+      "path": "第1单元 植物大观园 / 6 校园里的植物"
+    },
+    {
+      "id": "72e7a785-cf44-3be8-b1ff-ecbeef89f134",
+      "title": "7 网上学习：有趣的植物",
+      "path": "第1单元 植物大观园 / 7 网上学习：有趣的植物"
+    },
+    {
+      "id": "d4748e91-a8c3-384e-88f6-c34fd4d90811",
+      "title": "8 动物需要空气",
+      "path": "第2单元 动物的需求 / 8 动物需要空气"
+    },
+    {
+      "id": "992dbf0c-9e2c-3cd6-b71e-879d9ebe03d3",
+      "title": "9 动物需要水分",
+      "path": "第2单元 动物的需求 / 9 动物需要水分"
+    },
+    {
+      "id": "76dd2615-ae22-3306-8f90-0271f8e24b00",
+      "title": "10 动物需要食物",
+      "path": "第2单元 动物的需求 / 10 动物需要食物"
+    },
+    {
+      "id": "2decbead-085f-3a23-b128-51d2cf2c754c",
+      "title": "11 动物的行为",
+      "path": "第2单元 动物的需求 / 11 动物的行为"
+    },
+    {
+      "id": "61e730c9-901c-3701-b376-3c64a323d82b",
+      "title": "12 动物的巢穴",
+      "path": "第2单元 动物的需求 / 12 动物的巢穴"
+    },
+    {
+      "id": "84509e5c-b7c0-36e0-858d-707438706a5e",
+      "title": "13 专题探究：帮鸟儿建个家",
+      "path": "第2单元 动物的需求 / 13 专题探究：帮鸟儿建个家"
+    },
+    {
+      "id": "ea07da80-22a3-315e-ae32-c4aabb73835d",
+      "title": "14 车动了吗",
+      "path": "第3单元 运动与力 / 14 车动了吗"
+    },
+    {
+      "id": "20f56c87-36c5-386b-89a9-85f88433a9e6",
+      "title": "15 物体的运动方式",
+      "path": "第3单元 运动与力 / 15 物体的运动方式"
+    },
+    {
+      "id": "b4910e3c-a6db-3e4c-83b0-92a4197a44ad",
+      "title": "16 运动的快与慢",
+      "path": "第3单元 运动与力 / 16 运动的快与慢"
+    },
+    {
+      "id": "154ba591-7175-3b02-8b56-cf7c483ef57c",
+      "title": "17 设计与制作：风帆小车",
+      "path": "第3单元 运动与力 / 17 设计与制作：风帆小车"
+    },
+    {
+      "id": "cfa13721-43ba-39c2-b2f6-f0163d600b4b",
+      "title": "18 运动与摩擦力",
+      "path": "第3单元 运动与力 / 18 运动与摩擦力"
+    },
+    {
+      "id": "3a83dd42-f67d-3712-af35-21010211fdbb",
+      "title": "19 运动的物体有能量",
+      "path": "第3单元 运动与力 / 19 运动的物体有能量"
+    },
+    {
+      "id": "d12e339a-df42-3a54-9fe5-7526d1f9120b",
+      "title": "20 哪里有影子",
+      "path": "第4单元 地球上看到的光和影 / 20 哪里有影子"
+    },
+    {
+      "id": "13004cdc-49e7-34a4-8191-6d63234ed50c",
+      "title": "21 阳光下的影子",
+      "path": "第4单元 地球上看到的光和影 / 21 阳光下的影子"
+    },
+    {
+      "id": "5cd81aa4-18ce-3cd2-86e0-62b5a0997076",
+      "title": "22 明亮的月光",
+      "path": "第4单元 地球上看到的光和影 / 22 明亮的月光"
+    },
+    {
+      "id": "405dc5f1-3539-3dee-8a5b-b1427460f188",
+      "title": "23 变化的月相",
+      "path": "第4单元 地球上看到的光和影 / 23 变化的月相"
+    },
+    {
+      "id": "ab49f5c7-5e2d-3ae4-ae2a-3a55b23893ee",
+      "title": "探究技能  建立模型",
+      "path": "第4单元 地球上看到的光和影 / 探究技能  建立模型"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-9f0920d3576e.json"
+}

@@ -1,0 +1,230 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "9bafe3e1-0ab1-74d2-8a37-51beb57e79a7",
+      "title": "第三节 探究电流与电压、电阻的关系",
+      "unit": "第十四章 欧姆定律 / 第三节 探究电流与电压、电阻的关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9bafe3e1-0ab1-74d2-8a37-51beb57e79a7.json",
+      "publishedAt": "2026-06-03T18:30:14.371+0800",
+      "chapterIds": [
+        "e8f25e0d-5e28-4890-8022-8f02dfdb37b6",
+        "863747f5-c03b-46fc-adcc-f639ac5d2f01"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1093e97e-efc5-2579-4274-8cf5f2d90a08",
+      "title": "第二节 跨学科实践：家用电器及其使用",
+      "unit": "第十六章 生活用电 / 第二节 跨学科实践：家用电器及其使用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1093e97e-efc5-2579-4274-8cf5f2d90a08.json",
+      "publishedAt": "2026-06-03T18:30:14.539+0800",
+      "chapterIds": [
+        "aee6d55f-d2f0-4c01-8c85-dd5f95fdddc7",
+        "f327ec61-4e46-43ac-9a15-b5e66e011907"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "77961562-88a5-425d-8d02-0fb1e184e7d2",
+      "title": "第一节 分子动理论",
+      "path": "第十二章 内能及其应用 / 第一节 分子动理论"
+    },
+    {
+      "id": "04d5a2fd-a36a-4056-805c-cc99f88dfb37",
+      "title": "第二节 内能",
+      "path": "第十二章 内能及其应用 / 第二节 内能"
+    },
+    {
+      "id": "fc719262-6100-4c5f-9fc2-68cfebc3da01",
+      "title": "第三节 比热容",
+      "path": "第十二章 内能及其应用 / 第三节 比热容"
+    },
+    {
+      "id": "8037adbe-a897-4d8d-af46-86a43824ef63",
+      "title": "第四节 热机",
+      "path": "第十二章 内能及其应用 / 第四节 热机"
+    },
+    {
+      "id": "6c91c039-94da-4f19-b9c7-8d093e64a0f8",
+      "title": "第五节 能量的转化和守恒",
+      "path": "第十二章 内能及其应用 / 第五节 能量的转化和守恒"
+    },
+    {
+      "id": "e62a384f-08a4-43e9-b170-efe1a1777022",
+      "title": "第一节 简单静电现象",
+      "path": "第十三章 简单电路 / 第一节 简单静电现象"
+    },
+    {
+      "id": "3678d44e-b2ed-4548-a7e7-6fa4627e8b32",
+      "title": "第二节 电路",
+      "path": "第十三章 简单电路 / 第二节 电路"
+    },
+    {
+      "id": "a399318d-dc03-4fcd-9ba3-e4b50b1265fd",
+      "title": "第三节 串联电路和并联电路",
+      "path": "第十三章 简单电路 / 第三节 串联电路和并联电路"
+    },
+    {
+      "id": "ed1eedd2-9d0c-4973-89ad-228a23a29dc2",
+      "title": "第四节 电流、电压及其测量",
+      "path": "第十三章 简单电路 / 第四节 电流、电压及其测量"
+    },
+    {
+      "id": "eb593b7a-38d5-4b69-8c1d-c872fe71b101",
+      "title": "第五节 串、并联电路中电流的特点",
+      "path": "第十三章 简单电路 / 第五节 串、并联电路中电流的特点"
+    },
+    {
+      "id": "a9495ede-a644-443e-bd5e-a7ed689a9c6b",
+      "title": "第六节 串、并联电路中电压的特点",
+      "path": "第十三章 简单电路 / 第六节 串、并联电路中电压的特点"
+    },
+    {
+      "id": "28ebafcb-e8b3-4a0d-a043-0d5234251fcc",
+      "title": "第一节 物质的导电性能",
+      "path": "第十四章 欧姆定律 / 第一节 物质的导电性能"
+    },
+    {
+      "id": "b9a28c1d-8bc7-4045-baee-dc96a7ca716d",
+      "title": "第二节 电阻",
+      "path": "第十四章 欧姆定律 / 第二节 电阻"
+    },
+    {
+      "id": "863747f5-c03b-46fc-adcc-f639ac5d2f01",
+      "title": "第三节 探究电流与电压、电阻的关系",
+      "path": "第十四章 欧姆定律 / 第三节 探究电流与电压、电阻的关系"
+    },
+    {
+      "id": "c50a7ff7-aa78-4936-89b2-f194b541324f",
+      "title": "第四节 欧姆定律的应用",
+      "path": "第十四章 欧姆定律 / 第四节 欧姆定律的应用"
+    },
+    {
+      "id": "9fd440bc-a1ec-45ec-af82-8635c402aa35",
+      "title": "第一节 电能 电功",
+      "path": "第十五章 电流做功 / 第一节 电能 电功"
+    },
+    {
+      "id": "8e0b0b18-1a29-4f8f-b5ab-754e4b57eca7",
+      "title": "第二节 电功率",
+      "path": "第十五章 电流做功 / 第二节 电功率"
+    },
+    {
+      "id": "4e39ff46-9ffa-4d8f-ba36-0bccd831db66",
+      "title": "第三节 电流的热效应",
+      "path": "第十五章 电流做功 / 第三节 电流的热效应"
+    },
+    {
+      "id": "8e54a81a-134a-4147-99ed-5f075fd8bf87",
+      "title": "第一节 家庭电路",
+      "path": "第十六章 生活用电 / 第一节 家庭电路"
+    },
+    {
+      "id": "f327ec61-4e46-43ac-9a15-b5e66e011907",
+      "title": "第二节 跨学科实践：家用电器及其使用",
+      "path": "第十六章 生活用电 / 第二节 跨学科实践：家用电器及其使用"
+    },
+    {
+      "id": "9d3c4b4c-2ecb-41d4-8b96-bfd6e96a9bed",
+      "title": "第三节 安全用电",
+      "path": "第十六章 生活用电 / 第三节 安全用电"
+    },
+    {
+      "id": "f559291a-a780-4fe9-8387-c0a64b74a310",
+      "title": "第一节 磁现象 磁场",
+      "path": "第十七章 电磁相互作用 / 第一节 磁现象 磁场"
+    },
+    {
+      "id": "600c30b2-ef89-4d1d-9f3f-910075ad0e10",
+      "title": "第二节 电流周围的磁场",
+      "path": "第十七章 电磁相互作用 / 第二节 电流周围的磁场"
+    },
+    {
+      "id": "1d8e4f2f-7be0-465b-abcd-857491d48baf",
+      "title": "第三节 跨学科实践：电磁铁及其应用",
+      "path": "第十七章 电磁相互作用 / 第三节 跨学科实践：电磁铁及其应用"
+    },
+    {
+      "id": "eec80e9f-756b-4543-86b1-964d937ce9e7",
+      "title": "第四节 电动机",
+      "path": "第十七章 电磁相互作用 / 第四节 电动机"
+    },
+    {
+      "id": "96c6bf54-dd08-4e4c-8ecf-a899857a07c7",
+      "title": "第五节 发电机",
+      "path": "第十七章 电磁相互作用 / 第五节 发电机"
+    },
+    {
+      "id": "cef003f4-1c23-401e-ab80-2cea639daf28",
+      "title": "第六节 跨学科实践：从开关到人工智能",
+      "path": "第十七章 电磁相互作用 / 第六节 跨学科实践：从开关到人工智能"
+    },
+    {
+      "id": "7db3af8a-0b08-42cd-ad64-fb36977736a3",
+      "title": "第一节 信息的传递方式",
+      "path": "第十八章 信息的传递 / 第一节 信息的传递方式"
+    },
+    {
+      "id": "47202ec0-493b-4b94-a4db-76a1fa68b5ab",
+      "title": "第二节 跨学科实践：制作简易的无线通信装置",
+      "path": "第十八章 信息的传递 / 第二节 跨学科实践：制作简易的无线通信装置"
+    },
+    {
+      "id": "d01b4954-8924-4f02-96d4-5d0f7dab7bcf",
+      "title": "第三节 信息的“高速路”",
+      "path": "第十八章 信息的传递 / 第三节 信息的“高速路”"
+    },
+    {
+      "id": "2d3f7e5d-8b30-4acd-9b50-de2f9d640500",
+      "title": "第一节 浩瀚的宇宙",
+      "path": "第十九章 宇宙与微观世界 / 第一节 浩瀚的宇宙"
+    },
+    {
+      "id": "01812613-6dbc-45df-8835-640964d90390",
+      "title": "第二节 微观世界",
+      "path": "第十九章 宇宙与微观世界 / 第二节 微观世界"
+    },
+    {
+      "id": "2bf0d644-8f01-4b7a-9c13-1420e5f5276e",
+      "title": "第三节 跨学科实践：关注材料的应用",
+      "path": "第十九章 宇宙与微观世界 / 第三节 跨学科实践：关注材料的应用"
+    },
+    {
+      "id": "4fe101fc-ede8-4125-a9a4-2bea25f0bc69",
+      "title": "第一节 能源的分类",
+      "path": "第二十章 能源与可持续发展 / 第一节 能源的分类"
+    },
+    {
+      "id": "4938e6f8-8884-4941-8605-f4df95455e4f",
+      "title": "第二节 核能与核安全",
+      "path": "第二十章 能源与可持续发展 / 第二节 核能与核安全"
+    },
+    {
+      "id": "6de5f4db-dc5c-48f4-86b4-b2794f5fcfc0",
+      "title": "第三节 跨学科实践：设计节能房屋模型",
+      "path": "第二十章 能源与可持续发展 / 第三节 跨学科实践：设计节能房屋模型"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/9ee36059-6a91-42dc-9655-7f95826e6632.json"
+}

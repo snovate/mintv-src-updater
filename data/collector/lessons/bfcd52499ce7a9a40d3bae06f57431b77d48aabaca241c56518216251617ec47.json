@@ -1,0 +1,140 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2e1bbf5b-1dd1-5c24-47c0-6a8e2c5fd943",
+      "title": "Lesson 3 New ways of learning",
+      "unit": "Unit 1 Back to school / Lesson 3 New ways of learning",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2e1bbf5b-1dd1-5c24-47c0-6a8e2c5fd943.json",
+      "publishedAt": "2026-06-03T18:28:21.059+0800",
+      "chapterIds": [
+        "9d0ca808-5d02-4e42-b9ef-8b0728f78f82",
+        "d71a28c3-cea6-4a0e-8a88-646fd9a9e85a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c2ff3433-6dfa-361f-8773-9be47dcb6551",
+      "title": "Lesson 1 They are having a great time",
+      "unit": "Unit 3 Playing and having fun / Lesson 1 They need a football",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c2ff3433-6dfa-361f-8773-9be47dcb6551.json",
+      "publishedAt": "2026-06-03T18:28:21.179+0800",
+      "chapterIds": [
+        "b235a2be-2da6-49bc-9069-bcbf3e660fe1",
+        "1dcd0d67-12c3-4bda-ba0f-f201f7f4fcd4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "a0f4ecac-537e-47fd-bc85-678741c621a3",
+      "title": "Lesson 1 What's new?",
+      "path": "Unit 1 Back to school / Lesson 1 What's new?"
+    },
+    {
+      "id": "d16f8211-f695-4b69-8fb9-88ca170df54b",
+      "title": "Lesson 2 A new teacher",
+      "path": "Unit 1 Back to school / Lesson 2 A new teacher"
+    },
+    {
+      "id": "d71a28c3-cea6-4a0e-8a88-646fd9a9e85a",
+      "title": "Lesson 3 New ways of learning",
+      "path": "Unit 1 Back to school / Lesson 3 New ways of learning"
+    },
+    {
+      "id": "c6557c15-7b32-4205-9dd6-f9d513dd52d1",
+      "title": "Lesson 1 They live here",
+      "path": "Unit 2 The animal world / Lesson 1 They live here"
+    },
+    {
+      "id": "7edc8e75-3465-4f3f-a5d4-09ad48f3eaad",
+      "title": "Lesson 2 Animal friends",
+      "path": "Unit 2 The animal world / Lesson 2 Animal friends"
+    },
+    {
+      "id": "c2091cb5-5a37-4adc-8d00-01a93fce6542",
+      "title": "Lesson 3 A home for turtles",
+      "path": "Unit 2 The animal world / Lesson 3 A home for turtles"
+    },
+    {
+      "id": "1dcd0d67-12c3-4bda-ba0f-f201f7f4fcd4",
+      "title": "Lesson 1 They need a football",
+      "path": "Unit 3 Playing and having fun / Lesson 1 They need a football"
+    },
+    {
+      "id": "e012f43d-bb10-462f-ae60-3da0ffac6d6a",
+      "title": "Lesson 2 A popular game",
+      "path": "Unit 3 Playing and having fun / Lesson 2 A popular game"
+    },
+    {
+      "id": "caa46e38-e233-4587-8903-21ed98f0e903",
+      "title": "Lesson 3 To work or to play",
+      "path": "Unit 3 Playing and having fun / Lesson 3 To work or to play"
+    },
+    {
+      "id": "14a6bdc2-c82d-4130-aa84-ba8e30de9cee",
+      "title": "Lesson 1 A new plan",
+      "path": "Unit 4 Places around us / Lesson 1 A new plan"
+    },
+    {
+      "id": "cbfa52c7-e493-4b13-a6e4-ca7902eca2c3",
+      "title": "Lesson 2 Places to visit",
+      "path": "Unit 4 Places around us / Lesson 2 Places to visit"
+    },
+    {
+      "id": "f9004c5b-1f84-4c58-84d7-8b0d8fd650c1",
+      "title": "Lesson 3 Places of interest",
+      "path": "Unit 4 Places around us / Lesson 3 Places of interest"
+    },
+    {
+      "id": "a23237d9-993a-4b15-b1af-bfd3b39ba54f",
+      "title": "Lesson 1 Ready to go",
+      "path": "Unit 5 My holiday / Lesson 1 Ready to go"
+    },
+    {
+      "id": "f859d4e3-b4d7-4533-96e0-8c248eed25a8",
+      "title": "Lesson 2 Great gifts",
+      "path": "Unit 5 My holiday / Lesson 2 Great gifts"
+    },
+    {
+      "id": "fd891595-2c46-4aec-91c7-7025d1398011",
+      "title": "Lesson 3 Rules to follow",
+      "path": "Unit 5 My holiday / Lesson 3 Rules to follow"
+    },
+    {
+      "id": "fdf29e74-3b8d-49b2-8688-b5081cc85858",
+      "title": "Lesson 1 At school",
+      "path": "Unit 6 Review / Lesson 1 At school"
+    },
+    {
+      "id": "f3278749-df1a-4c5d-a830-7c3d81316c21",
+      "title": "Lesson 2 The outside world",
+      "path": "Unit 6 Review / Lesson 2 The outside world"
+    },
+    {
+      "id": "8f554ac4-75c4-4192-98c3-a8fa702027ea",
+      "title": "Lesson 3 Animal friends",
+      "path": "Unit 6 Review / Lesson 3 Animal friends"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f6621dd3-039d-4d31-a64a-0c24e88f895a.json"
+}

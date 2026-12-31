@@ -1,0 +1,180 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7077d0d0-aa81-2827-d4cc-523494f78cab",
+      "title": "身上的“尺子”",
+      "unit": "身上的“尺子”",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7077d0d0-aa81-2827-d4cc-523494f78cab.json",
+      "publishedAt": "2026-06-03T18:27:51.283+0800",
+      "chapterIds": [
+        "6343af7d-dbac-4846-9526-851d745cc77c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4b569560-17e1-5900-0342-075dfe496adc",
+      "title": "3 8的乘法口口诀",
+      "unit": "第四单元  表内乘法（二） / 3 8的乘法口口诀",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4b569560-17e1-5900-0342-075dfe496adc.json",
+      "publishedAt": "2026-11-06T16:01:43.887+0800",
+      "chapterIds": [
+        "2533411e-5bc9-4efa-9bd7-69e5982c3dcd",
+        "87e6eae7-a939-4192-96f7-5c3d4a175296"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3aba03bb-72f2-05d2-a2d4-6e803e2edfcd",
+      "title": "1 倍的认识",
+      "unit": "第六单元  倍的认识 / 1 倍的认识",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3aba03bb-72f2-05d2-a2d4-6e803e2edfcd.json",
+      "publishedAt": "2026-11-06T16:01:44.115+0800",
+      "chapterIds": [
+        "1912e425-27d1-45db-b707-412431d1b423",
+        "7ec9e95e-9258-4366-a16e-86787f543f99"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ea40e595-a566-790e-09c1-06032d205fa9",
+      "title": "数学连环画",
+      "unit": "数学连环画",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ea40e595-a566-790e-09c1-06032d205fa9.json",
+      "publishedAt": "2026-06-03T18:27:51.172+0800",
+      "chapterIds": [
+        "2dc58845-c970-40e7-92c8-139883f3a2d1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "012ef01a-043d-45af-b0d7-38a1792857a0",
+      "title": "第一单元 认识厘米和米",
+      "path": "第一单元 认识厘米和米"
+    },
+    {
+      "id": "6343af7d-dbac-4846-9526-851d745cc77c",
+      "title": "身上的“尺子”",
+      "path": "身上的“尺子”"
+    },
+    {
+      "id": "2f72655f-06d8-4ef0-963b-a58902cce98c",
+      "title": "1 乘法的初步认识",
+      "path": "第二单元  表内乘法（一） / 1 乘法的初步认识"
+    },
+    {
+      "id": "11b51e38-1edf-4bc0-a3e2-584e93d8316d",
+      "title": "2 2~5的乘法口诀",
+      "path": "第二单元  表内乘法（一） / 2 2~5的乘法口诀"
+    },
+    {
+      "id": "43905e9e-fb19-4ebb-8dcc-b6062b1ec56b",
+      "title": "第三单元  调查与分类",
+      "path": "第三单元  调查与分类"
+    },
+    {
+      "id": "da9fa592-23b4-47a7-845e-74d72e5244ad",
+      "title": "1 6的乘法口口诀",
+      "path": "第四单元  表内乘法（二） / 1 6的乘法口口诀"
+    },
+    {
+      "id": "c344d74a-8418-4015-98ab-c14d59b0b9e7",
+      "title": "2 7的乘法口口诀",
+      "path": "第四单元  表内乘法（二） / 2 7的乘法口口诀"
+    },
+    {
+      "id": "87e6eae7-a939-4192-96f7-5c3d4a175296",
+      "title": "3 8的乘法口口诀",
+      "path": "第四单元  表内乘法（二） / 3 8的乘法口口诀"
+    },
+    {
+      "id": "929a198a-5fcb-4cc1-8227-a13a114175ab",
+      "title": "4 9的乘法口口诀",
+      "path": "第四单元  表内乘法（二） / 4 9的乘法口口诀"
+    },
+    {
+      "id": "056877d2-2734-444d-b449-39bd1b4995bb",
+      "title": "1 除法的初步认识",
+      "path": "第五单元  表内除法 / 1 除法的初步认识"
+    },
+    {
+      "id": "cf1eca51-80b3-4d90-a05d-920b1c9c2555",
+      "title": "2 用乘法口诀求商",
+      "path": "第五单元  表内除法 / 2 用乘法口诀求商"
+    },
+    {
+      "id": "63412383-f5cd-4f83-ac6b-5784b982b1e2",
+      "title": "3 混合运算",
+      "path": "第五单元  表内除法 / 3 混合运算"
+    },
+    {
+      "id": "7ec9e95e-9258-4366-a16e-86787f543f99",
+      "title": "1 倍的认识",
+      "path": "第六单元  倍的认识 / 1 倍的认识"
+    },
+    {
+      "id": "3b9a55e8-09e2-47e7-a50b-ecd40c6214ac",
+      "title": "2 解决问题",
+      "path": "第六单元  倍的认识 / 2 解决问题"
+    },
+    {
+      "id": "2dc58845-c970-40e7-92c8-139883f3a2d1",
+      "title": "数学连环画",
+      "path": "数学连环画"
+    },
+    {
+      "id": "f43aa5c1-6195-45af-9dfb-8316c93e4221",
+      "title": "1 有趣的数",
+      "path": "第七单元  数学百花园 / 1 有趣的数"
+    },
+    {
+      "id": "36745226-5b15-4df1-b799-dcd68e40ec38",
+      "title": "2 九九消寒图",
+      "path": "第七单元  数学百花园 / 2 九九消寒图"
+    },
+    {
+      "id": "8bd9e107-42a4-4dca-bbae-8a26b28d396d",
+      "title": "第八单元  总复习",
+      "path": "第八单元  总复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e5e93987-166a-426d-987a-e42ccf8d98fa.json"
+}

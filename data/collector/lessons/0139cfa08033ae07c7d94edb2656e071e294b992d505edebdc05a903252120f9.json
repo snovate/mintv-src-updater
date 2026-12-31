@@ -1,0 +1,90 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6179f2e0-dcf1-021a-23da-24f468ea9e5b",
+      "title": "第4课 管理好自己的情绪",
+      "unit": "第一单元 健康生活理念 / 第4课 管理好自己的情绪",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6179f2e0-dcf1-021a-23da-24f468ea9e5b.json",
+      "publishedAt": "2026-11-06T16:01:46.408+0800",
+      "chapterIds": [
+        "6d81aef2-0dd5-4b89-96a3-9d9957f90d76",
+        "adf56475-8857-43d1-947e-38714ef4ce19"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4252b501-d888-6d71-50fb-1d897db8d2bb",
+      "title": "第6课 意外受伤了怎么办",
+      "unit": "第三单元 技能行为养成 / 第6课 意外受伤了怎么办",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4252b501-d888-6d71-50fb-1d897db8d2bb.json",
+      "publishedAt": "2026-06-03T18:28:53.946+0800",
+      "chapterIds": [
+        "bfbc199d-f34e-4bd8-b088-02dc1a1ed3e9",
+        "b65e2789-effa-4dd9-b82b-f763c77234b2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ef7968d2-fe6a-4e43-9ae1-5da4ba6968b3",
+      "title": "第1课 健康从锻炼开始",
+      "path": "第一单元 健康生活理念 / 第1课 健康从锻炼开始"
+    },
+    {
+      "id": "59c89494-e493-48ce-b283-dbe2282e417c",
+      "title": "第2课 学会正确的坐、立、行姿势",
+      "path": "第一单元 健康生活理念 / 第2课 学会正确的坐、立、行姿势"
+    },
+    {
+      "id": "2f5aa991-885c-4b64-8a71-82fefbcc9036",
+      "title": "第3课 为什么要接种疫苗",
+      "path": "第一单元 健康生活理念 / 第3课 为什么要接种疫苗"
+    },
+    {
+      "id": "adf56475-8857-43d1-947e-38714ef4ce19",
+      "title": "第4课 管理好自己的情绪",
+      "path": "第一单元 健康生活理念 / 第4课 管理好自己的情绪"
+    },
+    {
+      "id": "03707aac-afa5-47b7-bfcd-d881bfb0e462",
+      "title": "第5课 畅游人体运动系统",
+      "path": "第二单元 人体知识导航 / 第5课 畅游人体运动系统"
+    },
+    {
+      "id": "b65e2789-effa-4dd9-b82b-f763c77234b2",
+      "title": "第6课 意外受伤了怎么办",
+      "path": "第三单元 技能行为养成 / 第6课 意外受伤了怎么办"
+    },
+    {
+      "id": "c4dc08b4-0a03-4341-b0db-7291143a113c",
+      "title": "第7课 如何预防溺水",
+      "path": "第三单元 技能行为养成 / 第7课 如何预防溺水"
+    },
+    {
+      "id": "639d380b-c320-404f-99df-ce3d2467423a",
+      "title": "第8课 体验多样化的体育",
+      "path": "第四单元 感悟体育文化和精神 / 第8课 体验多样化的体育"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5167b110-9d97-429a-9fa5-ed5128ce1c77.json"
+}

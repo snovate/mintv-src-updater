@@ -1,0 +1,268 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "915b5194-8962-72c4-ac27-69f6c529d0ff",
+      "title": "聆听音乐 铁匠波尔卡",
+      "unit": "第二单元 我们爱劳动 / 聆听音乐 铁匠波尔卡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/915b5194-8962-72c4-ac27-69f6c529d0ff.json",
+      "publishedAt": "2026-06-03T18:29:12.570+0800",
+      "chapterIds": [
+        "3d92f783-562d-4bff-bacf-f6c0842bac06",
+        "4f821135-76cd-447e-a049-5b6219f43079"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1d7da97b-7477-b8f3-8c7f-57c6bf75580d",
+      "title": "聆听音乐 卖水",
+      "unit": "第三单元 我是小戏迷 / 聆听音乐 卖水",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1d7da97b-7477-b8f3-8c7f-57c6bf75580d.json",
+      "publishedAt": "2026-06-03T18:29:12.646+0800",
+      "chapterIds": [
+        "44c7a776-1ae5-4899-bc1d-123cda66aaf4",
+        "b44210b3-785a-4375-bda8-46511ee10e38"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cd146f14-ee90-4e7e-5578-ba1a96556c89",
+      "title": "聆听音乐 喂鸡",
+      "unit": "第三单元 我是小戏迷 / 聆听音乐 喂鸡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/cd146f14-ee90-4e7e-5578-ba1a96556c89.json",
+      "publishedAt": "2026-06-03T18:29:12.712+0800",
+      "chapterIds": [
+        "44c7a776-1ae5-4899-bc1d-123cda66aaf4",
+        "a5aa178c-f3f5-45c9-9e8b-572c21fe30d8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "387be39c-eb3c-6f34-3be1-41f3b88fff36",
+      "title": "演唱 卖报歌",
+      "unit": "第四单元 难忘的歌 / 演唱 卖报歌",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/387be39c-eb3c-6f34-3be1-41f3b88fff36.json",
+      "publishedAt": "2026-06-03T18:29:12.827+0800",
+      "chapterIds": [
+        "6ebcaa6f-1f07-4f0e-be6d-25d76a0ceb6f",
+        "c91c2eb5-3095-4b4e-9285-b28d2aad7be6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4854fc68-de72-c12e-e416-589d47d8c75a",
+      "title": "演唱 小拜年",
+      "unit": "第六单元 家乡的童谣 / 演唱 小拜年",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4854fc68-de72-c12e-e416-589d47d8c75a.json",
+      "publishedAt": "2026-06-03T18:29:12.930+0800",
+      "chapterIds": [
+        "152cf758-88db-4906-a205-fd6d9d7f03a6",
+        "860b9efb-1206-4075-ad1e-c5745562dcd5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "48fbf720-1900-4ec8-a1e7-43db2cf9e44d",
+      "title": "聆听音乐 动画片《大闹天宫》配乐",
+      "path": "第一单元 欢乐的动画城 / 聆听音乐 动画片《大闹天宫》配乐"
+    },
+    {
+      "id": "28832c7f-d545-4bd6-9fcc-25d6d3d46fa7",
+      "title": "演唱 大风车",
+      "path": "第一单元 欢乐的动画城 / 演唱 大风车"
+    },
+    {
+      "id": "45be6f65-002c-4648-8939-984d5e7960ea",
+      "title": "聆听音乐 动画片《牧笛》配",
+      "path": "第一单元 欢乐的动画城 / 聆听音乐 动画片《牧笛》配"
+    },
+    {
+      "id": "33e23c18-4110-4638-93c7-febe3f2cf979",
+      "title": "情境表演 葫芦兄弟",
+      "path": "第一单元 欢乐的动画城 / 情境表演 葫芦兄弟"
+    },
+    {
+      "id": "c745ef81-82bf-45d1-8050-3a3bd663d1f6",
+      "title": "聆听音乐 啊哈！黑猫警长",
+      "path": "第一单元 欢乐的动画城 / 聆听音乐 啊哈！黑猫警长"
+    },
+    {
+      "id": "85473565-8c8e-4827-af39-bcfe890fdd2e",
+      "title": "演唱 归园田居",
+      "path": "第二单元 我们爱劳动 / 演唱 归园田居"
+    },
+    {
+      "id": "e988bc6f-9341-4184-9a1d-c4e5ddc36598",
+      "title": "聆听音乐 抬工号子",
+      "path": "第二单元 我们爱劳动 / 聆听音乐 抬工号子"
+    },
+    {
+      "id": "4f821135-76cd-447e-a049-5b6219f43079",
+      "title": "聆听音乐 铁匠波尔卡",
+      "path": "第二单元 我们爱劳动 / 聆听音乐 铁匠波尔卡"
+    },
+    {
+      "id": "aab436a8-fbc7-40ff-beaa-b66cbed81132",
+      "title": "趣味唱游 摘果子",
+      "path": "第二单元 我们爱劳动 / 趣味唱游 摘果子"
+    },
+    {
+      "id": "0a5f09af-1a50-43a5-9b79-e2372da256f1",
+      "title": "演唱 大家来劳动",
+      "path": "第二单元 我们爱劳动 / 演唱 大家来劳动"
+    },
+    {
+      "id": "ba04dd0e-1e1e-485b-85d3-5b507447f08f",
+      "title": "趣味唱游 报灯名（片段）",
+      "path": "第三单元 我是小戏迷 / 趣味唱游 报灯名（片段）"
+    },
+    {
+      "id": "b44210b3-785a-4375-bda8-46511ee10e38",
+      "title": "聆听音乐 卖水",
+      "path": "第三单元 我是小戏迷 / 聆听音乐 卖水"
+    },
+    {
+      "id": "82b18b08-ae77-42b1-98bd-54423c4f8805",
+      "title": "聆听音乐 郿坞县在马上心神不定",
+      "path": "第三单元 我是小戏迷 / 聆听音乐 郿坞县在马上心神不定"
+    },
+    {
+      "id": "a5aa178c-f3f5-45c9-9e8b-572c21fe30d8",
+      "title": "聆听音乐 喂鸡",
+      "path": "第三单元 我是小戏迷 / 聆听音乐 喂鸡"
+    },
+    {
+      "id": "442ee5d5-402a-41c1-bde4-2ab81f027b64",
+      "title": "演唱 龙里格龙",
+      "path": "第三单元 我是小戏迷 / 演唱 龙里格龙"
+    },
+    {
+      "id": "b51ce20f-5f43-45e3-91f5-d551102891e5",
+      "title": "情境表演 穷人的孩子早当家",
+      "path": "第三单元 我是小戏迷 / 情境表演 穷人的孩子早当家"
+    },
+    {
+      "id": "c91c2eb5-3095-4b4e-9285-b28d2aad7be6",
+      "title": "演唱 卖报歌",
+      "path": "第四单元 难忘的歌 / 演唱 卖报歌"
+    },
+    {
+      "id": "7f3ee311-ce93-4912-8f7e-ac459037a120",
+      "title": "聆听音乐 共产儿童团歌变奏曲",
+      "path": "第四单元 难忘的歌 / 聆听音乐 共产儿童团歌变奏曲"
+    },
+    {
+      "id": "7f75f8a7-5332-4a29-9b02-055d0847b336",
+      "title": "趣味唱游 只怕不抵抗",
+      "path": "第四单元 难忘的歌 / 趣味唱游 只怕不抵抗"
+    },
+    {
+      "id": "7306e2d5-fbe5-42b9-bdf2-c796d3de29e4",
+      "title": "聆听音乐 解放区的天",
+      "path": "第四单元 难忘的歌 / 聆听音乐 解放区的天"
+    },
+    {
+      "id": "0c20dc4c-dd3a-478f-8f0d-8fa1dc1691ae",
+      "title": "演唱 爷爷为我打月饼",
+      "path": "第四单元 难忘的歌 / 演唱 爷爷为我打月饼"
+    },
+    {
+      "id": "ce8dba9e-ff9a-46e2-855b-96eaa28f0e47",
+      "title": "演唱 过新年",
+      "path": "第五单元 闹新年 / 演唱 过新年"
+    },
+    {
+      "id": "1630d9be-f783-40cb-8643-2b2327975578",
+      "title": "聆听音乐 步步高",
+      "path": "第五单元 闹新年 / 聆听音乐 步步高"
+    },
+    {
+      "id": "3185f9d1-c86a-4e7c-8793-f21c459b1608",
+      "title": "趣味唱游 新年",
+      "path": "第五单元 闹新年 / 趣味唱游 新年"
+    },
+    {
+      "id": "53f0fce7-d0d3-4455-b08e-27d67c2f692b",
+      "title": "聆听音乐 新春乐",
+      "path": "第五单元 闹新年 / 聆听音乐 新春乐"
+    },
+    {
+      "id": "ba124671-1b7e-4cb7-ac23-81079dae6466",
+      "title": "情境表演 新年音乐会",
+      "path": "第五单元 闹新年 / 情境表演 新年音乐会"
+    },
+    {
+      "id": "860b9efb-1206-4075-ad1e-c5745562dcd5",
+      "title": "演唱 小拜年",
+      "path": "第六单元 家乡的童谣 / 演唱 小拜年"
+    },
+    {
+      "id": "a9911eee-85d4-47e0-803d-b8ddf07c92a8",
+      "title": "趣味唱游 锣鼓歌",
+      "path": "第六单元 家乡的童谣 / 趣味唱游 锣鼓歌"
+    },
+    {
+      "id": "c22d8d00-3472-4114-a8aa-d623e35aa9cd",
+      "title": "聆听音乐 卖杂货",
+      "path": "第六单元 家乡的童谣 / 聆听音乐 卖杂货"
+    },
+    {
+      "id": "905683c4-ec16-4430-8f96-d17d82ee38ac",
+      "title": "演唱 凤阳花鼓",
+      "path": "第六单元 家乡的童谣 / 演唱 凤阳花鼓"
+    },
+    {
+      "id": "2c421de3-06d7-4042-8cf6-d5c2e7789a5b",
+      "title": "演唱 箫",
+      "path": "第六单元 家乡的童谣 / 演唱 箫"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/2fb9630b-33f5-4526-9580-9b6a7040c973.json"
+}
