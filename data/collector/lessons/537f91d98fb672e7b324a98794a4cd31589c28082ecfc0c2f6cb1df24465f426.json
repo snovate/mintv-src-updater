@@ -1,0 +1,168 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6f1a6d5b-b8a8-3aa4-75da-f0232f1e3cb3",
+      "title": "第3课　美丽的纹样",
+      "unit": "第3课　美丽的纹样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6f1a6d5b-b8a8-3aa4-75da-f0232f1e3cb3.json",
+      "publishedAt": "2026-01-21T22:21:08.631+0800",
+      "chapterIds": [
+        "db512782-1d5c-32de-865b-92eda327093a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "294440ec-0df7-a994-a9d0-533fe2239e0f",
+      "title": "第10课　彩墨脸谱",
+      "unit": "第10课　彩墨脸谱",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/294440ec-0df7-a994-a9d0-533fe2239e0f.json",
+      "publishedAt": "2026-01-21T22:21:24.250+0800",
+      "chapterIds": [
+        "c620af83-6f76-3c9f-91b3-fa2cb887789b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2bbeccec-1cdf-3733-e356-f0f08bb4bd0c",
+      "title": "第19课　爱护家园",
+      "unit": "第19课　爱护家园",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2bbeccec-1cdf-3733-e356-f0f08bb4bd0c.json",
+      "publishedAt": "2026-01-21T22:21:51.526+0800",
+      "chapterIds": [
+        "abd9f9f5-c1df-37b3-a1d9-ac6ca08ce416"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "a5d97b15-d740-38aa-93ea-df962bf21e28",
+      "title": "第1课　色彩的对比",
+      "path": "第1课　色彩的对比"
+    },
+    {
+      "id": "634ce0f2-f3ed-3de2-bd5a-400b79235651",
+      "title": "第2课　色彩的和谐",
+      "path": "第2课　色彩的和谐"
+    },
+    {
+      "id": "db512782-1d5c-32de-865b-92eda327093a",
+      "title": "第3课　美丽的纹样",
+      "path": "第3课　美丽的纹样"
+    },
+    {
+      "id": "085bc82c-06c2-3c10-a2e7-b38a31903654",
+      "title": "第4课　趣味文字",
+      "path": "第4课　趣味文字"
+    },
+    {
+      "id": "f5d888ae-61cc-36ae-9630-3b7ad12a5a68",
+      "title": "第5课　画龙点睛",
+      "path": "第5课　画龙点睛"
+    },
+    {
+      "id": "c9a7ec5f-fcdf-3036-8635-7e5f04f5a195",
+      "title": "第6课　快乐刮画",
+      "path": "第6课　快乐刮画"
+    },
+    {
+      "id": "86265eed-e034-3c39-8b99-52391c230004",
+      "title": "第7课　无笔画",
+      "path": "第7课　无笔画"
+    },
+    {
+      "id": "3be1f584-43aa-310f-a611-13040d15624c",
+      "title": "第8课　鸟语花香",
+      "path": "第8课　鸟语花香"
+    },
+    {
+      "id": "0de3794d-a127-32b5-a46f-0990c7c8da31",
+      "title": "第9课　诗情画意",
+      "path": "第9课　诗情画意"
+    },
+    {
+      "id": "c620af83-6f76-3c9f-91b3-fa2cb887789b",
+      "title": "第10课　彩墨脸谱",
+      "path": "第10课　彩墨脸谱"
+    },
+    {
+      "id": "1a6f1e7f-5341-3afa-bf80-410a72c10443",
+      "title": "第11课　陶泥的世界",
+      "path": "第11课　陶泥的世界"
+    },
+    {
+      "id": "362c221b-fce5-3162-8e3e-7378512340bf",
+      "title": "第12课　元宵节里挂彩灯",
+      "path": "第12课　元宵节里挂彩灯"
+    },
+    {
+      "id": "01a3d386-d455-32c7-b45f-f57c571adcb3",
+      "title": "第13课　太空新居",
+      "path": "第13课　太空新居"
+    },
+    {
+      "id": "c4575a88-86fe-38f2-9fed-a9f9a8b1f69b",
+      "title": "第14课　会跳的玩具",
+      "path": "第14课　会跳的玩具"
+    },
+    {
+      "id": "d924bb76-6ea0-3d36-bb00-26cfd459fdf4",
+      "title": "第15课　神奇的装饰柱",
+      "path": "第15课　神奇的装饰柱"
+    },
+    {
+      "id": "4ec6268e-78dd-373d-8fc6-a76524aac1da",
+      "title": "第16课　电脑美术──“反色”效果",
+      "path": "第16课　电脑美术──“反色”效果"
+    },
+    {
+      "id": "07cf691a-de0f-3de2-908f-6722f94a7ada",
+      "title": "第17课　电脑动画",
+      "path": "第17课　电脑动画"
+    },
+    {
+      "id": "b0a889e0-b54c-338c-841f-b34e25311beb",
+      "title": "第18课　美术学习记录袋",
+      "path": "第18课　美术学习记录袋"
+    },
+    {
+      "id": "abd9f9f5-c1df-37b3-a1d9-ac6ca08ce416",
+      "title": "第19课　爱护家园",
+      "path": "第19课　爱护家园"
+    },
+    {
+      "id": "51794d5c-c034-330b-92bc-df87f5eae3e5",
+      "title": "第20课　珍爱国宝──古代陶瓷艺术",
+      "path": "第20课　珍爱国宝──古代陶瓷艺术"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/0a35579c-6ddb-f15d-fbeb-002c535a7954.json"
+}

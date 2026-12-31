@@ -1,0 +1,403 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "dc986227-978d-0ebe-414e-ed32252f39ff",
+      "title": "专题一 认识我们的星球",
+      "unit": "单元一 认识地球探宇宙 / 专题一 认识我们的星球",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/dc986227-978d-0ebe-414e-ed32252f39ff.json",
+      "publishedAt": "2026-01-21T23:41:31.658+0800",
+      "chapterIds": [
+        "7266119a-2d5a-4b29-bbe3-3cbce38a2eb1",
+        "a368fdd5-155d-41e0-99bb-7432abf9b177"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4d3e0409-0a5a-f19f-9dda-0d8e8baad4eb",
+      "title": "专题二 宇宙中的地球",
+      "unit": "单元一 认识地球探宇宙 / 专题二 宇宙中的地球",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4d3e0409-0a5a-f19f-9dda-0d8e8baad4eb.json",
+      "publishedAt": "2026-01-21T23:42:38.740+0800",
+      "chapterIds": [
+        "7266119a-2d5a-4b29-bbe3-3cbce38a2eb1",
+        "b23018b9-4c9f-4354-b7e7-6963c55f6ad2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d869e9c9-d823-533a-994f-c1e584dfa120",
+      "title": "专题三 太空探索",
+      "unit": "单元一 认识地球探宇宙 / 专题三 太空探索",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d869e9c9-d823-533a-994f-c1e584dfa120.json",
+      "publishedAt": "2026-03-25T10:02:21.999+0800",
+      "chapterIds": [
+        "7266119a-2d5a-4b29-bbe3-3cbce38a2eb1",
+        "fa59b8d0-a9f3-4d22-9439-94fd8bdd1483"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "08478775-1bc4-21cb-510a-cc4b0b968545",
+      "title": "专题一 地球仪",
+      "unit": "单元二 地球运动永不息 / 专题一 地球仪",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/08478775-1bc4-21cb-510a-cc4b0b968545.json",
+      "publishedAt": "2026-03-25T11:29:40.141+0800",
+      "chapterIds": [
+        "89626a85-62de-433b-8a19-294a07341668",
+        "5de08f13-9cda-4780-b17a-c738cf881812"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3c8affe7-9bbc-c93c-d61f-02d87bbffe6c",
+      "title": "专题二 地球自转",
+      "unit": "单元二 地球运动永不息 / 专题二 地球自转",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3c8affe7-9bbc-c93c-d61f-02d87bbffe6c.json",
+      "publishedAt": "2026-03-25T11:26:38.402+0800",
+      "chapterIds": [
+        "89626a85-62de-433b-8a19-294a07341668",
+        "f37b1177-d6ef-482c-bb08-9b09fbb20534"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6c0e8fb2-cd9a-ad55-a1ce-a2272e1f7320",
+      "title": "专题三 地球公转",
+      "unit": "单元二 地球运动永不息 / 专题三 地球公转",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6c0e8fb2-cd9a-ad55-a1ce-a2272e1f7320.json",
+      "publishedAt": "2026-03-25T11:29:40.147+0800",
+      "chapterIds": [
+        "89626a85-62de-433b-8a19-294a07341668",
+        "936b48d6-c320-4e51-aa8a-9434d7eaf42b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "91c91538-db80-946d-80fc-5fee2815c554",
+      "title": "专题一 海陆分布",
+      "unit": "单元三 海陆分布蕴变迁 / 专题一 海陆分布",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/91c91538-db80-946d-80fc-5fee2815c554.json",
+      "publishedAt": "2026-03-25T11:33:11.806+0800",
+      "chapterIds": [
+        "93c7be9f-c31f-4a35-a138-49363ee85d01",
+        "7237a977-ae1c-4aa4-ac54-216295adffcb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "85a5e4c6-79e7-e69a-ba85-826f30138d61",
+      "title": "专题二 海陆地形",
+      "unit": "单元三 海陆分布蕴变迁 / 专题二 海陆地形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/85a5e4c6-79e7-e69a-ba85-826f30138d61.json",
+      "publishedAt": "2026-03-25T11:36:43.409+0800",
+      "chapterIds": [
+        "93c7be9f-c31f-4a35-a138-49363ee85d01",
+        "851e3e79-791f-42a5-a5d3-ab82f0cadf8c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "526755d3-4cd1-5d59-f949-e6c1a419dea7",
+      "title": "专题三 海陆变迁",
+      "unit": "单元三 海陆分布蕴变迁 / 专题三 海陆变迁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/526755d3-4cd1-5d59-f949-e6c1a419dea7.json",
+      "publishedAt": "2026-03-25T11:33:11.797+0800",
+      "chapterIds": [
+        "93c7be9f-c31f-4a35-a138-49363ee85d01",
+        "424090de-774d-48d6-84bf-6fd909794c0b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0479b266-bc23-e83d-1c44-e78edb71a3e9",
+      "title": "专题一 多变的天气",
+      "unit": "单元四 气象万千多绚丽 / 专题一 多变的天气",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0479b266-bc23-e83d-1c44-e78edb71a3e9.json",
+      "publishedAt": "2026-03-25T11:36:43.421+0800",
+      "chapterIds": [
+        "1c71c5da-ec0e-41ec-b2e7-e158d502cd96",
+        "6226b32d-71c5-437d-be28-3c5a829cda8f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1c36a1a6-6000-a290-dbb6-bc384dfc749b",
+      "title": "专题二 气温与降水",
+      "unit": "单元四 气象万千多绚丽 / 专题二 气温与降水",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1c36a1a6-6000-a290-dbb6-bc384dfc749b.json",
+      "publishedAt": "2026-03-25T11:33:11.803+0800",
+      "chapterIds": [
+        "1c71c5da-ec0e-41ec-b2e7-e158d502cd96",
+        "5fcdc06a-7425-400c-a310-9a71e3b6980c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e95704c2-6cfe-1453-e202-7a52a8d86bd6",
+      "title": "专题三 多样的气候",
+      "unit": "单元四 气象万千多绚丽 / 专题三 多样的气候",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e95704c2-6cfe-1453-e202-7a52a8d86bd6.json",
+      "publishedAt": "2026-03-25T11:29:40.127+0800",
+      "chapterIds": [
+        "1c71c5da-ec0e-41ec-b2e7-e158d502cd96",
+        "64a6763b-7762-4e26-9a20-ad21c3376f00"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "63f6a5ab-868b-6c36-e91c-0ff22cc87b95",
+      "title": "专题一 人口与聚落",
+      "unit": "单元五 多元文化共发展 / 专题一 人口与聚落",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/63f6a5ab-868b-6c36-e91c-0ff22cc87b95.json",
+      "publishedAt": "2026-04-21T16:31:15.516+0800",
+      "chapterIds": [
+        "2477be14-a7be-4596-985b-3077616e05c1",
+        "d0ec7032-8bab-472c-94ea-3c3920af8d24"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "344ca415-39a8-9b14-2d7b-2e625a78e8fd",
+      "title": "专题三 发展与合作",
+      "unit": "单元五 多元文化共发展 / 专题三 发展与合作",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/344ca415-39a8-9b14-2d7b-2e625a78e8fd.json",
+      "publishedAt": "2026-03-25T11:24:37.831+0800",
+      "chapterIds": [
+        "2477be14-a7be-4596-985b-3077616e05c1",
+        "116b1949-8d36-4761-9e86-67fc2d03df54"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a9d53b42-8085-a5f8-aecd-c4c8c13de92c",
+      "title": "举办“中国太空探索”科技节",
+      "unit": "跨学科主题学习 / 举办“中国太空探索”科技节",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a9d53b42-8085-a5f8-aecd-c4c8c13de92c.json",
+      "publishedAt": "2026-03-25T12:10:34.696+0800",
+      "chapterIds": [
+        "8372bdac-8bea-4339-aa2b-12f5036262b9",
+        "1a7c416e-b55e-461c-a498-a00a56a0c772"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "a368fdd5-155d-41e0-99bb-7432abf9b177",
+      "title": "专题一 认识我们的星球",
+      "path": "单元一 认识地球探宇宙 / 专题一 认识我们的星球"
+    },
+    {
+      "id": "b23018b9-4c9f-4354-b7e7-6963c55f6ad2",
+      "title": "专题二 宇宙中的地球",
+      "path": "单元一 认识地球探宇宙 / 专题二 宇宙中的地球"
+    },
+    {
+      "id": "fa59b8d0-a9f3-4d22-9439-94fd8bdd1483",
+      "title": "专题三 太空探索",
+      "path": "单元一 认识地球探宇宙 / 专题三 太空探索"
+    },
+    {
+      "id": "5de08f13-9cda-4780-b17a-c738cf881812",
+      "title": "专题一 地球仪",
+      "path": "单元二 地球运动永不息 / 专题一 地球仪"
+    },
+    {
+      "id": "f37b1177-d6ef-482c-bb08-9b09fbb20534",
+      "title": "专题二 地球自转",
+      "path": "单元二 地球运动永不息 / 专题二 地球自转"
+    },
+    {
+      "id": "936b48d6-c320-4e51-aa8a-9434d7eaf42b",
+      "title": "专题三 地球公转",
+      "path": "单元二 地球运动永不息 / 专题三 地球公转"
+    },
+    {
+      "id": "7237a977-ae1c-4aa4-ac54-216295adffcb",
+      "title": "专题一 海陆分布",
+      "path": "单元三 海陆分布蕴变迁 / 专题一 海陆分布"
+    },
+    {
+      "id": "851e3e79-791f-42a5-a5d3-ab82f0cadf8c",
+      "title": "专题二 海陆地形",
+      "path": "单元三 海陆分布蕴变迁 / 专题二 海陆地形"
+    },
+    {
+      "id": "424090de-774d-48d6-84bf-6fd909794c0b",
+      "title": "专题三 海陆变迁",
+      "path": "单元三 海陆分布蕴变迁 / 专题三 海陆变迁"
+    },
+    {
+      "id": "6226b32d-71c5-437d-be28-3c5a829cda8f",
+      "title": "专题一 多变的天气",
+      "path": "单元四 气象万千多绚丽 / 专题一 多变的天气"
+    },
+    {
+      "id": "5fcdc06a-7425-400c-a310-9a71e3b6980c",
+      "title": "专题二 气温与降水",
+      "path": "单元四 气象万千多绚丽 / 专题二 气温与降水"
+    },
+    {
+      "id": "64a6763b-7762-4e26-9a20-ad21c3376f00",
+      "title": "专题三 多样的气候",
+      "path": "单元四 气象万千多绚丽 / 专题三 多样的气候"
+    },
+    {
+      "id": "d0ec7032-8bab-472c-94ea-3c3920af8d24",
+      "title": "专题一 人口与聚落",
+      "path": "单元五 多元文化共发展 / 专题一 人口与聚落"
+    },
+    {
+      "id": "baf1839e-fe3f-4a3a-a9f0-b1b6e5b19850",
+      "title": "专题二 多元的文化",
+      "path": "单元五 多元文化共发展 / 专题二 多元的文化"
+    },
+    {
+      "id": "116b1949-8d36-4761-9e86-67fc2d03df54",
+      "title": "专题三 发展与合作",
+      "path": "单元五 多元文化共发展 / 专题三 发展与合作"
+    },
+    {
+      "id": "1a7c416e-b55e-461c-a498-a00a56a0c772",
+      "title": "举办“中国太空探索”科技节",
+      "path": "跨学科主题学习 / 举办“中国太空探索”科技节"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/35c77b6a-fde0-4d57-88ed-9edf6d65532c.json"
+}

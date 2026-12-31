@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-31T01:31:07.992288+00:00",
+  "generatedAt": "2026-12-31T10:06:54.239327+00:00",
   "eligible": 2832,
   "selected": 32,
-  "completedThisRun": 32,
-  "remaining": 2736,
-  "errors": [],
+  "completedThisRun": 31,
+  "remaining": 2705,
+  "errors": [
+    {
+      "course": "smartedu:0bdb3a30-da3f-4571-9496-bb4010ba220b",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "scope": "Official national textbook references; not playable video count"
 }

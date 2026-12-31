@@ -1,0 +1,120 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "d7db3d53-590b-9f9a-565f-bac10a8a6fbb",
+      "title": "2   水能溶解哪些物质",
+      "unit": "第一单元  溶解 / 2   水能溶解哪些物质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d7db3d53-590b-9f9a-565f-bac10a8a6fbb.json",
+      "publishedAt": "2026-06-03T18:28:38.737+0800",
+      "chapterIds": [
+        "b79b70aa-345b-40d6-8703-197c53b836d8",
+        "a5283806-7ccd-4ff6-8b7f-0074314da97c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "805df722-7c97-6057-135f-edb92260894b",
+      "title": "2   形状变了",
+      "unit": "第四单元  力和形变 / 2   形状变了",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/805df722-7c97-6057-135f-edb92260894b.json",
+      "publishedAt": "2026-06-03T18:28:38.845+0800",
+      "chapterIds": [
+        "c8c7da85-a40c-429c-a83a-abbabfc5424b",
+        "bc806431-5fc5-400d-a8a7-d9c761dff779"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "694f1de0-e092-422d-b2ca-db572dbde64d",
+      "title": "体验单元  分类与打包",
+      "path": "体验单元  分类与打包"
+    },
+    {
+      "id": "96d220d7-006f-4306-9895-4d78a1536a7e",
+      "title": "1   把盐藏起来",
+      "path": "第一单元  溶解 / 1   把盐藏起来"
+    },
+    {
+      "id": "a5283806-7ccd-4ff6-8b7f-0074314da97c",
+      "title": "2   水能溶解哪些物质",
+      "path": "第一单元  溶解 / 2   水能溶解哪些物质"
+    },
+    {
+      "id": "48de3b59-b16c-45e9-8442-cf573e6c635c",
+      "title": "3   茶叶能溶解吗",
+      "path": "第一单元  溶解 / 3   茶叶能溶解吗"
+    },
+    {
+      "id": "82fd38e9-5fae-40c4-a401-73e7f721feae",
+      "title": "1   猫的生活",
+      "path": "第二单元  动物的生活 / 1   猫的生活"
+    },
+    {
+      "id": "69611cac-4939-455a-b9a5-c10c8d7d85b2",
+      "title": "2   参观动物园",
+      "path": "第二单元  动物的生活 / 2   参观动物园"
+    },
+    {
+      "id": "ea33f7e4-a892-4b0f-8319-5a6bb74e567c",
+      "title": "3   特岗动物招聘会",
+      "path": "第二单元  动物的生活 / 3   特岗动物招聘会"
+    },
+    {
+      "id": "4891c695-02c4-499c-af9b-a59051d54ab5",
+      "title": "1   下雨了",
+      "path": "第三单元  变幻的天气 / 1   下雨了"
+    },
+    {
+      "id": "4390ccb5-cf4c-4e28-80d5-f0ecf0d95c67",
+      "title": "2   天气与生活",
+      "path": "第三单元  变幻的天气 / 2   天气与生活"
+    },
+    {
+      "id": "a7c19868-2438-40cb-9fa4-3c904c9a618b",
+      "title": "3   天气与动植物",
+      "path": "第三单元  变幻的天气 / 3   天气与动植物"
+    },
+    {
+      "id": "0b43b7b0-3221-4f1c-b216-cd2c94f8d882",
+      "title": "1   推力和拉力",
+      "path": "第四单元  力和形变 / 1   推力和拉力"
+    },
+    {
+      "id": "bc806431-5fc5-400d-a8a7-d9c761dff779",
+      "title": "2   形状变了",
+      "path": "第四单元  力和形变 / 2   形状变了"
+    },
+    {
+      "id": "732731fc-631f-4112-9356-cc85ed7d13b8",
+      "title": "3   制作小弓箭",
+      "path": "第四单元  力和形变 / 3   制作小弓箭"
+    },
+    {
+      "id": "083656de-d37d-4960-ab22-7f032f21dbcf",
+      "title": "反思单元  李时珍与《本草纲目》",
+      "path": "反思单元  李时珍与《本草纲目》"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ae2feb94-c6f1-4b97-976a-72208944a7d5.json"
+}

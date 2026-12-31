@@ -1,0 +1,203 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "5295c2af-1312-67d2-b6bb-bdf88a1ac8cb",
+      "title": "1. 美化教室一角",
+      "unit": "1. 美化教室一角",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5295c2af-1312-67d2-b6bb-bdf88a1ac8cb.json",
+      "publishedAt": "2026-01-21T22:20:57.746+0800",
+      "chapterIds": [
+        "729b5091-c4b2-3ea1-be96-d9a04e9bcc37"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4252624e-75fb-d445-ff4b-c627aa260442",
+      "title": "4. 自制颜料",
+      "unit": "4. 自制颜料",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4252624e-75fb-d445-ff4b-c627aa260442.json",
+      "publishedAt": "2026-11-13T10:07:45.460+0800",
+      "chapterIds": [
+        "c2b39a12-222f-3d53-9a1b-0b642651baa1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d59c3208-35e3-19ff-b539-296a9c98aece",
+      "title": "13. 农家乐",
+      "unit": "13. 农家乐",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d59c3208-35e3-19ff-b539-296a9c98aece.json",
+      "publishedAt": "2026-11-13T10:19:47.166+0800",
+      "chapterIds": [
+        "f640892e-b853-3fa2-b725-53692a156159"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2755d35a-9fe2-58e0-f2dc-6a8eceef9f6b",
+      "title": "13. 农家乐",
+      "unit": "13. 农家乐",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2755d35a-9fe2-58e0-f2dc-6a8eceef9f6b.json",
+      "publishedAt": "2026-01-21T22:20:58.189+0800",
+      "chapterIds": [
+        "f640892e-b853-3fa2-b725-53692a156159"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7b08aff0-e708-1026-521b-4eca8078e59d",
+      "title": "14. 彩色的梦",
+      "unit": "14. 彩色的梦",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7b08aff0-e708-1026-521b-4eca8078e59d.json",
+      "publishedAt": "2026-11-13T10:23:47.731+0800",
+      "chapterIds": [
+        "53ad6e94-12d0-3521-b689-ba87471648fd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9fbc0650-03cf-7d1f-f4c0-951155978846",
+      "title": "14. 彩色的梦",
+      "unit": "14. 彩色的梦",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9fbc0650-03cf-7d1f-f4c0-951155978846.json",
+      "publishedAt": "2026-01-21T22:21:45.716+0800",
+      "chapterIds": [
+        "53ad6e94-12d0-3521-b689-ba87471648fd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "729b5091-c4b2-3ea1-be96-d9a04e9bcc37",
+      "title": "1. 美化教室一角",
+      "path": "1. 美化教室一角"
+    },
+    {
+      "id": "e5054028-05f2-318b-a33f-4c181ca414ba",
+      "title": "2. 生日快乐",
+      "path": "2. 生日快乐"
+    },
+    {
+      "id": "e6322525-ed84-3f15-b4c0-940de4e1483b",
+      "title": "3. 我们来下棋",
+      "path": "3. 我们来下棋"
+    },
+    {
+      "id": "c2b39a12-222f-3d53-9a1b-0b642651baa1",
+      "title": "4. 自制颜料",
+      "path": "4. 自制颜料"
+    },
+    {
+      "id": "7ad1d4fd-fcc4-3ec0-8a78-e7aeabe62d09",
+      "title": "5. 可爱的汽车",
+      "path": "5. 可爱的汽车"
+    },
+    {
+      "id": "b1e0b318-6e2a-3293-9c4a-2caeee94155f",
+      "title": "6. 风来了",
+      "path": "6. 风来了"
+    },
+    {
+      "id": "c58e2bd0-6849-36b9-be73-f70a2127d11f",
+      "title": "7. 玩偶大本营",
+      "path": "7. 玩偶大本营"
+    },
+    {
+      "id": "d900599d-5e31-3083-8ad5-fff2276e7dc5",
+      "title": "8. 彩墨游戏",
+      "path": "8. 彩墨游戏"
+    },
+    {
+      "id": "be97a70f-211f-30a7-897c-edf2eece6953",
+      "title": "9. 恐龙世界",
+      "path": "9. 恐龙世界"
+    },
+    {
+      "id": "d7df40be-00fc-33ec-99b7-51369b8651d5",
+      "title": "10. 拼泥板",
+      "path": "10. 拼泥板"
+    },
+    {
+      "id": "ea2d21ab-0056-34de-97c1-e922e43f9578",
+      "title": "11. 一路轻骑",
+      "path": "11. 一路轻骑"
+    },
+    {
+      "id": "2af4a1bd-6d58-3b59-8eb4-8abd26cb6387",
+      "title": "12. 端午节",
+      "path": "12. 端午节"
+    },
+    {
+      "id": "f640892e-b853-3fa2-b725-53692a156159",
+      "title": "13. 农家乐",
+      "path": "13. 农家乐"
+    },
+    {
+      "id": "53ad6e94-12d0-3521-b689-ba87471648fd",
+      "title": "14. 彩色的梦",
+      "path": "14. 彩色的梦"
+    },
+    {
+      "id": "71e89041-39f2-3258-8251-6b312d2a0921",
+      "title": "15. 色彩拼贴画",
+      "path": "15. 色彩拼贴画"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/035a4b33-b732-2fdb-498b-06d3409b7fad.json"
+}

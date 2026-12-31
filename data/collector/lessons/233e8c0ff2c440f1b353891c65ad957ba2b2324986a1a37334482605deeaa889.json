@@ -1,0 +1,398 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6463dfac-f23d-1e54-fcd9-4c559924a49d",
+      "title": "第1课 我爱电影",
+      "unit": "第一单元 光影绽放 / 第1课 我爱电影",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6463dfac-f23d-1e54-fcd9-4c559924a49d.json",
+      "publishedAt": "2026-01-21T23:42:30.104+0800",
+      "chapterIds": [
+        "0f285f7f-8084-43d1-8d66-dae888aacf43",
+        "3b336362-0d75-4f9b-bd30-c3c8fbd33205"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "37102b34-7aeb-9704-8464-cd7558280fb0",
+      "title": "第2课 电影的诞生",
+      "unit": "第一单元 光影绽放 / 第2课 电影的诞生",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/37102b34-7aeb-9704-8464-cd7558280fb0.json",
+      "publishedAt": "2026-01-21T23:42:57.484+0800",
+      "chapterIds": [
+        "0f285f7f-8084-43d1-8d66-dae888aacf43",
+        "4f956e62-6609-41eb-b81b-42c7b7228ac3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cb35bf45-c2a2-64bb-8ba6-07c23ef79801",
+      "title": "第3课 让图画动起来",
+      "unit": "第一单元 光影绽放 / 第3课 让图画动起来",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cb35bf45-c2a2-64bb-8ba6-07c23ef79801.json",
+      "publishedAt": "2026-01-21T23:41:43.142+0800",
+      "chapterIds": [
+        "0f285f7f-8084-43d1-8d66-dae888aacf43",
+        "990b6477-e978-48d1-8c85-3dc5dcdc8c7d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0999b0c3-4465-fb30-74ce-9cadd15d5a46",
+      "title": "第1课 运动镜头",
+      "unit": "第二单元 青春律动 / 第1课 运动镜头",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0999b0c3-4465-fb30-74ce-9cadd15d5a46.json",
+      "publishedAt": "2026-08-10T09:51:23.876+0800",
+      "chapterIds": [
+        "7f218344-14b5-487d-ab05-a555e6f0397e",
+        "d3c58df8-5468-43ac-aea9-af2ac290e892"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "621ac349-e87d-311f-43e7-66d310019a9a",
+      "title": "第2课 景别与构图",
+      "unit": "第二单元 青春律动 / 第2课 景别与构图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/621ac349-e87d-311f-43e7-66d310019a9a.json",
+      "publishedAt": "2026-08-10T10:12:46.630+0800",
+      "chapterIds": [
+        "7f218344-14b5-487d-ab05-a555e6f0397e",
+        "6974d59b-02e8-4990-a123-a66712667121"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fa29ed06-c269-a744-f469-9b83234213de",
+      "title": "第3课 镜头变速",
+      "unit": "第二单元 青春律动 / 第3课 镜头变速",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fa29ed06-c269-a744-f469-9b83234213de.json",
+      "publishedAt": "2026-08-10T10:02:42.281+0800",
+      "chapterIds": [
+        "7f218344-14b5-487d-ab05-a555e6f0397e",
+        "6f161b8f-adcb-4beb-8ceb-35c48330aafc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f10a4778-58c3-eff3-47df-bda30fcd68b6",
+      "title": "第1课 记录传统",
+      "unit": "第三单元 多彩节庆 / 第1课 记录传统",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f10a4778-58c3-eff3-47df-bda30fcd68b6.json",
+      "publishedAt": "2026-08-10T09:55:55.264+0800",
+      "chapterIds": [
+        "52969d9f-d273-4c18-b15c-4955cb82d58f",
+        "38770104-50d6-42c5-beed-b27b64296a25"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "06307a61-200e-669d-d366-4f19e787649a",
+      "title": "第2课 转播现场",
+      "unit": "第三单元 多彩节庆 / 第2课 转播现场",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/06307a61-200e-669d-d366-4f19e787649a.json",
+      "publishedAt": "2026-08-10T10:09:29.734+0800",
+      "chapterIds": [
+        "52969d9f-d273-4c18-b15c-4955cb82d58f",
+        "5eafe435-e66f-46c9-b58f-ed7da45fdf51"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f92f7b0f-247b-6577-5d4a-5873aa1e7261",
+      "title": "第3课 链接现代",
+      "unit": "第三单元 多彩节庆 / 第3课 链接现代",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f92f7b0f-247b-6577-5d4a-5873aa1e7261.json",
+      "publishedAt": "2026-08-10T10:07:13.823+0800",
+      "chapterIds": [
+        "52969d9f-d273-4c18-b15c-4955cb82d58f",
+        "9cb7ea96-664d-4eb0-874f-00cbd40aa678"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8c77a5c9-40c9-4bc6-3b98-182d37a7cbdd",
+      "title": "第1课 寻常人物",
+      "unit": "第四单元 烟火人间 / 第1课 寻常人物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8c77a5c9-40c9-4bc6-3b98-182d37a7cbdd.json",
+      "publishedAt": "2026-08-10T10:19:50.146+0800",
+      "chapterIds": [
+        "abc2a4f5-4ff2-4478-9851-38d97e00e0fe",
+        "d7673399-9e5b-49cf-ac3f-677bf31c1b5c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "61c6de28-ed36-b75d-c4bc-e4f1d7943780",
+      "title": "第2课 邻里关系",
+      "unit": "第四单元 烟火人间 / 第2课 邻里关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/61c6de28-ed36-b75d-c4bc-e4f1d7943780.json",
+      "publishedAt": "2026-08-10T10:16:18.412+0800",
+      "chapterIds": [
+        "abc2a4f5-4ff2-4478-9851-38d97e00e0fe",
+        "4c152015-bf25-4bdc-b5f9-e39cb4a1aad2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "24e330da-b449-5e4b-8a69-1140d663450d",
+      "title": "第3课 传承家风",
+      "unit": "第四单元 烟火人间 / 第3课 传承家风",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/24e330da-b449-5e4b-8a69-1140d663450d.json",
+      "publishedAt": "2026-08-10T10:09:29.747+0800",
+      "chapterIds": [
+        "abc2a4f5-4ff2-4478-9851-38d97e00e0fe",
+        "36f74b64-b91c-45ca-b2a8-5eecf3f725bb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a097258a-c52b-85ef-d2b4-b96de46f8151",
+      "title": "第1课 数字场景",
+      "unit": "第五单元 智造宇宙 / 第1课 数字场景",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a097258a-c52b-85ef-d2b4-b96de46f8151.json",
+      "publishedAt": "2026-08-10T10:28:55.693+0800",
+      "chapterIds": [
+        "537c0e73-004f-4890-be98-bc9801b37498",
+        "0a786f5f-113d-4f22-ac6c-af31e604754b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fb12875c-d83f-8401-97e4-959fad9defb8",
+      "title": "第2课 虚实交融",
+      "unit": "第五单元 智造宇宙 / 第2课 虚实交融",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fb12875c-d83f-8401-97e4-959fad9defb8.json",
+      "publishedAt": "2026-08-10T09:55:55.259+0800",
+      "chapterIds": [
+        "537c0e73-004f-4890-be98-bc9801b37498",
+        "cccc388f-2acb-4b8d-88c7-95895c52113a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4365ec17-85ba-5229-64ef-2a09f2e9c236",
+      "title": "第3课 展现苍穹",
+      "unit": "第五单元 智造宇宙 / 第3课 展现苍穹",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4365ec17-85ba-5229-64ef-2a09f2e9c236.json",
+      "publishedAt": "2026-08-10T09:51:23.885+0800",
+      "chapterIds": [
+        "537c0e73-004f-4890-be98-bc9801b37498",
+        "5121f8e8-7d70-4233-a9d8-7b9ab57969ec"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "3b336362-0d75-4f9b-bd30-c3c8fbd33205",
+      "title": "第1课 我爱电影",
+      "path": "第一单元 光影绽放 / 第1课 我爱电影"
+    },
+    {
+      "id": "4f956e62-6609-41eb-b81b-42c7b7228ac3",
+      "title": "第2课 电影的诞生",
+      "path": "第一单元 光影绽放 / 第2课 电影的诞生"
+    },
+    {
+      "id": "990b6477-e978-48d1-8c85-3dc5dcdc8c7d",
+      "title": "第3课 让图画动起来",
+      "path": "第一单元 光影绽放 / 第3课 让图画动起来"
+    },
+    {
+      "id": "d3c58df8-5468-43ac-aea9-af2ac290e892",
+      "title": "第1课 运动镜头",
+      "path": "第二单元 青春律动 / 第1课 运动镜头"
+    },
+    {
+      "id": "6974d59b-02e8-4990-a123-a66712667121",
+      "title": "第2课 景别与构图",
+      "path": "第二单元 青春律动 / 第2课 景别与构图"
+    },
+    {
+      "id": "6f161b8f-adcb-4beb-8ceb-35c48330aafc",
+      "title": "第3课 镜头变速",
+      "path": "第二单元 青春律动 / 第3课 镜头变速"
+    },
+    {
+      "id": "38770104-50d6-42c5-beed-b27b64296a25",
+      "title": "第1课 记录传统",
+      "path": "第三单元 多彩节庆 / 第1课 记录传统"
+    },
+    {
+      "id": "5eafe435-e66f-46c9-b58f-ed7da45fdf51",
+      "title": "第2课 转播现场",
+      "path": "第三单元 多彩节庆 / 第2课 转播现场"
+    },
+    {
+      "id": "9cb7ea96-664d-4eb0-874f-00cbd40aa678",
+      "title": "第3课 链接现代",
+      "path": "第三单元 多彩节庆 / 第3课 链接现代"
+    },
+    {
+      "id": "d7673399-9e5b-49cf-ac3f-677bf31c1b5c",
+      "title": "第1课 寻常人物",
+      "path": "第四单元 烟火人间 / 第1课 寻常人物"
+    },
+    {
+      "id": "4c152015-bf25-4bdc-b5f9-e39cb4a1aad2",
+      "title": "第2课 邻里关系",
+      "path": "第四单元 烟火人间 / 第2课 邻里关系"
+    },
+    {
+      "id": "36f74b64-b91c-45ca-b2a8-5eecf3f725bb",
+      "title": "第3课 传承家风",
+      "path": "第四单元 烟火人间 / 第3课 传承家风"
+    },
+    {
+      "id": "0a786f5f-113d-4f22-ac6c-af31e604754b",
+      "title": "第1课 数字场景",
+      "path": "第五单元 智造宇宙 / 第1课 数字场景"
+    },
+    {
+      "id": "cccc388f-2acb-4b8d-88c7-95895c52113a",
+      "title": "第2课 虚实交融",
+      "path": "第五单元 智造宇宙 / 第2课 虚实交融"
+    },
+    {
+      "id": "5121f8e8-7d70-4233-a9d8-7b9ab57969ec",
+      "title": "第3课 展现苍穹",
+      "path": "第五单元 智造宇宙 / 第3课 展现苍穹"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/71c73096-f419-43b8-872b-22a4d80405b5.json"
+}

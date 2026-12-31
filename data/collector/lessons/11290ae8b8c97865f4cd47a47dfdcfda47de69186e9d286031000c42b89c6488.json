@@ -1,0 +1,103 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "44061d89-4741-8f20-c6ef-28269d5f96cc",
+      "title": "第三单元 测量长度（一）",
+      "unit": "第三单元 测量长度（一）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/44061d89-4741-8f20-c6ef-28269d5f96cc.json",
+      "publishedAt": "2026-11-06T16:01:45.304+0800",
+      "chapterIds": [
+        "4f98b4f1-f744-412c-969a-f81976de7393"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "f6c683a6-a0c1-4756-9ab4-052630caf07b",
+      "title": "退位减法",
+      "path": "第一单元 100以内的退位减法 / 退位减法"
+    },
+    {
+      "id": "ec30f985-549a-4faa-af69-0cdc5ba5b7d2",
+      "title": "整理与复习",
+      "path": "第一单元 100以内的退位减法 / 整理与复习"
+    },
+    {
+      "id": "8c671205-f679-47bd-878f-2cf4957bf519",
+      "title": "乘法的初步认识",
+      "path": "第二单元 表内乘法 / 乘法的初步认识"
+    },
+    {
+      "id": "caebc6dd-c25b-4e65-bc66-ae3a078203ec",
+      "title": "1~5的乘法口诀",
+      "path": "第二单元 表内乘法 / 1~5的乘法口诀"
+    },
+    {
+      "id": "ec70e13f-559b-4479-8b9f-99881a46c2b2",
+      "title": "6~9的乘法口诀",
+      "path": "第二单元 表内乘法 / 6~9的乘法口诀"
+    },
+    {
+      "id": "9aa11d59-90e8-4eaf-9513-deb628a38bdb",
+      "title": "整理与复习",
+      "path": "第二单元 表内乘法 / 整理与复习"
+    },
+    {
+      "id": "4f98b4f1-f744-412c-969a-f81976de7393",
+      "title": "第三单元 测量长度（一）",
+      "path": "第三单元 测量长度（一）"
+    },
+    {
+      "id": "57ae6395-b7ed-4186-9c9b-68155a0ddb89",
+      "title": "综合与实践 身体上的“尺子”",
+      "path": "综合与实践 身体上的“尺子”"
+    },
+    {
+      "id": "c388665f-eb8a-4d3a-b7c6-b8ef501b1a90",
+      "title": "万以内数的认识（一）",
+      "path": "第四单元 万以内数的认识 / 万以内数的认识（一）"
+    },
+    {
+      "id": "63ad3ec5-5171-4f37-96bd-808f2731519c",
+      "title": "万以内数的认识（二）",
+      "path": "第四单元 万以内数的认识 / 万以内数的认识（二）"
+    },
+    {
+      "id": "9bbb8f22-2625-450c-9d22-a3a0647bd93c",
+      "title": "数的大小比较",
+      "path": "第四单元 万以内数的认识 / 数的大小比较"
+    },
+    {
+      "id": "abfb04b2-dff5-4537-b1d4-73bb24e63d9b",
+      "title": "较大数的估计",
+      "path": "第四单元 万以内数的认识 / 较大数的估计"
+    },
+    {
+      "id": "28eca98b-b3c1-4f2f-8026-a88b5173e580",
+      "title": "整理与复习",
+      "path": "第四单元 万以内数的认识 / 整理与复习"
+    },
+    {
+      "id": "b84ee1ac-ad1d-4ea8-a29a-78af37a575d5",
+      "title": "综合与实践 数学连环画",
+      "path": "综合与实践 数学连环画"
+    },
+    {
+      "id": "18366364-aa02-4487-9624-5e24bbfd10e5",
+      "title": "第五单元 总复习",
+      "path": "第五单元 总复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/8f399886-d528-42fa-8dcc-4e63663e7e23.json"
+}
