@@ -945,11 +945,81 @@ class EducationTests(unittest.TestCase):
                              side_effect=[ValueError("MP4 index absent from bounded sample"),
                                           {"width": 640, "height": 360,
                                            "codec_name": "h264"}]), \
+                patch.object(module, "probe_tail_index", side_effect=ValueError("range unsupported")), \
                 patch.object(module, "fetch", return_value=(b"complete mp4", "https://example.org/a.mp4", 8)):
             candidate = {"url": "https://example.org/a.mp4",
                          "allowFullFileProbe": True}
             with patch.object(module, "now", return_value=dt.datetime.now(dt.timezone.utc)):
                 result = module.probe(candidate)
+        self.assertEqual(result["verification"], "bounded-video-frame")
+        self.assertEqual(result["latencyMs"], 12)
+
+    def test_tail_index_probe_decodes_locally_and_removes_sample(self):
+        from unittest.mock import MagicMock
+        response, opener, paths = MagicMock(), MagicMock(), []
+        response.__enter__.return_value = response
+        response.status = 206
+        response.headers = {"Content-Range": "bytes 0-7/8"}
+        response.read1.side_effect = [b"ftypmoov", b""]
+        opener.open.return_value = response
+
+        def decode(body, filename):
+            self.assertIsNone(body)
+            paths.append(Path(filename))
+            self.assertEqual(Path(filename).read_bytes(), b"ftypmoov")
+            return {"width": 640, "height": 360}
+
+        with patch.object(module, "validate_url"), \
+                patch.object(module.urllib.request, "build_opener", return_value=opener), \
+                patch.object(module, "_decode_sample", side_effect=decode):
+            properties, _ = module.probe_tail_index("https://example.org/a.mp4", {}, b"ftyp")
+        self.assertEqual(properties["width"], 640)
+        self.assertFalse(paths[0].exists())
+        request = opener.open.call_args.args[0]
+        self.assertEqual(request.get_header("Range"), "bytes=-2097152")
+
+    def test_partial_fetch_does_not_wait_for_entire_range(self):
+        from unittest.mock import MagicMock
+        response, opener = MagicMock(), MagicMock()
+        response.__enter__.return_value = response
+        response.status = 206
+        response.headers = {}
+        response.read1.side_effect = [b"1234567890", b"second"]
+        opener.open.return_value = response
+        with patch.object(module, "validate_url"), \
+                patch.object(module.urllib.request, "build_opener", return_value=opener):
+            body, _, _ = module.fetch("https://example.org/video", limit=10,
+                                      partial=True, total_seconds=12)
+        self.assertEqual(body, b"1234567890")
+        self.assertEqual(response.read1.call_count, 1)
+
+    def test_tail_index_rejects_unbounded_or_invalid_range_before_read(self):
+        from unittest.mock import MagicMock
+        for status, value in ((200, ""), (206, "bytes 0-7/999999999"),
+                              (206, "bytes 1-7/8"), (206, "bytes 0-6/8")):
+            with self.subTest(status=status, value=value):
+                response, opener = MagicMock(), MagicMock()
+                response.__enter__.return_value = response
+                response.status = status
+                response.headers = {"Content-Range": value}
+                opener.open.return_value = response
+                with patch.object(module, "validate_url"), \
+                        patch.object(module.urllib.request, "build_opener", return_value=opener), \
+                        patch.object(module, "_decode_sample") as decode:
+                    with self.assertRaises(ValueError):
+                        module.probe_tail_index("https://example.org/a.mp4", {}, b"ftyp")
+                response.read1.assert_not_called()
+                decode.assert_not_called()
+
+    def test_tail_index_success_skips_full_file_download(self):
+        properties = {"width": 640, "height": 360, "codec_name": "h264"}
+        with patch.object(module, "video_sample", return_value=(b"\x00\x00\x00\x18ftypisom", 4)), \
+                patch.object(module, "decode_sample",
+                             side_effect=ValueError("MP4 index absent from bounded sample")), \
+                patch.object(module, "probe_tail_index", return_value=(properties, 8)), \
+                patch.object(module, "fetch") as fetch:
+            result = module.probe({"url": "https://example.org/a.mp4", "allowFullFileProbe": True})
+        fetch.assert_not_called()
         self.assertEqual(result["verification"], "bounded-video-frame")
         self.assertEqual(result["latencyMs"], 12)
 

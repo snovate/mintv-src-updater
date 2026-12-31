@@ -123,10 +123,11 @@ def fetch(url, limit=MAX_BYTES, headers=None, partial=False, total_seconds=None)
         else:
             # read1 avoids waiting to fill a large buffer on a slow stream.
             chunks, size = [], 0
-            while size <= limit:
+            maximum = limit if partial else limit + 1
+            while size < maximum:
                 if time.monotonic() - started >= total_seconds:
                     raise TimeoutError("Education full-file probe total download deadline exceeded")
-                chunk = response.read1(min(65536, limit + 1 - size))
+                chunk = response.read1(min(65536, maximum - size))
                 if time.monotonic() - started >= total_seconds:
                     raise TimeoutError("Education full-file probe total download deadline exceeded")
                 if not chunk:
@@ -142,7 +143,7 @@ def fetch(url, limit=MAX_BYTES, headers=None, partial=False, total_seconds=None)
 def video_sample(url, headers, depth=0):
     if depth > 3:
         raise ValueError("HLS nesting exceeds limit")
-    body, final, latency = fetch(url, 2 * 1024 * 1024, headers, True)
+    body, final, latency = fetch(url, 2 * 1024 * 1024, headers, True, total_seconds=12)
     if not body.lstrip().startswith(b"#EXTM3U"):
         return body, latency
     text = body.decode("utf-8-sig")
@@ -156,7 +157,8 @@ def video_sample(url, headers, depth=0):
     import re
     initialization = re.search(r'#EXT-X-MAP:[^\r\n]*URI="([^"]+)"', text)
     if initialization:
-        prefix, _, elapsed = fetch(urllib.parse.urljoin(final, initialization.group(1)), 262144, headers, True)
+        prefix, _, elapsed = fetch(urllib.parse.urljoin(final, initialization.group(1)),
+                                   262144, headers, True, total_seconds=8)
         body = prefix + body
         latency += elapsed
     return body, latency
@@ -169,6 +171,47 @@ def decode_sample(body, seekable=False):
             path.write_bytes(body)
             return _decode_sample(None, str(path))
     return _decode_sample(body)
+
+
+def probe_tail_index(url, headers, prefix):
+    """Decode a bounded local MP4 sample at original offsets; never fetch via ffmpeg."""
+    limit = 2 * 1024 * 1024
+    validate_url(url)
+    fields = {"User-Agent": "MinTV-Education/1.0", **headers, "Range": f"bytes=-{limit}"}
+    started = time.monotonic()
+    with urllib.request.build_opener(Redirect()).open(
+            urllib.request.Request(url, headers=fields), timeout=6) as response:
+        match = re.fullmatch(r"bytes (\d+)-(\d+)/(\d+)",
+                             response.headers.get("Content-Range", ""))
+        if response.status != 206 or not match:
+            raise ValueError("MP4 suffix range is unsupported")
+        start, end, total = map(int, match.groups())
+        if (not 0 < total <= 128 * 1024 * 1024 or end != total - 1
+                or start != max(0, total - limit)):
+            raise ValueError("MP4 suffix range exceeds bounded sample policy")
+        chunks, size = [], 0
+        while size < limit:
+            if time.monotonic() - started >= 12:
+                raise TimeoutError("MP4 suffix sample deadline exceeded")
+            chunk = response.read1(min(65536, limit - size))
+            if time.monotonic() - started >= 12:
+                raise TimeoutError("MP4 suffix sample deadline exceeded")
+            if not chunk:
+                break
+            chunks.append(chunk)
+            size += len(chunk)
+        tail = b"".join(chunks)
+        if len(tail) != end - start + 1 or len(tail) > limit:
+            raise ValueError("MP4 suffix response length mismatch")
+    elapsed = int((time.monotonic() - started) * 1000)
+    with tempfile.TemporaryDirectory(prefix="mintv-education-index-") as directory:
+        path = Path(directory) / "sample.mp4"
+        with path.open("wb") as stream:
+            stream.write(prefix[:total])
+            stream.seek(start)
+            stream.write(tail)
+            stream.truncate(total)
+        return _decode_sample(None, str(path)), elapsed
 
 
 def _decode_sample(body, input_name="pipe:0"):
@@ -216,11 +259,14 @@ def probe(candidate):
                 or not candidate.get("allowFullFileProbe")
                 or not url.lower().split("?", 1)[0].endswith(".mp4")):
             raise
-        full, _, elapsed = fetch(url, 128 * 1024 * 1024, headers, False,
-                                 total_seconds=20)
-        body = full
-        latency += elapsed
-        properties = decode_sample(body, seekable=True)
+        try:
+            properties, elapsed = probe_tail_index(url, headers, body)
+            latency += elapsed
+        except ValueError:
+            full, _, elapsed = fetch(url, 128 * 1024 * 1024, headers, False,
+                                     total_seconds=20)
+            latency += elapsed
+            properties = decode_sample(full, seekable=True)
     valid_until = now() + dt.timedelta(hours=12)
     if candidate.get("expiresAt"):
         valid_until = min(valid_until, dt.datetime.fromisoformat(candidate["expiresAt"].replace("Z", "+00:00")))
