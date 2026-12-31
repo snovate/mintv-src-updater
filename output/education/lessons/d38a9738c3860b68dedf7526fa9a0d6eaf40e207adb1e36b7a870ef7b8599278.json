@@ -1,0 +1,89 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "0fec70549d72407ca9fc587b2baaef70",
+      "title": "《同上一堂课·直播课堂》 20200211 高三物理知识点串讲 汤玉林（北京市第四中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/11/VIDEzoOaVjyRW225G0EXHzPj200211.shtml",
+      "publishedAt": "2020-02-11 23:47:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0fec70549d72407ca9fc587b2baaef70/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4600,
+          "checkedAt": "2026-12-31T18:39:19.069305+00:00",
+          "validUntil": "2027-01-01T06:39:19.069290+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0fec70549d72407ca9fc587b2baaef70"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2
+    },
+    {
+      "id": "4c886864f9754b32aac4b498bf6d5877",
+      "title": "《同上一堂课·直播课堂》 20200217 高三物理知识点串讲 汤玉林（北京市第四中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/17/VIDEXEn5fagixTvboNGoGot4200217.shtml",
+      "publishedAt": "2020-02-17 17:59:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4c886864f9754b32aac4b498bf6d5877/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3681,
+          "checkedAt": "2026-12-31T18:39:18.151050+00:00",
+          "validUntil": "2027-01-01T06:39:18.151035+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4c886864f9754b32aac4b498bf6d5877"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12
+    },
+    {
+      "id": "0f3fe602eee34291883ae747f77a2bab",
+      "title": "《同上一堂课·直播课堂》 20200221 高三物理知识点串讲 姜连国（北京市第八十中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/21/VIDEOBDCM9n6EdYbLSyQUe1Z200221.shtml",
+      "publishedAt": "2020-02-21 17:47:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/0f3fe602eee34291883ae747f77a2bab/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2783,
+          "checkedAt": "2026-12-31T18:39:17.253228+00:00",
+          "validUntil": "2027-01-01T06:39:17.253214+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "0f3fe602eee34291883ae747f77a2bab"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25
+    }
+  ]
+}
