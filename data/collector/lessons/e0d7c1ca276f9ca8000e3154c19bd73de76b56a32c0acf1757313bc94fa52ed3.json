@@ -1,0 +1,678 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c3332447-3980-1b90-d406-7b8bdd8eb4f4",
+      "title": "Unit 1 Family Lesson 1 Two families",
+      "unit": "Unit 1 Family / Lesson 1 Two families",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c3332447-3980-1b90-d406-7b8bdd8eb4f4.json",
+      "publishedAt": "2026-03-13T18:57:16.369+0800",
+      "chapterIds": [
+        "fd0d04b4-6dcc-44d5-8976-4ec2d7fc4ab2",
+        "1b7f1f78-27d0-4b91-b5e5-77f091636378"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b10abe82-9468-fa33-3e3b-dae5923fd99c",
+      "title": "Unit 1 Family Lesson 2 Max's family",
+      "unit": "Unit 1 Family / Lesson 2 Max's family",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b10abe82-9468-fa33-3e3b-dae5923fd99c.json",
+      "publishedAt": "2026-01-21T23:40:32.036+0800",
+      "chapterIds": [
+        "fd0d04b4-6dcc-44d5-8976-4ec2d7fc4ab2",
+        "06753c40-9319-4e70-88ce-0206e1ec1503"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "159f7ea2-2513-cf8d-0ee0-157d4cb2445c",
+      "title": "Unit 1 Family Lesson 3 Welcome, Xiaobei!",
+      "unit": "Unit 1 Family / Lesson 3 Welcome, Xiaobei!",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/159f7ea2-2513-cf8d-0ee0-157d4cb2445c.json",
+      "publishedAt": "2026-01-21T23:40:32.036+0800",
+      "chapterIds": [
+        "fd0d04b4-6dcc-44d5-8976-4ec2d7fc4ab2",
+        "75d078f2-0e08-463c-956f-c82b050147de"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6d44e3cf-8cfd-d919-c1b3-f6afb3970bfe",
+      "title": "STORY TIME",
+      "unit": "Unit 1 Family / STORY TIME",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6d44e3cf-8cfd-d919-c1b3-f6afb3970bfe.json",
+      "publishedAt": "2026-11-06T16:01:48.815+0800",
+      "chapterIds": [
+        "fd0d04b4-6dcc-44d5-8976-4ec2d7fc4ab2",
+        "ae991cfa-a650-4ff1-8dcf-a97f9ee991de"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6164b458-92c5-b1b9-8398-d1509360f800",
+      "title": "Lesson 1 Time for school",
+      "unit": "Unit 2 Going to school / Lesson 1 Time for school",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6164b458-92c5-b1b9-8398-d1509360f800.json",
+      "publishedAt": "2026-03-13T18:57:13.621+0800",
+      "chapterIds": [
+        "26b3e426-5268-4f60-a678-f859745a6a0b",
+        "31ec5eec-246d-451d-b6a4-eca915f0ecaa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c4c87f48-fa67-02da-a9fd-911af007c643",
+      "title": "Lesson 1 Ready for school",
+      "unit": "Unit 2 Going to school / Lesson 1 Time for school",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c4c87f48-fa67-02da-a9fd-911af007c643.json",
+      "publishedAt": "2026-01-21T22:21:50.414+0800",
+      "chapterIds": [
+        "26b3e426-5268-4f60-a678-f859745a6a0b",
+        "31ec5eec-246d-451d-b6a4-eca915f0ecaa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "35f7faf3-65c8-0f0c-c722-7838c3d8ab50",
+      "title": "Lesson 2 A beautiful school",
+      "unit": "Unit 2 Going to school / Lesson 2 A beautiful school",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/35f7faf3-65c8-0f0c-c722-7838c3d8ab50.json",
+      "publishedAt": "2026-01-28T15:19:46.597+0800",
+      "chapterIds": [
+        "26b3e426-5268-4f60-a678-f859745a6a0b",
+        "a05a5993-7bd6-478c-a36f-781ca5cb0626"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b2f2f9ef-6cb8-4a02-8c1e-8ea8d5009454",
+      "title": "Lesson 3 Time at school",
+      "unit": "Unit 2 Going to school / Lesson 3 Time at school",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b2f2f9ef-6cb8-4a02-8c1e-8ea8d5009454.json",
+      "publishedAt": "2026-01-28T15:19:47.040+0800",
+      "chapterIds": [
+        "26b3e426-5268-4f60-a678-f859745a6a0b",
+        "217eb5fc-f1ee-49da-9e7a-0872a5324682"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e2b292e5-8d70-2b8e-b945-91ccaf4b1627",
+      "title": "Lesson 1 I like Chinese",
+      "unit": "Unit 3 Learning / Lesson 1 I like Chinese",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e2b292e5-8d70-2b8e-b945-91ccaf4b1627.json",
+      "publishedAt": "2026-03-13T18:57:20.391+0800",
+      "chapterIds": [
+        "ab3180b1-e4de-4909-bb1e-80e1ae62d997",
+        "17243b4a-5bf5-469d-9282-2cf1a7f652ae"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "39adf316-29c0-e503-50a0-e2c2b8515f0d",
+      "title": "Lesson 1 I like Chinese",
+      "unit": "Unit 3 Learning / Lesson 1 I like Chinese",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/39adf316-29c0-e503-50a0-e2c2b8515f0d.json",
+      "publishedAt": "2026-01-21T22:21:33.824+0800",
+      "chapterIds": [
+        "ab3180b1-e4de-4909-bb1e-80e1ae62d997",
+        "17243b4a-5bf5-469d-9282-2cf1a7f652ae"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d0215c89-9e58-abad-dee6-ea22d3412a20",
+      "title": "Lesson 2 It's not hard",
+      "unit": "Unit 3 Learning / Lesson 2 It's not hard",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d0215c89-9e58-abad-dee6-ea22d3412a20.json",
+      "publishedAt": "2026-01-21T23:40:32.188+0800",
+      "chapterIds": [
+        "ab3180b1-e4de-4909-bb1e-80e1ae62d997",
+        "43a298df-bf7f-4652-9333-0ee1ea7d9f0d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "648f5f53-6f42-4a35-7637-839f38920bfc",
+      "title": "Lesson 3 Let's do it",
+      "unit": "Unit 3 Learning / Lesson 3 Let's do it",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/648f5f53-6f42-4a35-7637-839f38920bfc.json",
+      "publishedAt": "2026-01-21T23:40:32.192+0800",
+      "chapterIds": [
+        "ab3180b1-e4de-4909-bb1e-80e1ae62d997",
+        "e226e404-c53a-4822-983c-7ad7338d3b8c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "290796f7-cc88-19e9-d871-7802bef36001",
+      "title": "STORY TIME",
+      "unit": "Unit 3 Learning / STORY TIME",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/290796f7-cc88-19e9-d871-7802bef36001.json",
+      "publishedAt": "2026-11-06T16:01:49.033+0800",
+      "chapterIds": [
+        "ab3180b1-e4de-4909-bb1e-80e1ae62d997",
+        "cff1ed40-a828-4382-a012-f1f6c447108e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dc0d47b2-ef5d-a2d9-96b9-e0fb225e3d81",
+      "title": "Lesson 1 Meeting new friends",
+      "unit": "Unit 4 Friends / Lesson 1 Meeting new friends",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/dc0d47b2-ef5d-a2d9-96b9-e0fb225e3d81.json",
+      "publishedAt": "2026-03-13T18:57:19.188+0800",
+      "chapterIds": [
+        "5cc44569-9fa6-43db-ad5f-a731a326a495",
+        "8e9492a4-6e46-4d80-a957-13431a917e1b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e9ee1c4e-034e-39d6-0351-92544c81c378",
+      "title": "Lesson 1 Meeting new friends",
+      "unit": "Unit 4 Friends / Lesson 1 Meeting new friends",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e9ee1c4e-034e-39d6-0351-92544c81c378.json",
+      "publishedAt": "2026-01-21T22:23:44.108+0800",
+      "chapterIds": [
+        "5cc44569-9fa6-43db-ad5f-a731a326a495",
+        "8e9492a4-6e46-4d80-a957-13431a917e1b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "67421f3e-9932-08e0-d1b7-77504aa6162e",
+      "title": "Lesson 2 Let's share",
+      "unit": "Unit 4 Friends / Lesson 2 Let's share",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/67421f3e-9932-08e0-d1b7-77504aa6162e.json",
+      "publishedAt": "2026-01-21T23:40:32.190+0800",
+      "chapterIds": [
+        "5cc44569-9fa6-43db-ad5f-a731a326a495",
+        "e1f32025-376a-4e7b-917d-f2ace4042a48"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "83eb62a9-8822-70f1-7991-6e4f925e2bd7",
+      "title": "Lesson 3 Let me help",
+      "unit": "Unit 4 Friends / Lesson 3 Let me help",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/83eb62a9-8822-70f1-7991-6e4f925e2bd7.json",
+      "publishedAt": "2026-01-21T23:40:32.190+0800",
+      "chapterIds": [
+        "5cc44569-9fa6-43db-ad5f-a731a326a495",
+        "2add14d9-319a-48f4-9446-5a979d30acdb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "eb8aae4e-6f43-1b87-33ca-2efedfcb4b2c",
+      "title": "Lesson 1 Welcome",
+      "unit": "Unit 5 My home / Lesson 1 Welcome",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/eb8aae4e-6f43-1b87-33ca-2efedfcb4b2c.json",
+      "publishedAt": "2026-03-13T18:57:20.962+0800",
+      "chapterIds": [
+        "0b64cd02-5beb-40f8-91b7-ab8239dd7ebd",
+        "559f7161-0a22-46ba-b6fd-1a13689f6f63"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d2f342e6-d578-49bf-2c07-b7339201080f",
+      "title": "Lesson 2 Different rooms",
+      "unit": "Unit 5 My home / Lesson 2 Different rooms",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d2f342e6-d578-49bf-2c07-b7339201080f.json",
+      "publishedAt": "2026-01-28T15:19:48.524+0800",
+      "chapterIds": [
+        "0b64cd02-5beb-40f8-91b7-ab8239dd7ebd",
+        "58cd80c9-7ce6-4001-8bd2-158b1ec02b92"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "44b42e3a-44a8-fe6f-79cf-acc3bf919de2",
+      "title": "Lesson 3 Playing with toys",
+      "unit": "Unit 5 My home / Lesson 3 Playing with toys",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/44b42e3a-44a8-fe6f-79cf-acc3bf919de2.json",
+      "publishedAt": "2026-01-28T15:19:49.042+0800",
+      "chapterIds": [
+        "0b64cd02-5beb-40f8-91b7-ab8239dd7ebd",
+        "951d7d61-12a2-4756-be72-77e53dc1c2fe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a7fcfbce-025c-d762-9700-95f2bc10b11e",
+      "title": "Lesson 3 Playing with toys",
+      "unit": "Unit 5 My home / Lesson 3 Playing with toys",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a7fcfbce-025c-d762-9700-95f2bc10b11e.json",
+      "publishedAt": "2026-01-21T22:21:19.506+0800",
+      "chapterIds": [
+        "0b64cd02-5beb-40f8-91b7-ab8239dd7ebd",
+        "951d7d61-12a2-4756-be72-77e53dc1c2fe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "815e4e74-6e68-69ea-594e-3235e2e6ce1c",
+      "title": "STORY TIME",
+      "unit": "Unit 5 My home / STORY TIME",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/815e4e74-6e68-69ea-594e-3235e2e6ce1c.json",
+      "publishedAt": "2026-06-03T18:28:20.645+0800",
+      "chapterIds": [
+        "0b64cd02-5beb-40f8-91b7-ab8239dd7ebd",
+        "488aa039-c5f5-4358-bd6c-1b19978486a3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d73f1484-2f6c-dbb9-d2f0-936d76b445f3",
+      "title": "Lesson 1 This is my loving family",
+      "unit": "Unit 6 Review / Lesson 1 This is my loving family",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d73f1484-2f6c-dbb9-d2f0-936d76b445f3.json",
+      "publishedAt": "2026-03-13T18:57:18.082+0800",
+      "chapterIds": [
+        "01691be2-9d43-488c-805e-c07ab441ece4",
+        "b04ad7a9-bbf1-40fd-83ed-4804b6f34e54"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0de0ecdc-232f-d99f-d5c0-43faa1c1b712",
+      "title": "Lesson 2 I have a wonderful school",
+      "unit": "Unit 6 Review / Lesson 2 I have a wonderful school",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0de0ecdc-232f-d99f-d5c0-43faa1c1b712.json",
+      "publishedAt": "2026-01-28T15:19:49.937+0800",
+      "chapterIds": [
+        "01691be2-9d43-488c-805e-c07ab441ece4",
+        "3112d3a1-7c26-4095-89eb-ad5a9b8793b8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1cd135d9-3962-80fd-4916-c332fa83febe",
+      "title": "Lesson 3 I have good friends",
+      "unit": "Unit 6 Review / Lesson 3 I have good friends",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1cd135d9-3962-80fd-4916-c332fa83febe.json",
+      "publishedAt": "2026-01-28T15:19:50.377+0800",
+      "chapterIds": [
+        "01691be2-9d43-488c-805e-c07ab441ece4",
+        "d6ee92ae-b12c-401a-9a55-3eaaee0cb2a4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "1b7f1f78-27d0-4b91-b5e5-77f091636378",
+      "title": "Lesson 1 Two families",
+      "path": "Unit 1 Family / Lesson 1 Two families"
+    },
+    {
+      "id": "06753c40-9319-4e70-88ce-0206e1ec1503",
+      "title": "Lesson 2 Max's family",
+      "path": "Unit 1 Family / Lesson 2 Max's family"
+    },
+    {
+      "id": "75d078f2-0e08-463c-956f-c82b050147de",
+      "title": "Lesson 3 Welcome, Xiaobei!",
+      "path": "Unit 1 Family / Lesson 3 Welcome, Xiaobei!"
+    },
+    {
+      "id": "89a703d8-8903-4d5a-b6c1-95573b88eec9",
+      "title": "Lesson 4 Try it out",
+      "path": "Unit 1 Family / Lesson 4 Try it out"
+    },
+    {
+      "id": "ae991cfa-a650-4ff1-8dcf-a97f9ee991de",
+      "title": "STORY TIME",
+      "path": "Unit 1 Family / STORY TIME"
+    },
+    {
+      "id": "31ec5eec-246d-451d-b6a4-eca915f0ecaa",
+      "title": "Lesson 1 Time for school",
+      "path": "Unit 2 Going to school / Lesson 1 Time for school"
+    },
+    {
+      "id": "a05a5993-7bd6-478c-a36f-781ca5cb0626",
+      "title": "Lesson 2 A beautiful school",
+      "path": "Unit 2 Going to school / Lesson 2 A beautiful school"
+    },
+    {
+      "id": "217eb5fc-f1ee-49da-9e7a-0872a5324682",
+      "title": "Lesson 3 Time at school",
+      "path": "Unit 2 Going to school / Lesson 3 Time at school"
+    },
+    {
+      "id": "b9536c31-cb31-4790-8306-ac3f6db83b94",
+      "title": "Lesson 4 Try it out",
+      "path": "Unit 2 Going to school / Lesson 4 Try it out"
+    },
+    {
+      "id": "85bd7676-ec40-49d6-b71d-1e52ab8777ef",
+      "title": "STORY TIME",
+      "path": "Unit 2 Going to school / STORY TIME"
+    },
+    {
+      "id": "17243b4a-5bf5-469d-9282-2cf1a7f652ae",
+      "title": "Lesson 1 I like Chinese",
+      "path": "Unit 3 Learning / Lesson 1 I like Chinese"
+    },
+    {
+      "id": "43a298df-bf7f-4652-9333-0ee1ea7d9f0d",
+      "title": "Lesson 2 It's not hard",
+      "path": "Unit 3 Learning / Lesson 2 It's not hard"
+    },
+    {
+      "id": "e226e404-c53a-4822-983c-7ad7338d3b8c",
+      "title": "Lesson 3 Let's do it",
+      "path": "Unit 3 Learning / Lesson 3 Let's do it"
+    },
+    {
+      "id": "6891ba34-e814-4d13-8d45-bd19b71eb8ef",
+      "title": "Lesson 4 Try it out",
+      "path": "Unit 3 Learning / Lesson 4 Try it out"
+    },
+    {
+      "id": "cff1ed40-a828-4382-a012-f1f6c447108e",
+      "title": "STORY TIME",
+      "path": "Unit 3 Learning / STORY TIME"
+    },
+    {
+      "id": "8e9492a4-6e46-4d80-a957-13431a917e1b",
+      "title": "Lesson 1 Meeting new friends",
+      "path": "Unit 4 Friends / Lesson 1 Meeting new friends"
+    },
+    {
+      "id": "e1f32025-376a-4e7b-917d-f2ace4042a48",
+      "title": "Lesson 2 Let's share",
+      "path": "Unit 4 Friends / Lesson 2 Let's share"
+    },
+    {
+      "id": "2add14d9-319a-48f4-9446-5a979d30acdb",
+      "title": "Lesson 3 Let me help",
+      "path": "Unit 4 Friends / Lesson 3 Let me help"
+    },
+    {
+      "id": "e480ed72-07f1-43d5-9f51-8f16523f1471",
+      "title": "Lesson 4 Try it out",
+      "path": "Unit 4 Friends / Lesson 4 Try it out"
+    },
+    {
+      "id": "99608204-f123-4ac8-bcb5-12580d5b062b",
+      "title": "STORY TIME",
+      "path": "Unit 4 Friends / STORY TIME"
+    },
+    {
+      "id": "559f7161-0a22-46ba-b6fd-1a13689f6f63",
+      "title": "Lesson 1 Welcome",
+      "path": "Unit 5 My home / Lesson 1 Welcome"
+    },
+    {
+      "id": "58cd80c9-7ce6-4001-8bd2-158b1ec02b92",
+      "title": "Lesson 2 Different rooms",
+      "path": "Unit 5 My home / Lesson 2 Different rooms"
+    },
+    {
+      "id": "951d7d61-12a2-4756-be72-77e53dc1c2fe",
+      "title": "Lesson 3 Playing with toys",
+      "path": "Unit 5 My home / Lesson 3 Playing with toys"
+    },
+    {
+      "id": "2c807798-e39d-4c28-a784-dadc8c087c91",
+      "title": "Lesson 4 Language in use",
+      "path": "Unit 5 My home / Lesson 4 Language in use"
+    },
+    {
+      "id": "488aa039-c5f5-4358-bd6c-1b19978486a3",
+      "title": "STORY TIME",
+      "path": "Unit 5 My home / STORY TIME"
+    },
+    {
+      "id": "b04ad7a9-bbf1-40fd-83ed-4804b6f34e54",
+      "title": "Lesson 1 This is my loving family",
+      "path": "Unit 6 Review / Lesson 1 This is my loving family"
+    },
+    {
+      "id": "3112d3a1-7c26-4095-89eb-ad5a9b8793b8",
+      "title": "Lesson 2 I have a wonderful school",
+      "path": "Unit 6 Review / Lesson 2 I have a wonderful school"
+    },
+    {
+      "id": "d6ee92ae-b12c-401a-9a55-3eaaee0cb2a4",
+      "title": "Lesson 3 I have good friends",
+      "path": "Unit 6 Review / Lesson 3 I have good friends"
+    },
+    {
+      "id": "bbb81520-5259-4f46-ae0e-6c6afe60ee5b",
+      "title": "SHOW TIME",
+      "path": "Unit 6 Review / SHOW TIME"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/20193cb6-2319-4c21-88c5-9327c11b9c6a.json"
+}

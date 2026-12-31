@@ -1,0 +1,789 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "63d372a441d84cc39bdfd01d077fc07c",
+      "title": "《同上一堂课·直播课堂》 20200217 小学二年级下 数学 周冬梅（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/17/VIDEXjcwWTuBfnLH8h9FW9mW200217.shtml",
+      "publishedAt": "2020-02-17 10:07:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/63d372a441d84cc39bdfd01d077fc07c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3168,
+          "checkedAt": "2026-12-31T01:01:24.824855+00:00",
+          "validUntil": "2026-12-31T13:01:24.824842+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "63d372a441d84cc39bdfd01d077fc07c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 0
+    },
+    {
+      "id": "b6c303e0226348d5aa1b365fd10466db",
+      "title": "《同上一堂课·直播课堂》 20200219 小学二年级下 数学 昝玉静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/19/VIDECZ41UpDE2O1temOUNnQf200219.shtml",
+      "publishedAt": "2020-02-19 09:39:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b6c303e0226348d5aa1b365fd10466db/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3155,
+          "checkedAt": "2026-12-31T01:01:24.810508+00:00",
+          "validUntil": "2026-12-31T13:01:24.810492+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b6c303e0226348d5aa1b365fd10466db"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1
+    },
+    {
+      "id": "2766f8dc4c924edeb3e564f7af636391",
+      "title": "《同上一堂课·直播课堂》 20200224 小学二年级下 数学 尹红丹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/24/VIDEJ1VH6GgB5GttSmyQu6ER200224.shtml",
+      "publishedAt": "2020-02-24 12:06:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2766f8dc4c924edeb3e564f7af636391/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3140,
+          "checkedAt": "2026-12-31T01:01:24.791552+00:00",
+          "validUntil": "2026-12-31T13:01:24.791533+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2766f8dc4c924edeb3e564f7af636391"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2
+    },
+    {
+      "id": "e1eb566721df417cb913d88409d38fcb",
+      "title": "《同上一堂课·直播课堂》 20200226 小学二年级下 数学 丁莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDEgO477CKXiOVISp0NicEH200227.shtml",
+      "publishedAt": "2020-02-27 13:12:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/e1eb566721df417cb913d88409d38fcb/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3305,
+          "checkedAt": "2026-12-31T01:01:24.955518+00:00",
+          "validUntil": "2026-12-31T13:01:24.955501+00:00",
+          "width": 480,
+          "height": 268,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "e1eb566721df417cb913d88409d38fcb"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3
+    },
+    {
+      "id": "587be5be241e4f3cb5002d15f644746b",
+      "title": "《同上一堂课·直播课堂》 20200302 小学二年级下 数学 周冬梅（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/02/VIDEcAAjVj5qqkzOjeQZK6H5200302.shtml",
+      "publishedAt": "2020-03-02 14:26:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/587be5be241e4f3cb5002d15f644746b/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3186,
+          "checkedAt": "2026-12-31T01:01:28.064293+00:00",
+          "validUntil": "2026-12-31T13:01:28.064277+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "587be5be241e4f3cb5002d15f644746b"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 4
+    },
+    {
+      "id": "4f124074fd7f4fb98d20eee85e1f655e",
+      "title": "《同上一堂课·直播课堂》 20200304 小学二年级下 数学 陈静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/04/VIDEmgQuQpA0KeFQqKk9DkQN200304.shtml",
+      "publishedAt": "2020-03-04 10:22:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4f124074fd7f4fb98d20eee85e1f655e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3131,
+          "checkedAt": "2026-12-31T01:01:28.028076+00:00",
+          "validUntil": "2026-12-31T13:01:28.028058+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4f124074fd7f4fb98d20eee85e1f655e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 5
+    },
+    {
+      "id": "d06cfea344a14bb7bf974aa965873958",
+      "title": "《同上一堂课·直播课堂》 20200309 小学二年级下 数学 李静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/09/VIDEiA2O2riMKW3UXzLs6bZv200309.shtml",
+      "publishedAt": "2020-03-09 11:28:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d06cfea344a14bb7bf974aa965873958/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3690,
+          "checkedAt": "2026-12-31T01:01:28.595185+00:00",
+          "validUntil": "2026-12-31T13:01:28.595169+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d06cfea344a14bb7bf974aa965873958"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 6
+    },
+    {
+      "id": "7feeb368b38d4a2a90cc5fb506fe46d9",
+      "title": "《同上一堂课·直播课堂》 20200317 小学二年级下 数学 李静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/17/VIDE6DcmeDcEnYGEQHkiwnM4200317.shtml",
+      "publishedAt": "2020-03-17 11:16:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7feeb368b38d4a2a90cc5fb506fe46d9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3210,
+          "checkedAt": "2026-12-31T01:01:28.246877+00:00",
+          "validUntil": "2026-12-31T13:01:28.246860+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7feeb368b38d4a2a90cc5fb506fe46d9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7
+    },
+    {
+      "id": "99a4f3947db64244a3e8d4aca444f4ce",
+      "title": "《同上一堂课·直播课堂》 20200323 小学二年级下 数学 尹红丹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/23/VIDEg3Qyck3ldDHWL8azEYLS200323.shtml",
+      "publishedAt": "2020-03-23 11:57:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/99a4f3947db64244a3e8d4aca444f4ce/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3175,
+          "checkedAt": "2026-12-31T01:01:31.283525+00:00",
+          "validUntil": "2026-12-31T13:01:31.283509+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "99a4f3947db64244a3e8d4aca444f4ce"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8
+    },
+    {
+      "id": "88b7899df1a7448e9dc6c762f2cefd3a",
+      "title": "《同上一堂课·直播课堂》 20200327 小学二年级下 数学 陈静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/27/VIDEBF2a7sPweHXWukYCeFS3200327.shtml",
+      "publishedAt": "2020-03-27 10:08:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/88b7899df1a7448e9dc6c762f2cefd3a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3279,
+          "checkedAt": "2026-12-31T01:01:31.429884+00:00",
+          "validUntil": "2026-12-31T13:01:31.429863+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "88b7899df1a7448e9dc6c762f2cefd3a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9
+    },
+    {
+      "id": "1c5105dafa214114a5e1ae66e92bdc8a",
+      "title": "《同上一堂课·直播课堂》 20200330 小学二年级下 数学 昝玉静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/03/30/VIDEwG72UGWZGFFioAKW075X200330.shtml",
+      "publishedAt": "2020-03-30 09:46:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1c5105dafa214114a5e1ae66e92bdc8a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3110,
+          "checkedAt": "2026-12-31T01:01:31.440114+00:00",
+          "validUntil": "2026-12-31T13:01:31.440101+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1c5105dafa214114a5e1ae66e92bdc8a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 10
+    },
+    {
+      "id": "d3aaf1b9e7b641459e588888f5799608",
+      "title": "《同上一堂课·直播课堂》 20200408 小学二年级下 数学 丁莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/08/VIDEnaQmymIGFGzjbcOLtkSi200408.shtml",
+      "publishedAt": "2020-04-08 10:23:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d3aaf1b9e7b641459e588888f5799608/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3271,
+          "checkedAt": "2026-12-31T01:01:31.944598+00:00",
+          "validUntil": "2026-12-31T13:01:31.944569+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d3aaf1b9e7b641459e588888f5799608"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 11
+    },
+    {
+      "id": "aefb53940add4a7483456dc04cd65158",
+      "title": "《同上一堂课·直播课堂》 20200410 小学二年级下 数学 周颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/10/VIDEx5T5jPykybICyXUXjCLZ200410.shtml",
+      "publishedAt": "2020-04-10 10:06:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/aefb53940add4a7483456dc04cd65158/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3173,
+          "checkedAt": "2026-12-31T01:01:34.531096+00:00",
+          "validUntil": "2026-12-31T13:01:34.531079+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "aefb53940add4a7483456dc04cd65158"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 12
+    },
+    {
+      "id": "602170be15484c198d7c334ffe3900b4",
+      "title": "《同上一堂课·直播课堂》 20200413 小学二年级下 数学 臧晓月（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/13/VIDE24amhMfh3UN0INrElOf7200413.shtml",
+      "publishedAt": "2020-04-13 11:21:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/602170be15484c198d7c334ffe3900b4/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3105,
+          "checkedAt": "2026-12-31T01:01:34.611772+00:00",
+          "validUntil": "2026-12-31T13:01:34.611754+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "602170be15484c198d7c334ffe3900b4"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13
+    },
+    {
+      "id": "6d68c6b324cb43779d894b8d35345082",
+      "title": "《同上一堂课·直播课堂》 20200417 小学二年级下 数学 成一男（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/17/VIDE7YiddtD6yd4BQp4lPvXM200417.shtml",
+      "publishedAt": "2020-04-17 10:17:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6d68c6b324cb43779d894b8d35345082/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3120,
+          "checkedAt": "2026-12-31T01:01:34.642355+00:00",
+          "validUntil": "2026-12-31T13:01:34.642339+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6d68c6b324cb43779d894b8d35345082"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 14
+    },
+    {
+      "id": "9dc3f29760b849f49923b5c059e343f9",
+      "title": "《同上一堂课·直播课堂》 20200420 小学二年级下 数学 周颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/20/VIDEJwqyc9t9nIiYust7fxpE200420.shtml",
+      "publishedAt": "2020-04-20 12:04:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9dc3f29760b849f49923b5c059e343f9/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3173,
+          "checkedAt": "2026-12-31T01:01:35.194640+00:00",
+          "validUntil": "2026-12-31T13:01:35.194624+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9dc3f29760b849f49923b5c059e343f9"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 15
+    },
+    {
+      "id": "aae73a0d9abc4647b8165c4e11d3951d",
+      "title": "《同上一堂课·直播课堂》 20200424 小学二年级下 数学 肖新颖（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/24/VIDEZPw9eqxtIPDOHB7IUZru200424.shtml",
+      "publishedAt": "2020-04-24 10:42:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/aae73a0d9abc4647b8165c4e11d3951d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3156,
+          "checkedAt": "2026-12-31T01:01:37.766955+00:00",
+          "validUntil": "2026-12-31T13:01:37.766938+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "aae73a0d9abc4647b8165c4e11d3951d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16
+    },
+    {
+      "id": "33c64c84f8d94f47a3e2435fa7efea7d",
+      "title": "《同上一堂课·直播课堂》 20200428 小学二年级下 数学 臧晓月（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/04/28/VIDEvovCv4aHaZV4hAYqqgEf200428.shtml",
+      "publishedAt": "2020-04-28 10:53:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/33c64c84f8d94f47a3e2435fa7efea7d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3294,
+          "checkedAt": "2026-12-31T01:01:37.987279+00:00",
+          "validUntil": "2026-12-31T13:01:37.987263+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "33c64c84f8d94f47a3e2435fa7efea7d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 17
+    },
+    {
+      "id": "10ec61d374ed46a29a8a166a17e812a2",
+      "title": "《同上一堂课·直播课堂》 20200507 小学二年级下 数学 刘云云（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/09/VIDEwuGcLD122LX4Esiluxlo200509.shtml",
+      "publishedAt": "2020-05-09 14:01:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/10ec61d374ed46a29a8a166a17e812a2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3156,
+          "checkedAt": "2026-12-31T01:01:37.875992+00:00",
+          "validUntil": "2026-12-31T13:01:37.875975+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "10ec61d374ed46a29a8a166a17e812a2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18
+    },
+    {
+      "id": "1701033765c94e12b65968a154c34422",
+      "title": "《同上一堂课·直播课堂》 20200511 小学二年级下 数学 李静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/11/VIDEarOkWvnhVtKKN5ZjZWcR200511.shtml",
+      "publishedAt": "2020-05-11 13:56:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1701033765c94e12b65968a154c34422/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3185,
+          "checkedAt": "2026-12-31T01:01:38.456692+00:00",
+          "validUntil": "2026-12-31T13:01:38.456676+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1701033765c94e12b65968a154c34422"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19
+    },
+    {
+      "id": "51ed655293334ca59f92e1ddbaae1c46",
+      "title": "《同上一堂课·直播课堂》 20200519 小学二年级下 数学 尹红丹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/19/VIDEcZfin9OEGKAeykApFz8u200519.shtml",
+      "publishedAt": "2020-05-19 12:04:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/51ed655293334ca59f92e1ddbaae1c46/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3201,
+          "checkedAt": "2026-12-31T01:01:41.047980+00:00",
+          "validUntil": "2026-12-31T13:01:41.047963+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "51ed655293334ca59f92e1ddbaae1c46"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 20
+    },
+    {
+      "id": "9ed6a018436d47a691a133af84141739",
+      "title": "《同上一堂课·直播课堂》 20200522 小学二年级下 数学 周冬梅（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/22/VIDEj5DD2G1U3rqY8KpLD3NS200522.shtml",
+      "publishedAt": "2020-05-22 15:08:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9ed6a018436d47a691a133af84141739/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3222,
+          "checkedAt": "2026-12-31T01:01:41.179944+00:00",
+          "validUntil": "2026-12-31T13:01:41.179928+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9ed6a018436d47a691a133af84141739"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 21
+    },
+    {
+      "id": "dab446de4921464e8526a2576923f0a0",
+      "title": "《同上一堂课·直播课堂》 20200525 小学二年级下 数学 周冬梅（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/25/VIDEjhN9yRAgcRVBXidM7V4W200525.shtml",
+      "publishedAt": "2020-05-25 13:35:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/dab446de4921464e8526a2576923f0a0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3247,
+          "checkedAt": "2026-12-31T01:01:41.314405+00:00",
+          "validUntil": "2026-12-31T13:01:41.314388+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "dab446de4921464e8526a2576923f0a0"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22
+    },
+    {
+      "id": "c0c920a0d17b48a6876db67a265d3851",
+      "title": "《同上一堂课·直播课堂》 20200527 小学二年级下 数学 丁莹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/05/27/VIDEPEOoMgyqag7CyCLBv6pH200527.shtml",
+      "publishedAt": "2020-05-27 16:55:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c0c920a0d17b48a6876db67a265d3851/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3194,
+          "checkedAt": "2026-12-31T01:01:41.728042+00:00",
+          "validUntil": "2026-12-31T13:01:41.728025+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c0c920a0d17b48a6876db67a265d3851"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 23
+    },
+    {
+      "id": "eaf328abc0084a08bfb252db5cf29a52",
+      "title": "《同上一堂课·直播课堂》 20200601 小学二年级下 数学 周冬梅（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/06/01/VIDEU3HC1kFLHwDInlqADKIX200601.shtml",
+      "publishedAt": "2020-06-01 14:48:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/eaf328abc0084a08bfb252db5cf29a52/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3118,
+          "checkedAt": "2026-12-31T01:01:44.244018+00:00",
+          "validUntil": "2026-12-31T13:01:44.244002+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "eaf328abc0084a08bfb252db5cf29a52"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 24
+    },
+    {
+      "id": "5542af0ad1834e1c8e2e2fd5a8ae6dcc",
+      "title": "《同上一堂课·直播课堂》 20200603 小学二年级下 数学 李静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/06/03/VIDEro72TK9VmirjFBzp9cSA200603.shtml",
+      "publishedAt": "2020-06-03 11:03:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5542af0ad1834e1c8e2e2fd5a8ae6dcc/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3188,
+          "checkedAt": "2026-12-31T01:01:44.446048+00:00",
+          "validUntil": "2026-12-31T13:01:44.446031+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5542af0ad1834e1c8e2e2fd5a8ae6dcc"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 25
+    },
+    {
+      "id": "bdb93eb901b64e118486a1b15d0878ee",
+      "title": "《同上一堂课·直播课堂》 20200608 小学二年级下 数学 尹红丹（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/06/08/VIDEmRxEFwzDB5125ppMwJCw200608.shtml",
+      "publishedAt": "2020-06-08 10:15:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bdb93eb901b64e118486a1b15d0878ee/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3170,
+          "checkedAt": "2026-12-31T01:01:44.563282+00:00",
+          "validUntil": "2026-12-31T13:01:44.563265+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bdb93eb901b64e118486a1b15d0878ee"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26
+    },
+    {
+      "id": "ce0a120716f344749344f3b9ed0d0482",
+      "title": "《同上一堂课·直播课堂》 20200610 小学二年级下 数学 昝玉静（清华大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/06/10/VIDEUGFgetZ1KVysE32ynrtR200610.shtml",
+      "publishedAt": "2020-06-10 11:24:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ce0a120716f344749344f3b9ed0d0482/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3208,
+          "checkedAt": "2026-12-31T01:01:45.011909+00:00",
+          "validUntil": "2026-12-31T13:01:45.011894+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ce0a120716f344749344f3b9ed0d0482"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b1f95eb6-387d-3ea4-6488-7b53eda15fe3",
+      "title": "29.3 切线的性质和判定",
+      "unit": "第二十九章 直线与圆的位置关系 / 29.3 切线的性质和判定",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b1f95eb6-387d-3ea4-6488-7b53eda15fe3.json",
+      "publishedAt": "2026-01-21T22:21:35.093+0800",
+      "chapterIds": [
+        "51d1279d-8ff7-3c26-a12c-3b5bd05d812c",
+        "941affc5-e6ac-3f21-b408-e5047c4c58a7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "745fe84c-dda1-dbed-31a3-a4dec771cc50",
+      "title": "30.1 二次函数",
+      "unit": "第三十章 二次函数 / 30.1 二次函数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/745fe84c-dda1-dbed-31a3-a4dec771cc50.json",
+      "publishedAt": "2026-01-21T22:20:56.588+0800",
+      "chapterIds": [
+        "764be00d-4fd7-3049-89f2-4d9904b48ba3",
+        "dbe82627-8220-3363-b043-24f7a1584221"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ea866fde-8447-37d5-ac63-c7e970cefa83",
+      "title": "29.1 点与圆的位置关系",
+      "path": "第二十九章 直线与圆的位置关系 / 29.1 点与圆的位置关系"
+    },
+    {
+      "id": "aba58813-23e3-3898-afd8-2084bef6b7c9",
+      "title": "29.2 直线与圆的位置关系",
+      "path": "第二十九章 直线与圆的位置关系 / 29.2 直线与圆的位置关系"
+    },
+    {
+      "id": "941affc5-e6ac-3f21-b408-e5047c4c58a7",
+      "title": "29.3 切线的性质和判定",
+      "path": "第二十九章 直线与圆的位置关系 / 29.3 切线的性质和判定"
+    },
+    {
+      "id": "e3394b9d-c93a-3ec6-bbfd-a44c1e4b7417",
+      "title": "29.4 切线长定理*",
+      "path": "第二十九章 直线与圆的位置关系 / 29.4 切线长定理*"
+    },
+    {
+      "id": "1c202585-f6c9-36ad-ab9e-00a17d25b100",
+      "title": "29.5 正多边形和圆",
+      "path": "第二十九章 直线与圆的位置关系 / 29.5 正多边形和圆"
+    },
+    {
+      "id": "abe8434c-d2d7-3475-8bf2-a3e1735ce10a",
+      "title": "回顾与反思",
+      "path": "第二十九章 直线与圆的位置关系 / 回顾与反思"
+    },
+    {
+      "id": "dbe82627-8220-3363-b043-24f7a1584221",
+      "title": "30.1 二次函数",
+      "path": "第三十章 二次函数 / 30.1 二次函数"
+    },
+    {
+      "id": "9346fc7e-39b2-3972-a852-b84406e185f4",
+      "title": "二次函数y=ax²的图像和性质",
+      "path": "第三十章 二次函数 / 30.2 二次函数的图像和性质 / 二次函数y=ax²的图像和性质"
+    },
+    {
+      "id": "f3b2eb48-6830-3dd8-9f26-5250afdeea00",
+      "title": "二次函数y=a(x-h)²+k的图像和性质",
+      "path": "第三十章 二次函数 / 30.2 二次函数的图像和性质 / 二次函数y=a(x-h)²+k的图像和性质"
+    },
+    {
+      "id": "69eddc4c-d500-327c-ba1e-da2f507e85c2",
+      "title": "二次函数y=ax²+bx+c的图像和性质",
+      "path": "第三十章 二次函数 / 30.2 二次函数的图像和性质 / 二次函数y=ax²+bx+c的图像和性质"
+    },
+    {
+      "id": "a475aef0-8fbc-3a43-84b1-f9ef73e4ddcb",
+      "title": "30.3 由不共线三点的坐标确定二次函数*",
+      "path": "第三十章 二次函数 / 30.3 由不共线三点的坐标确定二次函数*"
+    },
+    {
+      "id": "49757585-12a6-3fdb-97e8-bc4cccba5929",
+      "title": "二次函数的一般应用",
+      "path": "第三十章 二次函数 / 30.4 二次函数的应用 / 二次函数的一般应用"
+    },
+    {
+      "id": "a587517d-2e7b-3018-b140-0b3b4ae59166",
+      "title": "二次函数求实际问题中的最值",
+      "path": "第三十章 二次函数 / 30.4 二次函数的应用 / 二次函数求实际问题中的最值"
+    },
+    {
+      "id": "96454458-2d6a-3827-ac28-6c15acf2750b",
+      "title": "已知函数值求自变量",
+      "path": "第三十章 二次函数 / 30.4 二次函数的应用 / 已知函数值求自变量"
+    },
+    {
+      "id": "76b031fb-cc92-3553-95d9-4693e9c995ec",
+      "title": "30.5 二次函数与一元二次方程的关系",
+      "path": "第三十章 二次函数 / 30.5 二次函数与一元二次方程的关系"
+    },
+    {
+      "id": "b971a923-68f8-33d3-a0a6-20c638730c64",
+      "title": "回顾与反思",
+      "path": "第三十章 二次函数 / 回顾与反思"
+    },
+    {
+      "id": "6f2afd75-fae8-37b1-bc89-b37848c31675",
+      "title": "31.1 确定事件和随机事件",
+      "path": "第三十一章 随机事件的概率 / 31.1 确定事件和随机事件"
+    },
+    {
+      "id": "75b634ba-363a-3087-90dc-3c88873e1093",
+      "title": "31.2 随机事件的概率",
+      "path": "第三十一章 随机事件的概率 / 31.2 随机事件的概率"
+    },
+    {
+      "id": "818b82b5-1895-3caa-87f1-c648bac8b043",
+      "title": "31.3 用频率估计概率",
+      "path": "第三十一章 随机事件的概率 / 31.3 用频率估计概率"
+    },
+    {
+      "id": "a3b29ab8-a5e2-3f66-a54b-fe932a27754f",
+      "title": "31.4 用列举法求简单事件的概率",
+      "path": "第三十一章 随机事件的概率 / 31.4 用列举法求简单事件的概率"
+    },
+    {
+      "id": "089b580b-c406-3d2f-8994-78560e764e01",
+      "title": "回顾与反思",
+      "path": "第三十一章 随机事件的概率 / 回顾与反思"
+    },
+    {
+      "id": "0bbbc9e6-0dfc-3b85-a9f2-8cd3243dcfc2",
+      "title": "32.1 投影",
+      "path": "第三十二章 投影与视图 / 32.1 投影"
+    },
+    {
+      "id": "e196ec21-0f7b-311e-803d-efb277b1e270",
+      "title": "32.2 视图",
+      "path": "第三十二章 投影与视图 / 32.2 视图"
+    },
+    {
+      "id": "39e148d5-9e58-3dd5-b856-1cdd4cd06eff",
+      "title": "32.3 直棱柱和圆锥的侧面展开图",
+      "path": "第三十二章 投影与视图 / 32.3 直棱柱和圆锥的侧面展开图"
+    },
+    {
+      "id": "b96fbcc1-9aca-39f7-a291-a8eea3f22033",
+      "title": "回顾与反思",
+      "path": "第三十二章 投影与视图 / 回顾与反思"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/024a1f33-1179-9d4d-6ac0-b5e32a813c10.json"
+}

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T20:08:27.837362+00:00",
+  "checkedAt": "2026-12-31T01:08:54.528292+00:00",
   "courses": 91,
   "failures": [
     {
@@ -19,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-320000",
+      "catalog": "registry-province-340000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -27,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-330000",
+      "catalog": "registry-province-350000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -97,14 +97,146 @@
         "VIDAtruvCgY32krdtQMNWzF9200213",
         "VIDAu4qg2dLoAFABDKWIl5pe200227"
       ],
-      "lessonPaginationTruncated": []
+      "lessonPaginationTruncated": [],
+      "lessonPagination": [
+        {
+          "catalog": "VIDA0iz1qxJ6UTZNh8s2nqw1200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDA4DqEdssZBtCbABBm9j9Y200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDA4KzITQfduw2wlXcULiUm200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDA7jPxHM4hUvYsKDep0eHf200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDA8woZNDZGD1Q06LCYzzMr200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDA9A556noAucUJZjffy2n2200217",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAAn2jnH0qPJMstdFA2TTO200217",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDABWEGjCb9mlGLvmUCstdt200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAD8ak5f1zHTuTsoIr6X5B200226",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAGX4QuKdiZhZO3b4h4HV2200226",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAGx5LMDX6KgLAM5LTzwOg200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAJabA3yBHc9rqDmmRxnJW200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAO3vl9ESbQguQWRtX63ob200218",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAOWdINScb60323zQNVPPC200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDARPhEpDuwEl5dbbENxe4p200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAS1ZwHV9RLXmtEZGtkDXa200218",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAW2xqgVUx4jOnfzp4tALB200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAXyklzyURzfJiODTYtIB3200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAYcClpdCKUQKj60gNShP3200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAeCbwtLEFPycS88MUgLUK200226",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAg9seZlaiOYKLtwGfnyP9200209",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAoKaCQWtZLVj7A0oUCzEF200217",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAp45RO4sTfdrQ0lxylWL3200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDArS3fmq9tMDgtVnsXeQyP200227",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAtruvCgY32krdtQMNWzF9200213",
+          "startPage": 1,
+          "nextPage": 1
+        },
+        {
+          "catalog": "VIDAu4qg2dLoAFABDKWIl5pe200227",
+          "startPage": 1,
+          "nextPage": 1
+        }
+      ]
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:10662247-9106-4d40-9a97-53de801855f8",
-        "smartedu:113eb532-41b3-440b-83dc-37633bcc3578",
-        "smartedu:1181201f-fd32-4b55-a031-c1a4b4610b91",
-        "smartedu:11f4057e-ceb3-4377-8d6d-a09ba2d25e15"
+        "smartedu:1210f33f-165a-4e1f-9c63-a0e0b015f6a5",
+        "smartedu:1239ade6-f9da-4f7c-9a47-2ab3a7b4f329",
+        "smartedu:12562e2a-2371-4780-be39-6a8ccfd89238",
+        "smartedu:12975fab-919c-4bb9-8a43-7ef33980b0c4"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -119,7 +251,7 @@
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 770
+      "remainingCompletedCourses": 778
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
@@ -130,13 +262,13 @@
     "completed": 64,
     "incomplete": 0,
     "failed": 0,
-    "remaining": 2517,
+    "remaining": 2455,
     "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 1033,
+      "protected": 859,
       "deferred": 0,
       "detailFailures": 0
     },
@@ -144,10 +276,10 @@
   },
   "playableLessons": 793,
   "mediaDiagnostics": {
-    "protected-media": 9433,
-    "legacy-unclassified": 2125,
+    "protected-media": 10228,
+    "legacy-unclassified": 1733,
     "detail-timeout": 3,
-    "no-public-media": 1135,
+    "no-public-media": 986,
     "access-restricted": 65,
     "verified": 793,
     "verification-expired": 27
@@ -155,7 +287,7 @@
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 12788
+    "lessons": 13042
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }

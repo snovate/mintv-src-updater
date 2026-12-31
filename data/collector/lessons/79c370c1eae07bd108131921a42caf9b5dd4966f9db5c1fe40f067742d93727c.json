@@ -1,0 +1,167 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "3298b9439fdf4b4da2b91e9f793b9cab",
+      "title": "《同上一堂课》 20200901 小学三年级 数学 傅蔷（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDElVzc27uL2wWond1t5vfg200901.shtml",
+      "publishedAt": "2020-09-01 16:11:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/3298b9439fdf4b4da2b91e9f793b9cab/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3193,
+          "checkedAt": "2026-12-31T01:07:24.026567+00:00",
+          "validUntil": "2026-12-31T13:07:24.026547+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "3298b9439fdf4b4da2b91e9f793b9cab"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "a402b670801c44c9acbcb9db8d0be068",
+      "title": "《同上一堂课》 20200902 小学三年级 数学 张晶（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEqgYcxCSAnqe16jsjYkUL200902.shtml",
+      "publishedAt": "2020-09-02 11:04:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/a402b670801c44c9acbcb9db8d0be068/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3246,
+          "checkedAt": "2026-12-31T01:07:24.075463+00:00",
+          "validUntil": "2026-12-31T13:07:24.075446+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "a402b670801c44c9acbcb9db8d0be068"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 27,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "bf687ec2c5ea4804944be30d02206720",
+      "title": "《同上一堂课》 20200907 三年级 数学 刘蕴（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDE5RXMPtuL4Jpwe3L29IqK200908.shtml",
+      "publishedAt": "2020-09-08 01:18:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/bf687ec2c5ea4804944be30d02206720/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3180,
+          "checkedAt": "2026-12-31T01:07:24.018711+00:00",
+          "validUntil": "2026-12-31T13:07:24.018690+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "bf687ec2c5ea4804944be30d02206720"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 28,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4766ebe7b13149a8bdf26e678e108939",
+      "title": "《同上一堂课》 20200908 三年级 数学 张佳丽（北京市西城区师范学校附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEsFIzu9XZNVtof8wm7wej200908.shtml",
+      "publishedAt": "2020-09-08 11:48:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4766ebe7b13149a8bdf26e678e108939/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3122,
+          "checkedAt": "2026-12-31T01:07:23.949520+00:00",
+          "validUntil": "2026-12-31T13:07:23.949504+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4766ebe7b13149a8bdf26e678e108939"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "04479a4558764059965d86400fa15c75",
+      "title": "《同上一堂课》 20200911 数学三年级《两位数乘一位数的口算乘法》 杨晓英（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/11/VIDESeEGjLkD8LOSXZcyNWrS200911.shtml",
+      "publishedAt": "2020-09-11 10:40:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/04479a4558764059965d86400fa15c75/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3233,
+          "checkedAt": "2026-12-31T01:07:27.263337+00:00",
+          "validUntil": "2026-12-31T13:07:27.263320+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "04479a4558764059965d86400fa15c75"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

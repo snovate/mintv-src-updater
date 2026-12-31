@@ -1,0 +1,212 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e108df97-7ee5-4e36-c1f7-f6dab4763570",
+      "title": "1 水中的微小生物",
+      "unit": "第一单元 显微镜下的生物世界 / 水中的微小生物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e108df97-7ee5-4e36-c1f7-f6dab4763570.json",
+      "publishedAt": "2026-11-19T15:17:32.298+0800",
+      "chapterIds": [
+        "6ec639b4-baaf-446a-b043-250ac5a81632",
+        "826a7c45-9669-4180-aa81-0a2ce2ae6189"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fa894936-921f-b90c-6078-18f99c1f9702",
+      "title": "2 观察细胞",
+      "unit": "第一单元 显微镜下的生物世界 / 观察细胞",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fa894936-921f-b90c-6078-18f99c1f9702.json",
+      "publishedAt": "2026-11-19T15:24:36.194+0800",
+      "chapterIds": [
+        "6ec639b4-baaf-446a-b043-250ac5a81632",
+        "60df5189-57d7-4964-abc3-39aea42f93a1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a2c470f5-1bdf-e91d-fc90-101440bb5641",
+      "title": "3 食品加工中的微生物",
+      "unit": "第一单元 显微镜下的生物世界 / 食品加工中的微生物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a2c470f5-1bdf-e91d-fc90-101440bb5641.json",
+      "publishedAt": "2026-11-19T15:13:30.981+0800",
+      "chapterIds": [
+        "6ec639b4-baaf-446a-b043-250ac5a81632",
+        "e4045e01-677b-4f9c-bc91-0f1c8d2e0e76"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3336cf87-382b-eac0-bc09-b385ddc35467",
+      "title": "4 致病的微生物",
+      "unit": "第一单元 显微镜下的生物世界 / 致病的微生物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3336cf87-382b-eac0-bc09-b385ddc35467.json",
+      "publishedAt": "2026-11-19T15:19:48.282+0800",
+      "chapterIds": [
+        "6ec639b4-baaf-446a-b043-250ac5a81632",
+        "b1c67bb5-7d0f-4a28-9122-562200c8908e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "826a7c45-9669-4180-aa81-0a2ce2ae6189",
+      "title": "水中的微小生物",
+      "path": "第一单元 显微镜下的生物世界 / 水中的微小生物"
+    },
+    {
+      "id": "60df5189-57d7-4964-abc3-39aea42f93a1",
+      "title": "观察细胞",
+      "path": "第一单元 显微镜下的生物世界 / 观察细胞"
+    },
+    {
+      "id": "e4045e01-677b-4f9c-bc91-0f1c8d2e0e76",
+      "title": "食品加工中的微生物",
+      "path": "第一单元 显微镜下的生物世界 / 食品加工中的微生物"
+    },
+    {
+      "id": "b1c67bb5-7d0f-4a28-9122-562200c8908e",
+      "title": "致病的微生物",
+      "path": "第一单元 显微镜下的生物世界 / 致病的微生物"
+    },
+    {
+      "id": "0d3c7a36-7703-4e31-a8bf-a0d78c77b7ee",
+      "title": "单元回顾",
+      "path": "第一单元 显微镜下的生物世界 / 单元回顾"
+    },
+    {
+      "id": "c2d3814a-4f92-4987-8734-f6156bfbb697",
+      "title": "蜡烛的燃烧",
+      "path": "第二单元 物质的变化 / 蜡烛的燃烧"
+    },
+    {
+      "id": "ff68b033-0459-4d6f-8794-2bf42f42e1e7",
+      "title": "生锈与防锈",
+      "path": "第二单元 物质的变化 / 生锈与防锈"
+    },
+    {
+      "id": "38e2e328-4cd9-44b4-a7ed-e0ccc2878789",
+      "title": "食物的变化",
+      "path": "第二单元 物质的变化 / 食物的变化"
+    },
+    {
+      "id": "0f595efe-f38e-4171-915b-f2b55743de95",
+      "title": "致病的微生物",
+      "path": "第二单元 物质的变化 / 致病的微生物"
+    },
+    {
+      "id": "5b135f63-51c4-486f-92ab-791350140e64",
+      "title": "单元回顾",
+      "path": "第二单元 物质的变化 / 单元回顾"
+    },
+    {
+      "id": "19edc12b-adb2-4f10-b75e-b8b704b87019",
+      "title": "壶是怎样传热的",
+      "path": "第三单元 烧水中的热传递 / 壶是怎样传热的"
+    },
+    {
+      "id": "a901ee20-9b19-4436-bd26-7bddf3ddf8d4",
+      "title": "水是怎样热起来的",
+      "path": "第三单元 烧水中的热传递 / 水是怎样热起来的"
+    },
+    {
+      "id": "e06a1bc3-25d3-437c-b0e4-5f3019b327f9",
+      "title": "炉火周围的热现象",
+      "path": "第三单元 烧水中的热传递 / 炉火周围的热现象"
+    },
+    {
+      "id": "4a8be7ed-85d1-4074-b882-5b309382d244",
+      "title": "保温与散热",
+      "path": "第三单元 烧水中的热传递 / 保温与散热"
+    },
+    {
+      "id": "f5bac32d-d288-45f7-a768-0f4dd1b003de",
+      "title": "单元回顾",
+      "path": "第三单元 烧水中的热传递 / 单元回顾"
+    },
+    {
+      "id": "cd85b01e-3c4d-4a15-8183-ed6695bdfc68",
+      "title": "光的传播",
+      "path": "第四单元 光的现象 / 光的传播"
+    },
+    {
+      "id": "add162a6-5d36-4ffc-a37a-117d34465651",
+      "title": "光的反射",
+      "path": "第四单元 光的现象 / 光的反射"
+    },
+    {
+      "id": "7dad67af-78a6-4a8c-a6ff-bf1c9ed9b8d9",
+      "title": "太阳光",
+      "path": "第四单元 光的现象 / 太阳光"
+    },
+    {
+      "id": "573a3626-4064-4c53-8a43-2f9cce043345",
+      "title": "眼睛怎样看到物体",
+      "path": "第四单元 光的现象 / 眼睛怎样看到物体"
+    },
+    {
+      "id": "111b70d2-21f4-4aa5-909f-7f17c4b089b8",
+      "title": "单元回顾",
+      "path": "第四单元 光的现象 / 单元回顾"
+    },
+    {
+      "id": "cb5c45bc-e8b7-447c-9e81-c85e2bd4ea44",
+      "title": "认识太阳能热水器",
+      "path": "第五单元 太阳能热水器 / 认识太阳能热水器"
+    },
+    {
+      "id": "3a632796-24c5-402b-b630-524e9eeb125e",
+      "title": "制作简易太阳能热水器",
+      "path": "第五单元 太阳能热水器 / 制作简易太阳能热水器"
+    },
+    {
+      "id": "f5221f96-3476-41f1-81d3-40e5b617dac1",
+      "title": "改进与交流",
+      "path": "第五单元 太阳能热水器 / 改进与交流"
+    },
+    {
+      "id": "bc925188-a6c7-4005-9169-460af13af073",
+      "title": "单元回顾",
+      "path": "第五单元 太阳能热水器 / 单元回顾"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ebd569e5-253b-422c-a2e2-d4fd68938857.json"
+}

@@ -1,0 +1,632 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7d3fd127-9f9f-165d-2223-5b2bf1d40a0d",
+      "title": "第1节  力",
+      "unit": "第七章 力 / 第1节 力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7d3fd127-9f9f-165d-2223-5b2bf1d40a0d.json",
+      "publishedAt": "2026-07-22T09:12:06.258+0800",
+      "chapterIds": [
+        "a32c929a-6c3a-47af-902a-94c6855f9159",
+        "dac72d8a-a7ed-4725-a376-6487c1e22935"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d57e1f32-10c1-5112-37d0-e73e17d31ef2",
+      "title": "第2节  弹力",
+      "unit": "第七章 力 / 第2节 弹力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d57e1f32-10c1-5112-37d0-e73e17d31ef2.json",
+      "publishedAt": "2026-07-22T09:13:09.091+0800",
+      "chapterIds": [
+        "a32c929a-6c3a-47af-902a-94c6855f9159",
+        "e3c959b6-d983-4696-b36a-a863fb85aaa1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6dfaf56f-219e-45d5-a36b-c97f0628e3b0",
+      "title": "第3节  重力",
+      "unit": "第七章 力 / 第3节 重力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6dfaf56f-219e-45d5-a36b-c97f0628e3b0.json",
+      "publishedAt": "2026-07-22T09:14:21.740+0800",
+      "chapterIds": [
+        "a32c929a-6c3a-47af-902a-94c6855f9159",
+        "1a8c201c-7236-4b88-9107-c3bfc0c871ae"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1d9fac95-8e40-5765-c4d3-ce25c440e109",
+      "title": "第1节  牛顿第一定律",
+      "unit": "第八章 运动和力 / 第1节 牛顿第一定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1d9fac95-8e40-5765-c4d3-ce25c440e109.json",
+      "publishedAt": "2026-07-22T09:12:30.652+0800",
+      "chapterIds": [
+        "083f4021-b9de-4363-8300-8d909511ff61",
+        "f9d344f4-9b4f-4d71-8bbf-a42f3213d0d4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "db5688cf-1d8e-f5c4-2a46-d5473f237b14",
+      "title": "第2节  二力平衡",
+      "unit": "第八章 运动和力 / 第2节 二力平衡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/db5688cf-1d8e-f5c4-2a46-d5473f237b14.json",
+      "publishedAt": "2026-07-22T09:12:52.604+0800",
+      "chapterIds": [
+        "083f4021-b9de-4363-8300-8d909511ff61",
+        "a528770e-6d96-45b2-800f-e6155492d8fe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6c533a10-04a0-595a-f9fd-a053e7812263",
+      "title": "第3节  摩擦力",
+      "unit": "第八章 运动和力 / 第3节 摩擦力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6c533a10-04a0-595a-f9fd-a053e7812263.json",
+      "publishedAt": "2026-07-22T09:14:00.174+0800",
+      "chapterIds": [
+        "083f4021-b9de-4363-8300-8d909511ff61",
+        "56720deb-ba0a-490e-9046-89cb563c8d38"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b6437d61-137f-f8af-2cdc-b189da3302fb",
+      "title": "第4节  同一直线上二力的合成",
+      "unit": "第八章 运动和力 / 第4节 同一直线上二力的合成",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b6437d61-137f-f8af-2cdc-b189da3302fb.json",
+      "publishedAt": "2026-07-22T09:14:38.407+0800",
+      "chapterIds": [
+        "083f4021-b9de-4363-8300-8d909511ff61",
+        "c0539c9e-f5ec-4d52-b26b-da1f1ca64419"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "eb200806-dc31-b295-2107-dcf599f38a0a",
+      "title": "第1节  压强",
+      "unit": "第九章 压强 / 第1节 压强",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/eb200806-dc31-b295-2107-dcf599f38a0a.json",
+      "publishedAt": "2026-07-22T09:12:12.591+0800",
+      "chapterIds": [
+        "c2513aac-db62-4c1b-a7c3-cbb043deed94",
+        "38624d6d-68c0-4b50-905d-9b25950210e9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9d1f80be-16ab-b76d-1b32-89b83a92f2db",
+      "title": "第2节  液体的压强",
+      "unit": "第九章 压强 / 第2节 液体的压强",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9d1f80be-16ab-b76d-1b32-89b83a92f2db.json",
+      "publishedAt": "2026-07-22T09:13:13.444+0800",
+      "chapterIds": [
+        "c2513aac-db62-4c1b-a7c3-cbb043deed94",
+        "99a76c5d-7ba9-4183-86dc-0393479e7022"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5b2149b9-4446-7af6-6ef8-ced3b3ebfc0e",
+      "title": "第3节  大气压强",
+      "unit": "第九章 压强 / 第3节 大气压强",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5b2149b9-4446-7af6-6ef8-ced3b3ebfc0e.json",
+      "publishedAt": "2026-07-22T09:13:53.932+0800",
+      "chapterIds": [
+        "c2513aac-db62-4c1b-a7c3-cbb043deed94",
+        "5dd3c3e9-2310-4449-9e83-fb7e99e53e04"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "afa5ea81-ccb2-3ecf-fb1f-2d1fd84f350b",
+      "title": "第4节  跨学科实践：制作简易活塞式抽水机",
+      "unit": "第九章 压强 / 第4节 跨学科实践：制作简易活塞式抽水机",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/afa5ea81-ccb2-3ecf-fb1f-2d1fd84f350b.json",
+      "publishedAt": "2026-07-22T09:15:00.076+0800",
+      "chapterIds": [
+        "c2513aac-db62-4c1b-a7c3-cbb043deed94",
+        "fa6d2a54-77d4-47a4-9280-e6c79efc36bf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4e283f12-692a-62ff-73f6-32be268043bb",
+      "title": "第5节  流体压强与流速的关系",
+      "unit": "第九章 压强 / 第5节 流体压强与流速的关系",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4e283f12-692a-62ff-73f6-32be268043bb.json",
+      "publishedAt": "2026-07-22T09:15:17.246+0800",
+      "chapterIds": [
+        "c2513aac-db62-4c1b-a7c3-cbb043deed94",
+        "80b8b93e-8215-41dd-bb14-55c77c72e0b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "74e8abdd-f510-9932-7918-bbdf7f288029",
+      "title": "第1节  浮力",
+      "unit": "第十章 浮力 / 第1节 浮力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/74e8abdd-f510-9932-7918-bbdf7f288029.json",
+      "publishedAt": "2026-07-22T09:12:19.987+0800",
+      "chapterIds": [
+        "6538bbbe-04ae-4c98-a4d3-905cc524fc5a",
+        "828a8547-cd1f-4a9c-83cd-bc975c794b67"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "48be47d2-c20d-4378-d08c-d2c9a2f0afa7",
+      "title": "第2节  阿基米德原理",
+      "unit": "第十章 浮力 / 第2节 阿基米德原理",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/48be47d2-c20d-4378-d08c-d2c9a2f0afa7.json",
+      "publishedAt": "2026-07-22T09:13:32.524+0800",
+      "chapterIds": [
+        "6538bbbe-04ae-4c98-a4d3-905cc524fc5a",
+        "906c6484-1066-4c29-9df7-21778773f8b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b6c9e340-859e-41f1-5637-1f1ac28941cf",
+      "title": "第3节  物体的浮沉条件及应用",
+      "unit": "第十章 浮力 / 第3节 物体的浮沉条件及应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b6c9e340-859e-41f1-5637-1f1ac28941cf.json",
+      "publishedAt": "2026-07-22T09:14:18.163+0800",
+      "chapterIds": [
+        "6538bbbe-04ae-4c98-a4d3-905cc524fc5a",
+        "67f89657-9e06-42f3-822f-8864221597d2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "37f2f65a-ee7d-18ae-3c0a-b704d3e50fb0",
+      "title": "第4节  跨学科实践：制作微型密度计",
+      "unit": "第十章 浮力 / 第4节 跨学科实践：制作微型密度计",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/37f2f65a-ee7d-18ae-3c0a-b704d3e50fb0.json",
+      "publishedAt": "2026-07-22T09:14:55.618+0800",
+      "chapterIds": [
+        "6538bbbe-04ae-4c98-a4d3-905cc524fc5a",
+        "a617d530-5b6e-455e-b8a9-82a25ae09dc5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8bb1a467-0113-bdf5-ad10-38b523540329",
+      "title": "第1节  功",
+      "unit": "第十一章 功和机械能 / 第1节 功",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8bb1a467-0113-bdf5-ad10-38b523540329.json",
+      "publishedAt": "2026-07-22T09:12:09.432+0800",
+      "chapterIds": [
+        "f181a3e6-4120-4017-b2a4-890505ff4f8a",
+        "5130bc06-e828-4572-9f24-a1d955019f66"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "606f5985-900e-1450-afb3-e2fa16cb2bd6",
+      "title": "第2节  功率",
+      "unit": "第十一章 功和机械能 / 第2节 功率",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/606f5985-900e-1450-afb3-e2fa16cb2bd6.json",
+      "publishedAt": "2026-07-22T09:13:02.758+0800",
+      "chapterIds": [
+        "f181a3e6-4120-4017-b2a4-890505ff4f8a",
+        "dad06cd9-7d67-4412-b065-99a6e4372820"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "97e5dd73-f696-3550-0ed8-940c7d654f62",
+      "title": "第3节  动能和势能",
+      "unit": "第十一章 功和机械能 / 第3节 动能和势能",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/97e5dd73-f696-3550-0ed8-940c7d654f62.json",
+      "publishedAt": "2026-07-22T09:13:50.313+0800",
+      "chapterIds": [
+        "f181a3e6-4120-4017-b2a4-890505ff4f8a",
+        "416224c4-9af6-49c8-99fa-137c899103b5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "832b9d74-918e-7b6d-1acd-103d767abc92",
+      "title": "第4节  机械能及其转化",
+      "unit": "第十一章 功和机械能 / 第4节 机械能及其转化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/832b9d74-918e-7b6d-1acd-103d767abc92.json",
+      "publishedAt": "2026-07-22T09:14:48.935+0800",
+      "chapterIds": [
+        "f181a3e6-4120-4017-b2a4-890505ff4f8a",
+        "29eff9f9-6844-464e-95c0-19a00b5ca02f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f3f2c208-6498-303e-b082-f1dd0b07f242",
+      "title": "第1节  杠杆",
+      "unit": "第十二章 简单机械 / 第1节 杠杆",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f3f2c208-6498-303e-b082-f1dd0b07f242.json",
+      "publishedAt": "2026-07-22T09:12:15.600+0800",
+      "chapterIds": [
+        "be04417f-082a-4674-80b9-c516ca1669ac",
+        "72e4cf7b-5886-4269-867f-59b602b26fec"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c9f75aa3-5931-2a7a-8063-0bdc6d6b5869",
+      "title": "第2节  跨学科实践：制作简易杆秤",
+      "unit": "第十二章 简单机械 / 第2节 跨学科实践：制作简易杆秤",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c9f75aa3-5931-2a7a-8063-0bdc6d6b5869.json",
+      "publishedAt": "2026-07-22T09:13:28.298+0800",
+      "chapterIds": [
+        "be04417f-082a-4674-80b9-c516ca1669ac",
+        "cfa1d2f1-a9e5-4e54-90c3-f958d476cebe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "113ee54e-a5a9-3d66-5668-9eb38ef1661b",
+      "title": "第3节  滑轮",
+      "unit": "第十二章 简单机械 / 第3节 滑轮",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/113ee54e-a5a9-3d66-5668-9eb38ef1661b.json",
+      "publishedAt": "2026-07-22T09:14:12.113+0800",
+      "chapterIds": [
+        "be04417f-082a-4674-80b9-c516ca1669ac",
+        "123100fa-dbbd-4d68-a7d6-4fd801114af9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1bf30445-6da3-1506-b9e0-e8ead09d55d9",
+      "title": "第4节  机械效率",
+      "unit": "第十二章 简单机械 / 第4节 机械效率",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1bf30445-6da3-1506-b9e0-e8ead09d55d9.json",
+      "publishedAt": "2026-07-22T09:14:45.414+0800",
+      "chapterIds": [
+        "be04417f-082a-4674-80b9-c516ca1669ac",
+        "96d6f517-9db2-404e-8c9e-cb0c14c5333e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "dac72d8a-a7ed-4725-a376-6487c1e22935",
+      "title": "第1节 力",
+      "path": "第七章 力 / 第1节 力"
+    },
+    {
+      "id": "e3c959b6-d983-4696-b36a-a863fb85aaa1",
+      "title": "第2节 弹力",
+      "path": "第七章 力 / 第2节 弹力"
+    },
+    {
+      "id": "1a8c201c-7236-4b88-9107-c3bfc0c871ae",
+      "title": "第3节 重力",
+      "path": "第七章 力 / 第3节 重力"
+    },
+    {
+      "id": "f9d344f4-9b4f-4d71-8bbf-a42f3213d0d4",
+      "title": "第1节 牛顿第一定律",
+      "path": "第八章 运动和力 / 第1节 牛顿第一定律"
+    },
+    {
+      "id": "a528770e-6d96-45b2-800f-e6155492d8fe",
+      "title": "第2节 二力平衡",
+      "path": "第八章 运动和力 / 第2节 二力平衡"
+    },
+    {
+      "id": "56720deb-ba0a-490e-9046-89cb563c8d38",
+      "title": "第3节 摩擦力",
+      "path": "第八章 运动和力 / 第3节 摩擦力"
+    },
+    {
+      "id": "c0539c9e-f5ec-4d52-b26b-da1f1ca64419",
+      "title": "第4节 同一直线上二力的合成",
+      "path": "第八章 运动和力 / 第4节 同一直线上二力的合成"
+    },
+    {
+      "id": "38624d6d-68c0-4b50-905d-9b25950210e9",
+      "title": "第1节 压强",
+      "path": "第九章 压强 / 第1节 压强"
+    },
+    {
+      "id": "99a76c5d-7ba9-4183-86dc-0393479e7022",
+      "title": "第2节 液体的压强",
+      "path": "第九章 压强 / 第2节 液体的压强"
+    },
+    {
+      "id": "5dd3c3e9-2310-4449-9e83-fb7e99e53e04",
+      "title": "第3节 大气压强",
+      "path": "第九章 压强 / 第3节 大气压强"
+    },
+    {
+      "id": "fa6d2a54-77d4-47a4-9280-e6c79efc36bf",
+      "title": "第4节 跨学科实践：制作简易活塞式抽水机",
+      "path": "第九章 压强 / 第4节 跨学科实践：制作简易活塞式抽水机"
+    },
+    {
+      "id": "80b8b93e-8215-41dd-bb14-55c77c72e0b9",
+      "title": "第5节 流体压强与流速的关系",
+      "path": "第九章 压强 / 第5节 流体压强与流速的关系"
+    },
+    {
+      "id": "828a8547-cd1f-4a9c-83cd-bc975c794b67",
+      "title": "第1节 浮力",
+      "path": "第十章 浮力 / 第1节 浮力"
+    },
+    {
+      "id": "906c6484-1066-4c29-9df7-21778773f8b9",
+      "title": "第2节 阿基米德原理",
+      "path": "第十章 浮力 / 第2节 阿基米德原理"
+    },
+    {
+      "id": "67f89657-9e06-42f3-822f-8864221597d2",
+      "title": "第3节 物体的浮沉条件及应用",
+      "path": "第十章 浮力 / 第3节 物体的浮沉条件及应用"
+    },
+    {
+      "id": "a617d530-5b6e-455e-b8a9-82a25ae09dc5",
+      "title": "第4节 跨学科实践：制作微型密度计",
+      "path": "第十章 浮力 / 第4节 跨学科实践：制作微型密度计"
+    },
+    {
+      "id": "5130bc06-e828-4572-9f24-a1d955019f66",
+      "title": "第1节 功",
+      "path": "第十一章 功和机械能 / 第1节 功"
+    },
+    {
+      "id": "dad06cd9-7d67-4412-b065-99a6e4372820",
+      "title": "第2节 功率",
+      "path": "第十一章 功和机械能 / 第2节 功率"
+    },
+    {
+      "id": "416224c4-9af6-49c8-99fa-137c899103b5",
+      "title": "第3节 动能和势能",
+      "path": "第十一章 功和机械能 / 第3节 动能和势能"
+    },
+    {
+      "id": "29eff9f9-6844-464e-95c0-19a00b5ca02f",
+      "title": "第4节 机械能及其转化",
+      "path": "第十一章 功和机械能 / 第4节 机械能及其转化"
+    },
+    {
+      "id": "72e4cf7b-5886-4269-867f-59b602b26fec",
+      "title": "第1节 杠杆",
+      "path": "第十二章 简单机械 / 第1节 杠杆"
+    },
+    {
+      "id": "cfa1d2f1-a9e5-4e54-90c3-f958d476cebe",
+      "title": "第2节 跨学科实践：制作简易杆秤",
+      "path": "第十二章 简单机械 / 第2节 跨学科实践：制作简易杆秤"
+    },
+    {
+      "id": "123100fa-dbbd-4d68-a7d6-4fd801114af9",
+      "title": "第3节 滑轮",
+      "path": "第十二章 简单机械 / 第3节 滑轮"
+    },
+    {
+      "id": "96d6f517-9db2-404e-8c9e-cb0c14c5333e",
+      "title": "第4节 机械效率",
+      "path": "第十二章 简单机械 / 第4节 机械效率"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d31ed57a-d283-498c-84d8-c587fe349b22.json"
+}

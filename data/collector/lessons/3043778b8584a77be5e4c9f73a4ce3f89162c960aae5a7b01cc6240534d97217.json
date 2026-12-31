@@ -1,0 +1,177 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "0ae2de62-9ab4-bf42-df93-db9c38462cd6",
+      "title": "平正安稳",
+      "unit": "单元一 结字规律（5） / 1 平正安稳",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0ae2de62-9ab4-bf42-df93-db9c38462cd6.json",
+      "publishedAt": "2026-02-27T21:48:39.930+0800",
+      "chapterIds": [
+        "dc4f0562-6fda-34fd-b43d-bd4b0f04fc04",
+        "ecf52950-ce76-36b3-a5dc-8ac36a6c2f29"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bffcea86-1032-8950-5e8a-d725863a8021",
+      "title": "向而不犯",
+      "unit": "单元二 结字规律（6） / 4 向而不犯",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bffcea86-1032-8950-5e8a-d725863a8021.json",
+      "publishedAt": "2026-02-27T21:53:42.174+0800",
+      "chapterIds": [
+        "2e8c5339-758e-33d1-a39a-5470f0e47c89",
+        "c5cfc228-4718-3865-93ee-5f4452660cee"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7961f260-e10f-2d73-a038-61170433ea2a",
+      "title": "穿插互访",
+      "unit": "单元三 结字规律（7） / 7 穿插互访",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7961f260-e10f-2d73-a038-61170433ea2a.json",
+      "publishedAt": "2026-02-27T21:53:36.062+0800",
+      "chapterIds": [
+        "7f4c69e0-3ea3-3506-8406-dbd179757110",
+        "73c827b8-c4f6-3c1a-bc0d-7011ad8a9631"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4f5a5233-4364-0720-94ce-0008f4738708",
+      "title": "密而不挤",
+      "unit": "单元四 结字规律（8） / 10 密而不挤",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4f5a5233-4364-0720-94ce-0008f4738708.json",
+      "publishedAt": "2026-02-27T21:53:34.377+0800",
+      "chapterIds": [
+        "fe5a0b97-50a2-3ebf-ad27-7b7ccc1c9f41",
+        "73050d37-84cd-3645-8577-6f2f63e22943"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ecf52950-ce76-36b3-a5dc-8ac36a6c2f29",
+      "title": "1 平正安稳",
+      "path": "单元一 结字规律（5） / 1 平正安稳"
+    },
+    {
+      "id": "c9afa2f8-c2c4-3d1f-81db-cff8a824b2e6",
+      "title": "2 斜中求正",
+      "path": "单元一 结字规律（5） / 2 斜中求正"
+    },
+    {
+      "id": "65295dcb-9d45-3187-bab1-082d8d0174ce",
+      "title": "3 同中求变",
+      "path": "单元一 结字规律（5） / 3 同中求变"
+    },
+    {
+      "id": "cb6a6fad-f4f6-3579-9351-0d94e7a2db1c",
+      "title": "学习与运用（一）",
+      "path": "单元一 结字规律（5） / 学习与运用（一）"
+    },
+    {
+      "id": "c5cfc228-4718-3865-93ee-5f4452660cee",
+      "title": "4 向而不犯",
+      "path": "单元二 结字规律（6） / 4 向而不犯"
+    },
+    {
+      "id": "836a7fa2-b173-3cd6-b73a-e8a247bbbee0",
+      "title": "5 布白均匀",
+      "path": "单元二 结字规律（6） / 5 布白均匀"
+    },
+    {
+      "id": "0ea6aabe-41d0-33c5-a1a0-60cf3c42e221",
+      "title": "6 背而不离",
+      "path": "单元二 结字规律（6） / 6 背而不离"
+    },
+    {
+      "id": "be3b9158-c4bd-3237-a5b2-cc63b6a48e46",
+      "title": "学习与运用（二）",
+      "path": "单元二 结字规律（6） / 学习与运用（二）"
+    },
+    {
+      "id": "73c827b8-c4f6-3c1a-bc0d-7011ad8a9631",
+      "title": "7 穿插互访",
+      "path": "单元三 结字规律（7） / 7 穿插互访"
+    },
+    {
+      "id": "fa901163-4734-3bff-8fbd-4483384197de",
+      "title": "8 收缩避让",
+      "path": "单元三 结字规律（7） / 8 收缩避让"
+    },
+    {
+      "id": "1b642fec-ab47-3877-b26b-f36147384896",
+      "title": "9 疏而不散",
+      "path": "单元三 结字规律（7） / 9 疏而不散"
+    },
+    {
+      "id": "735eea1c-52fe-30de-8deb-796ab21322b0",
+      "title": "学习与运用（三）",
+      "path": "单元三 结字规律（7） / 学习与运用（三）"
+    },
+    {
+      "id": "73050d37-84cd-3645-8577-6f2f63e22943",
+      "title": "10 密而不挤",
+      "path": "单元四 结字规律（8） / 10 密而不挤"
+    },
+    {
+      "id": "13ebfaab-e160-3204-8f45-7ec44ee91cde",
+      "title": "11 同字异形",
+      "path": "单元四 结字规律（8） / 11 同字异形"
+    },
+    {
+      "id": "3368dd40-b6fb-3632-9c9d-25c01237b9c1",
+      "title": "12 随形赋态",
+      "path": "单元四 结字规律（8） / 12 随形赋态"
+    },
+    {
+      "id": "6724c559-1d4d-3e5a-9bd6-17aeb968fd07",
+      "title": "学习与运用（四）",
+      "path": "单元四 结字规律（8） / 学习与运用（四）"
+    },
+    {
+      "id": "027f5b62-8706-3989-ae10-d0f29c6fcc51",
+      "title": "附录：名家碑帖选临提示",
+      "path": "附录：名家碑帖选临提示"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/000f847f-3c4e-bbe3-29d1-82890ab8ba10.json"
+}
