@@ -1259,15 +1259,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/b79a5dd8-d235-45d5-921d-79eb29e21bd2.pkg/QQ20261027-154648.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/b79a5dd8-d235-45d5-921d-79eb29e21bd2",
-    "sourceRevision": "public-detail-2:2026-10-27T15:47:07.166+0800",
+    "sourceRevision": "public-detail-5:2026-10-27T15:47:07.166+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -1277,9 +1278,13 @@
       "edition": "浙人美版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/83e3a42bcefb00ec7a851efcd2e5779ae565234c48f57a5755207edb782ed638.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:fea72b09-c95d-40ed-8c0b-7dcde1b6635f": {
     "id": "smartedu:fea72b09-c95d-40ed-8c0b-7dcde1b6635f",
@@ -1336,15 +1341,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/8f6f5816-a13d-4eb5-81fe-9c9cf673be3f.pkg/QQ20261027-153057.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8f6f5816-a13d-4eb5-81fe-9c9cf673be3f",
-    "sourceRevision": "public-detail-2:2026-10-27T15:31:25.301+0800",
+    "sourceRevision": "public-detail-5:2026-10-27T15:31:25.301+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -1354,9 +1360,13 @@
       "edition": "赣美版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/344fe123cfe50ce923393e8ca3ee4bfbefd0ea1621d674e6cdcc09cd0edbd678.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:35fbdf40-c7b3-45f7-889b-ed82b01b273c": {
     "id": "smartedu:35fbdf40-c7b3-45f7-889b-ed82b01b273c",
@@ -1495,15 +1505,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/d702b489-84ea-40d4-8df2-e94f14077a96.pkg/QQ20261027-152012.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/d702b489-84ea-40d4-8df2-e94f14077a96",
-    "sourceRevision": "public-detail-2:2026-10-27T15:20:36.010+0800",
+    "sourceRevision": "public-detail-5:2026-10-27T15:20:36.010+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -1513,9 +1524,13 @@
       "edition": "冀教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/77597cc01ab59d09bbdcb86c3ece2bc36205bbd64cd5419facd40b7b4eac6986.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:84cdabb4-6944-4fc6-98fa-dc676b106b71": {
     "id": "smartedu:84cdabb4-6944-4fc6-98fa-dc676b106b71",
@@ -1813,15 +1828,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/3bd4d7ef-088c-40e8-a866-17e8db90a501.pkg/图片_290_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/3bd4d7ef-088c-40e8-a866-17e8db90a501",
-    "sourceRevision": "public-detail-2:2026-10-13T16:38:20.350+0800",
+    "sourceRevision": "public-detail-5:2026-10-13T16:38:20.350+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -1831,9 +1847,13 @@
       "edition": "苏少版（简谱）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/0c18135f21d15f8b20baa1d6249f283543969980cb408374f192262cf326d0ce.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:82741bfa-80af-4050-8cbd-ba5e36629916": {
     "id": "smartedu:82741bfa-80af-4050-8cbd-ba5e36629916",
@@ -1931,15 +1951,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/1ece3e46-72c1-49a6-922a-9c68facf53c3.pkg/图片_270_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/1ece3e46-72c1-49a6-922a-9c68facf53c3",
-    "sourceRevision": "public-detail-2:2026-10-13T16:26:12.226+0800",
+    "sourceRevision": "public-detail-5:2026-10-13T16:26:12.226+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -1949,9 +1970,13 @@
       "edition": "人美版（主编：黄宗贤）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/2673940285006a9864525fea26e925fa817a994f9f1daad7f0d5c834423b9c20.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:db2819f5-2771-4a19-9f7e-2ff143013d2a": {
     "id": "smartedu:db2819f5-2771-4a19-9f7e-2ff143013d2a",
@@ -2090,15 +2115,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/23a558b3-6fe8-4cb4-9c6e-e8cf72cbdf13.pkg/图片_246_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/23a558b3-6fe8-4cb4-9c6e-e8cf72cbdf13",
-    "sourceRevision": "public-detail-2:2026-10-10T14:17:42.027+0800",
+    "sourceRevision": "public-detail-5:2026-10-10T14:17:42.027+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "四年级"
     ],
@@ -2108,9 +2134,13 @@
       "edition": "沪教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/b797c38e94734db36a24cf93742d5220d35b9b44c8b2dcbf0c81a67da1ccf892.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:76f6578f-6e37-4f54-819d-0f70b2e3be3c": {
     "id": "smartedu:76f6578f-6e37-4f54-819d-0f70b2e3be3c",
@@ -2754,16 +2784,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/69b230f5-d25e-4a9a-8aa4-a7f952f22f6c.pkg/图片_257_09.jpeg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/69b230f5-d25e-4a9a-8aa4-a7f952f22f6c",
-    "sourceRevision": "public-detail-2:2026-09-21T10:18:13.167+0800",
+    "sourceRevision": "public-detail-5:2026-09-21T10:18:13.167+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -2773,9 +2803,13 @@
       "edition": "人音版（主编：李心草）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/f6c17db11155aa22607f74a95b05aa9a6171cd4e95bcaf5a4e1558b348b2f886.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:bf3cc71f-a282-4849-a18d-4eb0cc3cc5f8": {
     "id": "smartedu:bf3cc71f-a282-4849-a18d-4eb0cc3cc5f8",
@@ -2869,16 +2903,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c507eda8-6260-484d-914d-b3f9b49a9347.pkg/图片_253_09.jpeg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c507eda8-6260-484d-914d-b3f9b49a9347",
-    "sourceRevision": "public-detail-2:2026-09-21T10:14:22.885+0800",
+    "sourceRevision": "public-detail-5:2026-09-21T10:14:22.885+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -2888,9 +2922,13 @@
       "edition": "人音版（主编：赵季平，杜永寿）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/1fd8e6276900e7a9becb96ea40a5b8ff01bef8c9b8ee33c5bce117f3bc3a8758.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:8b3238b0-d6ad-4a8b-92cf-c15f7fedb6f8": {
     "id": "smartedu:8b3238b0-d6ad-4a8b-92cf-c15f7fedb6f8",
@@ -3140,16 +3178,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a6b44f12-68ac-4f84-8aec-113f4683643f.pkg/QQ20260824-144912.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a6b44f12-68ac-4f84-8aec-113f4683643f",
-    "sourceRevision": "public-detail-2:2026-09-15T14:57:10.389+0800",
+    "sourceRevision": "public-detail-5:2026-09-15T14:57:10.389+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -3159,9 +3197,13 @@
       "edition": "人音版（主编：赵季平，杜永寿）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/a9a21f604b1298c89b544d72c81c74cc2b99c9788b3fd077e05b48ff079febba.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:65a32724-4767-499b-959a-02f6be2b54c0": {
     "id": "smartedu:65a32724-4767-499b-959a-02f6be2b54c0",
@@ -3288,16 +3330,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/1e40933a-9f21-4873-9659-7f70312ee5c6.pkg/QQ20260828-141048.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/1e40933a-9f21-4873-9659-7f70312ee5c6",
-    "sourceRevision": "public-detail-2:2026-09-07T16:50:10.536+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T16:50:10.536+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -3307,9 +3349,13 @@
       "edition": "教科版",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/c773ea0a0596a7caecb174cd9c52f3082279c4401577525554c0d6e156ee771d.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:b4d3fa49-0db7-4a24-8a8c-56ab6befb927": {
     "id": "smartedu:b4d3fa49-0db7-4a24-8a8c-56ab6befb927",
@@ -3362,16 +3408,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/8d3cba14-7501-4fc4-8595-a41b66bddedb.pkg/图片_051_09.jpeg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8d3cba14-7501-4fc4-8595-a41b66bddedb",
-    "sourceRevision": "public-detail-2:2026-09-07T16:48:46.916+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T16:48:46.916+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -3381,9 +3427,13 @@
       "edition": "未来出版社",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/aeb3526d896d63dc57c935e46d713d0723a7e8b40629651e02c04512c5edca83.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:fb369a51-8ef9-46c3-8153-7d509c220cc9": {
     "id": "smartedu:fb369a51-8ef9-46c3-8153-7d509c220cc9",
@@ -3473,16 +3523,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/e191ca4b-9b3f-4fcc-8cf8-bd1a4d9559be.pkg/人美版 艺术影视 九下.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/e191ca4b-9b3f-4fcc-8cf8-bd1a4d9559be",
-    "sourceRevision": "public-detail-2:2026-09-07T15:43:14.483+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:43:14.483+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -3492,9 +3542,13 @@
       "edition": "人美版",
       "term": "影视下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/22ba956a50ad6e6c6a00e4e0aa211f4de92b6ccdac4db9eecdd1e2207e798eea.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:016d0bb3-7ebe-44c0-8a3f-7087e332a44a": {
     "id": "smartedu:016d0bb3-7ebe-44c0-8a3f-7087e332a44a",
@@ -3588,16 +3642,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/ff4a4ec8-b770-4b7f-892a-0710f7b1b47f.pkg/人美版 艺术舞蹈 九下.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff4a4ec8-b770-4b7f-892a-0710f7b1b47f",
-    "sourceRevision": "public-detail-2:2026-09-07T15:42:37.400+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:42:37.400+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -3607,9 +3661,13 @@
       "edition": "人美版",
       "term": "舞蹈下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/d8cbb63d6010dc27ac1211a1ec18c82d7f26e5f37b15f5b4865a57cb7b1ca475.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:7ff811b7-943c-4954-b9c1-5de9699ac8ee": {
     "id": "smartedu:7ff811b7-943c-4954-b9c1-5de9699ac8ee",
@@ -3699,16 +3757,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a778c117-b394-49e2-9214-85960ea7f1f1.pkg/人美版 艺术影视 九上.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a778c117-b394-49e2-9214-85960ea7f1f1",
-    "sourceRevision": "public-detail-2:2026-09-07T15:42:18.712+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:42:18.712+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -3718,9 +3776,13 @@
       "edition": "人美版",
       "term": "影视上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/d288480cd49222d80c8af754e55ad90766a89817fb3785cc36303295ac488950.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:c7401008-e697-4afd-9ee0-fad826ce2ff4": {
     "id": "smartedu:c7401008-e697-4afd-9ee0-fad826ce2ff4",
@@ -3736,16 +3798,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c7401008-e697-4afd-9ee0-fad826ce2ff4.pkg/人美版 艺术戏剧 九上.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c7401008-e697-4afd-9ee0-fad826ce2ff4",
-    "sourceRevision": "public-detail-2:2026-09-07T15:41:59.405+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:41:59.405+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -3755,9 +3817,13 @@
       "edition": "人美版",
       "term": "戏剧上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/e114f06617c927ae19481e8fee5d1abaac89855c54c1d4fd667c8e16154d4c74.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:4dc40818-bf65-4211-8c71-60773b45f6b5": {
     "id": "smartedu:4dc40818-bf65-4211-8c71-60773b45f6b5",
@@ -3847,16 +3913,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/49b18ed8-3ae5-47fa-b6a0-cbcc879ea593.pkg/人美版 艺术舞蹈 九上.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/49b18ed8-3ae5-47fa-b6a0-cbcc879ea593",
-    "sourceRevision": "public-detail-2:2026-09-07T15:41:40.627+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:41:40.627+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "九年级"
     ],
@@ -3866,9 +3932,13 @@
       "edition": "人美版",
       "term": "舞蹈上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/2a5fdb22523f6f1aa72fe5fa2c8c26e665945c95112f4cf84fc6227d59800fd1.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:9da60d9f-445f-4e6c-8cd7-18341b416ee8": {
     "id": "smartedu:9da60d9f-445f-4e6c-8cd7-18341b416ee8",
@@ -5433,16 +5503,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/0753ede7-38c5-4bc5-80e3-2a2cc7f0060a.pkg/人美版 艺术戏剧 八上.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/0753ede7-38c5-4bc5-80e3-2a2cc7f0060a",
-    "sourceRevision": "public-detail-2:2026-09-07T15:32:52.403+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:32:52.403+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -5452,9 +5522,13 @@
       "edition": "人美版（主编：崔伟）",
       "term": "戏剧上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/686fdd66878b8a03d4281bc79fe6ab842704a9b68717213788e7c5b5880dc8ed.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:f283dca0-ff85-47c1-9562-2a9a9b4afdf8": {
     "id": "smartedu:f283dca0-ff85-47c1-9562-2a9a9b4afdf8",
@@ -6555,16 +6629,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/04e489ed-9d23-47e1-849c-d9efa7ec8cf1.pkg/QQ20260626-104919.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/04e489ed-9d23-47e1-849c-d9efa7ec8cf1",
-    "sourceRevision": "public-detail-2:2026-09-07T15:25:35.091+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:25:35.091+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -6574,9 +6648,13 @@
       "edition": "教科版",
       "term": "戏剧下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/dd857160833fe74d990a2477cf0985c38f01a4808a43e6c584d50eb4359c7d88.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:a7660dbd-bc83-4e60-8ae9-40e88cb32fa2": {
     "id": "smartedu:a7660dbd-bc83-4e60-8ae9-40e88cb32fa2",
@@ -7418,16 +7496,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/0b08f340-85d9-4d99-9bb8-ff934fe24193.pkg/湘文艺 艺术影视 八上.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/0b08f340-85d9-4d99-9bb8-ff934fe24193",
-    "sourceRevision": "public-detail-2:2026-09-07T15:17:07.589+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:17:07.589+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -7437,9 +7515,13 @@
       "edition": "湘文艺版",
       "term": "影视上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/27ae8928a399cdee9cdf6c698fda904599ac8887b8f472261aa9a0eecc5dda49.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:5e57b5f0-d7ea-432d-864c-49515cc2b6c7": {
     "id": "smartedu:5e57b5f0-d7ea-432d-864c-49515cc2b6c7",
@@ -7718,16 +7800,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/02a713ab-0108-4feb-9a11-3807875fe23a.pkg/湘文艺 艺术舞蹈 八下.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/02a713ab-0108-4feb-9a11-3807875fe23a",
-    "sourceRevision": "public-detail-2:2026-09-07T15:15:12.351+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T15:15:12.351+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "playableUntil": "",
-    "applicability": [],
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -7737,9 +7819,13 @@
       "edition": "湘文艺版",
       "term": "舞蹈下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/58f9644aeb6d945795c338546e0389b33f8a248597c838360b1510d0bdc8c3ac.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:14ac4803-81d7-4af9-add5-33531ad2d081": {
     "id": "smartedu:14ac4803-81d7-4af9-add5-33531ad2d081",
@@ -10757,13 +10843,14 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/383b076b-4700-48b8-a7b2-b20caca94122.pkg/图片_210_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/383b076b-4700-48b8-a7b2-b20caca94122",
-    "sourceRevision": "public-detail-2:2026-09-07T14:46:14.509+0800",
+    "sourceRevision": "public-detail-5:2026-09-07T14:46:14.509+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
     "stage": "小学",
     "resourceType": "teaching-course",
     "courseType": "unclassified",
     "volume": "",
+    "module": "",
     "semester": "",
     "classificationEvidence": "",
     "applicableGrades": [
@@ -11111,13 +11198,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/5b8a25fe-13de-4248-88ba-65818c335859.pkg/图片_207_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/5b8a25fe-13de-4248-88ba-65818c335859",
+    "sourceRevision": "public-detail-5:2026-09-07T14:44:41.187+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -11127,9 +11217,13 @@
       "edition": "教科版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/dee16545c837b1305fb280c0757267710c4da9f20ea4093b041dc07bac5c2a3c.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:3342c7e5-ab13-49d5-80fc-dca5ba58c019": {
     "id": "smartedu:3342c7e5-ab13-49d5-80fc-dca5ba58c019",
@@ -11145,13 +11239,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/3342c7e5-ab13-49d5-80fc-dca5ba58c019.pkg/图片_027_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/3342c7e5-ab13-49d5-80fc-dca5ba58c019",
+    "sourceRevision": "public-detail-5:2026-09-07T14:44:35.394+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -11161,9 +11258,13 @@
       "edition": "桂美版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/aee3888c2e5663a11694f13ee81dcf252d5aa97145bf0fa14202e670666d42db.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:4513682b-c5ec-4848-86f6-bb1fa8e061fe": {
     "id": "smartedu:4513682b-c5ec-4848-86f6-bb1fa8e061fe",
@@ -11601,13 +11702,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/fc2dad87-d0e0-48bd-82aa-c187271e8b3c.pkg/图片_022_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/fc2dad87-d0e0-48bd-82aa-c187271e8b3c",
+    "sourceRevision": "public-detail-5:2026-09-07T14:41:51.968+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "二年级"
     ],
@@ -11617,9 +11721,13 @@
       "edition": "岭南美版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/ae7fb85c4ee75fb284bc54769141697b4682aef0a27b2216b5b9045d54559bc1.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:8f006945-f22a-45dd-a95d-4cce67852be0": {
     "id": "smartedu:8f006945-f22a-45dd-a95d-4cce67852be0",
@@ -11839,13 +11947,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/3a21d41b-f18b-4b87-89f2-a639228f67cc.pkg/thumbnails/9小学艺术美术岭南美版一年级上册_1724730147825.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/3a21d41b-f18b-4b87-89f2-a639228f67cc",
+    "sourceRevision": "public-detail-5:2026-09-07T14:40:53.528+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/c31c854c72321dd15a3b19bca1526e50a6b65e61d3a3a00ca031e55db7e9ead1.json",
-    "lessonCount": 5,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -11855,9 +11966,13 @@
       "edition": "岭南美版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/06aaebacd3381af862bac4070c3608dc1e9090e6b29d3e235964d61555f03624.json",
+    "lessonCount": 5,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:6c187ba0-89fc-4dec-b717-2367d1ed3415": {
     "id": "smartedu:6c187ba0-89fc-4dec-b717-2367d1ed3415",
@@ -13272,13 +13387,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/9d240472-c3e7-4ede-b38c-33f3ac06b3fa.pkg/thumbnails/新教材-小学美术人美版（主编：杨力）一年级上册_1731403825639.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/9d240472-c3e7-4ede-b38c-33f3ac06b3fa",
+    "sourceRevision": "public-detail-5:2026-09-07T14:29:25.756+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/f4660a71b29a5e18812a56262f1493286f2dc8b57672b3313f1355a10fdb2c02.json",
-    "lessonCount": 7,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -13288,9 +13406,13 @@
       "edition": "人美版（主编：杨力）",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/05d352fba9be420c4803c85e4dbd92d6045c9c7bd07676b3feb0e189f381b814.json",
+    "lessonCount": 7,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:b182849e-8118-40a3-8cad-2cfb62c25701": {
     "id": "smartedu:b182849e-8118-40a3-8cad-2cfb62c25701",
@@ -13708,13 +13830,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/2732bcf4-1dff-4c84-8fdd-1f5b15775b3f.pkg/thumbnails/新教材-初中音乐西南大学版七年级下册_1739499976349.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/2732bcf4-1dff-4c84-8fdd-1f5b15775b3f",
+    "sourceRevision": "public-detail-5:2026-09-07T14:26:34.637+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/ad6119b077ba6db85d68aabadaefa20c1ac070cc506724f26958856d41950ff4.json",
-    "lessonCount": 13,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -13724,9 +13849,13 @@
       "edition": "西南大学版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/262a7b8ea8462972501643621361eeae768645a374bf2a792208137cd02452cc.json",
+    "lessonCount": 13,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:2cdd3ac7-23e8-488e-9d0b-1784ad0830d4": {
     "id": "smartedu:2cdd3ac7-23e8-488e-9d0b-1784ad0830d4",
@@ -13947,13 +14076,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/e67f6580-a675-4aab-8872-b2193e4cb0d3.pkg/图片_084_09.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/e67f6580-a675-4aab-8872-b2193e4cb0d3",
+    "sourceRevision": "public-detail-5:2026-09-07T14:24:44.580+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5c531fa56a9f8711f1078f980cc21b93ac7d78618ed7f9830d1ae23fd6a48aa6.json",
-    "lessonCount": 12,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "三年级"
     ],
@@ -13963,9 +14095,13 @@
       "edition": "人教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/9ccff4a1f448cf912fcc53d3f58b74650fd2d9505782821b183334fb6e2061b9.json",
+    "lessonCount": 12,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:e97c182d-21d0-4719-ab2d-0e0795bebe6a": {
     "id": "smartedu:e97c182d-21d0-4719-ab2d-0e0795bebe6a",
@@ -14015,13 +14151,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/cb68058a-adb5-48be-8025-68498a08bae4.pkg/新教材-小学艺术·美术人教版三年级上册.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/cb68058a-adb5-48be-8025-68498a08bae4",
+    "sourceRevision": "public-detail-5:2026-09-07T14:24:29.533+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/4ff366928b735cb0eb745aacb2c0d4e5f7213ac791c7ac60241cfa2cc649f2cf.json",
-    "lessonCount": 11,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "三年级"
     ],
@@ -14031,9 +14170,13 @@
       "edition": "人教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/7ffb3c39eb9a00e8266d579b507911de4299d40c1ab9eab995a4be332d03791c.json",
+    "lessonCount": 11,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:fea369ef-da9e-4260-8cba-10046a1a697e": {
     "id": "smartedu:fea369ef-da9e-4260-8cba-10046a1a697e",
@@ -15099,13 +15242,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/4359cfcc-916c-42ed-8253-d57d8c72275c.pkg/thumbnails/e316b94a934741b887c0b41a629e8cee_1737855392437.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/4359cfcc-916c-42ed-8253-d57d8c72275c",
+    "sourceRevision": "public-detail-5:2026-09-07T13:34:33.015+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/d3544021bf52db8271a4f0da7fd27e6698036c11229ae2ba7030d72df2cdcbda.json",
-    "lessonCount": 13,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -15115,9 +15261,13 @@
       "edition": "人教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/2be39e14fbe9ff834f0b9b7559b8b50b3ddb7c82e027e867dee3dcd42204a029.json",
+    "lessonCount": 13,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:e024778a-5b5e-4eee-845d-e61966b57ef8": {
     "id": "smartedu:e024778a-5b5e-4eee-845d-e61966b57ef8",
@@ -15487,13 +15637,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/1dfa8dd7-b0e3-4bf5-81f6-c53793d718f5.pkg/thumbnails/新教材-初中艺术 艺术·音乐人教版七年级上册_1723022661833.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/1dfa8dd7-b0e3-4bf5-81f6-c53793d718f5",
+    "sourceRevision": "public-detail-5:2026-09-07T13:04:27.896+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/d9aed46650c9edf875746fd5f1375c39c3bc665b8aec91e1d23d9bb7f12cde16.json",
-    "lessonCount": 13,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -15503,9 +15656,13 @@
       "edition": "人教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/99e5896d325ea8ca178787cd607516fc63154b327f8b805f1f8808b4ea8f6435.json",
+    "lessonCount": 13,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:b7f10fc1-1760-4413-8cea-904106d682c3": {
     "id": "smartedu:b7f10fc1-1760-4413-8cea-904106d682c3",
@@ -17102,13 +17259,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/90245be8-ad9b-48cc-8e4b-da028a6ecad5.pkg/新教材-小学体育与健康人教版三年级全一册.jpeg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/90245be8-ad9b-48cc-8e4b-da028a6ecad5",
+    "sourceRevision": "public-detail-5:2026-08-28T09:42:13.870+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/6830182ae60b46e16b57b21e22353c719b010747f4107f1274a876d5af59f38f.json",
-    "lessonCount": 10,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "三年级"
     ],
@@ -17118,9 +17278,13 @@
       "edition": "人教版",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/bd29fd4a61a72fbfb2dbcc71789b41d4c97c59923dafc5879cb4f8b2005b3e29.json",
+    "lessonCount": 10,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:2b89e623-3e08-4a5f-969f-4998b490c8f6": {
     "id": "smartedu:2b89e623-3e08-4a5f-969f-4998b490c8f6",
@@ -18058,13 +18222,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/092eea6d-35af-4e0f-8656-2442c4bb8417.pkg/湘文艺版小学音乐三年级下册.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/092eea6d-35af-4e0f-8656-2442c4bb8417",
+    "sourceRevision": "public-detail-5:2026-08-28T09:01:24.068+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "三年级"
     ],
@@ -18074,9 +18241,13 @@
       "edition": "湘文艺版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/9c83abfe10fb30e2747c296e93060ee662b8e3669b3085dc692a7753b932c2ea.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:e3358998-649e-4008-8ac1-465dbabe3814": {
     "id": "smartedu:e3358998-649e-4008-8ac1-465dbabe3814",
@@ -22793,13 +22964,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/a63434a7-b64b-4d7e-bc5d-4ace542f4fa9.pkg/3.jpeg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/a63434a7-b64b-4d7e-bc5d-4ace542f4fa9",
+    "sourceRevision": "public-detail-5:2026-03-03T10:29:59.213+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/ce833e147983686d4901586e5332f0ab87442551651bf20bcb96f002d8ab45ff.json",
-    "lessonCount": 14,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -22809,9 +22983,13 @@
       "edition": "人教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/35ae5173faa6f877ced7dbce6448b3f703e916a2bdbda933e928a6ba05aa161b.json",
+    "lessonCount": 14,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:bebb905e-3d1e-49f6-8393-2fadce857fbe": {
     "id": "smartedu:bebb905e-3d1e-49f6-8393-2fadce857fbe",
@@ -22827,13 +23005,16 @@
     "cover": "",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/bebb905e-3d1e-49f6-8393-2fadce857fbe",
+    "sourceRevision": "public-detail-5:2026-02-28T16:23:05.136+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -22843,9 +23024,13 @@
       "edition": "陕旅版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/675f3e8f453a26de7743afc4060d3c96dd298df83cc05f618cd6872036e3c85f.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:8d25de52-315b-4216-8acf-d59a3a9d1f90": {
     "id": "smartedu:8d25de52-315b-4216-8acf-d59a3a9d1f90",
@@ -23834,13 +24019,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/63c0b16a-adc9-4df7-ba56-429905360436.pkg/1.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/63c0b16a-adc9-4df7-ba56-429905360436",
+    "sourceRevision": "public-detail-5:2026-02-25T14:14:59.538+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/8d53ee134b19c1e4f40708fd046d7814e97a297e6312e3116c39f70f100375d2.json",
-    "lessonCount": 12,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "三年级"
     ],
@@ -23850,9 +24038,13 @@
       "edition": "统编版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/8a8738ec99a56d843321cdadd7bb1c16646a0c1b5c5c0d840bb468b56ddfd503.json",
+    "lessonCount": 12,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:4835bdd8-221e-435a-99a0-463c42d44365": {
     "id": "smartedu:4835bdd8-221e-435a-99a0-463c42d44365",
@@ -24141,13 +24333,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/62e99b8e-395f-4977-ba8a-17b5818bc464.pkg/1.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/62e99b8e-395f-4977-ba8a-17b5818bc464",
+    "sourceRevision": "public-detail-5:2026-02-24T17:02:26.845+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/bc4ecde97702456a728b34e916fc295c59a07b50358e503aa0fb29f29ecc34b5.json",
-    "lessonCount": 15,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -24157,9 +24352,13 @@
       "edition": "人教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/03a26bae152e342e320b6639787e070c49e5d381aeedb541b4712daa4ebcf546.json",
+    "lessonCount": 15,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:4901535c-9ae2-458e-bc0e-e5ed3f7a081d": {
     "id": "smartedu:4901535c-9ae2-458e-bc0e-e5ed3f7a081d",
@@ -30158,13 +30357,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/94761c6c-8b88-4752-a95a-3632d6df0ad2.pkg/新教材-初中生物学苏科版八年级上册.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/94761c6c-8b88-4752-a95a-3632d6df0ad2",
+    "sourceRevision": "public-detail-5:2025-08-07T11:45:31.459+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/3811e6eb6da31c111b2d5cc93658d0c97767e441d0eb4825663dd149f146f5ee.json",
-    "lessonCount": 15,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "八年级"
     ],
@@ -30174,9 +30376,13 @@
       "edition": "苏科版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/9342a219bae47911657ac23896af7ba3e50a9830207324f7e7d836c783de9420.json",
+    "lessonCount": 15,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:15a8e523-c25b-47d1-a188-5b037264d8e0": {
     "id": "smartedu:15a8e523-c25b-47d1-a188-5b037264d8e0",
@@ -32533,13 +32739,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/86e86b17-7349-415f-8b19-2ef228b5b248.pkg/thumbnails/新教材-小学科学青岛版一年级下册_1743405627618.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/86e86b17-7349-415f-8b19-2ef228b5b248",
+    "sourceRevision": "public-detail-5:2025-03-31T15:20:29.362+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/13dea6ba6614452a998801a20063608c121b9041d9a54d0c1c9658c1403fd448.json",
-    "lessonCount": 7,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -32549,9 +32758,13 @@
       "edition": "青岛版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/711513133b44fed3997b791b175282c2d0868042d3224d88fac2e05f9935115d.json",
+    "lessonCount": 7,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ef3e522f-393f-4612-8fe8-a9136022efd3": {
     "id": "smartedu:ef3e522f-393f-4612-8fe8-a9136022efd3",
@@ -33536,13 +33749,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/49ded37e-2914-47be-9dee-93bf492e66c5.pkg/thumbnails/2_1737856763064.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/49ded37e-2914-47be-9dee-93bf492e66c5",
+    "sourceRevision": "public-detail-5:2025-01-26T09:59:44.796+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/abd19b39749a9e68c48341f86b7f6ceb99f33bd6b58fbba888f56d039502d1e5.json",
-    "lessonCount": 13,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -33552,9 +33768,13 @@
       "edition": "人教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/8a0888db65e2c1d47c0ff669c8cc710a5aa5947f26768a3bebbc6933930cc3b6.json",
+    "lessonCount": 13,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:a58cd255-03b0-4b0b-88e5-2c0bedc3beda": {
     "id": "smartedu:a58cd255-03b0-4b0b-88e5-2c0bedc3beda",
@@ -34074,13 +34294,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/5a1bc139-8f15-4a1d-80d1-91d843634e66.pkg/thumbnails/封面3_1737528829042.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/5a1bc139-8f15-4a1d-80d1-91d843634e66",
+    "sourceRevision": "public-detail-5:2025-01-22T16:25:01.565+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/bcd586eaaca9a6b8e9a7fa99939c7484c96b42e28cb0a030a39a06f837e11b11.json",
-    "lessonCount": 13,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -34090,9 +34313,13 @@
       "edition": "苏少版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/53910e637bbb24810096affd23a5918dcf4637e8a26d3d61abcd382bb8bda22a.json",
+    "lessonCount": 13,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:7cb4a3d4-b005-44e6-9fbf-5988481cf2b5": {
     "id": "smartedu:7cb4a3d4-b005-44e6-9fbf-5988481cf2b5",
@@ -35157,13 +35384,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c81a6f56-10f8-4404-aba1-5db0b4d14628.pkg/thumbnails/小学劳动与技术浙教版六年级全一册_1731656755131.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c81a6f56-10f8-4404-aba1-5db0b4d14628",
+    "sourceRevision": "public-detail-5:2024-11-15T15:45:57.650+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -35173,9 +35403,13 @@
       "edition": "浙教版",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/44043752802058c0e9c7be68d5d5826c4026be194e8505ff3611c0d9ba937176.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:19b4a636-1754-4f75-b0d7-78b72a78b194": {
     "id": "smartedu:19b4a636-1754-4f75-b0d7-78b72a78b194",
@@ -35191,13 +35425,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/19b4a636-1754-4f75-b0d7-78b72a78b194.pkg/thumbnails/小学劳动与技术浙教版五年级上册_1731656655508.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/19b4a636-1754-4f75-b0d7-78b72a78b194",
+    "sourceRevision": "public-detail-5:2024-11-15T15:44:18.289+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -35207,9 +35444,13 @@
       "edition": "浙教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/0aa42fafdcbffa9619301bf1f72774cfb992670719f5ffa0ae1beab6ff324312.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:e781bbf5-9626-4123-989c-25ca7d254edb": {
     "id": "smartedu:e781bbf5-9626-4123-989c-25ca7d254edb",
@@ -35225,13 +35466,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/e781bbf5-9626-4123-989c-25ca7d254edb.pkg/thumbnails/小学劳动与技术浙教版五年级下册_1731656704402.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/e781bbf5-9626-4123-989c-25ca7d254edb",
+    "sourceRevision": "public-detail-5:2024-11-15T15:45:08.460+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -35241,9 +35485,13 @@
       "edition": "浙教版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/035ebe3bcdf6584de9fd69dc2cd719aaff458992a724ebc4b224686aa757f714.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:6f875cf7-338e-421d-b5a5-fab5e0692bd2": {
     "id": "smartedu:6f875cf7-338e-421d-b5a5-fab5e0692bd2",
@@ -35565,13 +35813,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/5a169891-33fc-4d58-9acb-fcbc35ab94d2.pkg/thumbnails/北京版 小学 信息科技 生活动指导手册 五年级_1731470687532.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/5a169891-33fc-4d58-9acb-fcbc35ab94d2",
+    "sourceRevision": "public-detail-5:2024-11-13T12:04:48.030+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -35581,9 +35832,13 @@
       "edition": "北京版",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/2debc067fec6a4984d7d2c3b4ef40e927a8b1389b61c867c8bd02527d47c6aee.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:1dae615a-4c09-cdc9-4462-bb3929def2b5": {
     "id": "smartedu:1dae615a-4c09-cdc9-4462-bb3929def2b5",
@@ -35667,13 +35922,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/3051ed8f-a8f1-4619-80cb-a6ee174b1096.pkg/thumbnails/小学劳动与技术人大附中实验小学版六年级下册_1731294666836.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/3051ed8f-a8f1-4619-80cb-a6ee174b1096",
+    "sourceRevision": "public-detail-5:2024-11-11T11:11:09.328+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -35683,9 +35941,13 @@
       "edition": "人大附中实验小学版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/6949bbf9af3c6f6c679f0fa54fe404f2cafb5e185ad156a672cc49783f752534.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:36bfb308-680b-47b5-b4a0-10bda57be760": {
     "id": "smartedu:36bfb308-680b-47b5-b4a0-10bda57be760",
@@ -35701,13 +35963,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/36bfb308-680b-47b5-b4a0-10bda57be760.pkg/thumbnails/小学劳动与技术人大附中实验小学版五年级上册_1731294652710.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/36bfb308-680b-47b5-b4a0-10bda57be760",
+    "sourceRevision": "public-detail-5:2024-11-11T11:10:54.919+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -35717,9 +35982,13 @@
       "edition": "人大附中实验小学版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/0eb0870f5f5a81679eec1bc5f1ef25c7f2bc1eb6a81b3b91cc5fc374c97cfa0b.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:3e897d61-b490-4ffe-85bb-3b5f5155ff83": {
     "id": "smartedu:3e897d61-b490-4ffe-85bb-3b5f5155ff83",
@@ -36027,13 +36296,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab77f3bd-5fb6-4061-a8f3-8d843ebd4d55.pkg/thumbnails/1.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/8ae7e58c-6e16-b92e-016f-ace52cad0499",
+    "sourceRevision": "public-detail-5:2024-10-11T16:29:54.447+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/33de150c6c52e5acaa343310abbefdd916bf43c6233e3dc3e6ff2cbb2eeeeb3a.json",
-    "lessonCount": 10,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -36041,9 +36313,13 @@
       "edition": "中图版",
       "term": "必修 第一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/b582d51df6bb722c9e761ba378dd1cba4a6c4030637c1d4931f0814dc48f0679.json",
+    "lessonCount": 10,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:f920aed1-2156-52af-5b04-6b61cbcaad34": {
     "id": "smartedu:f920aed1-2156-52af-5b04-6b61cbcaad34",
@@ -36230,13 +36506,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/927bd70c-f2b3-401e-937b-047691bfa8e7.t/zh-CN/1688378187948/transcode/image/1.jpg?v=1688386956755",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-8214-b259-0182-8670b7c8119e",
+    "sourceRevision": "public-detail-5:2024-09-20T16:08:48.000+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/09c7bfadc5594b626b4158f7f9d3a32a7d32a8c636a6f467bc8130c5943f07b8.json",
-    "lessonCount": 10,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -36244,9 +36523,13 @@
       "edition": "鲁科版",
       "term": "选择性必修 第一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/0ac21efc8febb82d9a080a38b67c541c04bc984200d47563d4a09f8df06aa853.json",
+    "lessonCount": 10,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-86707c7b1198": {
     "id": "smartedu:ff808081-8214-b259-0182-86707c7b1198",
@@ -36621,13 +36904,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/75a175ee-981b-40e3-9c28-456843e588ff.pkg/thumbnails/1_1696085465948.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-7af0-2fee-017a-f6797a4f09c8",
+    "sourceRevision": "public-detail-5:2024-09-20T16:08:36.301+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/19eb6ccb03d0a9d2fc5350aef39a70c7fa8447246daf01927391fc8aff9ac59a.json",
-    "lessonCount": 10,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -36635,9 +36921,13 @@
       "edition": "沪科教版",
       "term": "必修 第二册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/1ae833ef82e9551dd10d5a90f859095f172ca83376abc112b469185625b80237.json",
+    "lessonCount": 10,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:167179b5-9498-3c49-86b0-ac7266eeda4f": {
     "id": "smartedu:167179b5-9498-3c49-86b0-ac7266eeda4f",
@@ -37283,13 +37573,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/c45b30eb-5db0-4c88-934a-44b34026fe1e.pkg/thumbnails/小学体育与健康一年级全一册_1724060657689.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/c45b30eb-5db0-4c88-934a-44b34026fe1e",
+    "sourceRevision": "public-detail-5:2024-08-22T14:34:44.076+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/d21a374ee6cd30da60450098ac1d7479c58c815942f5c200bca9bb24fecfd00c.json",
-    "lessonCount": 8,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -37299,9 +37592,13 @@
       "edition": "地质社版",
       "term": "全一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/b6c84afea1d9a954b9aa56ecbd5e8bd3ee0e5d20003f6594b8dc6e14c92cc4b7.json",
+    "lessonCount": 8,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:6ba7e819-d5c4-4c28-8e48-b5427cb882a8": {
     "id": "smartedu:6ba7e819-d5c4-4c28-8e48-b5427cb882a8",
@@ -37754,13 +38051,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/70703115-97bf-4dec-81b6-db493ebbad7d.pkg/thumbnails/初中科学浙教版七年级上册_1723099437896.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/70703115-97bf-4dec-81b6-db493ebbad7d",
+    "sourceRevision": "public-detail-5:2024-08-19T11:48:08.478+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "lessonsUrl": "lessons/5d680e8d25949a4919aff2f05b735ea6838b4504ce616aa713677f4d2cb093d1.json",
-    "lessonCount": 14,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -37770,9 +38070,13 @@
       "edition": "浙教版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/f5e21a9f8fa337def20f31a9c9f963a0956966b30e8af07111ea04f240cb1386.json",
+    "lessonCount": 14,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:54eb556a-dc4d-4f5a-8f64-afc734d0977e": {
     "id": "smartedu:54eb556a-dc4d-4f5a-8f64-afc734d0977e",
@@ -38648,14 +38952,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/feac0951-d09e-4b9b-9b5b-9f42b9898bfe.pkg/thumbnails/初中艺术·美术苏少版七年级上册_1723024635881.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/feac0951-d09e-4b9b-9b5b-9f42b9898bfe",
+    "sourceRevision": "public-detail-5:2024-08-14T09:48:13.119+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/df3561abd7276055543b9178eda201cab4350a89e1116e53f637b30b465ee81a.json",
-    "lessonCount": 14,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "初中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "七年级"
     ],
@@ -38665,9 +38971,13 @@
       "edition": "苏少版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "初中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/0ea2c3d2f97eaf7a5977f14d99f43ff655d62face5de5f535c600288f01f7056.json",
+    "lessonCount": 14,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:6fe432c6-45e4-4603-81e3-aabe6b7cf162": {
     "id": "smartedu:6fe432c6-45e4-4603-81e3-aabe6b7cf162",
@@ -38718,14 +39028,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/d726397b-f636-4ac9-a856-c881d48b28be.pkg/thumbnails/小学艺术·美术辽海版一年级上册_1723023000548.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/d726397b-f636-4ac9-a856-c881d48b28be",
+    "sourceRevision": "public-detail-5:2024-08-14T09:08:08.544+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/d125692e3f777eba7fc896f9a2249e71205efe14acfa79d73e68c6b95e1358ed.json",
-    "lessonCount": 7,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -38735,9 +39047,13 @@
       "edition": "辽海版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/e287542dec94da1992a427e1157a5484e8c7ee6b91e75794524d9a1281cc1f6f.json",
+    "lessonCount": 7,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:05d6252b-e590-4a6b-81d1-c554cd10d55f": {
     "id": "smartedu:05d6252b-e590-4a6b-81d1-c554cd10d55f",
@@ -38946,14 +39262,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/6dbcb245-7e54-415a-b49d-f867c4f1bed2.pkg/thumbnails/小学科学湘科版一年级上册_1722938049233.jpg",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/6dbcb245-7e54-415a-b49d-f867c4f1bed2",
+    "sourceRevision": "public-detail-5:2024-08-13T23:14:20.031+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/024c6ed8ad3bd01dcebfa7740bfbb2a78a3ee16440a8a70a734529aad90e88db.json",
-    "lessonCount": 8,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "一年级"
     ],
@@ -38963,9 +39281,13 @@
       "edition": "湘科版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/2c2c515da17365b85b569faf519ba812aec48d4892874a27883318b5ee4ec9a4.json",
+    "lessonCount": 8,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:8cd0d52c-e657-4854-ab8c-243e636b7805": {
     "id": "smartedu:8cd0d52c-e657-4854-ab8c-243e636b7805",
@@ -40245,14 +40567,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/teachingmaterials/9ce09fac-4fcb-4a01-8aed-b2ac81b277e5.pkg/thumbnails/劳动与技术封面6上_00_1721614330953.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/9ce09fac-4fcb-4a01-8aed-b2ac81b277e5",
+    "sourceRevision": "public-detail-5:2024-07-22T10:12:12.710+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -40262,9 +40586,13 @@
       "edition": "苏科版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/e355b1fa7c207fe2e36923648ade30be9fad68f9196a0b605db920c991e7115f.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:f8df48fc-4b3a-4efa-85d4-32b223249cb2": {
     "id": "smartedu:f8df48fc-4b3a-4efa-85d4-32b223249cb2",
@@ -41254,14 +41582,16 @@
     "cover": "",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/96d89154-6fd6-4d0f-8d50-25293f6e5f0d",
+    "sourceRevision": "public-detail-5:2025-08-29T11:07:55.243+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -41271,9 +41601,13 @@
       "edition": "陕旅版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/4e35dbfa9058ec52a3f04d0f832ba3090f93cb7a5f5bcef1ef6396130b25dfa0.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:bf5b8bff-5dea-4de4-8cd9-b3b82167d732": {
     "id": "smartedu:bf5b8bff-5dea-4de4-8cd9-b3b82167d732",
@@ -41330,14 +41664,16 @@
     "cover": "",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/62b0b8ae-4681-4386-8893-ebb4f1fbfb0b",
+    "sourceRevision": "public-detail-5:2025-08-29T11:05:51.080+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "六年级"
     ],
@@ -41347,9 +41683,13 @@
       "edition": "湘少版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/99159f8faf8ed91067b9ee6d9b1342369be1a756fc45abaf061a07ca8fc49d50.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:83c2631c-12cd-4420-a8a2-5f514e149702": {
     "id": "smartedu:83c2631c-12cd-4420-a8a2-5f514e149702",
@@ -41365,14 +41705,16 @@
     "cover": "",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/83c2631c-12cd-4420-a8a2-5f514e149702",
+    "sourceRevision": "public-detail-5:2025-08-29T11:05:25.888+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -41382,9 +41724,13 @@
       "edition": "湘少版",
       "term": "上册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/4c1b6b35a90877471751984b4b6d8ac1824077614989bf683b1461b9db3855ce.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:aec3967c-d7df-4cec-b7b0-bf4575ee8442": {
     "id": "smartedu:aec3967c-d7df-4cec-b7b0-bf4575ee8442",
@@ -43379,14 +43725,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/af07b74b-2058-4593-920e-aac06d6d5080.pkg/thumbnails/1_1696139930966.png",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-8214-b259-0182-86d05f0618d1",
+    "sourceRevision": "public-detail-5:2024-03-15T14:30:47.023+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/b2da7f47f6d6366df6d25e796c2443f297f269672228ae49f738480f26ff0c66.json",
-    "lessonCount": 11,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -43394,9 +43742,13 @@
       "edition": "地质社版",
       "term": "选择性必修6 智能家居应用设计"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/e6313bd649443b16e5c9cb2521c4c5afd9ee39fd56901ec7da8887ef3c14ac3e.json",
+    "lessonCount": 11,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-86d0103a18cd": {
     "id": "smartedu:ff808081-8214-b259-0182-86d0103a18cd",
@@ -44462,14 +44814,16 @@
     "cover": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3a58cbac-f52d-4daa-a569-1889db49ab67.t/zh-CN/1688378057624/transcode/image/1.jpg?v=1688381537824",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-8214-b259-0182-5c89b9ce64cc",
+    "sourceRevision": "public-detail-5:2024-03-15T14:30:42.558+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/c5f940406fd7a4cbda00565958f778b773f45dd918310c5504c69d5f2d2e58da.json",
-    "lessonCount": 12,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -44477,9 +44831,13 @@
       "edition": "苏教版",
       "term": "必修2 遗传与进化"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/b61e07be7af01d7a288a65795fedb049de8689e32b1f8ea34a6d16cbaaade98f.json",
+    "lessonCount": 12,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-5c650f5d63f9": {
     "id": "smartedu:ff808081-8214-b259-0182-5c650f5d63f9",
@@ -44495,14 +44853,16 @@
     "cover": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/833cae74-4d4d-4472-8f56-a99fa306af96.t/zh-CN/1695884439859/transcode/image/1.jpg?v=1695889157586",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-8214-b259-0182-5c650f5d63f9",
+    "sourceRevision": "public-detail-5:2024-03-15T14:30:42.337+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/f79c1333a03a4aff64c08d2dea7cc14f6b435c5e8332b0e7f6213445e9643d43.json",
-    "lessonCount": 12,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -44510,9 +44870,13 @@
       "edition": "苏教版",
       "term": "选择性必修 第二册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/e75283d3efa1efec3bf8dab9979804ed969656244f14718653abdab688c016b7.json",
+    "lessonCount": 12,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-43cdbf345f2e": {
     "id": "smartedu:ff808081-8214-b259-0182-43cdbf345f2e",
@@ -45114,14 +45478,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1ababc37-ea04-48a7-9a22-6ca2612ba2ec.t/zh-CN/1688377963584/transcode/image/1.jpg?v=1688379802190",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-8214-b259-0182-1a62c9d31ef9",
+    "sourceRevision": "public-detail-5:2024-03-15T14:30:39.987+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/78227cbe8cb24c8d3a0429515935c8e06b45c084db24f97c4e3591bfb971c52b.json",
-    "lessonCount": 12,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "高中",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [],
     "rawClassification": {
       "grade": "高中",
@@ -45129,9 +45495,13 @@
       "edition": "教科版",
       "term": "选择性必修 第一册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "高中"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/a423bda8348ca80950ced66f7bd227ea706f8eaa25e20dc7dbf31f19a2a7948a.json",
+    "lessonCount": 12,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-1981fc8b160f": {
     "id": "smartedu:ff808081-8214-b259-0182-1981fc8b160f",
@@ -46350,14 +46720,16 @@
     "cover": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b17473f1-cc39-40a9-9a53-1f4eeaff0c0b.t/zh-CN/1688374863262/transcode/image/1.jpg?v=1688376295604",
     "source": "国家中小学智慧教育平台",
     "sourceUrl": "https://basic.smartedu.cn/syncClassroom/textBook/ff808081-544b-e9ed-0154-4c54afd10009",
+    "sourceRevision": "public-detail-5:2024-03-15T14:30:34.700+0800",
     "mappingEvidence": "",
     "yearEvidence": "",
-    "scope": "全国教材参考，地区教材采用关系待核验",
-    "lessonsUrl": "lessons/5107c69c5895d16f44b1f25669b32cff08def370d936b8969a72f7b5f93c9cff.json",
-    "lessonCount": 0,
-    "playableCount": 0,
-    "applicability": [],
-    "playableUntil": "",
+    "stage": "小学",
+    "resourceType": "teaching-course",
+    "courseType": "unclassified",
+    "volume": "",
+    "module": "",
+    "semester": "",
+    "classificationEvidence": "",
     "applicableGrades": [
       "五年级"
     ],
@@ -46367,9 +46739,13 @@
       "edition": "清华大学版",
       "term": "下册"
     },
-    "resourceType": "teaching-course",
-    "courseType": "unclassified",
-    "stage": "小学"
+    "scope": "全国教材参考，地区教材采用关系待核验",
+    "discoveryStatus": "details-collected",
+    "lessonsUrl": "lessons/1d126c346d7eee6744798957c65533b1bd73f0fbc303cf5c4255fa21e1b96630.json",
+    "lessonCount": 0,
+    "playableCount": 0,
+    "playableUntil": "",
+    "applicability": []
   },
   "smartedu:ff808081-544b-e9ed-0154-4c47148c0003": {
     "id": "smartedu:ff808081-544b-e9ed-0154-4c47148c0003",
@@ -47813,10 +48189,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b66a6e4dc0c42a728caef2550b9e97fa21a007ec3200d9dcc29f9914b3aab1f0.json",
+    "lessonsUrl": "lessons/3b7a0e5482e1e5dedb63533b801d74acb54456c96ecff3e34e90108092f1e15b.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:08:16.585849+00:00",
+    "playableUntil": "2027-01-01T06:48:00.911576+00:00",
     "applicability": []
   },
   "cctv-VIDARPhEpDuwEl5dbbENxe4p200227-高中-未标注册次": {
@@ -47852,10 +48228,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/152074dd842629b7a56fa8615b44ba525c2c420101ca7257b2653a1069e35dcb.json",
+    "lessonsUrl": "lessons/aa1b408c7b985e2cfc5ea68a15c926a79be63c3dfab576dd6f203143337fc3ab.json",
     "lessonCount": 10,
     "playableCount": 10,
-    "playableUntil": "2026-12-31T13:06:17.914505+00:00",
+    "playableUntil": "2027-01-01T06:46:05.225993+00:00",
     "applicability": []
   },
   "cctv-VIDAYcClpdCKUQKj60gNShP3200227-初中-未标注册次": {
@@ -47891,10 +48267,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/665277b849a76a7839c16391ff2e9f00b27deb1a386c35a4f5cb4672f17fac9b.json",
+    "lessonsUrl": "lessons/41d2c064f65b16ea508469f68a553c71c2a228e9673a7e495ed1b89240ba365e.json",
     "lessonCount": 6,
     "playableCount": 6,
-    "playableUntil": "2026-12-31T13:07:33.708765+00:00",
+    "playableUntil": "2027-01-01T06:47:22.056318+00:00",
     "applicability": []
   },
   "cctv-VIDAp45RO4sTfdrQ0lxylWL3200213-八年级-下学期": {
@@ -47932,10 +48308,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/56df8f5708365698668ae1b689e99944b88794581160d6a985c292e8984bb426.json",
+    "lessonsUrl": "lessons/ed950222e992353aa5b28496c4fc61cf338f6755dd8e5227b4de0805bd09e2e8.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:08:03.330748+00:00",
+    "playableUntil": "2027-01-01T06:47:47.613323+00:00",
     "applicability": []
   },
   "cctv-VIDAp45RO4sTfdrQ0lxylWL3200213-九年级-下学期": {
@@ -47973,10 +48349,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0ebc62c6753b3a4fcfdd1dadd090cea63c4ef14446d956b3cb3ea389540659d9.json",
+    "lessonsUrl": "lessons/0404965eec48b20550cc9e1d5a03e765a39bf27b7b06e3c269b32f0c61c8b707.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:08:06.683790+00:00",
+    "playableUntil": "2027-01-01T06:47:51.355079+00:00",
     "applicability": []
   },
   "cctv-VIDAp45RO4sTfdrQ0lxylWL3200213-未标注年级-未标注册次": {
@@ -48012,10 +48388,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/60180758f732283e6c46b7f2c7dcf5b3d74ac9a9834cbd16a40059b09a8485a0.json",
+    "lessonsUrl": "lessons/7a58383847093fa45a2eff7c5d7a81a9b7d05ed452a4738af48606ec2572a11e.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:08:10.002162+00:00",
+    "playableUntil": "2027-01-01T06:47:55.086894+00:00",
     "applicability": []
   },
   "cctv-VIDAp45RO4sTfdrQ0lxylWL3200213-初中-未标注册次": {
@@ -48051,10 +48427,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/3990a580481fa06ed37b6d17399ae5d33e0742f53f755a782a1499bdce535736.json",
+    "lessonsUrl": "lessons/fc77b682b2227b7368a5a26a83e7067daf117292500dbb0a8f96aa2d4f4b336e.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:08:13.278010+00:00",
+    "playableUntil": "2027-01-01T06:47:58.023732+00:00",
     "applicability": []
   },
   "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-八年级-下学期": {
@@ -48092,10 +48468,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0fcbebadf24e1c7f981872ed539c40e0c7324229e2677187f753d74f07062931.json",
+    "lessonsUrl": "lessons/1054493920f97669b083c1c574b27bc22920a8529d833bc2680c92e1e7676518.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:04:28.421093+00:00",
+    "playableUntil": "2027-01-01T06:44:07.877954+00:00",
     "applicability": []
   },
   "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-九年级-下学期": {
@@ -48133,10 +48509,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/385923a94cc1a17671b8964ad2bd4725fa35b31e702c87d866ee52c1572f2217.json",
+    "lessonsUrl": "lessons/13172e5c33094844d6d7149fd5597d348f04e110d2a45c6b507de4070083f711.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:04:31.655315+00:00",
+    "playableUntil": "2027-01-01T06:44:10.725135+00:00",
     "applicability": []
   },
   "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-未标注年级-未标注册次": {
@@ -48172,10 +48548,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/072cdc7ce9a71eba5fd813e947105c8aa322c270753d7d4be88fbd2606fb933f.json",
+    "lessonsUrl": "lessons/8e7150b2abce4a9f42cfd0a782de69de117a4a586517775b4f9fb71c096a5f9b.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:04:35.083539+00:00",
+    "playableUntil": "2027-01-01T06:44:16.089136+00:00",
     "applicability": []
   },
   "cctv-VIDAJabA3yBHc9rqDmmRxnJW200213-初中-未标注册次": {
@@ -48211,10 +48587,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/a023a6bca44df24e22d9b6042cd88daab432c59115b0044b091c6bcba2cd7438.json",
+    "lessonsUrl": "lessons/764db9c80699e8e9b3605206f294bf561f96036cb1cd3fe3a1de37ff15c642fd.json",
     "lessonCount": 6,
     "playableCount": 6,
-    "playableUntil": "2026-12-31T13:04:41.596801+00:00",
+    "playableUntil": "2027-01-01T06:44:22.895757+00:00",
     "applicability": []
   },
   "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-初中-未标注册次": {
@@ -48250,10 +48626,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/d7192f67d7d5e6c843db6af03daf269b16effc7d36091f49a1b7f8f04e130c90.json",
+    "lessonsUrl": "lessons/fe4294bcd2823a9b933dcf1389ce543387ee74f87e6aa04a4ddb71e0dacab178.json",
     "lessonCount": 10,
     "playableCount": 10,
-    "playableUntil": "2026-12-31T13:06:54.730091+00:00",
+    "playableUntil": "2027-01-01T06:46:46.269358+00:00",
     "applicability": []
   },
   "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次": {
@@ -48329,10 +48705,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0cfd1de3526938554ee8d1095f7b41788bbb46b1dc314f32ef65e091e3f0ba38.json",
+    "lessonsUrl": "lessons/d40ab2818d7ab4c037ed65d94fbd11e22529f433046c4edc49059fa2d3a216e6.json",
     "lessonCount": 22,
     "playableCount": 22,
-    "playableUntil": "2026-12-31T13:02:10.990792+00:00",
+    "playableUntil": "2027-01-01T06:41:35.541842+00:00",
     "applicability": []
   },
   "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-上学期": {
@@ -48407,10 +48783,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/8ae6a70f808086e3a5fc974a458f3ba3eb07a26b8126b7eef89822c0dd994b70.json",
+    "lessonsUrl": "lessons/9a29ad6bf308506472a3d6f86641e74603749361fcc4d47b22906dd1d12badb9.json",
     "lessonCount": 6,
     "playableCount": 6,
-    "playableUntil": "2026-12-31T13:02:27.515525+00:00",
+    "playableUntil": "2027-01-01T06:41:54.600938+00:00",
     "applicability": []
   },
   "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-下学期": {
@@ -48448,10 +48824,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5f5cb16064850bb3d132de89bf37cc0e7eb7645e04c48ba5b005f46d768a88a1.json",
+    "lessonsUrl": "lessons/0649f07b72f2228bb9aea1c8f2fb11546a25fb9b77f13b75f0a728efe8b55d33.json",
     "lessonCount": 29,
     "playableCount": 29,
-    "playableUntil": "2026-12-31T13:02:53.473439+00:00",
+    "playableUntil": "2027-01-01T06:42:21.945911+00:00",
     "applicability": []
   },
   "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-上学期": {
@@ -48526,10 +48902,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0652b275239c4c5c7aae0b6dd6c2ebb150e7d8d5e5c5346f5dd24c793f004d7e.json",
+    "lessonsUrl": "lessons/f4539058b459b157f00f12377138951afd2949567367a74432ca9a982bf7c551.json",
     "lessonCount": 7,
     "playableCount": 7,
-    "playableUntil": "2026-12-31T13:03:13.102712+00:00",
+    "playableUntil": "2027-01-01T06:42:44.773608+00:00",
     "applicability": []
   },
   "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-下学期": {
@@ -48567,10 +48943,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/6ba39fce65dedd0bfa3dc1dac0ed321fb262bad0515aa44a9efc236c94e39d95.json",
+    "lessonsUrl": "lessons/70532e997839269bbee4980c5ae6a06ba52a3d656ecaab585ba2753d1f24dcd4.json",
     "lessonCount": 32,
     "playableCount": 32,
-    "playableUntil": "2026-12-31T12:59:24.710834+00:00",
+    "playableUntil": "2027-01-01T06:38:28.419301+00:00",
     "applicability": []
   },
   "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-未标注册次": {
@@ -48608,10 +48984,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/54111d8f1072f7cb943334a99b41c9e04f217cd6edf637e6c32dc666d512befc.json",
+    "lessonsUrl": "lessons/a7e8fca59707985d9b92e9b8cc5da8463342b054349b77952314c24eb0fb39c6.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T12:59:31.253229+00:00",
+    "playableUntil": "2027-01-01T06:38:34.827929+00:00",
     "applicability": []
   },
   "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-下学期": {
@@ -48649,10 +49025,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5370bb5c7e20bb8a32055b22ba8634722872651b10ea05b3c9700b7806c106a7.json",
+    "lessonsUrl": "lessons/cc52fdd693bafaae940d8b6b266d026a809de1170c3ffe3c938bbc45da6f5762.json",
     "lessonCount": 42,
     "playableCount": 42,
-    "playableUntil": "2026-12-31T13:03:49.013609+00:00",
+    "playableUntil": "2027-01-01T06:43:24.835721+00:00",
     "applicability": []
   },
   "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次": {
@@ -48690,10 +49066,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e1cc7926314bafa72382b57edd4dbbc70d033a1413bbfdd692f28a2bec62851b.json",
+    "lessonsUrl": "lessons/fd99d244c23b199eb3901a2f56b302aaa61a3491ff5380854a0495097eed41b8.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T13:03:55.651213+00:00",
+    "playableUntil": "2027-01-01T06:43:30.602586+00:00",
     "applicability": []
   },
   "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期": {
@@ -48731,10 +49107,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/49e146e4f3e095f915c8acda62a11d9a074832df163a2852a062efb81929cfa1.json",
+    "lessonsUrl": "lessons/67e60346a1c582e0f9fe9c68d199b804693706b60da48a46b6849c6a5cb7fa26.json",
     "lessonCount": 25,
     "playableCount": 25,
-    "playableUntil": "2026-12-31T13:07:17.435922+00:00",
+    "playableUntil": "2027-01-01T06:47:07.231659+00:00",
     "applicability": []
   },
   "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-未标注册次": {
@@ -48772,10 +49148,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/79c370c1eae07bd108131921a42caf9b5dd4966f9db5c1fe40f067742d93727c.json",
+    "lessonsUrl": "lessons/45ef2f824052b11f2cfaf7339ab2c4e3d2b8a24b6b5f42ca260f70a961364598.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T13:07:27.263320+00:00",
+    "playableUntil": "2027-01-01T06:47:16.115412+00:00",
     "applicability": []
   },
   "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下学期": {
@@ -48813,10 +49189,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e2d54656ca7aef7a7fb428801328db685e45bb0d94827378be6bd0475574ba69.json",
+    "lessonsUrl": "lessons/00e57accbe37271f234272cd00a973d63747a6320762b1003a049340aae34222.json",
     "lessonCount": 25,
     "playableCount": 25,
-    "playableUntil": "2026-12-31T13:05:48.195490+00:00",
+    "playableUntil": "2027-01-01T06:45:33.290869+00:00",
     "applicability": []
   },
   "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期": {
@@ -48891,10 +49267,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e15d3a21d145407f42e1fcfd0a97464be08e2e27899bec134139dbdfdb3c21be.json",
+    "lessonsUrl": "lessons/5c43f0d6475c3fbb765821adcc9a270a795abeca4767d4d539a631fdc27503fd.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:06:07.999316+00:00",
+    "playableUntil": "2027-01-01T06:45:55.979739+00:00",
     "applicability": []
   },
   "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-下学期": {
@@ -48932,10 +49308,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/1d405e9310d7da31364c94b41e85b8988a3fc5f901c82d101494b3687ec69a0e.json",
+    "lessonsUrl": "lessons/c9cdd0e47bb70e340f973f1c0ce5a39dd772ed681c9c101e3abbd1579e8c9b1c.json",
     "lessonCount": 17,
     "playableCount": 17,
-    "playableUntil": "2026-12-31T13:08:32.771528+00:00",
+    "playableUntil": "2027-01-01T06:48:17.430427+00:00",
     "applicability": []
   },
   "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期": {
@@ -49010,10 +49386,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/4c6dc01af11326685f6ee8a988f3cc9a338a2c0e63a49cb0f761eacd08b7b974.json",
+    "lessonsUrl": "lessons/65136bac9ad18d9d34a523e9e6c73de2b157b93eb6046862407b74da179ada0d.json",
     "lessonCount": 8,
     "playableCount": 8,
-    "playableUntil": "2026-12-31T13:08:53.165919+00:00",
+    "playableUntil": "2027-01-01T06:48:39.888594+00:00",
     "applicability": []
   },
   "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-下学期": {
@@ -49051,10 +49427,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/f77f480795276a65112dd09a7f40fdb774922d2c6606b7a551d990ebeeebb2bf.json",
+    "lessonsUrl": "lessons/e31359fc6a1615348316a9ce9c35431281786e47073bc43d3f6ad92444c2659d.json",
     "lessonCount": 15,
     "playableCount": 15,
-    "playableUntil": "2026-12-31T12:59:44.390187+00:00",
+    "playableUntil": "2027-01-01T06:38:50.989785+00:00",
     "applicability": []
   },
   "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-上学期": {
@@ -49129,10 +49505,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b266ccc59344bf6160313962bea2988b6251f6aa0014bb56a0af2fa585626f47.json",
+    "lessonsUrl": "lessons/bff3b2d85dc37a9de27e8bacae6a2469aff0c7a65383f2a081c1deed7251aec1.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T13:00:00.873463+00:00",
+    "playableUntil": "2027-01-01T06:39:07.692694+00:00",
     "applicability": []
   },
   "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期": {
@@ -49170,10 +49546,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/622c919843b2cebbc473fe5196b12e0263a9c4a26333d6c2bf8fc00afa720485.json",
+    "lessonsUrl": "lessons/b73a5e226340624b6515df0969b56e600081813235325f6c94712b0b40322f0c.json",
     "lessonCount": 28,
     "playableCount": 28,
-    "playableUntil": "2026-12-31T12:58:37.791463+00:00",
+    "playableUntil": "2027-01-01T06:37:27.298747+00:00",
     "applicability": []
   },
   "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期": {
@@ -49248,10 +49624,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/cde3689b06f538d9aa7bd6c17565136ba6fc47af9ee400e1e0a6fafff6894748.json",
+    "lessonsUrl": "lessons/cafeff70d808672dd806b3c4bc8f9bc57ffa4449263e3ca6ac9889a4cf91d6d9.json",
     "lessonCount": 9,
     "playableCount": 9,
-    "playableUntil": "2026-12-31T12:58:57.610282+00:00",
+    "playableUntil": "2027-01-01T06:37:52.985639+00:00",
     "applicability": []
   },
   "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-下学期": {
@@ -49289,10 +49665,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/2c9be4b24e7f3d40d3793a38446aaf2df2ddbc970eaac11f773509477804afff.json",
+    "lessonsUrl": "lessons/625afc0a3da8a5b40c5d837f83f2158b066a2944fb1c504abe5ef50b615ec670.json",
     "lessonCount": 17,
     "playableCount": 17,
-    "playableUntil": "2026-12-31T13:04:11.844427+00:00",
+    "playableUntil": "2027-01-01T06:43:46.711436+00:00",
     "applicability": []
   },
   "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上学期": {
@@ -49367,10 +49743,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/8e02f4bc06078d2b923db551424be170997c20b3afe14380228f5ec1c11adf03.json",
+    "lessonsUrl": "lessons/e6e612462684886d673013327442e899c8c93d4de8a3c524c14c05c975c1f257.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:04:25.127497+00:00",
+    "playableUntil": "2027-01-01T06:44:05.016621+00:00",
     "applicability": []
   },
   "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-下学期": {
@@ -49408,10 +49784,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b473ccfd61ab52800ab4d14aca1e607ea840c128daf2f3bc3b575bc12f417cc5.json",
+    "lessonsUrl": "lessons/f751d84bebcf1b014c75895547fee842cbea86c4fbb2009c2013928e94e0350c.json",
     "lessonCount": 27,
     "playableCount": 27,
-    "playableUntil": "2026-12-31T13:06:41.587953+00:00",
+    "playableUntil": "2027-01-01T06:46:29.455426+00:00",
     "applicability": []
   },
   "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-未标注册次": {
@@ -49449,10 +49825,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/8fd39f110c197404ea053ffbe0ed597e411e59dcc6d7a74ff6bb249e9e46fbc7.json",
+    "lessonsUrl": "lessons/2f606266aab4726b9f20c89f7868fcff4dcef1e36a3aa83f57db02e6dd5bfc63.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:06:44.883758+00:00",
+    "playableUntil": "2027-01-01T06:46:32.349702+00:00",
     "applicability": []
   },
   "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-下学期": {
@@ -49490,10 +49866,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/616e84ffe80cb54f274e122fd0bd595166bb3b5c03402f2add96ce87a8abb61b.json",
+    "lessonsUrl": "lessons/6264139a6a870f822503b796cc18df63e86148537b9854930decaccd071f55e8.json",
     "lessonCount": 40,
     "playableCount": 40,
-    "playableUntil": "2026-12-31T13:05:15.290213+00:00",
+    "playableUntil": "2027-01-01T06:44:58.475409+00:00",
     "applicability": []
   },
   "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-未标注册次": {
@@ -49531,10 +49907,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b96201cb4aa92d50f0190172ddba902eabe6b44e55c770c25e9b1f6215fea552.json",
+    "lessonsUrl": "lessons/ebe0713389056f9208c64b46e1f58ab9f01ca3943556a229bfb79704ae281b58.json",
     "lessonCount": 7,
     "playableCount": 7,
-    "playableUntil": "2026-12-31T13:05:22.157030+00:00",
+    "playableUntil": "2027-01-01T06:45:05.721399+00:00",
     "applicability": []
   },
   "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上学期": {
@@ -49609,10 +49985,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/cbb0b79c150172005577a78009dd5721ebabf4bc29600aa2454225b55683f0f5.json",
+    "lessonsUrl": "lessons/5093de6699b95a941586b4a1a6eaa7267a588fe28972da9660fc7c77180e55f8.json",
     "lessonCount": 28,
     "playableCount": 28,
-    "playableUntil": "2026-12-31T13:01:45.011894+00:00",
+    "playableUntil": "2027-01-01T06:41:05.696297+00:00",
     "applicability": []
   },
   "cctv-VIDAAn2jnH0qPJMstdFA2TTO200217-二年级-未标注册次": {
@@ -49650,10 +50026,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5c3c788eb0c68497d40435ed578acd01dbc65107670f3c53b4e10961687299c3.json",
+    "lessonsUrl": "lessons/e929dd427c8b82f966559751c4dfa949cc430463692324788da1606aa2f46369.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T13:01:51.544269+00:00",
+    "playableUntil": "2027-01-01T06:41:14.812223+00:00",
     "applicability": []
   },
   "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-下学期": {
@@ -49691,10 +50067,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/1b9fa5f9abcac906c9799121b619c2151dca61d6a5f7934212a456f026b6ec1d.json",
+    "lessonsUrl": "lessons/daf27036c0a26c49f8ff81496d1755f77af4ce063b1232640167205321d73ac9.json",
     "lessonCount": 25,
     "playableCount": 25,
-    "playableUntil": "2026-12-31T13:01:03.931853+00:00",
+    "playableUntil": "2027-01-01T06:40:21.222785+00:00",
     "applicability": []
   },
   "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-上学期": {
@@ -49769,10 +50145,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/559d30ef88912fd45ebcbf31cf5d03481e6bfac2ba7e3dae04c77f8383db43f4.json",
+    "lessonsUrl": "lessons/d5fd4e9199439d8dfb990cf5ebf000f8a17732f70bef64d508b27d4455f5c549.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:01:21.553939+00:00",
+    "playableUntil": "2027-01-01T06:40:40.762870+00:00",
     "applicability": []
   },
   "cctv-VIDAoKaCQWtZLVj7A0oUCzEF200217-五年级-下学期": {
@@ -49810,10 +50186,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/78a5cd9c2aca37aabe73f2f7b3bdb3d56acfdec19fb96d3fc9e7667fdd1a0766.json",
+    "lessonsUrl": "lessons/5460fc8419c14a270dea4db3963420f0e3e7aad7768e653546af6595c5c12624.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:07:58.830782+00:00",
+    "playableUntil": "2027-01-01T06:47:44.458829+00:00",
     "applicability": []
   },
   "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次": {
@@ -49889,10 +50265,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/a561e2d1580cf6a69053387af3d665a291260f3d6f6e5389a4cfa696d64246fd.json",
+    "lessonsUrl": "lessons/992e7bb6b6c7f12fca0e2a7adac1573fc1280ef53e34ee2216e66fa9a6261c95.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:00:34.473769+00:00",
+    "playableUntil": "2027-01-01T06:39:49.928683+00:00",
     "applicability": []
   },
   "cctv-VIDA8woZNDZGD1Q06LCYzzMr200213-未标注年级-未标注册次-数学": {
@@ -49928,10 +50304,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b92823d24b6d72d248cef144f02c209b466f0774506533da6c140ca63cb08d9d.json",
+    "lessonsUrl": "lessons/a4f0699f1cee6fd7bdc9445d0312276fe487568269ddb366fc4a49bd4ae3f0ca.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:00:37.732078+00:00",
+    "playableUntil": "2027-01-01T06:39:55.401445+00:00",
     "applicability": []
   },
   "cctv-VIDA8woZNDZGD1Q06LCYzzMr200213-未标注年级-未标注册次-英语": {
@@ -49967,10 +50343,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/55a660c3f71bbbf187ad24e3930e3e6f75d91dded6132728bdd18b4eacee92fe.json",
+    "lessonsUrl": "lessons/a9d864562528478a234954d290859274d437d6b31d146dbeaabb516452d09df8.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:00:41.111078+00:00",
+    "playableUntil": "2027-01-01T06:39:58.228932+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-生物": {
@@ -50008,10 +50384,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/b40b21307d9a07fb695232578143fbbf6ef302abaac28af22bbc89b972a737b6.json",
+    "lessonsUrl": "lessons/42d293b027f35e5b728197d914ee703cb36d141de9ed4b79a151a1b7c6096a3a.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:00:04.139705+00:00",
+    "playableUntil": "2027-01-01T06:39:11.500101+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-化学": {
@@ -50049,10 +50425,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e1b4b5e9bc81bf3878e4b939216413d3b8f23474a1aed060393f4d55ac3c576d.json",
+    "lessonsUrl": "lessons/b16942693f17ed0851cee576b87dbeee1490e978c0c23cba41c7ff0882e7d89d.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:00:07.530013+00:00",
+    "playableUntil": "2027-01-01T06:39:14.379160+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-物理": {
@@ -50090,10 +50466,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/2cf6018db4d562df9bc4a5864caca6a541d6d07a41f18a7c3ac03abd75818ef3.json",
+    "lessonsUrl": "lessons/74b3d4ac98472b4f150ef0cf422e5dd9543ed28d04912118394935ab5b88a74e.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:00:10.888756+00:00",
+    "playableUntil": "2027-01-01T06:39:19.069290+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-英语": {
@@ -50131,10 +50507,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e75e6914a205ff77ad7ffb49bbea08af2269fc5543b215844eef2f290ea33e26.json",
+    "lessonsUrl": "lessons/6ba00b79df209bba708d679ca2c3a47a76ce8eaeddc60b1a6dbd418c609d48f9.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:00:14.564844+00:00",
+    "playableUntil": "2027-01-01T06:39:23.149836+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-数学": {
@@ -50172,10 +50548,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/e6e5928a78ffd5b2d0c4fdaa8ac42869cd638e77fc2db2737a43ceaefdf408f2.json",
+    "lessonsUrl": "lessons/78336689545fd44302d7547bd7f100b748b7bd0bed90db6bf90dffa8001d5dc8.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:00:17.962143+00:00",
+    "playableUntil": "2027-01-01T06:39:29.386137+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-语文": {
@@ -50213,10 +50589,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0d77d12db5218b421044194dc42a6edc0657a3e696b926b3479d5c768256cc22.json",
+    "lessonsUrl": "lessons/ce57bdb93bf58f0b217097d470be896751f9f167a79b81bd9240d7c872e35439.json",
     "lessonCount": 4,
     "playableCount": 4,
-    "playableUntil": "2026-12-31T13:00:21.291345+00:00",
+    "playableUntil": "2027-01-01T06:39:33.420467+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-政治": {
@@ -50254,10 +50630,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/9b4cf084dc2a37ae623a2653b56721a10f77f10de38087f27be7fb511d04dcd2.json",
+    "lessonsUrl": "lessons/7ddbfafa0b8bd038a1186a3d3ff39e7e992d541f416a16964a2235b6bf0dfd55.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:00:24.583175+00:00",
+    "playableUntil": "2027-01-01T06:39:37.146978+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-历史": {
@@ -50295,10 +50671,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/32890abf27d5f561ceaffecd0f3df222d8abc0dee81ef45b348abd437863d682.json",
+    "lessonsUrl": "lessons/c4a23bb99e620a7f52131d39a294c82ac0c495160a5b8334f55d9cd1102d8f6b.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:00:27.916695+00:00",
+    "playableUntil": "2027-01-01T06:39:41.141102+00:00",
     "applicability": []
   },
   "cctv-VIDA7jPxHM4hUvYsKDep0eHf200213-高三-未标注册次-地理": {
@@ -50336,10 +50712,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/6c1e8d4933f6d5c90558c5b5824f7fc98b22c929bd7a2b26ddf8c60ec7b78cfa.json",
+    "lessonsUrl": "lessons/7acc3b12b4747d7007da3aaba068668248c9c7c0a190d454d7f599701e668f0c.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:00:31.198324+00:00",
+    "playableUntil": "2027-01-01T06:39:46.007900+00:00",
     "applicability": []
   },
   "smartedu:ff808081-8214-b259-0182-5c898c7964ca": {
@@ -107521,10 +107897,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/6b3a8efcb051fadfd99d7c5bd745fda4d41b73eb203ec72b77aefcec1d2762cc.json",
+    "lessonsUrl": "lessons/5e77e60926b927e245abaf31eba774ea0db0fa497a0ab53182534c2d42f21bf7.json",
     "lessonCount": 8,
     "playableCount": 8,
-    "playableUntil": "2026-12-31T13:02:17.564173+00:00",
+    "playableUntil": "2027-01-01T06:41:42.809097+00:00",
     "applicability": []
   },
   "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-上册": {
@@ -107562,10 +107938,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5c7c68e6bb223ad4018b534934be9c8c881f95cacc8b367e39bdc4904a061f4c.json",
+    "lessonsUrl": "lessons/45fc579e897d569d1d9b7f54b90c911587e6324bf9e72735029599a98dee4f24.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:02:20.957982+00:00",
+    "playableUntil": "2027-01-01T06:41:46.479176+00:00",
     "applicability": []
   },
   "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-下册": {
@@ -107603,10 +107979,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5798619e1177c72b7954da811d61ce0497b97efcefa6c9f6ef4e1c1e48b34a1e.json",
+    "lessonsUrl": "lessons/decd48a739e999729be47e9f4e1d74a960b177100b2edacff44db3a612ca1e74.json",
     "lessonCount": 7,
     "playableCount": 7,
-    "playableUntil": "2026-12-31T13:03:00.007782+00:00",
+    "playableUntil": "2027-01-01T06:42:31.966735+00:00",
     "applicability": []
   },
   "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-上册": {
@@ -107644,10 +108020,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/d950470f6d959356845bf7e56795833b9848b54ea9d21afc03498abaa21712d1.json",
+    "lessonsUrl": "lessons/9db4d9395a7abd37bf33dc673b1e4783fc0223fd4fae7d80795257e754a4fd16.json",
     "lessonCount": 7,
     "playableCount": 7,
-    "playableUntil": "2026-12-31T13:03:06.582580+00:00",
+    "playableUntil": "2027-01-01T06:42:37.968648+00:00",
     "applicability": []
   },
   "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下册": {
@@ -107685,10 +108061,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/81faca12c92e44607452ff14eb12574137b5bf04f4e2683b7472c91dff457889.json",
+    "lessonsUrl": "lessons/3a6a49903b6ffd98016aec06b9a4a3b87f7efb3102f553a839dbe65365a8f1b6.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:07:20.739680+00:00",
+    "playableUntil": "2027-01-01T06:47:10.133583+00:00",
     "applicability": []
   },
   "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下册": {
@@ -107726,10 +108102,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/da716e5b57874f70e66594ec819792be8bf559ef08a7f30c6dd943cf45bf5c6a.json",
+    "lessonsUrl": "lessons/688ab345cfcf3b9e1072739a0ace2a6f54e5f97e87e8d3e10fe33517c8f6ef37.json",
     "lessonCount": 17,
     "playableCount": 17,
-    "playableUntil": "2026-12-31T22:05:15.195027+00:00",
+    "playableUntil": "2027-01-01T06:45:48.375874+00:00",
     "applicability": []
   },
   "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上册": {
@@ -107767,10 +108143,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/a1665f6e9ade24ac31eeb9cd1ac1ce52be52429fbd37cf5e3634991f805f85c3.json",
+    "lessonsUrl": "lessons/a5b141fb2affd36cf8949b9552f0f4318952ae400f25a1340c6d1f871301b003.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:06:04.663519+00:00",
+    "playableUntil": "2027-01-01T06:45:52.088872+00:00",
     "applicability": []
   },
   "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-下册": {
@@ -107808,10 +108184,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/2fe0c1c622bf28ae13519ff128cf053f74d7c6ebbe7aff01ccc0ba28c14ed854.json",
+    "lessonsUrl": "lessons/3544c6e3e4f94e173adf3e71f6f62837549a4c155905849694345198e95e18aa.json",
     "lessonCount": 11,
     "playableCount": 11,
-    "playableUntil": "2026-12-31T13:08:42.592478+00:00",
+    "playableUntil": "2027-01-01T06:48:27.093452+00:00",
     "applicability": []
   },
   "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上册": {
@@ -107849,10 +108225,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/180dc9c70750fe6ded51475b5226cc316b6e0ce0b9542f64310f81cacf4de610.json",
+    "lessonsUrl": "lessons/95f3829eba239ae18f258ab86d4a96f9e5b6db71a9bd3d09041079158aed8848.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:08:46.472817+00:00",
+    "playableUntil": "2027-01-01T06:48:30.224743+00:00",
     "applicability": []
   },
   "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-下册": {
@@ -107890,10 +108266,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/f80e20f0c13e1e303d4e009f3573bf1c9f271e102d42c853d2a45e7817f77e00.json",
+    "lessonsUrl": "lessons/c7d565bb4e076f772bb101b17929f79e642cb5aad49d2dbfbe9013b7515911af.json",
     "lessonCount": 8,
     "playableCount": 8,
-    "playableUntil": "2026-12-31T12:59:51.143238+00:00",
+    "playableUntil": "2027-01-01T06:38:57.775301+00:00",
     "applicability": []
   },
   "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-上册": {
@@ -107931,10 +108307,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/6e5c1c739a714eb5f18edca843ee530fd43f9d334b0fa80e303009b2da28526a.json",
+    "lessonsUrl": "lessons/498759af52e9008d6e85fbc537ed0bf8cd0db5f83c5f61a68ce6ee4f01cf535f.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T12:59:54.345185+00:00",
+    "playableUntil": "2027-01-01T06:39:02.056817+00:00",
     "applicability": []
   },
   "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下册": {
@@ -107972,10 +108348,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/8f7ef66b5424dd838b475a6f76a2903794008ca91baf85ff6988cb1f2c989832.json",
+    "lessonsUrl": "lessons/24f1f72ec9ad691b7da6e3a54a26630c3d9769525c1f3b2d93c66b3077167e31.json",
     "lessonCount": 6,
     "playableCount": 6,
-    "playableUntil": "2026-12-31T12:58:44.422154+00:00",
+    "playableUntil": "2027-01-01T06:37:34.090528+00:00",
     "applicability": []
   },
   "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上册": {
@@ -108013,10 +108389,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/4c9f4ae99751e74b1672fd6211c7fd46667eec62c31d4a57a147981ec85cb915.json",
+    "lessonsUrl": "lessons/bc6c1114e7bcba85d77569ccfe1508b567d7d8ce553564f2b02525d3dc91f937.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T12:58:47.862776+00:00",
+    "playableUntil": "2027-01-01T06:37:37.201785+00:00",
     "applicability": []
   },
   "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-下册": {
@@ -108054,10 +108430,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/13a87d535bf044b69139e702abcc00bc25567870e91800fffc31e4913ff3aec4.json",
+    "lessonsUrl": "lessons/b721b27c681f48fd764be8becbb9317c194cd815dc6d5cdfb9b0bd79bc182eba.json",
     "lessonCount": 7,
     "playableCount": 7,
-    "playableUntil": "2026-12-31T13:04:18.498513+00:00",
+    "playableUntil": "2027-01-01T06:43:53.597750+00:00",
     "applicability": []
   },
   "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上册": {
@@ -108095,10 +108471,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/de07ea5d6fde1384af337081d8e1466fc89b7c1dde966dba1131f81ccae5a9f2.json",
+    "lessonsUrl": "lessons/a5a22eb82e96eff37ddd57c1c08b254d522308159e32636e8bf51d0b843fc267.json",
     "lessonCount": 1,
     "playableCount": 1,
-    "playableUntil": "2026-12-31T13:04:21.811025+00:00",
+    "playableUntil": "2027-01-01T06:43:56.533821+00:00",
     "applicability": []
   },
   "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上册": {
@@ -108136,10 +108512,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/6da41cc3d35ba12135c4915cf2d0a9796e612443cccb1d68aec0156677a52d00.json",
+    "lessonsUrl": "lessons/b802d50f454d1241e6311dc027ea7c3763bfd1186d861d131173bec5d0c1ce44.json",
     "lessonCount": 2,
     "playableCount": 2,
-    "playableUntil": "2026-12-31T13:05:25.479051+00:00",
+    "playableUntil": "2027-01-01T06:45:09.579329+00:00",
     "applicability": []
   },
   "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-下册": {
@@ -108177,10 +108553,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/5d1718905ef4faf1f4acd629d466dbc8d252aa3f274f14749c3f9aca9bb6b206.json",
+    "lessonsUrl": "lessons/7302c649830fe10acb7f50752e2f91a03cd7c10cd7ceb518a88e56bf2395e7b1.json",
     "lessonCount": 11,
     "playableCount": 11,
-    "playableUntil": "2026-12-31T13:01:13.728791+00:00",
+    "playableUntil": "2027-01-01T06:40:31.222530+00:00",
     "applicability": []
   },
   "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-上册": {
@@ -108218,10 +108594,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/3db2f1c5087f05741882d5d654ed0b6937d3be8634db53c18679b1e8c5cf970f.json",
+    "lessonsUrl": "lessons/47e348970665edc0dde8085c89dbc9a7ad1a29f335f72a95efb8fb5bc38c754a.json",
     "lessonCount": 3,
     "playableCount": 3,
-    "playableUntil": "2026-12-31T13:01:17.027844+00:00",
+    "playableUntil": "2027-01-01T06:40:36.931382+00:00",
     "applicability": []
   },
   "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期": {
@@ -108259,10 +108635,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/1f0e0744d3d3e06bcb939a9f716121cc2501eaff15620ca086d537eafedb02dc.json",
+    "lessonsUrl": "lessons/9ec71927bc548fe9549455d606d31f78d892fb3cba12171dc598f77c756e3d67.json",
     "lessonCount": 17,
     "playableCount": 17,
-    "playableUntil": "2026-12-31T22:05:52.053032+00:00",
+    "playableUntil": "2027-01-01T06:47:35.791452+00:00",
     "applicability": []
   },
   "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-未标注册次": {
@@ -108300,10 +108676,10 @@
     },
     "scope": "历史公开教学专题，非当地教材采用证明",
     "discoveryStatus": "details-collected",
-    "lessonsUrl": "lessons/0010ef1c3438a10da4d637bdfcdb61938851dc58ca2f4047289ccd85639c6a55.json",
+    "lessonsUrl": "lessons/10cc1db34e568b5f3e4e72cdc4e63c98f8db5f58ab2b0083adb6b1bb924186ce.json",
     "lessonCount": 5,
     "playableCount": 5,
-    "playableUntil": "2026-12-31T13:07:55.459226+00:00",
+    "playableUntil": "2027-01-01T06:47:41.573773+00:00",
     "applicability": []
   },
   "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-未标注册次-统编版": {

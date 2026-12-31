@@ -1,0 +1,71 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ea933da8f7004241bd4d2b2de5d07b50",
+      "title": "《同上一堂课》 20200213 中考精讲 语文 何杰（北师大第二附属中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/13/VIDEZ3KujvdbUvBsbhBxOA5g200213.shtml",
+      "publishedAt": "2020-02-13 09:33:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ea933da8f7004241bd4d2b2de5d07b50/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5271,
+          "checkedAt": "2026-12-31T18:44:16.089150+00:00",
+          "validUntil": "2027-01-01T06:44:16.089136+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ea933da8f7004241bd4d2b2de5d07b50"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5cb01d2d7575401a82836739f399de4f",
+      "title": "《同上一堂课》 20200214 中考精讲 语文 何杰（北师大第二附属中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/14/VIDE7IihDYwrzVxpSnBik1HO200214.shtml",
+      "publishedAt": "2020-02-14 11:39:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5cb01d2d7575401a82836739f399de4f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2786,
+          "checkedAt": "2026-12-31T18:44:13.603834+00:00",
+          "validUntil": "2027-01-01T06:44:13.603819+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5cb01d2d7575401a82836739f399de4f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

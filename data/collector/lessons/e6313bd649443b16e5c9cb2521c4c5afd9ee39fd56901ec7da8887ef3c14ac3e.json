@@ -1,0 +1,371 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "1624a0a5-8345-b6e4-8dd2-1eb2ae3f218f",
+      "title": "感受智能家居系统",
+      "unit": "第一章 走进智能家居世界 / 第一节 感受智能家居系统",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/1624a0a5-8345-b6e4-8dd2-1eb2ae3f218f.json",
+      "publishedAt": "2026-01-21T23:43:31.426+0800",
+      "chapterIds": [
+        "645c6c62-d92d-3910-bbfa-e0bfc836cd8a",
+        "b9226b16-00f5-3f6b-881f-aff117f1651a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "27dbc11b-d0e0-b217-7e66-8f13a33494da",
+      "title": "智能家居对人的需求的满足",
+      "unit": "第一章 走进智能家居世界 / 第二节 智能家居对人的需求的满足",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/27dbc11b-d0e0-b217-7e66-8f13a33494da.json",
+      "publishedAt": "2026-01-21T23:43:24.950+0800",
+      "chapterIds": [
+        "645c6c62-d92d-3910-bbfa-e0bfc836cd8a",
+        "7ab90a9c-9241-31a7-abef-98396d1f729a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bc32cde7-95d6-57b5-75a3-bfd23c0ef869",
+      "title": "智能家居与物联网",
+      "unit": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bc32cde7-95d6-57b5-75a3-bfd23c0ef869.json",
+      "publishedAt": "2026-01-28T15:22:03.692+0800",
+      "chapterIds": [
+        "45530fde-78b8-3ac4-a638-f610a4208a79",
+        "0ca0ce23-b1dd-326b-8c6c-d31a113d52f0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "daee445e-19ae-c6f8-8bd1-77e0943ffc24",
+      "title": "智能家居的感知技术",
+      "unit": "第二章 智能家居与物联通信 / 第二节 智能家居的感知技术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/daee445e-19ae-c6f8-8bd1-77e0943ffc24.json",
+      "publishedAt": "2026-01-21T23:41:32.012+0800",
+      "chapterIds": [
+        "45530fde-78b8-3ac4-a638-f610a4208a79",
+        "bc43e451-4be6-3c1b-a8cd-22f9f64ba6f0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "65e14e20-fbf7-48f1-e9e3-7a86346e3e55",
+      "title": "智能门铃的硬件配置和程序设计",
+      "unit": "第三章 智能家居简易产品设计 / 第一节 智能鱼缸的硬件配置和程序设计",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/65e14e20-fbf7-48f1-e9e3-7a86346e3e55.json",
+      "publishedAt": "2026-01-21T23:42:29.777+0800",
+      "chapterIds": [
+        "0ab6d86a-cdbd-3e14-9558-420f2359b036",
+        "e79dd72a-ea1c-3518-83ec-f54684247025"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9efffb90-d2fa-37d3-2049-bf306a2d83c4",
+      "title": "二、基于单片机的智能鱼缸产品原型的设计与实现",
+      "unit": "第三章 智能家居简易产品设计 / 第一节 智能鱼缸的硬件配置和程序设计 / 二、基于单片机的智能鱼缸产品原型的设计与实现",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9efffb90-d2fa-37d3-2049-bf306a2d83c4.json",
+      "publishedAt": "2026-06-03T18:32:51.430+0800",
+      "chapterIds": [
+        "0ab6d86a-cdbd-3e14-9558-420f2359b036",
+        "e79dd72a-ea1c-3518-83ec-f54684247025",
+        "53c60faf-2589-383c-bde6-e52d5ab3814f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7049ac8e-cc67-1d82-2f3f-b31edc3e8490",
+      "title": "智能卧室系统的设计与实现",
+      "unit": "第三章 智能家居简易产品设计 / 第二节 家庭智能门禁系统的设计与实现",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7049ac8e-cc67-1d82-2f3f-b31edc3e8490.json",
+      "publishedAt": "2026-01-21T23:42:26.198+0800",
+      "chapterIds": [
+        "0ab6d86a-cdbd-3e14-9558-420f2359b036",
+        "5afb2e9d-a7f3-3924-9b20-cad615d09a36"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6694d7df-4f41-a3f9-ceee-fc69f4ccdf45",
+      "title": "二、NFC门禁系统的设计与搭建",
+      "unit": "第三章 智能家居简易产品设计 / 第二节 家庭智能门禁系统的设计与实现 / 二、NFC门禁系统的设计与搭建",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6694d7df-4f41-a3f9-ceee-fc69f4ccdf45.json",
+      "publishedAt": "2026-01-21T22:21:21.605+0800",
+      "chapterIds": [
+        "0ab6d86a-cdbd-3e14-9558-420f2359b036",
+        "5afb2e9d-a7f3-3924-9b20-cad615d09a36",
+        "4c224910-aa05-3b7a-99e2-d109d14f7350"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2c0de602-fb88-ae42-0d11-4b0573e88612",
+      "title": "需求分析及问题界定",
+      "unit": "第四章 智能家居系统设计与实现 / 第一节 需求分析及问题界定",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2c0de602-fb88-ae42-0d11-4b0573e88612.json",
+      "publishedAt": "2026-01-21T23:43:23.588+0800",
+      "chapterIds": [
+        "52479876-5f60-3ebc-816a-5429e0c963eb",
+        "e5fa4761-e849-368e-9f26-050f895a0e73"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "09a49352-91f1-d15c-3132-26db78f011fa",
+      "title": "方案设计与实施",
+      "unit": "第四章 智能家居系统设计与实现 / 第二节 方案设计与实施",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/09a49352-91f1-d15c-3132-26db78f011fa.json",
+      "publishedAt": "2026-01-21T23:43:35.707+0800",
+      "chapterIds": [
+        "52479876-5f60-3ebc-816a-5429e0c963eb",
+        "32d34491-4b5f-31b8-b1b1-ba21ba226df1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "96d2ee86-8993-3e97-2b85-8b97cdee517b",
+      "title": "技术测试与验收评价",
+      "unit": "第四章 智能家居系统设计与实现 / 第三节 技术测试与验收评价",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/96d2ee86-8993-3e97-2b85-8b97cdee517b.json",
+      "publishedAt": "2026-01-21T23:42:04.434+0800",
+      "chapterIds": [
+        "52479876-5f60-3ebc-816a-5429e0c963eb",
+        "f1e97681-7df3-31bc-9185-c511f804a011"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "1f74b87f-3b33-311b-8f27-52ff563776d3",
+      "title": "一、什么是智能家居",
+      "path": "第一章 走进智能家居世界 / 第一节 感受智能家居系统 / 一、什么是智能家居"
+    },
+    {
+      "id": "f35cc0b1-3710-37da-a383-d3e26f49b382",
+      "title": "二、智能家居系统的组成",
+      "path": "第一章 走进智能家居世界 / 第一节 感受智能家居系统 / 二、智能家居系统的组成"
+    },
+    {
+      "id": "76728e1d-d23c-31a9-9890-2ab57df05be3",
+      "title": "三、智能家居的发展",
+      "path": "第一章 走进智能家居世界 / 第一节 感受智能家居系统 / 三、智能家居的发展"
+    },
+    {
+      "id": "b044b700-b744-30db-be96-bc50bef6fd7f",
+      "title": "一、智能家居的技术实现",
+      "path": "第一章 走进智能家居世界 / 第二节 智能家居对人的需求的满足 / 一、智能家居的技术实现"
+    },
+    {
+      "id": "a33c8afb-46bd-348d-aa9b-e402fdb2f00c",
+      "title": "二、智能家居中的人机交互模式",
+      "path": "第一章 走进智能家居世界 / 第二节 智能家居对人的需求的满足 / 二、智能家居中的人机交互模式"
+    },
+    {
+      "id": "36b78dd0-b5fc-3138-a02e-1b39369857af",
+      "title": "三、家庭生活中的场景化模式化",
+      "path": "第一章 走进智能家居世界 / 第二节 智能家居对人的需求的满足 / 三、家庭生活中的场景化模式化"
+    },
+    {
+      "id": "36d4a5f3-0768-344b-9586-1a131473100c",
+      "title": "四、智能家居满足新的需求",
+      "path": "第一章 走进智能家居世界 / 第二节 智能家居对人的需求的满足 / 四、智能家居满足新的需求"
+    },
+    {
+      "id": "4cfe8f73-4114-30ed-baff-e109070c5f1d",
+      "title": "一、什么是物联网",
+      "path": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网 / 一、什么是物联网"
+    },
+    {
+      "id": "b97e799c-12e4-310f-94a0-6bf23ef91549",
+      "title": "二、智能家居物联网结构",
+      "path": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网 / 二、智能家居物联网结构"
+    },
+    {
+      "id": "a28cac57-027a-3673-9c80-96ca7a2d9769",
+      "title": "三、物联网的关键技术",
+      "path": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网 / 三、物联网的关键技术"
+    },
+    {
+      "id": "dc883afd-12c2-39a9-b3fb-c778da1fd668",
+      "title": "四、无线组网技术",
+      "path": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网 / 四、无线组网技术"
+    },
+    {
+      "id": "4b25d735-0faa-33d6-8a7c-07bfd802c529",
+      "title": "五、有线组网技术",
+      "path": "第二章 智能家居与物联通信 / 第一节 智能家居与物联网 / 五、有线组网技术"
+    },
+    {
+      "id": "30ab3a0e-061d-35b9-8d1f-86316bba8a1d",
+      "title": "一、常见自动识别技术",
+      "path": "第二章 智能家居与物联通信 / 第二节 智能家居的感知技术 / 一、常见自动识别技术"
+    },
+    {
+      "id": "35c82c0e-da56-315b-8d8b-aa707ec0665f",
+      "title": "二、传感器技术在智能家居中的应用",
+      "path": "第二章 智能家居与物联通信 / 第二节 智能家居的感知技术 / 二、传感器技术在智能家居中的应用"
+    },
+    {
+      "id": "5b48f935-9578-3e40-ba34-864f1b65af4e",
+      "title": "一、 Arduino单片机",
+      "path": "第三章 智能家居简易产品设计 / 第一节 智能鱼缸的硬件配置和程序设计 / 一、 Arduino单片机"
+    },
+    {
+      "id": "53c60faf-2589-383c-bde6-e52d5ab3814f",
+      "title": "二、基于单片机的智能鱼缸产品原型的设计与实现",
+      "path": "第三章 智能家居简易产品设计 / 第一节 智能鱼缸的硬件配置和程序设计 / 二、基于单片机的智能鱼缸产品原型的设计与实现"
+    },
+    {
+      "id": "c64dba1a-ee25-3cd9-9163-89d392895af0",
+      "title": "一、家庭智能门禁系统需求分析",
+      "path": "第三章 智能家居简易产品设计 / 第二节 家庭智能门禁系统的设计与实现 / 一、家庭智能门禁系统需求分析"
+    },
+    {
+      "id": "4c224910-aa05-3b7a-99e2-d109d14f7350",
+      "title": "二、NFC门禁系统的设计与搭建",
+      "path": "第三章 智能家居简易产品设计 / 第二节 家庭智能门禁系统的设计与实现 / 二、NFC门禁系统的设计与搭建"
+    },
+    {
+      "id": "54e8cf29-e6b7-3a8d-a894-8933216a5c42",
+      "title": "一、了解用户需求",
+      "path": "第四章 智能家居系统设计与实现 / 第一节 需求分析及问题界定 / 一、了解用户需求"
+    },
+    {
+      "id": "8eee046e-903e-31ab-bbfe-ae5ff9f00ced",
+      "title": "二、把用户需求转变为工程设计问题",
+      "path": "第四章 智能家居系统设计与实现 / 第一节 需求分析及问题界定 / 二、把用户需求转变为工程设计问题"
+    },
+    {
+      "id": "c5239c38-09c4-3f8b-b6e0-71e0230a1348",
+      "title": "一、整体方案设计",
+      "path": "第四章 智能家居系统设计与实现 / 第二节 方案设计与实施 / 一、整体方案设计"
+    },
+    {
+      "id": "046b6f2c-0222-3652-b4f0-dd58ce2c71b5",
+      "title": "二、方案的评价与决策",
+      "path": "第四章 智能家居系统设计与实现 / 第二节 方案设计与实施 / 二、方案的评价与决策"
+    },
+    {
+      "id": "5343a5cf-2beb-3072-b09a-028ec52189b6",
+      "title": "三、分系统的构建",
+      "path": "第四章 智能家居系统设计与实现 / 第二节 方案设计与实施 / 三、分系统的构建"
+    },
+    {
+      "id": "201d4bf2-5a9a-3e18-a9cf-1baffb34dd06",
+      "title": "一、技术测试",
+      "path": "第四章 智能家居系统设计与实现 / 第三节 技术测试与验收评价 / 一、技术测试"
+    },
+    {
+      "id": "d781a021-bf3a-30ec-b780-61f67ed86b6a",
+      "title": "二、系统优化",
+      "path": "第四章 智能家居系统设计与实现 / 第三节 技术测试与验收评价 / 二、系统优化"
+    },
+    {
+      "id": "3569194d-9a95-3168-9956-9cfebea652ad",
+      "title": "三、评估与验收",
+      "path": "第四章 智能家居系统设计与实现 / 第三节 技术测试与验收评价 / 三、评估与验收"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-86d05f0618d1.json"
+}

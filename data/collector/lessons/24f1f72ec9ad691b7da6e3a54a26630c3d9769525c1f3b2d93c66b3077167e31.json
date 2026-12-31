@@ -1,0 +1,199 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c7775519a59b49a2a22e3411fc8b8941",
+      "title": "《同上一堂课·名师课堂》 20200702 小学六年级下册 语文 高妍（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/02/VIDEwvqJ82iuA8DRgtQHNE2F200702.shtml",
+      "publishedAt": "2020-07-02 11:16:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c7775519a59b49a2a22e3411fc8b8941/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2690,
+          "checkedAt": "2026-12-31T18:37:30.079941+00:00",
+          "validUntil": "2027-01-01T06:37:30.079925+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c7775519a59b49a2a22e3411fc8b8941"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 28,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "99e003a4794841bf8e9a4e7c921fa768",
+      "title": "《同上一堂课·名师课堂》 20200710 小学六年级下册 语文 方颖（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/10/VIDEvbX5EHLRCXbxnnl0qoPP200710.shtml",
+      "publishedAt": "2020-07-10 11:34:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/99e003a4794841bf8e9a4e7c921fa768/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2781,
+          "checkedAt": "2026-12-31T18:37:30.170892+00:00",
+          "validUntil": "2027-01-01T06:37:30.170884+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "99e003a4794841bf8e9a4e7c921fa768"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5eac18ada10d46fc94aa900fec3ce82d",
+      "title": "《同上一堂课·名师课堂》 20200715 小学六年级下册 语文 王芳（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/15/VIDE6IhgiSHqTcbMAuw9hswo200715.shtml",
+      "publishedAt": "2020-07-15 15:54:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5eac18ada10d46fc94aa900fec3ce82d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2770,
+          "checkedAt": "2026-12-31T18:37:30.166498+00:00",
+          "validUntil": "2027-01-01T06:37:30.166480+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5eac18ada10d46fc94aa900fec3ce82d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "6f648c6ce29548ed94979e6c2ab39a3a",
+      "title": "《同上一堂课·名师课堂》 20200715 小学六年级下册 语文 张征（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/15/VIDEoaAK7v8jpnJ1f7pkgzKc200715.shtml",
+      "publishedAt": "2020-07-15 15:56:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/6f648c6ce29548ed94979e6c2ab39a3a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4053,
+          "checkedAt": "2026-12-31T18:37:31.441373+00:00",
+          "validUntil": "2027-01-01T06:37:31.441358+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "6f648c6ce29548ed94979e6c2ab39a3a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5d5dc80aa5d444bb967bc975ea31d3a5",
+      "title": "《同上一堂课·名师课堂》 20200723 小学六年级下册 语文 王芳（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/23/VIDEP7V52Uv3OJ09o9g4d4kH200723.shtml",
+      "publishedAt": "2020-07-23 11:11:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5d5dc80aa5d444bb967bc975ea31d3a5/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3921,
+          "checkedAt": "2026-12-31T18:37:34.090543+00:00",
+          "validUntil": "2027-01-01T06:37:34.090528+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5d5dc80aa5d444bb967bc975ea31d3a5"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 32,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d247dc78fa0f4ddd9de2e43b0f0ad117",
+      "title": "《同上一堂课·名师课堂》 20200821 小学六年级下册 语文 鲍菁（湖北省武昌实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/23/VIDE9IjFBSDKaAGpB93XUAVR200823.shtml",
+      "publishedAt": "2020-08-23 06:43:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d247dc78fa0f4ddd9de2e43b0f0ad117/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 2794,
+          "checkedAt": "2026-12-31T18:37:33.051111+00:00",
+          "validUntil": "2027-01-01T06:37:33.051097+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d247dc78fa0f4ddd9de2e43b0f0ad117"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 35,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}
