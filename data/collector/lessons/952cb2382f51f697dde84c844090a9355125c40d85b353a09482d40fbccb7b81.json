@@ -1,0 +1,126 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "93f82bac-b686-48ed-e403-75e80d0deb8b",
+      "title": "第1课 法律是什么",
+      "unit": "第一单元 生活中的法律 / 第1课 法律是什么",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/93f82bac-b686-48ed-e403-75e80d0deb8b.json",
+      "publishedAt": "2026-09-11T11:21:14.199+0800",
+      "chapterIds": [
+        "453f59b8-f521-4093-b644-efe5642e7dba",
+        "ca79b69c-e981-484b-8e14-5ef4bf42a1a6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d859b418-0026-6c2c-351a-6ec68404023c",
+      "title": "第2课 法律作用大",
+      "unit": "第一单元 生活中的法律 / 第2课 法律作用大",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d859b418-0026-6c2c-351a-6ec68404023c.json",
+      "publishedAt": "2026-09-11T11:17:13.226+0800",
+      "chapterIds": [
+        "453f59b8-f521-4093-b644-efe5642e7dba",
+        "f0b81f52-915c-4816-80d0-ed58ea02d018"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d14ef645-4ae2-8fa8-0393-88f28c9daf02",
+      "title": "第3课 宪法是根本法",
+      "unit": "第一单元 生活中的法律 / 第3课 宪法是根本法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d14ef645-4ae2-8fa8-0393-88f28c9daf02.json",
+      "publishedAt": "2026-11-03T16:32:05.879+0800",
+      "chapterIds": [
+        "453f59b8-f521-4093-b644-efe5642e7dba",
+        "2aa274e2-0b53-4209-987b-37936974a04d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ca79b69c-e981-484b-8e14-5ef4bf42a1a6",
+      "title": "第1课 法律是什么",
+      "path": "第一单元 生活中的法律 / 第1课 法律是什么"
+    },
+    {
+      "id": "f0b81f52-915c-4816-80d0-ed58ea02d018",
+      "title": "第2课 法律作用大",
+      "path": "第一单元 生活中的法律 / 第2课 法律作用大"
+    },
+    {
+      "id": "2aa274e2-0b53-4209-987b-37936974a04d",
+      "title": "第3课 宪法是根本法",
+      "path": "第一单元 生活中的法律 / 第3课 宪法是根本法"
+    },
+    {
+      "id": "654dbd2f-012d-4075-b2e1-6b23f6cf1eeb",
+      "title": "第4课 我是中国公民",
+      "path": "第二单元 公民与国家 / 第4课 我是中国公民"
+    },
+    {
+      "id": "866efde0-661e-4461-aa19-803232d66db0",
+      "title": "第5课 公民的基本权利和义务",
+      "path": "第二单元 公民与国家 / 第5课 公民的基本权利和义务"
+    },
+    {
+      "id": "520f4a36-e7ee-41f5-9ee7-ffcdc6fea7ce",
+      "title": "第6课 了解国家机构",
+      "path": "第二单元 公民与国家 / 第6课 了解国家机构"
+    },
+    {
+      "id": "cfcc8a2e-09dc-40f5-8e6d-d97422c75fdf",
+      "title": "第7课 未成年人需特殊保护",
+      "path": "第三单元 我们受特殊保护 / 第7课 未成年人需特殊保护"
+    },
+    {
+      "id": "4b3d093b-26e7-4898-9394-4bd526b3ff9e",
+      "title": "第8课 专门法律来保护 ",
+      "path": "第三单元 我们受特殊保护 / 第8课 专门法律来保护 "
+    },
+    {
+      "id": "d28592e3-f0e7-4d05-b1ed-c6dca210019a",
+      "title": "第9课 特殊关爱 助我成长",
+      "path": "第三单元 我们受特殊保护 / 第9课 特殊关爱 助我成长"
+    },
+    {
+      "id": "5a8a541b-30a8-4482-b3af-cc2fd6b8d6d9",
+      "title": "第10课 用好法律 维护权利",
+      "path": "第四单元 知法守法 依法维权 / 第10课 用好法律 维护权利"
+    },
+    {
+      "id": "51607a38-091b-490a-a2b0-291a7340e874",
+      "title": "第11课 做守法公民",
+      "path": "第四单元 知法守法 依法维权 / 第11课 做守法公民"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/22caf2de-3f6e-47e2-bc35-1e62a661aaa4.json"
+}

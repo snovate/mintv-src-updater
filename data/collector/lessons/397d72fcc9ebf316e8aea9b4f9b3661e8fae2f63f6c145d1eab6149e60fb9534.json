@@ -1,0 +1,180 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6e01b36c-70ee-a570-fd57-ad0ad746a7e8",
+      "title": "欣赏  羊肠小道  圣托里尼",
+      "unit": "第三单元　环球采风 / 欣赏  羊肠小道  圣托里尼",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6e01b36c-70ee-a570-fd57-ad0ad746a7e8.json",
+      "publishedAt": "2026-01-21T22:21:11.913+0800",
+      "chapterIds": [
+        "5a488414-dc3e-3f99-b276-0e0a37ed9e8a",
+        "9ab840cc-2f78-336d-b2ae-8b54c3494416"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c06034a6-8dc0-0858-5143-95726f074521",
+      "title": "唱歌  毕业歌",
+      "unit": "第六单元　告别时刻 / 唱歌  毕业歌",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c06034a6-8dc0-0858-5143-95726f074521.json",
+      "publishedAt": "2026-01-21T22:21:36.611+0800",
+      "chapterIds": [
+        "ac4ab472-47f9-3868-9daa-69499f1a66fb",
+        "6776a87f-91a3-3cb8-8e0d-4e24d725d71e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "e40d5a46-460b-3274-8caa-3e86ecc33b8a",
+      "title": "唱歌  感恩的心",
+      "path": "第一单元　爱满人间 / 唱歌  感恩的心"
+    },
+    {
+      "id": "fb0ca9c4-0679-35cb-bef8-8105668f14fe",
+      "title": "欣赏  欢乐颂",
+      "path": "第一单元　爱满人间 / 欣赏  欢乐颂"
+    },
+    {
+      "id": "f5d974d5-58a3-35de-87d3-396a7fe4aecc",
+      "title": "音乐家故事  贝多芬",
+      "path": "第一单元　爱满人间 / 音乐家故事  贝多芬"
+    },
+    {
+      "id": "73c7d45f-a31e-3a10-82fc-4cc0a8cbd480",
+      "title": "唱歌  爱的人间",
+      "path": "第一单元　爱满人间 / 唱歌  爱的人间"
+    },
+    {
+      "id": "37fb5e84-218e-3fb0-9116-0abdf0078c58",
+      "title": "欣赏  爱之梦  爱的罗曼斯  爱星满天",
+      "path": "第一单元　爱满人间 / 欣赏  爱之梦  爱的罗曼斯  爱星满天"
+    },
+    {
+      "id": "2fc8fbdf-a2c3-3834-ba71-732ac480043b",
+      "title": "欣赏  单簧管波尔卡 拨弦波尔卡",
+      "path": "第二单元　八音盒 / 欣赏  单簧管波尔卡 拨弦波尔卡"
+    },
+    {
+      "id": "d4608037-e485-375f-b356-07133190fb84",
+      "title": "唱歌  蓝色的雅特朗",
+      "path": "第二单元　八音盒 / 唱歌  蓝色的雅特朗"
+    },
+    {
+      "id": "93104200-f85f-3516-9351-da796f09e10f",
+      "title": "欣赏  喷泉  霍拉舞曲",
+      "path": "第二单元　八音盒 / 欣赏  喷泉  霍拉舞曲"
+    },
+    {
+      "id": "05ec3a80-ce93-322b-a9d5-9a0996b0a2ec",
+      "title": "唱歌  卡普里岛",
+      "path": "第三单元　环球采风 / 唱歌  卡普里岛"
+    },
+    {
+      "id": "9ab840cc-2f78-336d-b2ae-8b54c3494416",
+      "title": "欣赏  羊肠小道  圣托里尼",
+      "path": "第三单元　环球采风 / 欣赏  羊肠小道  圣托里尼"
+    },
+    {
+      "id": "a60ffb1b-bde6-318a-924a-93a6338c6ce2",
+      "title": "唱歌  拉库卡拉查",
+      "path": "第三单元　环球采风 / 唱歌  拉库卡拉查"
+    },
+    {
+      "id": "6a39a0d7-cf76-3539-b874-92bdf6704b94",
+      "title": "活动  环球之旅",
+      "path": "第三单元　环球采风 / 活动  环球之旅"
+    },
+    {
+      "id": "8d9bc405-581f-39c2-918a-8b1763647241",
+      "title": "唱歌  举杯祝福",
+      "path": "第四单元　五十六朵花 / 唱歌  举杯祝福"
+    },
+    {
+      "id": "69948762-019d-3a84-a1a5-2fd70997e394",
+      "title": "欣赏  嘎达梅林  一对白鸽子",
+      "path": "第四单元　五十六朵花 / 欣赏  嘎达梅林  一对白鸽子"
+    },
+    {
+      "id": "a0045fef-7b9e-34b6-99fc-5d107ff599cb",
+      "title": "音乐知识  连音符",
+      "path": "第四单元　五十六朵花 / 音乐知识  连音符"
+    },
+    {
+      "id": "ee0a833e-ced0-3194-992b-bc0c695966a9",
+      "title": "唱歌  爱我中华",
+      "path": "第四单元　五十六朵花 / 唱歌  爱我中华"
+    },
+    {
+      "id": "937a318e-c486-328c-b3d4-32a776da7e4e",
+      "title": "活动  爱我中华",
+      "path": "第四单元　五十六朵花 / 活动  爱我中华"
+    },
+    {
+      "id": "028e8681-c385-309d-89ad-f33b8176411f",
+      "title": "长江我的家",
+      "path": "第五单元　母亲河 / 长江我的家"
+    },
+    {
+      "id": "67de1276-f1dd-3216-af9c-de1c90064112",
+      "title": "欣赏  塔里木河  长江之歌",
+      "path": "第五单元　母亲河 / 欣赏  塔里木河  长江之歌"
+    },
+    {
+      "id": "afeb34dd-97c2-37b9-a72e-aba6efc72ca4",
+      "title": "唱歌  保卫黄河",
+      "path": "第五单元　母亲河 / 唱歌  保卫黄河"
+    },
+    {
+      "id": "afbd0433-6def-3544-858e-8240535a2d48",
+      "title": "音乐家故事  洗星海与《黄河大合唱》",
+      "path": "第五单元　母亲河 / 音乐家故事  洗星海与《黄河大合唱》"
+    },
+    {
+      "id": "7fc682d1-2e87-368c-8bfb-11d2669e3fdb",
+      "title": "活动  黄河与长江",
+      "path": "第五单元　母亲河 / 活动  黄河与长江"
+    },
+    {
+      "id": "6776a87f-91a3-3cb8-8e0d-4e24d725d71e",
+      "title": "唱歌  毕业歌",
+      "path": "第六单元　告别时刻 / 唱歌  毕业歌"
+    },
+    {
+      "id": "0142fa8c-38ee-35ad-9014-d852647d5073",
+      "title": "欣赏  放心去飞",
+      "path": "第六单元　告别时刻 / 欣赏  放心去飞"
+    },
+    {
+      "id": "16ad5c5a-8ed6-3745-881a-d8d8236e09ba",
+      "title": "唱歌  友谊地久天长",
+      "path": "第六单元　告别时刻 / 唱歌  友谊地久天长"
+    },
+    {
+      "id": "0d7c11be-ce1c-3b99-b511-79fa358f3262",
+      "title": "活动  毕业音乐会",
+      "path": "第六单元　告别时刻 / 活动  毕业音乐会"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/064b357e-44dd-ad2c-c395-82d92a18e276.json"
+}

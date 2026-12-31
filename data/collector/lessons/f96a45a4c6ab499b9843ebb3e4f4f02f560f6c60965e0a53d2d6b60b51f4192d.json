@@ -1,0 +1,249 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b3edac96-8d3d-a7dd-5d98-5970a3e8a46f",
+      "title": "演唱 送别",
+      "unit": "第3课 / 演唱 送别",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b3edac96-8d3d-a7dd-5d98-5970a3e8a46f.json",
+      "publishedAt": "2026-01-21T22:23:44.593+0800",
+      "chapterIds": [
+        "19be5ab9-4bd9-3f2f-9dd7-302742a67e5a",
+        "5ff35c08-1c23-333a-b5c0-8d9c15a08040"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "962cbe16-f593-3340-ab75-85916f3e7fb0",
+      "title": "聆听 山童",
+      "path": "第1课 / 聆听 山童"
+    },
+    {
+      "id": "8268f578-b573-3478-bcbc-e2d48ecfee6c",
+      "title": "聆听 飞来的花瓣",
+      "path": "第1课 / 聆听 飞来的花瓣"
+    },
+    {
+      "id": "fe7bdbef-e42b-367a-a9b0-41fafe0bc01f",
+      "title": "演唱 校园的早晨",
+      "path": "第1课 / 演唱 校园的早晨"
+    },
+    {
+      "id": "2964a751-2857-312f-9136-0b90064a35f7",
+      "title": "演唱 每当我走过老师窗前",
+      "path": "第1课 / 演唱 每当我走过老师窗前"
+    },
+    {
+      "id": "a2670ea6-e933-3845-bd12-dbae7964386d",
+      "title": "知识与技能 变换拍子",
+      "path": "第1课 / 知识与技能 变换拍子"
+    },
+    {
+      "id": "52206e92-9c37-3ce6-ae5c-03ea3acbb1b3",
+      "title": "编创与活动",
+      "path": "第1课 / 编创与活动"
+    },
+    {
+      "id": "d6bf6dd3-16ca-3a31-ab19-bb374cf77517",
+      "title": "聆听 深林的歌声",
+      "path": "第2课 / 聆听 深林的歌声"
+    },
+    {
+      "id": "8168c207-60ff-349e-b519-52bbc239773a",
+      "title": "聆听 雷鸣电闪波尔卡",
+      "path": "第2课 / 聆听 雷鸣电闪波尔卡"
+    },
+    {
+      "id": "e89d1ddd-06d5-399b-a4ef-d48e3a07ce2b",
+      "title": "演唱 花蛤蟆",
+      "path": "第2课 / 演唱 花蛤蟆"
+    },
+    {
+      "id": "4babe098-efcf-36fc-abcb-5c0a9b3c6b3d",
+      "title": "演唱 小青蛙，你唱吧",
+      "path": "第2课 / 演唱 小青蛙，你唱吧"
+    },
+    {
+      "id": "728aa1f9-a338-3c40-83c2-8e90f7306e0f",
+      "title": "知识与技能 前倚音",
+      "path": "第2课 / 知识与技能 前倚音"
+    },
+    {
+      "id": "59a696de-9971-3758-a9b0-4e5f16cae7f8",
+      "title": "编创与活动",
+      "path": "第2课 / 编创与活动"
+    },
+    {
+      "id": "277033af-91cd-35e6-9eaa-198ef17605a1",
+      "title": "聆听 歌唱二小放牛郎",
+      "path": "第3课 / 聆听 歌唱二小放牛郎"
+    },
+    {
+      "id": "da81e325-1110-30fb-b3b5-cf92e9673385",
+      "title": "聆听 雨花石",
+      "path": "第3课 / 聆听 雨花石"
+    },
+    {
+      "id": "5ff35c08-1c23-333a-b5c0-8d9c15a08040",
+      "title": "演唱 送别",
+      "path": "第3课 / 演唱 送别"
+    },
+    {
+      "id": "e086112c-b3fd-323a-8416-80adab94b5e9",
+      "title": "演唱 我怎样长大",
+      "path": "第3课 / 演唱 我怎样长大"
+    },
+    {
+      "id": "1818b6a7-da2d-30d9-a894-fc5555de8098",
+      "title": "知识与技能 学吹竖笛",
+      "path": "第3课 / 知识与技能 学吹竖笛"
+    },
+    {
+      "id": "d58ea461-1b3a-3402-a7ad-43ee0f2485c9",
+      "title": "编创与活动",
+      "path": "第3课 / 编创与活动"
+    },
+    {
+      "id": "ad7b141b-3eb3-3cbb-b0b2-9479b056cc30",
+      "title": "聆听 晨景",
+      "path": "第4课 / 聆听 晨景"
+    },
+    {
+      "id": "e45aa2a7-34b2-360a-84bd-09a173a7ba2e",
+      "title": "聆听 渔舟唱晚",
+      "path": "第4课 / 聆听 渔舟唱晚"
+    },
+    {
+      "id": "b705263b-2010-3370-987f-4a92f82ae5d9",
+      "title": "演唱 清晨",
+      "path": "第4课 / 演唱 清晨"
+    },
+    {
+      "id": "4901dcd0-337b-3299-b0b4-8ee0e91c6c1b",
+      "title": "演唱 晚风",
+      "path": "第4课 / 演唱 晚风"
+    },
+    {
+      "id": "8416347e-0d40-347a-86bf-22e1ef91446b",
+      "title": "知识与技能",
+      "path": "第4课 / 知识与技能"
+    },
+    {
+      "id": "79ee32f1-21d6-3e4c-b634-edef25cdc23f",
+      "title": "编创与活动",
+      "path": "第4课 / 编创与活动"
+    },
+    {
+      "id": "69cba5e6-4401-3855-bf6a-3220373bfb46",
+      "title": "聆听 回家",
+      "path": "第5课 / 聆听 回家"
+    },
+    {
+      "id": "4804e3f5-7caf-3a28-a612-ddf736786d1c",
+      "title": "聆听 可爱的家（英）R.比肖普曲",
+      "path": "第5课 / 聆听 可爱的家（英）R.比肖普曲"
+    },
+    {
+      "id": "67bd747e-7f19-3422-92cb-b1ffb56fb61b",
+      "title": "聆听 可爱的家（英）J.培恩词",
+      "path": "第5课 / 聆听 可爱的家（英）J.培恩词"
+    },
+    {
+      "id": "b46c674f-2fa8-3cad-81e3-dd5e2105c1f1",
+      "title": "演唱 外婆的澎湖湾",
+      "path": "第5课 / 演唱 外婆的澎湖湾"
+    },
+    {
+      "id": "bec7ce31-148a-3645-a3e3-a2e83d0ee0be",
+      "title": "演唱 牧场上的家",
+      "path": "第5课 / 演唱 牧场上的家"
+    },
+    {
+      "id": "89a4830b-0849-3ba8-ab2e-f5a185ab31c7",
+      "title": "知识与技能 萨克斯管",
+      "path": "第5课 / 知识与技能 萨克斯管"
+    },
+    {
+      "id": "00dd281b-ccd0-3783-9e86-990728a30f69",
+      "title": "编创与活动",
+      "path": "第5课 / 编创与活动"
+    },
+    {
+      "id": "a7c59b98-afc7-384c-a6d5-64a52ae3e77a",
+      "title": "聆听 打字机",
+      "path": "第6课 / 聆听 打字机"
+    },
+    {
+      "id": "45da1203-8fde-3f81-920d-17cc9a582be7",
+      "title": "聆听 土耳其进行曲",
+      "path": "第6课 / 聆听 土耳其进行曲"
+    },
+    {
+      "id": "48e5badc-fe6e-3b46-b2f4-538d0a3a45d7",
+      "title": "演唱 卡普里岛",
+      "path": "第6课 / 演唱 卡普里岛"
+    },
+    {
+      "id": "6201174b-510d-3a77-9c68-914ebfb2d709",
+      "title": "演唱 苹果丰收",
+      "path": "第6课 / 演唱 苹果丰收"
+    },
+    {
+      "id": "2d57ff16-d2ea-30d6-926f-03993320663d",
+      "title": "知识与技能",
+      "path": "第6课 / 知识与技能"
+    },
+    {
+      "id": "564b20c9-a2de-3753-8e7d-3fab61ba3da4",
+      "title": "学吹竖笛",
+      "path": "第6课 / 学吹竖笛"
+    },
+    {
+      "id": "e80f6cf6-7c1c-36e3-8c14-7ed3e999e687",
+      "title": "编创与活动",
+      "path": "第6课 / 编创与活动"
+    },
+    {
+      "id": "fd07938a-43d9-373d-80e8-1d06effa35c0",
+      "title": "聆听 春节序曲",
+      "path": "第7课 / 聆听 春节序曲"
+    },
+    {
+      "id": "c5bc96f0-c9f1-3590-a3bb-4d28143edbd3",
+      "title": "聆听 乘雪橇",
+      "path": "第7课 / 聆听 乘雪橇"
+    },
+    {
+      "id": "5fef7574-964b-31e1-a690-3a5400a2d4cf",
+      "title": "演唱 平安夜",
+      "path": "第7课 / 演唱 平安夜"
+    },
+    {
+      "id": "57a18669-3414-3230-9977-982dff033d19",
+      "title": "演唱 铃儿响叮当",
+      "path": "第7课 / 演唱 铃儿响叮当"
+    },
+    {
+      "id": "028e6abb-955e-361e-81c0-2fac4c029b33",
+      "title": "知识与技能",
+      "path": "第7课 / 知识与技能"
+    },
+    {
+      "id": "47bfb624-6728-3205-9bc5-f816a54d56dd",
+      "title": "编创与活动",
+      "path": "第7课 / 编创与活动"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/fee93487-4b31-24a1-ce7c-17b58ef24aa5.json"
+}

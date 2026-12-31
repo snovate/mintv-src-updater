@@ -1,0 +1,233 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "10092cba-c690-d616-0f63-d63153810e8e",
+      "title": "欣赏  锦鸡出山",
+      "unit": "第二单元　五十六朵花 / 欣赏  木鼓歌  锦鸡出山",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/10092cba-c690-d616-0f63-d63153810e8e.json",
+      "publishedAt": "2026-01-21T22:22:05.373+0800",
+      "chapterIds": [
+        "354d9afc-06b1-30f4-a349-3b1b91009822",
+        "00db05d3-cc42-3d2b-9b80-1ab6135cb41b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c818f01e-6a56-f7db-78b6-7161ee496b6d",
+      "title": "欣赏  花木兰",
+      "unit": "第三单元　唱大戏 / 欣赏  花木兰",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c818f01e-6a56-f7db-78b6-7161ee496b6d.json",
+      "publishedAt": "2026-01-21T22:22:04.381+0800",
+      "chapterIds": [
+        "6670433c-c6f9-3971-adf6-f5f976d58025",
+        "89a7571e-6100-3eb0-927a-a4a250650c15"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bc796818-eded-4648-4ff5-33aba2fa5784",
+      "title": "唱歌  西湖美",
+      "unit": "第三单元　唱大戏 / 唱歌  西湖美",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/bc796818-eded-4648-4ff5-33aba2fa5784.json",
+      "publishedAt": "2026-01-21T22:21:34.653+0800",
+      "chapterIds": [
+        "6670433c-c6f9-3971-adf6-f5f976d58025",
+        "a21ba5e0-f39a-3eca-92cf-13dbdf0a4103"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "870066c4-8fb4-d085-74ad-5c7fd96e0119",
+      "title": "欣赏  故乡是北京",
+      "unit": "第三单元　唱大戏 / 欣赏  故乡是北京",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/870066c4-8fb4-d085-74ad-5c7fd96e0119.json",
+      "publishedAt": "2026-01-21T22:21:20.528+0800",
+      "chapterIds": [
+        "6670433c-c6f9-3971-adf6-f5f976d58025",
+        "e3d059c7-d2c7-3af0-8a79-39c8cbe11cac"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4de3a977-c9cc-b644-62e7-17074d46722a",
+      "title": "唱歌  梅花",
+      "unit": "第五单元　古韵新声 / 唱歌  梅花",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4de3a977-c9cc-b644-62e7-17074d46722a.json",
+      "publishedAt": "2026-01-21T22:23:45.943+0800",
+      "chapterIds": [
+        "10c0fd33-9c65-3fcc-af1d-ece1e92604ac",
+        "b33d0eea-dd68-3c28-b665-68d6c554239e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "65e0985b-fefa-3f04-8bc8-7b49adf6dcc3",
+      "title": "唱歌  美丽的家乡",
+      "path": "第一单元　北国之声 / 唱歌  美丽的家乡"
+    },
+    {
+      "id": "f73f0840-8a27-3198-829f-1cf67236ff40",
+      "title": "欣赏  驯鹿  冬猎  鸿雁",
+      "path": "第一单元　北国之声 / 欣赏  驯鹿  冬猎  鸿雁"
+    },
+    {
+      "id": "52a511b0-8bbe-3b39-8cb5-1f7eda4007c6",
+      "title": "唱歌  长城放鸽  银色的马车从天上来啦",
+      "path": "第一单元　北国之声 / 唱歌  长城放鸽  银色的马车从天上来啦"
+    },
+    {
+      "id": "365d0280-8520-3425-8e70-2cc774e4bf6d",
+      "title": "唱歌  吹起羌笛跳锅庄",
+      "path": "第二单元　五十六朵花 / 唱歌  吹起羌笛跳锅庄"
+    },
+    {
+      "id": "e9c78278-67c5-3bfe-a49a-2d47936f04ac",
+      "title": "欣赏  瑶族舞曲",
+      "path": "第二单元　五十六朵花 / 欣赏  瑶族舞曲"
+    },
+    {
+      "id": "3a19e948-027d-318e-8c8a-209066fe7afa",
+      "title": "演奏  瑶族舞曲",
+      "path": "第二单元　五十六朵花 / 演奏  瑶族舞曲"
+    },
+    {
+      "id": "00db05d3-cc42-3d2b-9b80-1ab6135cb41b",
+      "title": "欣赏  木鼓歌  锦鸡出山",
+      "path": "第二单元　五十六朵花 / 欣赏  木鼓歌  锦鸡出山"
+    },
+    {
+      "id": "91ee2be6-0293-3862-bef2-9d8e6098c6b7",
+      "title": "唱歌  阿喽喽",
+      "path": "第二单元　五十六朵花 / 唱歌  阿喽喽"
+    },
+    {
+      "id": "f122b629-e699-3196-a4c3-5feadd3eebd1",
+      "title": "唱歌  看大戏",
+      "path": "第三单元　唱大戏 / 唱歌  看大戏"
+    },
+    {
+      "id": "89a7571e-6100-3eb0-927a-a4a250650c15",
+      "title": "欣赏  花木兰",
+      "path": "第三单元　唱大戏 / 欣赏  花木兰"
+    },
+    {
+      "id": "7a80e8c8-c017-367f-a730-263b8bbb4a76",
+      "title": "编创",
+      "path": "第三单元　唱大戏 / 编创"
+    },
+    {
+      "id": "a21ba5e0-f39a-3eca-92cf-13dbdf0a4103",
+      "title": "唱歌  西湖美",
+      "path": "第三单元　唱大戏 / 唱歌  西湖美"
+    },
+    {
+      "id": "e3d059c7-d2c7-3af0-8a79-39c8cbe11cac",
+      "title": "欣赏  故乡是北京",
+      "path": "第三单元　唱大戏 / 欣赏  故乡是北京"
+    },
+    {
+      "id": "3a07aba8-7962-316b-98c6-37a9d287fc73",
+      "title": "欣赏  映山红",
+      "path": "第四单元　影视音乐 / 欣赏  映山红"
+    },
+    {
+      "id": "909bb108-8535-34fc-9b48-9e844748248e",
+      "title": "唱歌  让我们荡起双桨",
+      "path": "第四单元　影视音乐 / 唱歌  让我们荡起双桨"
+    },
+    {
+      "id": "ad0eb82b-56f3-3beb-808b-25b6337f4f61",
+      "title": "欣赏  迎春  纸风车  风",
+      "path": "第四单元　影视音乐 / 欣赏  迎春  纸风车  风"
+    },
+    {
+      "id": "e339049c-323e-311c-82ca-a7adc3a321aa",
+      "title": "唱歌  送别",
+      "path": "第四单元　影视音乐 / 唱歌  送别"
+    },
+    {
+      "id": "f06f9b43-6a9b-3fc1-85ae-3ff6b71be9a7",
+      "title": "音乐实践",
+      "path": "第四单元　影视音乐 / 音乐实践"
+    },
+    {
+      "id": "b33d0eea-dd68-3c28-b665-68d6c554239e",
+      "title": "唱歌  梅花",
+      "path": "第五单元　古韵新声 / 唱歌  梅花"
+    },
+    {
+      "id": "ee73920c-fa4c-31c8-8652-02eda3652589",
+      "title": "欣赏  梅花三弄  渔舟唱晚",
+      "path": "第五单元　古韵新声 / 欣赏  梅花三弄  渔舟唱晚"
+    },
+    {
+      "id": "66b0f59f-30d0-323f-8b6e-7355531fa32f",
+      "title": "音乐知识  常用表情术语",
+      "path": "第五单元　古韵新声 / 音乐知识  常用表情术语"
+    },
+    {
+      "id": "2a936514-107f-3597-9fb7-d63cc7872be5",
+      "title": "唱歌  静夜思",
+      "path": "第五单元　古韵新声 / 唱歌  静夜思"
+    },
+    {
+      "id": "970b5e33-bb73-3e58-be46-31cda246d4c7",
+      "title": "活动  古诗朗诵演唱会",
+      "path": "第五单元　古韵新声 / 活动  古诗朗诵演唱会"
+    },
+    {
+      "id": "21b4e7d1-e174-3251-8651-2b44a07acf82",
+      "title": "活动 东郭先生与狼",
+      "path": "第六单元　小小音乐剧 / 活动 东郭先生与狼"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/078240e5-75e4-7bf1-a5ca-cce423473fa4.json"
+}

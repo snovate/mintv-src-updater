@@ -1,0 +1,123 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b3fc6201-f90f-1b3c-5c17-b37606a61e28",
+      "title": "第8课 我设计的服装",
+      "unit": "第8课 我设计的服装",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b3fc6201-f90f-1b3c-5c17-b37606a61e28.json",
+      "publishedAt": "2026-01-21T22:21:22.814+0800",
+      "chapterIds": [
+        "b68d93ba-8b1e-368b-adab-e1c460bd3c3a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cb5b2001-f815-e5bc-40d5-a8cb27dc8aee",
+      "title": "第15课 我国古代建筑艺术",
+      "unit": "第15课 我国古代建筑艺术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/cb5b2001-f815-e5bc-40d5-a8cb27dc8aee.json",
+      "publishedAt": "2026-01-21T22:21:18.332+0800",
+      "chapterIds": [
+        "2a205eaf-121c-3342-b2e3-21df89fbe0a6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "cdb24b5f-ef92-35fc-bcec-054aad020a6e",
+      "title": "第1课 明暗与立体",
+      "path": "第1课 明暗与立体"
+    },
+    {
+      "id": "b3ac716f-0f3f-31ee-9300-492472b76592",
+      "title": "第2课 寻找美的踪迹",
+      "path": "第2课 寻找美的踪迹"
+    },
+    {
+      "id": "810e1df0-1dcd-3ce0-85fc-f8ffc0e3c3b1",
+      "title": "第3课 记录色彩",
+      "path": "第3课 记录色彩"
+    },
+    {
+      "id": "daa5b7d0-f484-32a0-9b06-040d42876697",
+      "title": "第4课 雕与刻的乐趣",
+      "path": "第4课 雕与刻的乐趣"
+    },
+    {
+      "id": "1f564736-5b90-3231-a18f-9b93f7ca6e01",
+      "title": "第5课 浮雕",
+      "path": "第5课 浮雕"
+    },
+    {
+      "id": "048c8d24-63c9-339f-9553-d6a071843822",
+      "title": "第6课 扇面画",
+      "path": "第6课 扇面画"
+    },
+    {
+      "id": "89ac607a-b49b-33a3-b563-708c2f7901d8",
+      "title": "第7课 工笔花卉",
+      "path": "第7课 工笔花卉"
+    },
+    {
+      "id": "b68d93ba-8b1e-368b-adab-e1c460bd3c3a",
+      "title": "第8课 我设计的服装",
+      "path": "第8课 我设计的服装"
+    },
+    {
+      "id": "ba2d15f0-4061-342b-84d3-e0953ffe58c7",
+      "title": "第9课 图文并茂",
+      "path": "第9课 图文并茂"
+    },
+    {
+      "id": "ee16f973-69e4-386e-be56-932415e9c4ce",
+      "title": "第10课 宇宙之旅",
+      "path": "第10课 宇宙之旅"
+    },
+    {
+      "id": "8e131ad3-4536-303f-b7ca-791f41b2637f",
+      "title": "第11课 奥运精神",
+      "path": "第11课 奥运精神"
+    },
+    {
+      "id": "9ef0c7f6-cd0f-3f06-af8f-acc9b3d9ec2a",
+      "title": "第12课 二十年后的学校",
+      "path": "第12课 二十年后的学校"
+    },
+    {
+      "id": "9d18d998-43e7-3511-91ac-afcd3d4e6b10",
+      "title": "第13课 毕业啦",
+      "path": "第13课 毕业啦"
+    },
+    {
+      "id": "30e838a1-8375-3df1-9a73-cdfb596f11aa",
+      "title": "第14课 电脑美术──电子报",
+      "path": "第14课 电脑美术──电子报"
+    },
+    {
+      "id": "2a205eaf-121c-3342-b2e3-21df89fbe0a6",
+      "title": "第15课 我国古代建筑艺术",
+      "path": "第15课 我国古代建筑艺术"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/fa635bd1-d75d-7994-4483-a587df6ff673.json"
+}
