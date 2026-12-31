@@ -1,0 +1,526 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "746a0b60-255e-a4d7-ddba-206ca2f515cb",
+      "title": "1.探索勾股定理",
+      "unit": "第一章 勾股定理 / 1.探索勾股定理",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/746a0b60-255e-a4d7-ddba-206ca2f515cb.json",
+      "publishedAt": "2026-12-15T10:03:02.270+0800",
+      "chapterIds": [
+        "6fe98331-1b91-418e-a372-e26df3c08bbc",
+        "e7ae10a8-a5fa-4cdd-b91a-b8d992d0f9d4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "196f703d-a7ea-868c-d2a5-6d7b0c31d0b7",
+      "title": "2.一定是直角三角形吗",
+      "unit": "第一章 勾股定理 / 2.一定是直角三角形吗",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/196f703d-a7ea-868c-d2a5-6d7b0c31d0b7.json",
+      "publishedAt": "2026-06-03T18:29:42.505+0800",
+      "chapterIds": [
+        "6fe98331-1b91-418e-a372-e26df3c08bbc",
+        "09164334-d0d1-490f-b0b1-b9a6bd81d4f1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "368f34fd-6f1b-a2b3-1d17-ecdce02f25fa",
+      "title": "3.勾股定理的应用",
+      "unit": "第一章 勾股定理 / 3.勾股定理的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/368f34fd-6f1b-a2b3-1d17-ecdce02f25fa.json",
+      "publishedAt": "2026-11-06T16:02:10.865+0800",
+      "chapterIds": [
+        "6fe98331-1b91-418e-a372-e26df3c08bbc",
+        "3a696aff-de4e-4bae-9c47-7275fbe399a2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c25fcfcb-9959-2730-a5ea-49232d91df28",
+      "title": "问题解决策略：反思",
+      "unit": "第一章 勾股定理 / 问题解决策略：反思",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c25fcfcb-9959-2730-a5ea-49232d91df28.json",
+      "publishedAt": "2026-06-03T18:29:42.625+0800",
+      "chapterIds": [
+        "6fe98331-1b91-418e-a372-e26df3c08bbc",
+        "a9370851-7c59-47d1-a22f-f2821117cb31"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5cd28b59-e62e-fc34-a346-eac10fc1669c",
+      "title": "1.认识实数",
+      "unit": "第二章 实数 / 1.认识实数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5cd28b59-e62e-fc34-a346-eac10fc1669c.json",
+      "publishedAt": "2026-11-06T16:02:11.083+0800",
+      "chapterIds": [
+        "d389a6d6-7f66-4685-9c50-32a212ee5803",
+        "a6bd2a12-1207-4b90-92b6-d78a92d58948"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "86101a84-9405-1d93-19ea-e8bb3c2a7d39",
+      "title": "3.二次根式",
+      "unit": "第二章 实数 / 3.二次根式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/86101a84-9405-1d93-19ea-e8bb3c2a7d39.json",
+      "publishedAt": "2026-11-23T10:15:55.211+0800",
+      "chapterIds": [
+        "d389a6d6-7f66-4685-9c50-32a212ee5803",
+        "e9838924-372e-4231-81a3-c69f982a061e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fb2a826d-03cb-cd4b-f179-55c5e34be8e9",
+      "title": "1.确定位置",
+      "unit": "第三章 位置与坐标 / 1.确定位置",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/fb2a826d-03cb-cd4b-f179-55c5e34be8e9.json",
+      "publishedAt": "2026-07-08T10:08:00.659+0800",
+      "chapterIds": [
+        "bace6072-9478-449f-846e-628a682c274e",
+        "22b63acf-0664-47d8-8006-2c6adc895958"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ae312d01-9de6-5c1f-b834-2c405af7daae",
+      "title": "3.轴对称与坐标变化",
+      "unit": "第三章 位置与坐标 / 3.轴对称与坐标变化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ae312d01-9de6-5c1f-b834-2c405af7daae.json",
+      "publishedAt": "2026-06-03T18:29:42.842+0800",
+      "chapterIds": [
+        "bace6072-9478-449f-846e-628a682c274e",
+        "2039b5b3-2712-47a1-9c99-ef20bde8cdc5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "38c33d6d-edf2-03d0-f56a-634250a9579d",
+      "title": "1.函数",
+      "unit": "第四章 一次函数 / 1.函数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/38c33d6d-edf2-03d0-f56a-634250a9579d.json",
+      "publishedAt": "2026-06-03T18:29:42.949+0800",
+      "chapterIds": [
+        "9d360954-93b3-4fd6-a8fd-f33712079cc9",
+        "f626ec22-a9f4-4c89-a2ec-5172e003a0bd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "33fc4762-6451-88de-27c4-2197b7157eda",
+      "title": "3.一次函数的图象",
+      "unit": "第四章 一次函数 / 3.一次函数的图象",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/33fc4762-6451-88de-27c4-2197b7157eda.json",
+      "publishedAt": "2026-06-03T18:29:43.074+0800",
+      "chapterIds": [
+        "9d360954-93b3-4fd6-a8fd-f33712079cc9",
+        "b3c4532d-caf8-458a-bcd3-df37b3fa918c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "66d5f32a-7157-eee4-2a31-79f3c8dc48a8",
+      "title": "1.认识二元一次方程组",
+      "unit": "第五章 二元一次方程组 / 1.认识二元一次方程组",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/66d5f32a-7157-eee4-2a31-79f3c8dc48a8.json",
+      "publishedAt": "2026-06-03T18:29:43.177+0800",
+      "chapterIds": [
+        "8e573b7a-5487-4ec4-b271-ef776bbc6abb",
+        "81676b28-01f2-4b1c-913a-79ac32e74e69"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "17a89917-e411-1758-1e0f-cd70e22fa0ad",
+      "title": "4.二元一次方程与一次函数",
+      "unit": "第五章 二元一次方程组 / 4.二元一次方程与一次函数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/17a89917-e411-1758-1e0f-cd70e22fa0ad.json",
+      "publishedAt": "2026-06-03T18:29:43.256+0800",
+      "chapterIds": [
+        "8e573b7a-5487-4ec4-b271-ef776bbc6abb",
+        "b1353782-3956-4f96-87d3-398ffe84ec0e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4ef67faa-5a90-04f5-3c30-7d722fb0af5b",
+      "title": "问题解决策略：逐步确定",
+      "unit": "第五章 二元一次方程组 / 问题解决策略：逐步确定",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4ef67faa-5a90-04f5-3c30-7d722fb0af5b.json",
+      "publishedAt": "2026-06-03T18:29:43.377+0800",
+      "chapterIds": [
+        "8e573b7a-5487-4ec4-b271-ef776bbc6abb",
+        "0fab0982-a8c8-4058-a726-3cba2eb16b92"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "359bbbcd-e68c-a24f-375d-f60c4ca54430",
+      "title": "2.中位数与箱线图",
+      "unit": "第六章 数据的分析 / 2.中位数与箱线图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/359bbbcd-e68c-a24f-375d-f60c4ca54430.json",
+      "publishedAt": "2026-08-07T16:49:44.418+0800",
+      "chapterIds": [
+        "a48ae09b-f22b-43f7-bb31-4cbe9664719c",
+        "6accd840-186c-4a57-805f-7a105abcea8b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "00c73775-fd2e-77b6-4eb4-54593c318f99",
+      "title": "3.哪个团队收益大",
+      "unit": "第六章 数据的分析 / 3.哪个团队收益大",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/00c73775-fd2e-77b6-4eb4-54593c318f99.json",
+      "publishedAt": "2026-06-03T18:29:43.621+0800",
+      "chapterIds": [
+        "a48ae09b-f22b-43f7-bb31-4cbe9664719c",
+        "0f889bbd-f81f-4b12-8b0e-362af79a096d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4b0d1095-392e-912b-cb51-ae367921d943",
+      "title": "1.为什么要证明",
+      "unit": "第七章 证明 / 1.为什么要证明",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4b0d1095-392e-912b-cb51-ae367921d943.json",
+      "publishedAt": "2026-06-03T18:29:43.732+0800",
+      "chapterIds": [
+        "23f65957-359a-481f-9948-6551ac2b653e",
+        "38705b65-5f76-4681-ad53-17d2b7ecb3c9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b98f6211-6adc-09b1-b2cd-ae8543da32ae",
+      "title": "3.平行线的证明",
+      "unit": "第七章 证明 / 3.平行线的证明",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b98f6211-6adc-09b1-b2cd-ae8543da32ae.json",
+      "publishedAt": "2026-06-03T18:29:43.850+0800",
+      "chapterIds": [
+        "23f65957-359a-481f-9948-6551ac2b653e",
+        "f0287b4d-8333-4e06-a13a-d6743a3dd933"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2d22b497-0cf3-fea2-accc-a2e6366f6811",
+      "title": "神奇的加密术",
+      "unit": "综合与实践 / 神奇的加密术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2d22b497-0cf3-fea2-accc-a2e6366f6811.json",
+      "publishedAt": "2026-06-03T18:29:43.968+0800",
+      "chapterIds": [
+        "4c787dd9-4732-422c-80ab-518c5dbc5955",
+        "333aa048-4cc2-4895-bbeb-5f96f7006213"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "e7ae10a8-a5fa-4cdd-b91a-b8d992d0f9d4",
+      "title": "1.探索勾股定理",
+      "path": "第一章 勾股定理 / 1.探索勾股定理"
+    },
+    {
+      "id": "09164334-d0d1-490f-b0b1-b9a6bd81d4f1",
+      "title": "2.一定是直角三角形吗",
+      "path": "第一章 勾股定理 / 2.一定是直角三角形吗"
+    },
+    {
+      "id": "3a696aff-de4e-4bae-9c47-7275fbe399a2",
+      "title": "3.勾股定理的应用",
+      "path": "第一章 勾股定理 / 3.勾股定理的应用"
+    },
+    {
+      "id": "a9370851-7c59-47d1-a22f-f2821117cb31",
+      "title": "问题解决策略：反思",
+      "path": "第一章 勾股定理 / 问题解决策略：反思"
+    },
+    {
+      "id": "a6bd2a12-1207-4b90-92b6-d78a92d58948",
+      "title": "1.认识实数",
+      "path": "第二章 实数 / 1.认识实数"
+    },
+    {
+      "id": "135682e6-ba26-4ba7-b4fd-8c7ebb93a95e",
+      "title": "2.平方根与立方根",
+      "path": "第二章 实数 / 2.平方根与立方根"
+    },
+    {
+      "id": "e9838924-372e-4231-81a3-c69f982a061e",
+      "title": "3.二次根式",
+      "path": "第二章 实数 / 3.二次根式"
+    },
+    {
+      "id": "22b63acf-0664-47d8-8006-2c6adc895958",
+      "title": "1.确定位置",
+      "path": "第三章 位置与坐标 / 1.确定位置"
+    },
+    {
+      "id": "63d22bd2-ce5b-4484-b050-465825d08935",
+      "title": "2.平面直角坐标系",
+      "path": "第三章 位置与坐标 / 2.平面直角坐标系"
+    },
+    {
+      "id": "2039b5b3-2712-47a1-9c99-ef20bde8cdc5",
+      "title": "3.轴对称与坐标变化",
+      "path": "第三章 位置与坐标 / 3.轴对称与坐标变化"
+    },
+    {
+      "id": "f626ec22-a9f4-4c89-a2ec-5172e003a0bd",
+      "title": "1.函数",
+      "path": "第四章 一次函数 / 1.函数"
+    },
+    {
+      "id": "c70b15be-b675-4d79-8b1c-13fbe1eeec62",
+      "title": "2.认识一次函数",
+      "path": "第四章 一次函数 / 2.认识一次函数"
+    },
+    {
+      "id": "b3c4532d-caf8-458a-bcd3-df37b3fa918c",
+      "title": "3.一次函数的图象",
+      "path": "第四章 一次函数 / 3.一次函数的图象"
+    },
+    {
+      "id": "9c1f6f29-c3d5-4094-93ed-eaa56ebbfb9b",
+      "title": "4.一次函数的应用",
+      "path": "第四章 一次函数 / 4.一次函数的应用"
+    },
+    {
+      "id": "81676b28-01f2-4b1c-913a-79ac32e74e69",
+      "title": "1.认识二元一次方程组",
+      "path": "第五章 二元一次方程组 / 1.认识二元一次方程组"
+    },
+    {
+      "id": "cb7cd034-2958-42bd-adb4-405bd7ce8491",
+      "title": "2.二元一次方程组的解法",
+      "path": "第五章 二元一次方程组 / 2.二元一次方程组的解法"
+    },
+    {
+      "id": "df73e767-6f3d-41a0-9336-c648fe026244",
+      "title": "3.二元一次方程组的应用",
+      "path": "第五章 二元一次方程组 / 3.二元一次方程组的应用"
+    },
+    {
+      "id": "b1353782-3956-4f96-87d3-398ffe84ec0e",
+      "title": "4.二元一次方程与一次函数",
+      "path": "第五章 二元一次方程组 / 4.二元一次方程与一次函数"
+    },
+    {
+      "id": "528966e6-f0f9-41ec-8225-d757c8cdac32",
+      "title": "*5.三元一次方程组",
+      "path": "第五章 二元一次方程组 / *5.三元一次方程组"
+    },
+    {
+      "id": "0fab0982-a8c8-4058-a726-3cba2eb16b92",
+      "title": "问题解决策略：逐步确定",
+      "path": "第五章 二元一次方程组 / 问题解决策略：逐步确定"
+    },
+    {
+      "id": "d5a3e206-6767-4ab9-b5ff-b1e98cc86ebf",
+      "title": "1.平均数与方差",
+      "path": "第六章 数据的分析 / 1.平均数与方差"
+    },
+    {
+      "id": "6accd840-186c-4a57-805f-7a105abcea8b",
+      "title": "2.中位数与箱线图",
+      "path": "第六章 数据的分析 / 2.中位数与箱线图"
+    },
+    {
+      "id": "0f889bbd-f81f-4b12-8b0e-362af79a096d",
+      "title": "3.哪个团队收益大",
+      "path": "第六章 数据的分析 / 3.哪个团队收益大"
+    },
+    {
+      "id": "38705b65-5f76-4681-ad53-17d2b7ecb3c9",
+      "title": "1.为什么要证明",
+      "path": "第七章 证明 / 1.为什么要证明"
+    },
+    {
+      "id": "a841f1d1-f79b-4ec7-b293-a40f403cddbc",
+      "title": "2.认识证明",
+      "path": "第七章 证明 / 2.认识证明"
+    },
+    {
+      "id": "f0287b4d-8333-4e06-a13a-d6743a3dd933",
+      "title": "3.平行线的证明",
+      "path": "第七章 证明 / 3.平行线的证明"
+    },
+    {
+      "id": "8fbff982-5cc0-4c4a-ad21-79a425334a06",
+      "title": "哪个城市夏天更热",
+      "path": "综合与实践 / 哪个城市夏天更热"
+    },
+    {
+      "id": "333aa048-4cc2-4895-bbeb-5f96f7006213",
+      "title": "神奇的加密术",
+      "path": "综合与实践 / 神奇的加密术"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/6ed35b18-e294-4f44-8e4f-5b122223a2ee.json"
+}

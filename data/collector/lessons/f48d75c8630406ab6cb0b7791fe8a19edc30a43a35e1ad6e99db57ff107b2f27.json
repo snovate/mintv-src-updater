@@ -1,0 +1,212 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "fb97b339-48f4-80d1-f379-0a31f32dc0c9",
+      "title": "1 植物的种子",
+      "unit": "第一单元 动植物的繁殖 / 植物的种子",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fb97b339-48f4-80d1-f379-0a31f32dc0c9.json",
+      "publishedAt": "2026-10-13T15:18:30.826+0800",
+      "chapterIds": [
+        "8544a6aa-c737-41df-9836-111446c47428",
+        "900b568e-081d-4c77-a96b-ea629f313b97"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0cad31d7-4132-70f0-28c0-ed349ba6b446",
+      "title": "2 种子的传播",
+      "unit": "第一单元 动植物的繁殖 / 种子的传播",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0cad31d7-4132-70f0-28c0-ed349ba6b446.json",
+      "publishedAt": "2026-10-13T15:25:33.291+0800",
+      "chapterIds": [
+        "8544a6aa-c737-41df-9836-111446c47428",
+        "a7edbd73-6eae-4191-a9b9-ffddb8399292"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3f920cc2-bd99-aacb-2814-10255d68bf57",
+      "title": "3 植物的繁殖",
+      "unit": "第一单元 动植物的繁殖 / 植物的繁殖",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3f920cc2-bd99-aacb-2814-10255d68bf57.json",
+      "publishedAt": "2026-10-13T15:29:05.231+0800",
+      "chapterIds": [
+        "8544a6aa-c737-41df-9836-111446c47428",
+        "797ac0f7-e2fb-42b9-b0a9-d7f15db8ef7a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "07496bb0-9577-c16f-69cd-a72e8825676f",
+      "title": "4 动物的繁殖",
+      "unit": "第一单元 动植物的繁殖 / 动物的繁殖",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/07496bb0-9577-c16f-69cd-a72e8825676f.json",
+      "publishedAt": "2026-10-13T15:08:27.839+0800",
+      "chapterIds": [
+        "8544a6aa-c737-41df-9836-111446c47428",
+        "6dc0fc9b-f9f4-40fb-af57-c25810dbbc17"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "900b568e-081d-4c77-a96b-ea629f313b97",
+      "title": "植物的种子",
+      "path": "第一单元 动植物的繁殖 / 植物的种子"
+    },
+    {
+      "id": "a7edbd73-6eae-4191-a9b9-ffddb8399292",
+      "title": "种子的传播",
+      "path": "第一单元 动植物的繁殖 / 种子的传播"
+    },
+    {
+      "id": "797ac0f7-e2fb-42b9-b0a9-d7f15db8ef7a",
+      "title": "植物的繁殖",
+      "path": "第一单元 动植物的繁殖 / 植物的繁殖"
+    },
+    {
+      "id": "6dc0fc9b-f9f4-40fb-af57-c25810dbbc17",
+      "title": "动物的繁殖",
+      "path": "第一单元 动植物的繁殖 / 动物的繁殖"
+    },
+    {
+      "id": "7f508b54-93c4-4284-9881-cf8f3ad305e1",
+      "title": "单元回顾",
+      "path": "第一单元 动植物的繁殖 / 单元回顾"
+    },
+    {
+      "id": "88252c7a-5ed3-4259-b633-c7d4d7a5c313",
+      "title": "昆虫",
+      "path": "第二单元 多样的动物 / 昆虫"
+    },
+    {
+      "id": "6a0acc3b-0109-4f5b-a814-7075202b9de6",
+      "title": "鸟和哺乳动物",
+      "path": "第二单元 多样的动物 / 鸟和哺乳动物"
+    },
+    {
+      "id": "0cbfeecb-17f9-4504-b469-272952968a27",
+      "title": "动物的分类",
+      "path": "第二单元 多样的动物 / 动物的分类"
+    },
+    {
+      "id": "0ead40c4-99d7-4c78-90e4-61533dd1ad94",
+      "title": "我国的珍稀动物",
+      "path": "第二单元 多样的动物 / 我国的珍稀动物"
+    },
+    {
+      "id": "97cdc897-3b4e-416e-ab19-0d36726e5bd5",
+      "title": "单元回顾",
+      "path": "第二单元 多样的动物 / 单元回顾"
+    },
+    {
+      "id": "59e63eb3-35f0-41fe-b18d-1ff1b868608f",
+      "title": "蒸发与凝结",
+      "path": "第三单元 水的变化与分布 / 蒸发与凝结"
+    },
+    {
+      "id": "88a45d80-3cba-4aea-9d82-eb2427f9cdfc",
+      "title": "水的沸腾",
+      "path": "第三单元 水的变化与分布 / 水的沸腾"
+    },
+    {
+      "id": "b8730484-f4c8-4069-9d5e-7f887d2bc760",
+      "title": "水的结冰",
+      "path": "第三单元 水的变化与分布 / 水的结冰"
+    },
+    {
+      "id": "6b294d23-8c1b-4c17-903b-7e85d1e75b06",
+      "title": "地球上的水资源",
+      "path": "第三单元 水的变化与分布 / 地球上的水资源"
+    },
+    {
+      "id": "7d2009bc-3cbe-47b6-bf9d-d81db2d30d30",
+      "title": "单元回顾",
+      "path": "第三单元 水的变化与分布 / 单元回顾"
+    },
+    {
+      "id": "050f9ace-6cb1-4246-bf24-982bc9f194b5",
+      "title": "声音的产生",
+      "path": "第四单元 声音 / 声音的产生"
+    },
+    {
+      "id": "5bc55a90-ce14-4823-8b0f-8539dd25c817",
+      "title": "声音的传播",
+      "path": "第四单元 声音 / 声音的传播"
+    },
+    {
+      "id": "d39c1955-959d-4e24-8fee-9f839b1a3c50",
+      "title": "声音的变化",
+      "path": "第四单元 声音 / 声音的变化"
+    },
+    {
+      "id": "6631e148-7cf0-4173-bd1a-37d07fd23a52",
+      "title": "噪声与保护听力",
+      "path": "第四单元 声音 / 噪声与保护听力"
+    },
+    {
+      "id": "b6d2a561-ac3e-46d2-bf0e-03236a8db8f9",
+      "title": "单元回顾",
+      "path": "第四单元 声音 / 单元回顾"
+    },
+    {
+      "id": "32989148-b412-40ac-82aa-fe5466fc6e5b",
+      "title": "认识乐器",
+      "path": "第五单元 制作简易乐器 / 认识乐器"
+    },
+    {
+      "id": "b193829d-da5b-452e-8488-fc8215700d71",
+      "title": "设计简易乐器",
+      "path": "第五单元 制作简易乐器 / 设计简易乐器"
+    },
+    {
+      "id": "835636ad-9d7d-4c51-a180-2d4f69cfd124",
+      "title": "制作与展示",
+      "path": "第五单元 制作简易乐器 / 制作与展示"
+    },
+    {
+      "id": "34e9edb7-2ad6-4f4d-9c5f-989bcb23602c",
+      "title": "单元回顾",
+      "path": "第五单元 制作简易乐器 / 单元回顾"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e2144701-e508-49c5-8766-bf2c202bcff1.json"
+}

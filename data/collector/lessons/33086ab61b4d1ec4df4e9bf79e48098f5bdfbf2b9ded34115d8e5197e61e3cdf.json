@@ -1,0 +1,550 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e6fcbbce-c272-48bf-2f44-ae5531dcbccb",
+      "title": "1.物体是由大量分子组成的",
+      "unit": "第一章 分子动理论 / 1.物体是由大量分子组成的",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e6fcbbce-c272-48bf-2f44-ae5531dcbccb.json",
+      "publishedAt": "2026-01-21T22:21:33.825+0800",
+      "chapterIds": [
+        "a072ac70-eaba-3538-abc3-5119339d822b",
+        "b0c485d0-2f4b-3038-b02b-775fc4a5be9e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e35f158b-cca4-f28d-fe7e-edb52ceac833",
+      "title": "2.实验：用油膜法估测油酸分子的大小",
+      "unit": "第一章 分子动理论 / 2.实验：用油膜法估测油酸分子的大小",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e35f158b-cca4-f28d-fe7e-edb52ceac833.json",
+      "publishedAt": "2026-06-03T18:31:55.297+0800",
+      "chapterIds": [
+        "a072ac70-eaba-3538-abc3-5119339d822b",
+        "72eeb4e5-a34e-3343-9620-fba1c8eb2578"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "74ca4056-50a4-7dc1-b7ff-6a4d79eb1f79",
+      "title": "3.分子的热运动",
+      "unit": "第一章 分子动理论 / 3.分子的热运动",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/74ca4056-50a4-7dc1-b7ff-6a4d79eb1f79.json",
+      "publishedAt": "2026-01-21T22:21:16.644+0800",
+      "chapterIds": [
+        "a072ac70-eaba-3538-abc3-5119339d822b",
+        "2dca977c-5f97-3e2d-bdda-b92ac8e860e4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "11767d55-8573-00e9-1792-f0805fdc723a",
+      "title": "4.分子间的相互作用力",
+      "unit": "第一章 分子动理论 / 4.分子间的相互作用力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/11767d55-8573-00e9-1792-f0805fdc723a.json",
+      "publishedAt": "2026-11-06T16:02:47.855+0800",
+      "chapterIds": [
+        "a072ac70-eaba-3538-abc3-5119339d822b",
+        "1f187c92-942f-3da8-a7f7-4d822b3decf0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6ca3ac0a-81c8-aeae-523c-a8d35b17f2a0",
+      "title": "5.分子热运动的统计规律",
+      "unit": "第一章 分子动理论 / 5.分子热运动的统计规律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6ca3ac0a-81c8-aeae-523c-a8d35b17f2a0.json",
+      "publishedAt": "2026-06-03T18:31:55.414+0800",
+      "chapterIds": [
+        "a072ac70-eaba-3538-abc3-5119339d822b",
+        "571266bb-c75a-3ac3-be3b-1be4be2f44ea"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ca8889f0-30db-56c7-1f19-5aa379b3b6af",
+      "title": "2.液体",
+      "unit": "第二章 固体、液体和气体 / 2.液体",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ca8889f0-30db-56c7-1f19-5aa379b3b6af.json",
+      "publishedAt": "2026-06-03T18:31:56.492+0800",
+      "chapterIds": [
+        "b5100f3c-2cfb-37d3-8b1f-19585439206d",
+        "1212fca6-f78b-31ba-892c-a9506aad193f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b0a4a1ce-005f-f6c8-8c80-36b8a1aae912",
+      "title": "2.液体",
+      "unit": "第二章 固体、液体和气体 / 2.液体",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b0a4a1ce-005f-f6c8-8c80-36b8a1aae912.json",
+      "publishedAt": "2026-06-03T18:31:56.715+0800",
+      "chapterIds": [
+        "b5100f3c-2cfb-37d3-8b1f-19585439206d",
+        "1212fca6-f78b-31ba-892c-a9506aad193f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b331401e-f04f-b6c2-8bf3-fdb9141d86e9",
+      "title": "4.实验：气体等温变化的规律",
+      "unit": "第二章 固体、液体和气体 / 4.实验：气体等温变化的规律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b331401e-f04f-b6c2-8bf3-fdb9141d86e9.json",
+      "publishedAt": "2026-01-21T22:21:44.194+0800",
+      "chapterIds": [
+        "b5100f3c-2cfb-37d3-8b1f-19585439206d",
+        "7a3debb4-1568-36a5-acf0-571aad82f7d0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6c37d7b0-b736-7a1f-3da7-364cf6857c2b",
+      "title": "1.热力学第一定律",
+      "unit": "第三章 热力学定律 / 1.热力学第一定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6c37d7b0-b736-7a1f-3da7-364cf6857c2b.json",
+      "publishedAt": "2026-01-21T22:21:07.425+0800",
+      "chapterIds": [
+        "10a27e32-7468-3c26-a29e-28ab0a2984a5",
+        "4027be76-30f7-374a-8692-c0b5b97f5626"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b06534c4-9818-2579-191d-a4411614ba98",
+      "title": "3.热力学第二定律",
+      "unit": "第三章 热力学定律 / 3.热力学第二定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b06534c4-9818-2579-191d-a4411614ba98.json",
+      "publishedAt": "2026-01-21T22:21:23.141+0800",
+      "chapterIds": [
+        "10a27e32-7468-3c26-a29e-28ab0a2984a5",
+        "043e27d9-81b1-3bf8-9223-e5fb9c1522e4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c27b70c0-9159-f304-5680-51b4a4be4f60",
+      "title": "1.电子的发现",
+      "unit": "第四章 原子结构 / 1.电子的发现",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c27b70c0-9159-f304-5680-51b4a4be4f60.json",
+      "publishedAt": "2026-06-03T18:31:57.517+0800",
+      "chapterIds": [
+        "8094bfbf-9fc6-3e90-9e7d-17254f5e02d2",
+        "8b09128f-b524-36eb-9ba4-a2be30e6b696"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "045eb913-3271-a120-8dc6-1acd8844fc88",
+      "title": "2.原子的核式结构模型",
+      "unit": "第四章 原子结构 / 2.原子的核式结构模型",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/045eb913-3271-a120-8dc6-1acd8844fc88.json",
+      "publishedAt": "2026-01-21T22:21:17.782+0800",
+      "chapterIds": [
+        "8094bfbf-9fc6-3e90-9e7d-17254f5e02d2",
+        "cc0c6e34-700e-37ab-8d89-70adea189752"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b719051b-f928-3ae4-9338-526d26455070",
+      "title": "反思·小结·交流",
+      "unit": "第四章 原子结构 / 反思·小结·交流",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b719051b-f928-3ae4-9338-526d26455070.json",
+      "publishedAt": "2026-11-06T16:02:48.129+0800",
+      "chapterIds": [
+        "8094bfbf-9fc6-3e90-9e7d-17254f5e02d2",
+        "888d562d-7372-377f-a184-f8ace223a373"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e3561bfb-028b-e15d-f201-8c1e6d57a877",
+      "title": "3.核反应 结合能",
+      "unit": "第五章 原子核与基本粒子 / 3.核反应 结合能",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e3561bfb-028b-e15d-f201-8c1e6d57a877.json",
+      "publishedAt": "2026-11-06T16:02:48.406+0800",
+      "chapterIds": [
+        "e3b0fa6a-d96b-3462-89cc-e48f9b65c70d",
+        "bb17c193-7426-3aae-82e6-a1df9684d0ba"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f57d5024-8c8c-3b75-aafd-e07ed4454b34",
+      "title": "4.核裂变 核聚变",
+      "unit": "第五章 原子核与基本粒子 / 4.核裂变 核聚变",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f57d5024-8c8c-3b75-aafd-e07ed4454b34.json",
+      "publishedAt": "2026-06-03T18:31:58.106+0800",
+      "chapterIds": [
+        "e3b0fa6a-d96b-3462-89cc-e48f9b65c70d",
+        "076af31b-c9c1-3089-90af-8e6b078db73b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8a08797b-74c6-5bcf-93e9-ef6d332106d3",
+      "title": "5.粒子物理学发展概况",
+      "unit": "第五章 原子核与基本粒子 / 5.粒子物理学发展概况",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8a08797b-74c6-5bcf-93e9-ef6d332106d3.json",
+      "publishedAt": "2026-01-21T22:20:58.844+0800",
+      "chapterIds": [
+        "e3b0fa6a-d96b-3462-89cc-e48f9b65c70d",
+        "98ee8dd7-f5fb-31fe-9d85-4e8680a89950"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1af58801-ed7a-1a0e-0c83-306c4384b33f",
+      "title": "2.光电效应",
+      "unit": "第六章 波粒二象性 / 2.光电效应",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1af58801-ed7a-1a0e-0c83-306c4384b33f.json",
+      "publishedAt": "2026-01-21T22:20:59.280+0800",
+      "chapterIds": [
+        "8c8d43da-72bb-309c-a3d4-d5627ab14592",
+        "da0cd0eb-a016-37f7-87c2-2fd3e018f0cd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "b0c485d0-2f4b-3038-b02b-775fc4a5be9e",
+      "title": "1.物体是由大量分子组成的",
+      "path": "第一章 分子动理论 / 1.物体是由大量分子组成的"
+    },
+    {
+      "id": "72eeb4e5-a34e-3343-9620-fba1c8eb2578",
+      "title": "2.实验：用油膜法估测油酸分子的大小",
+      "path": "第一章 分子动理论 / 2.实验：用油膜法估测油酸分子的大小"
+    },
+    {
+      "id": "2dca977c-5f97-3e2d-bdda-b92ac8e860e4",
+      "title": "3.分子的热运动",
+      "path": "第一章 分子动理论 / 3.分子的热运动"
+    },
+    {
+      "id": "1f187c92-942f-3da8-a7f7-4d822b3decf0",
+      "title": "4.分子间的相互作用力",
+      "path": "第一章 分子动理论 / 4.分子间的相互作用力"
+    },
+    {
+      "id": "571266bb-c75a-3ac3-be3b-1be4be2f44ea",
+      "title": "5.分子热运动的统计规律",
+      "path": "第一章 分子动理论 / 5.分子热运动的统计规律"
+    },
+    {
+      "id": "285c1cab-6d3b-3f81-ba13-f02d929fc645",
+      "title": "反思·小结·交流",
+      "path": "第一章 分子动理论 / 反思·小结·交流"
+    },
+    {
+      "id": "f9e08e92-24a2-3611-a9e0-f5dc077c6440",
+      "title": "本章复习题",
+      "path": "第一章 分子动理论 / 本章复习题"
+    },
+    {
+      "id": "bdc89bea-e385-3721-881b-67cbb0b9858d",
+      "title": "1.固体和固体材料",
+      "path": "第二章 固体、液体和气体 / 1.固体和固体材料"
+    },
+    {
+      "id": "1212fca6-f78b-31ba-892c-a9506aad193f",
+      "title": "2.液体",
+      "path": "第二章 固体、液体和气体 / 2.液体"
+    },
+    {
+      "id": "d20b60a1-a055-3267-9cc2-2238e6c1da78",
+      "title": "3.温度和温标",
+      "path": "第二章 固体、液体和气体 / 3.温度和温标"
+    },
+    {
+      "id": "7a3debb4-1568-36a5-acf0-571aad82f7d0",
+      "title": "4.实验：气体等温变化的规律",
+      "path": "第二章 固体、液体和气体 / 4.实验：气体等温变化的规律"
+    },
+    {
+      "id": "494a0197-1e84-3ce7-a239-6e1263d5c161",
+      "title": "5.气体的等容变化和等压变化",
+      "path": "第二章 固体、液体和气体 / 5.气体的等容变化和等压变化"
+    },
+    {
+      "id": "1a0cea26-2d6c-361f-9979-8f6ab87f9aa3",
+      "title": "反思·小结·交流",
+      "path": "第二章 固体、液体和气体 / 反思·小结·交流"
+    },
+    {
+      "id": "245d5a0f-0c40-38d9-a5f2-c3000af8df96",
+      "title": "本章复习题",
+      "path": "第二章 固体、液体和气体 / 本章复习题"
+    },
+    {
+      "id": "4027be76-30f7-374a-8692-c0b5b97f5626",
+      "title": "1.热力学第一定律",
+      "path": "第三章 热力学定律 / 1.热力学第一定律"
+    },
+    {
+      "id": "0b1e6b23-e5b1-3e28-a822-34310b60f154",
+      "title": "2.能量守恒定律",
+      "path": "第三章 热力学定律 / 2.能量守恒定律"
+    },
+    {
+      "id": "043e27d9-81b1-3bf8-9223-e5fb9c1522e4",
+      "title": "3.热力学第二定律",
+      "path": "第三章 热力学定律 / 3.热力学第二定律"
+    },
+    {
+      "id": "6b80f456-5bfc-374a-9485-180bacaf1287",
+      "title": "反思·小结·交流",
+      "path": "第三章 热力学定律 / 反思·小结·交流"
+    },
+    {
+      "id": "1d74e1dd-6276-36db-b77d-aae122e0d894",
+      "title": "本章复习题",
+      "path": "第三章 热力学定律 / 本章复习题"
+    },
+    {
+      "id": "8b09128f-b524-36eb-9ba4-a2be30e6b696",
+      "title": "1.电子的发现",
+      "path": "第四章 原子结构 / 1.电子的发现"
+    },
+    {
+      "id": "cc0c6e34-700e-37ab-8d89-70adea189752",
+      "title": "2.原子的核式结构模型",
+      "path": "第四章 原子结构 / 2.原子的核式结构模型"
+    },
+    {
+      "id": "af627202-e73f-333d-a149-1df1c9aefa9b",
+      "title": "3.光谱 氢原子光谱",
+      "path": "第四章 原子结构 / 3.光谱 氢原子光谱"
+    },
+    {
+      "id": "3f580e18-7b5b-3c35-b7bd-18f4f58b99aa",
+      "title": "4.玻尔的原子模型　能级",
+      "path": "第四章 原子结构 / 4.玻尔的原子模型　能级"
+    },
+    {
+      "id": "888d562d-7372-377f-a184-f8ace223a373",
+      "title": "反思·小结·交流",
+      "path": "第四章 原子结构 / 反思·小结·交流"
+    },
+    {
+      "id": "4b2b8e13-00bb-3b64-a4c4-c7bb73975c66",
+      "title": "本章复习题",
+      "path": "第四章 原子结构 / 本章复习题"
+    },
+    {
+      "id": "4ac1eb5f-373d-3a91-90f4-c1ef5b73768a",
+      "title": "1.原子核的组成",
+      "path": "第五章 原子核与基本粒子 / 1.原子核的组成"
+    },
+    {
+      "id": "b22d969c-3d58-3256-a8c8-1cc68e4f7042",
+      "title": "2.放射性元素的衰变",
+      "path": "第五章 原子核与基本粒子 / 2.放射性元素的衰变"
+    },
+    {
+      "id": "bb17c193-7426-3aae-82e6-a1df9684d0ba",
+      "title": "3.核反应 结合能",
+      "path": "第五章 原子核与基本粒子 / 3.核反应 结合能"
+    },
+    {
+      "id": "076af31b-c9c1-3089-90af-8e6b078db73b",
+      "title": "4.核裂变 核聚变",
+      "path": "第五章 原子核与基本粒子 / 4.核裂变 核聚变"
+    },
+    {
+      "id": "98ee8dd7-f5fb-31fe-9d85-4e8680a89950",
+      "title": "5.粒子物理学发展概况",
+      "path": "第五章 原子核与基本粒子 / 5.粒子物理学发展概况"
+    },
+    {
+      "id": "ab256be9-9182-3b44-b8cd-3e1743375218",
+      "title": "反思·小结·交流",
+      "path": "第五章 原子核与基本粒子 / 反思·小结·交流"
+    },
+    {
+      "id": "c7f44376-54ec-3e7d-b837-3e4ab56f6ca4",
+      "title": "本章复习题",
+      "path": "第五章 原子核与基本粒子 / 本章复习题"
+    },
+    {
+      "id": "624a988a-748a-3c04-aeb3-14b52102f20a",
+      "title": "1.量子论初步",
+      "path": "第六章 波粒二象性 / 1.量子论初步"
+    },
+    {
+      "id": "da0cd0eb-a016-37f7-87c2-2fd3e018f0cd",
+      "title": "2.光电效应",
+      "path": "第六章 波粒二象性 / 2.光电效应"
+    },
+    {
+      "id": "e0557117-3b95-3db1-b345-186311f698d7",
+      "title": "3.波粒二象性",
+      "path": "第六章 波粒二象性 / 3.波粒二象性"
+    },
+    {
+      "id": "dc64d802-8ac4-3b8c-8ee6-9e11bd74748c",
+      "title": "反思·小结·交流",
+      "path": "第六章 波粒二象性 / 反思·小结·交流"
+    },
+    {
+      "id": "18ae8259-2fe6-339e-923d-cc0b1cdc18d2",
+      "title": "本章复习题",
+      "path": "第六章 波粒二象性 / 本章复习题"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-1a6756ae1f76.json"
+}

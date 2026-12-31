@@ -1,0 +1,251 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "8dd2b856-e318-374c-e87f-ca3ac8f0f2c2",
+      "title": "第六节 能量转化与守恒",
+      "unit": "第十章 机械能、内能及其转化 / 第六节 能量转化与守恒",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8dd2b856-e318-374c-e87f-ca3ac8f0f2c2.json",
+      "publishedAt": "2026-06-03T18:30:15.748+0800",
+      "chapterIds": [
+        "0e03a220-4721-4470-83de-223ab4c9c343",
+        "5ed14a07-7fe1-4920-82bf-b56e182cdb89"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c7d288da-d9b8-98b1-8b35-dd1a97e3d08f",
+      "title": "第六节 探究产生感应电流的条件",
+      "unit": "第十四章 电与磁 / 第六节 探究产生感应电流的条件",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c7d288da-d9b8-98b1-8b35-dd1a97e3d08f.json",
+      "publishedAt": "2026-06-03T18:30:15.860+0800",
+      "chapterIds": [
+        "200b8e7c-bef6-4c74-8787-a230ca33a506",
+        "a03ef8ed-b8bf-407e-9566-a949eb8ef63e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1e08fa4b-9e4e-5ea2-768b-c5dcd734fab4",
+      "title": "第四节 设计节能环保小屋",
+      "unit": "第十六章 永恒的探索：宇宙和粒子 / 第四节 设计节能环保小屋",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1e08fa4b-9e4e-5ea2-768b-c5dcd734fab4.json",
+      "publishedAt": "2026-06-03T18:30:15.979+0800",
+      "chapterIds": [
+        "e8fa7271-9f9c-4e6a-832e-1d6fac10cd7c",
+        "93af0186-4b14-4671-a0d5-267ebfadfa79"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "60ccbd66-fd06-45f5-aac0-1eab60cee3e0",
+      "title": "第一节 机械能",
+      "path": "第十章 机械能、内能及其转化 / 第一节 机械能"
+    },
+    {
+      "id": "11e5c751-66f3-483c-b79f-3ccb1228a477",
+      "title": "第二节 内能",
+      "path": "第十章 机械能、内能及其转化 / 第二节 内能"
+    },
+    {
+      "id": "d9efbb39-70c0-4914-928b-8bc0c331f83b",
+      "title": "第三节 比热容",
+      "path": "第十章 机械能、内能及其转化 / 第三节 比热容"
+    },
+    {
+      "id": "26fbcc53-c350-43d9-91c5-a06d69d16d85",
+      "title": "第四节 热机",
+      "path": "第十章 机械能、内能及其转化 / 第四节 热机"
+    },
+    {
+      "id": "533447dc-ec47-4f35-b2c2-0ecc96a653f9",
+      "title": "第五节 调查燃料的利用及其对环境的影响",
+      "path": "第十章 机械能、内能及其转化 / 第五节 调查燃料的利用及其对环境的影响"
+    },
+    {
+      "id": "5ed14a07-7fe1-4920-82bf-b56e182cdb89",
+      "title": "第六节 能量转化与守恒",
+      "path": "第十章 机械能、内能及其转化 / 第六节 能量转化与守恒"
+    },
+    {
+      "id": "81c9755f-399b-4552-afb4-b61d269bf665",
+      "title": "第一节 认识电路",
+      "path": "第十一章 电路、电流和电压 / 第一节 认识电路"
+    },
+    {
+      "id": "373cdea9-f30c-4ec8-a47b-fa35164d3cb7",
+      "title": "第二节 电路的连接",
+      "path": "第十一章 电路、电流和电压 / 第二节 电路的连接"
+    },
+    {
+      "id": "a0181344-9139-4990-afce-a6fa834d07f6",
+      "title": "第三节 电荷",
+      "path": "第十一章 电路、电流和电压 / 第三节 电荷"
+    },
+    {
+      "id": "f2ce7dc1-177a-47bb-acff-896f0bcc5b76",
+      "title": "第四节 电流及其测量",
+      "path": "第十一章 电路、电流和电压 / 第四节 电流及其测量"
+    },
+    {
+      "id": "e9491c63-d205-4039-b6c4-fa296d39beaf",
+      "title": "第五节 电压及其测量",
+      "path": "第十一章 电路、电流和电压 / 第五节 电压及其测量"
+    },
+    {
+      "id": "ce1920d1-815b-4a7b-8c69-43dd10c9c955",
+      "title": "第一节 不同物质的导电性能",
+      "path": "第十二章 欧姆定律 / 第一节 不同物质的导电性能"
+    },
+    {
+      "id": "9b2f94fd-653f-4e4c-8626-be74508bdf46",
+      "title": "第二节 影响导体电阻大小的因素",
+      "path": "第十二章 欧姆定律 / 第二节 影响导体电阻大小的因素"
+    },
+    {
+      "id": "adef52ec-2b68-4129-a893-81b5370ec9d3",
+      "title": "第三节 变阻器",
+      "path": "第十二章 欧姆定律 / 第三节 变阻器"
+    },
+    {
+      "id": "a8bf2f7d-2bd1-4b25-90b0-52ab24f4cb15",
+      "title": "第四节 欧姆定律",
+      "path": "第十二章 欧姆定律 / 第四节 欧姆定律"
+    },
+    {
+      "id": "c0157dca-ce1b-4a2b-811c-3a7ef0bdb45f",
+      "title": "第五节 测量导体的电阻",
+      "path": "第十二章 欧姆定律 / 第五节 测量导体的电阻"
+    },
+    {
+      "id": "f40bcc36-6ff2-4879-9d59-e547d55d6588",
+      "title": "第六节 设计恒温电热杯",
+      "path": "第十二章 欧姆定律 / 第六节 设计恒温电热杯"
+    },
+    {
+      "id": "e5ca7390-525a-4573-8538-2dcec141ac97",
+      "title": "第一节 电能和电功",
+      "path": "第十三章 电功和电功率 / 第一节 电能和电功"
+    },
+    {
+      "id": "a6c58319-1b2c-47eb-b235-ec7bd2f5a843",
+      "title": "第二节 电功率",
+      "path": "第十三章 电功和电功率 / 第二节 电功率"
+    },
+    {
+      "id": "bbbb654c-9cb7-44c0-ac63-e2d434eebe70",
+      "title": "第三节 电流的热效应",
+      "path": "第十三章 电功和电功率 / 第三节 电流的热效应"
+    },
+    {
+      "id": "dfe24c26-23c7-46a4-8158-702ca8e6301a",
+      "title": "第四节 家庭电路",
+      "path": "第十三章 电功和电功率 / 第四节 家庭电路"
+    },
+    {
+      "id": "f2bd68a3-5f2a-4cbe-89ae-20f9f30e9a70",
+      "title": "第五节 安全用电科普行",
+      "path": "第十三章 电功和电功率 / 第五节 安全用电科普行"
+    },
+    {
+      "id": "322ea214-dc7e-4d84-8a07-e736974c4ac0",
+      "title": "第一节 简单磁现象",
+      "path": "第十四章 电与磁 / 第一节 简单磁现象"
+    },
+    {
+      "id": "af019dc3-a732-4359-aa4c-e50b3859f121",
+      "title": "第二节 磁场",
+      "path": "第十四章 电与磁 / 第二节 磁场"
+    },
+    {
+      "id": "0cc1e458-73fc-4087-be9c-906e68810c3d",
+      "title": "第三节 电流的磁场",
+      "path": "第十四章 电与磁 / 第三节 电流的磁场"
+    },
+    {
+      "id": "d1b0242d-5103-4389-9942-fea3f8e46c00",
+      "title": "第四节 电磁铁及其应用",
+      "path": "第十四章 电与磁 / 第四节 电磁铁及其应用"
+    },
+    {
+      "id": "86fb19e8-a021-4540-9da9-8023c2eb5306",
+      "title": "第五节 磁场对通电导线的作用力",
+      "path": "第十四章 电与磁 / 第五节 磁场对通电导线的作用力"
+    },
+    {
+      "id": "a03ef8ed-b8bf-407e-9566-a949eb8ef63e",
+      "title": "第六节 探究产生感应电流的条件",
+      "path": "第十四章 电与磁 / 第六节 探究产生感应电流的条件"
+    },
+    {
+      "id": "a85d99b7-e4e6-4c69-a805-b80501f71e69",
+      "title": "第一节 电磁波",
+      "path": "第十五章 电磁波与通信技术 / 第一节 电磁波"
+    },
+    {
+      "id": "67ac335f-7d1a-49f3-a026-d1e256797bfd",
+      "title": "第二节 广播和电视",
+      "path": "第十五章 电磁波与通信技术 / 第二节 广播和电视"
+    },
+    {
+      "id": "a8e23f48-3eda-41ef-b9bc-349ffc64cbee",
+      "title": "第三节 现代通信技术及其发展前景",
+      "path": "第十五章 电磁波与通信技术 / 第三节 现代通信技术及其发展前景"
+    },
+    {
+      "id": "d73a6516-e530-4c06-9523-3bab4136d3de",
+      "title": "第四节 探寻移动通信技术的变迁",
+      "path": "第十五章 电磁波与通信技术 / 第四节 探寻移动通信技术的变迁"
+    },
+    {
+      "id": "4ef8ac26-104a-44eb-9998-a277528a0c50",
+      "title": "第一节 浩瀚的宇宙",
+      "path": "第十六章 永恒的探索：宇宙和粒子 / 第一节 浩瀚的宇宙"
+    },
+    {
+      "id": "d7df4f62-b10b-4a7b-a727-77bceda855d0",
+      "title": "第二节 探索微观世界的历程",
+      "path": "第十六章 永恒的探索：宇宙和粒子 / 第二节 探索微观世界的历程"
+    },
+    {
+      "id": "e1e96c01-33ac-41ed-a844-5d7a4feb7bb6",
+      "title": "第三节 核能的开发与利用",
+      "path": "第十六章 永恒的探索：宇宙和粒子 / 第三节 核能的开发与利用"
+    },
+    {
+      "id": "93af0186-4b14-4671-a0d5-267ebfadfa79",
+      "title": "第四节 设计节能环保小屋",
+      "path": "第十六章 永恒的探索：宇宙和粒子 / 第四节 设计节能环保小屋"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b4968935-1fa4-4295-8a35-283113993339.json"
+}

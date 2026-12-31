@@ -1,0 +1,382 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a21c17d6-6960-a0a0-c682-ec16a83924b4",
+      "title": "1.吹泡泡",
+      "unit": "第一单元 走进科学课 / 1.吹泡泡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a21c17d6-6960-a0a0-c682-ec16a83924b4.json",
+      "publishedAt": "2026-01-21T23:42:00.245+0800",
+      "chapterIds": [
+        "060a916d-cdbb-4b40-b294-7bb1799199a3",
+        "cc37f0d9-de2d-4cde-975c-0c2ecfd6c76e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4d9bc161-5796-7506-1f85-5f365d9df7b3",
+      "title": "2.把它们立起来",
+      "unit": "第一单元 走进科学课 / 2.把它们立起来",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4d9bc161-5796-7506-1f85-5f365d9df7b3.json",
+      "publishedAt": "2026-01-21T23:42:38.612+0800",
+      "chapterIds": [
+        "060a916d-cdbb-4b40-b294-7bb1799199a3",
+        "d75415b8-1b78-4f3d-accf-62df56a24cc5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ee8c84b3-2f3a-d32d-020d-bed50876e4ba",
+      "title": "3.我的“小问号”",
+      "unit": "第一单元 走进科学课 / 3.我的“小问号”",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ee8c84b3-2f3a-d32d-020d-bed50876e4ba.json",
+      "publishedAt": "2026-01-21T23:41:25.332+0800",
+      "chapterIds": [
+        "060a916d-cdbb-4b40-b294-7bb1799199a3",
+        "8862a555-35ad-44e8-b488-44bcf9589f67"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b9dcbae4-b1f0-c93d-9157-28495ac3196e",
+      "title": "4.看一看",
+      "unit": "第二单元 我们怎样观察 / 4.看一看",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b9dcbae4-b1f0-c93d-9157-28495ac3196e.json",
+      "publishedAt": "2026-01-21T23:38:21.627+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "d3074301-929c-43a9-9886-8e59096e3930"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4799e46e-1360-a2ee-2c97-8924cee6dcc5",
+      "title": "5.听一听",
+      "unit": "第二单元 我们怎样观察 / 5.听一听",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4799e46e-1360-a2ee-2c97-8924cee6dcc5.json",
+      "publishedAt": "2026-01-21T23:42:40.521+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "fc70c302-0905-49c7-a116-46d3fcd430c0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0170a91f-fc7d-406f-a020-9b1aef27279a",
+      "title": "6.摸一摸",
+      "unit": "第二单元 我们怎样观察 / 6.摸一摸",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0170a91f-fc7d-406f-a020-9b1aef27279a.json",
+      "publishedAt": "2026-01-21T23:43:38.849+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "da0f756a-c755-4762-bf82-8c93ec739902"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "96015eca-f4cf-560b-6b58-eefa369a9fd9",
+      "title": "7.闻和尝",
+      "unit": "第二单元 我们怎样观察 / 7.闻和尝",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/96015eca-f4cf-560b-6b58-eefa369a9fd9.json",
+      "publishedAt": "2026-01-21T23:42:04.674+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "d5b46be1-a138-4e00-bcd1-6c61e74aab04"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dfd74685-05ec-247a-1205-1a2d2de1f14f",
+      "title": "8.比一比",
+      "unit": "第二单元 我们怎样观察 / 8.比一比",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/dfd74685-05ec-247a-1205-1a2d2de1f14f.json",
+      "publishedAt": "2026-01-21T23:41:30.369+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "7a380608-8385-48c2-b6a6-a4469bc844d2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7b3a1c42-5fb7-8c18-c257-171119b9e41b",
+      "title": "9.给树做“名片”",
+      "unit": "第二单元 我们怎样观察 / 9.给树做“名片”",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7b3a1c42-5fb7-8c18-c257-171119b9e41b.json",
+      "publishedAt": "2026-01-21T23:42:22.248+0800",
+      "chapterIds": [
+        "fd879651-be72-4d16-9a83-45cea7ac4c0b",
+        "034b7846-8722-40c5-aeba-0d68d2f803c7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5e9190f7-b89b-2fcf-706d-78ea7ac75b20",
+      "title": "11.玩彩泥",
+      "unit": "第三单元 玩中学 / 11.玩彩泥",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5e9190f7-b89b-2fcf-706d-78ea7ac75b20.json",
+      "publishedAt": "2026-01-21T23:42:32.416+0800",
+      "chapterIds": [
+        "8bfdc279-6f2f-4e43-833d-f3b0a2870b75",
+        "e5ae2f91-f5a8-4935-8f46-5505e7714d97"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cafa6430-1bb2-073a-1c25-bc56c205fec0",
+      "title": "12.玩磁铁",
+      "unit": "第三单元 玩中学 / 12.玩磁铁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cafa6430-1bb2-073a-1c25-bc56c205fec0.json",
+      "publishedAt": "2026-01-21T23:41:43.286+0800",
+      "chapterIds": [
+        "8bfdc279-6f2f-4e43-833d-f3b0a2870b75",
+        "62bdb2be-518a-4d64-91be-f8062d1a88bf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c83fe826-a86b-785d-4dc0-5584356e3d06",
+      "title": "13.做纸蜻蜓",
+      "unit": "第三单元 玩中学 / 13.做纸蜻蜓",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c83fe826-a86b-785d-4dc0-5584356e3d06.json",
+      "publishedAt": "2026-01-21T23:41:43.874+0800",
+      "chapterIds": [
+        "8bfdc279-6f2f-4e43-833d-f3b0a2870b75",
+        "ab83a655-b1d9-49b0-9c47-c67f0db2c148"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f2676c51-c329-7583-095b-68ef3f38bb2e",
+      "title": "14.认识放大镜",
+      "unit": "第四单元 使用工具 / 14.认识放大镜",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f2676c51-c329-7583-095b-68ef3f38bb2e.json",
+      "publishedAt": "2026-01-21T23:41:24.024+0800",
+      "chapterIds": [
+        "9f9e9239-081a-440a-94e9-b4a13dd267fb",
+        "23318f89-50ce-4ea7-8771-afcb6354ac38"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f70fb2ad-951f-5823-2c3c-5fd28658e37c",
+      "title": "15.研究削笔刀",
+      "unit": "第四单元 使用工具 / 15.研究削笔刀",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f70fb2ad-951f-5823-2c3c-5fd28658e37c.json",
+      "publishedAt": "2026-01-21T23:41:22.349+0800",
+      "chapterIds": [
+        "9f9e9239-081a-440a-94e9-b4a13dd267fb",
+        "c61a00c6-1462-4b80-947a-cefcf239aba5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "cc37f0d9-de2d-4cde-975c-0c2ecfd6c76e",
+      "title": "1.吹泡泡",
+      "path": "第一单元 走进科学课 / 1.吹泡泡"
+    },
+    {
+      "id": "d75415b8-1b78-4f3d-accf-62df56a24cc5",
+      "title": "2.把它们立起来",
+      "path": "第一单元 走进科学课 / 2.把它们立起来"
+    },
+    {
+      "id": "8862a555-35ad-44e8-b488-44bcf9589f67",
+      "title": "3.我的“小问号”",
+      "path": "第一单元 走进科学课 / 3.我的“小问号”"
+    },
+    {
+      "id": "d3074301-929c-43a9-9886-8e59096e3930",
+      "title": "4.看一看",
+      "path": "第二单元 我们怎样观察 / 4.看一看"
+    },
+    {
+      "id": "fc70c302-0905-49c7-a116-46d3fcd430c0",
+      "title": "5.听一听",
+      "path": "第二单元 我们怎样观察 / 5.听一听"
+    },
+    {
+      "id": "da0f756a-c755-4762-bf82-8c93ec739902",
+      "title": "6.摸一摸",
+      "path": "第二单元 我们怎样观察 / 6.摸一摸"
+    },
+    {
+      "id": "d5b46be1-a138-4e00-bcd1-6c61e74aab04",
+      "title": "7.闻和尝",
+      "path": "第二单元 我们怎样观察 / 7.闻和尝"
+    },
+    {
+      "id": "7a380608-8385-48c2-b6a6-a4469bc844d2",
+      "title": "8.比一比",
+      "path": "第二单元 我们怎样观察 / 8.比一比"
+    },
+    {
+      "id": "034b7846-8722-40c5-aeba-0d68d2f803c7",
+      "title": "9.给树做“名片”",
+      "path": "第二单元 我们怎样观察 / 9.给树做“名片”"
+    },
+    {
+      "id": "ff8ba9e8-ec3b-4b97-a4d7-4315ae244863",
+      "title": "10.玩小车",
+      "path": "第三单元 玩中学 / 10.玩小车"
+    },
+    {
+      "id": "e5ae2f91-f5a8-4935-8f46-5505e7714d97",
+      "title": "11.玩彩泥",
+      "path": "第三单元 玩中学 / 11.玩彩泥"
+    },
+    {
+      "id": "62bdb2be-518a-4d64-91be-f8062d1a88bf",
+      "title": "12.玩磁铁",
+      "path": "第三单元 玩中学 / 12.玩磁铁"
+    },
+    {
+      "id": "ab83a655-b1d9-49b0-9c47-c67f0db2c148",
+      "title": "13.做纸蜻蜓",
+      "path": "第三单元 玩中学 / 13.做纸蜻蜓"
+    },
+    {
+      "id": "23318f89-50ce-4ea7-8771-afcb6354ac38",
+      "title": "14.认识放大镜",
+      "path": "第四单元 使用工具 / 14.认识放大镜"
+    },
+    {
+      "id": "c61a00c6-1462-4b80-947a-cefcf239aba5",
+      "title": "15.研究削笔刀",
+      "path": "第四单元 使用工具 / 15.研究削笔刀"
+    },
+    {
+      "id": "671e7605-a06e-4ad9-ae18-a2f4873513d0",
+      "title": "16.修理玩具",
+      "path": "第四单元 使用工具 / 16.修理玩具"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/24bd131b-22ce-45b1-8f10-f2895cb36484.json"
+}

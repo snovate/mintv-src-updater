@@ -1,0 +1,221 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "9bf21562-979e-61d2-1ff1-0e1bcb8ad051",
+      "title": "Period 1",
+      "unit": "Unit 4 Look at the elephant / Period 1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9bf21562-979e-61d2-1ff1-0e1bcb8ad051.json",
+      "publishedAt": "2026-11-06T16:01:57.990+0800",
+      "chapterIds": [
+        "72bd12e5-fc55-4bed-9efd-d6b73cd3e24b",
+        "c9f79509-9d4e-4b01-8ce6-e7d37a4053f3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6abff09d-8e30-e84a-cc82-8f68fdc95770",
+      "title": "Period 1",
+      "unit": "Unit 5 Can you play basketball? / Period 1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6abff09d-8e30-e84a-cc82-8f68fdc95770.json",
+      "publishedAt": "2026-06-03T18:28:28.142+0800",
+      "chapterIds": [
+        "3ddbfd5f-bc3b-42f3-a140-eb8795b434f2",
+        "74c3e21e-f9ca-4a1f-b921-b5ad885e9527"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0b4eec7d-a6a5-d834-1351-a2280f7bbb7b",
+      "title": "Unit 6 What are those? Period 3",
+      "unit": "Unit 6 What are those? / Period 3",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0b4eec7d-a6a5-d834-1351-a2280f7bbb7b.json",
+      "publishedAt": "2026-06-03T18:28:28.212+0800",
+      "chapterIds": [
+        "d0c45b55-cec0-46ce-bbb8-ee6d018d0039",
+        "37e67f4e-d80e-4720-aefb-e6ebe9fee096"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "e091db31-e9d3-498e-8358-20682a22453f",
+      "title": "Period 1",
+      "path": "Unit 1 This is our school / Period 1"
+    },
+    {
+      "id": "88176434-c068-48b1-9f57-acc2aeef3d77",
+      "title": "Period 2",
+      "path": "Unit 1 This is our school / Period 2"
+    },
+    {
+      "id": "04a3d10c-4325-4f28-8221-88c64db971c5",
+      "title": "Period 3",
+      "path": "Unit 1 This is our school / Period 3"
+    },
+    {
+      "id": "cab4ca89-2695-4afd-a7f8-8a18ae438b1f",
+      "title": "Period 1",
+      "path": "Unit 2 What time do you get up? / Period 1"
+    },
+    {
+      "id": "5a5e32aa-db33-4de9-a8ca-d38cfbe1870d",
+      "title": "Period 2",
+      "path": "Unit 2 What time do you get up? / Period 2"
+    },
+    {
+      "id": "f08c48f0-bb37-461b-900b-d6e8b6256d33",
+      "title": "Period 3",
+      "path": "Unit 2 What time do you get up? / Period 3"
+    },
+    {
+      "id": "da9fd421-9688-4dec-a165-577e7c007ff5",
+      "title": "Period 1",
+      "path": "Unit 3 I like dumplings / Period 1"
+    },
+    {
+      "id": "c8cb1804-a56b-4fe9-be37-c371ca762fad",
+      "title": "Period 2",
+      "path": "Unit 3 I like dumplings / Period 2"
+    },
+    {
+      "id": "b192c3cb-3c02-47ca-8a2b-e9a6077a426e",
+      "title": "Period 3",
+      "path": "Unit 3 I like dumplings / Period 3"
+    },
+    {
+      "id": "c9f79509-9d4e-4b01-8ce6-e7d37a4053f3",
+      "title": "Period 1",
+      "path": "Unit 4 Look at the elephant / Period 1"
+    },
+    {
+      "id": "e53cc6b6-cb00-42e1-91b4-5c39ea6e83ec",
+      "title": "Period 2",
+      "path": "Unit 4 Look at the elephant / Period 2"
+    },
+    {
+      "id": "7d352841-59f2-499f-8565-8aaf37321d46",
+      "title": "Period 3",
+      "path": "Unit 4 Look at the elephant / Period 3"
+    },
+    {
+      "id": "74c3e21e-f9ca-4a1f-b921-b5ad885e9527",
+      "title": "Period 1",
+      "path": "Unit 5 Can you play basketball? / Period 1"
+    },
+    {
+      "id": "27591bbb-dbad-4174-a1da-0275210fb3ec",
+      "title": "Period 2",
+      "path": "Unit 5 Can you play basketball? / Period 2"
+    },
+    {
+      "id": "44485aae-e3d6-41c2-a645-2fa77b491138",
+      "title": "Period 3",
+      "path": "Unit 5 Can you play basketball? / Period 3"
+    },
+    {
+      "id": "0e949527-7ef6-44fd-924f-616a6d154ae3",
+      "title": "Period 1",
+      "path": "Unit 6 What are those? / Period 1"
+    },
+    {
+      "id": "7f229c23-9231-4ef3-ad62-2da0977e5c00",
+      "title": "Period 2",
+      "path": "Unit 6 What are those? / Period 2"
+    },
+    {
+      "id": "37e67f4e-d80e-4720-aefb-e6ebe9fee096",
+      "title": "Period 3",
+      "path": "Unit 6 What are those? / Period 3"
+    },
+    {
+      "id": "f24dfabf-836b-470f-998b-3fdc7eba01b4",
+      "title": "Period 1",
+      "path": "Unit 7 Whose watch is this? / Period 1"
+    },
+    {
+      "id": "13fd41f6-35eb-4746-8532-c7da6b5391ac",
+      "title": "Period 2",
+      "path": "Unit 7 Whose watch is this? / Period 2"
+    },
+    {
+      "id": "7526c524-798b-4e24-8982-b92c52c494bf",
+      "title": "Period 3",
+      "path": "Unit 7 Whose watch is this? / Period 3"
+    },
+    {
+      "id": "2f88cb9d-055f-4f9d-a48a-cf989c8fa4b6",
+      "title": "Period 1",
+      "path": "Unit 8 Don’t talk in the library / Period 1"
+    },
+    {
+      "id": "35f371c0-5e9d-452c-9994-5caa65b8c610",
+      "title": "Period 2",
+      "path": "Unit 8 Don’t talk in the library / Period 2"
+    },
+    {
+      "id": "1c03ac97-16bd-4ae5-9883-e0f569558fed",
+      "title": "Period 3",
+      "path": "Unit 8 Don’t talk in the library / Period 3"
+    },
+    {
+      "id": "9399b237-fb69-4443-82d5-1b490b32c17c",
+      "title": "Period 1",
+      "path": "Unit 9 Welcome to my home! / Period 1"
+    },
+    {
+      "id": "0f6fb7a1-bcc2-4abe-93bd-b3269f0d0448",
+      "title": "Period 2",
+      "path": "Unit 9 Welcome to my home! / Period 2"
+    },
+    {
+      "id": "b1322d76-b3c0-4e52-97bd-958cdc232561",
+      "title": "Period 3",
+      "path": "Unit 9 Welcome to my home! / Period 3"
+    },
+    {
+      "id": "0dc53579-8f89-4c16-b237-641e6abe6e8d",
+      "title": "Period 1",
+      "path": "Unit 10 What’s her job? / Period 1"
+    },
+    {
+      "id": "6ec86e88-179b-42b9-83fa-afebdefeeb63",
+      "title": "Period 2",
+      "path": "Unit 10 What’s her job? / Period 2"
+    },
+    {
+      "id": "afe55448-eabd-421f-9674-f2223b93d9d3",
+      "title": "Period 3",
+      "path": "Unit 10 What’s her job? / Period 3"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/afeab584-f54f-4e1a-8d2e-2f2093ae70f7.json"
+}

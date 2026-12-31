@@ -1,0 +1,108 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e1270b3a-0487-7d57-b8c6-b7428e37ac7d",
+      "title": "短剧《茶经》：穿越千年的情感修行",
+      "unit": "第一单元 理解人物情感",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e1270b3a-0487-7d57-b8c6-b7428e37ac7d.json",
+      "publishedAt": "2026-06-15T10:41:04.976+0800",
+      "chapterIds": [
+        "c529af67-434e-4506-bc63-6bad99e600d6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ecf0f716-edf9-ed15-daf7-1251334a4331",
+      "title": "点燃创意火花-编织情节大纲",
+      "unit": "第二单元 编织情节大纲",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ecf0f716-edf9-ed15-daf7-1251334a4331.json",
+      "publishedAt": "2026-06-15T10:30:47.473+0800",
+      "chapterIds": [
+        "1155c064-441a-42f5-8a3b-165dcbdc3821"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8f8578a7-c1a1-8a2c-b797-5495e09f411a",
+      "title": "教育戏剧《猎人海力布》",
+      "unit": "第三单元 体验教育剧场",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8f8578a7-c1a1-8a2c-b797-5495e09f411a.json",
+      "publishedAt": "2026-08-06T11:57:39.546+0800",
+      "chapterIds": [
+        "af74a94c-158c-4e37-a9fc-d989406f249e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "20a7fa4e-1feb-184f-2f22-85e9c9993d44",
+      "title": "观评戏剧 品味内涵 ——《国魂》观演与评价",
+      "unit": "第四单元 国魂",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/20a7fa4e-1feb-184f-2f22-85e9c9993d44.json",
+      "publishedAt": "2026-08-06T11:45:22.276+0800",
+      "chapterIds": [
+        "7c95c200-1bfb-42fd-89e5-b19adb7493a7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "c529af67-434e-4506-bc63-6bad99e600d6",
+      "title": "第一单元 理解人物情感",
+      "path": "第一单元 理解人物情感"
+    },
+    {
+      "id": "1155c064-441a-42f5-8a3b-165dcbdc3821",
+      "title": "第二单元 编织情节大纲",
+      "path": "第二单元 编织情节大纲"
+    },
+    {
+      "id": "af74a94c-158c-4e37-a9fc-d989406f249e",
+      "title": "第三单元 体验教育剧场",
+      "path": "第三单元 体验教育剧场"
+    },
+    {
+      "id": "7c95c200-1bfb-42fd-89e5-b19adb7493a7",
+      "title": "第四单元 国魂",
+      "path": "第四单元 国魂"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d0ffcd0b-384b-4042-8381-b8175aab6158.json"
+}

@@ -1,0 +1,233 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ee6c3cea-fc1f-09a4-d99e-138df331ea85",
+      "title": "Lesson 1 Follow the signs.",
+      "unit": "Unit 2 School rules / Lesson 1 Follow the signs.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ee6c3cea-fc1f-09a4-d99e-138df331ea85.json",
+      "publishedAt": "2026-06-03T18:28:18.833+0800",
+      "chapterIds": [
+        "3ae13242-66b9-4c74-ba16-d2971c31a35e",
+        "d8d4061b-445d-4a59-83d4-a2454b508713"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "315bbd63-33aa-21a1-ce8a-4ae2537a8ae2",
+      "title": "Lesson 2 The sports meet is fun.",
+      "unit": "Unit 3 Sports / Lesson 2 The sports meet is fun.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/315bbd63-33aa-21a1-ce8a-4ae2537a8ae2.json",
+      "publishedAt": "2026-06-03T18:28:18.951+0800",
+      "chapterIds": [
+        "0ffcc1e6-3511-4551-9706-77652cb6392a",
+        "e9ee9028-c944-4a1f-a604-aeea7c3b3e35"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2e6f5ebe-625c-cf24-6af4-988124a967a6",
+      "title": "Lesson 3 A volleyball game",
+      "unit": "Unit 3 Sports / Lesson 3 A volleyball game",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2e6f5ebe-625c-cf24-6af4-988124a967a6.json",
+      "publishedAt": "2026-06-03T18:28:19.057+0800",
+      "chapterIds": [
+        "0ffcc1e6-3511-4551-9706-77652cb6392a",
+        "94eea4cd-fec8-459d-8c90-1834c7c32cff"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "04f218e8-73f7-4ecf-1af5-9503ff959b41",
+      "title": "Lesson 3 I am proud of my father.",
+      "unit": "Unit 4 Jobs / Lesson 3 I am proud of my father.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/04f218e8-73f7-4ecf-1af5-9503ff959b41.json",
+      "publishedAt": "2026-06-03T18:28:19.173+0800",
+      "chapterIds": [
+        "573fe510-d21f-4f1e-8f36-98f4ed405e02",
+        "1840f9f2-31f5-4024-bef3-187421d0feaa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "735894e9-5a2a-2060-02a3-1328e24284cf",
+      "title": "Lesson 4 About me",
+      "unit": "Unit 6 More about me / Lesson 4 About me",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/735894e9-5a2a-2060-02a3-1328e24284cf.json",
+      "publishedAt": "2026-06-03T18:28:19.280+0800",
+      "chapterIds": [
+        "d477afe9-3d33-4d07-85ca-d6fc95fe7c8a",
+        "00008ec0-7b19-4f44-a847-67b37a4c76d5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "fd5cbca5-c086-471e-8740-48d6e4b1200d",
+      "title": "Lesson 1 Welcome to our school!",
+      "path": "Unit 1 School life / Lesson 1 Welcome to our school!"
+    },
+    {
+      "id": "8b00e506-3a3b-49a6-bf0a-8ef75274b484",
+      "title": "Lesson 2 School subjects",
+      "path": "Unit 1 School life / Lesson 2 School subjects"
+    },
+    {
+      "id": "54737fb7-8adb-4d72-bcaa-2daf3b79f469",
+      "title": "Lesson 3 Wang Lele's school days",
+      "path": "Unit 1 School life / Lesson 3 Wang Lele's school days"
+    },
+    {
+      "id": "0359062f-ff1d-4958-9a8a-4500317d435d",
+      "title": "Lesson 4 My school",
+      "path": "Unit 1 School life / Lesson 4 My school"
+    },
+    {
+      "id": "d8d4061b-445d-4a59-83d4-a2454b508713",
+      "title": "Lesson 1 Follow the signs.",
+      "path": "Unit 2 School rules / Lesson 1 Follow the signs."
+    },
+    {
+      "id": "91192c61-aeef-47eb-9327-ca926482b82d",
+      "title": "Lesson 2 Library rules",
+      "path": "Unit 2 School rules / Lesson 2 Library rules"
+    },
+    {
+      "id": "73b95b06-f55d-4015-bea0-86d25a21e60c",
+      "title": "Lesson 3 Be kind to each other.",
+      "path": "Unit 2 School rules / Lesson 3 Be kind to each other."
+    },
+    {
+      "id": "4421660b-0fb6-4150-984d-87f8ce331784",
+      "title": "Lesson 4 Follow the rules.",
+      "path": "Unit 2 School rules / Lesson 4 Follow the rules."
+    },
+    {
+      "id": "4024b835-7bdf-4898-8406-708c69b93e52",
+      "title": "Lesson 1 I like sports.",
+      "path": "Unit 3 Sports / Lesson 1 I like sports."
+    },
+    {
+      "id": "e9ee9028-c944-4a1f-a604-aeea7c3b3e35",
+      "title": "Lesson 2 The sports meet is fun.",
+      "path": "Unit 3 Sports / Lesson 2 The sports meet is fun."
+    },
+    {
+      "id": "94eea4cd-fec8-459d-8c90-1834c7c32cff",
+      "title": "Lesson 3 A volleyball game",
+      "path": "Unit 3 Sports / Lesson 3 A volleyball game"
+    },
+    {
+      "id": "3d493824-71a0-4dc6-ad28-cffa9c6746ee",
+      "title": "Lesson 4 My favourite sport",
+      "path": "Unit 3 Sports / Lesson 4 My favourite sport"
+    },
+    {
+      "id": "b9144731-fd9c-4676-a10d-8f5549a6b8d9",
+      "title": "Lesson 1 What do they do?",
+      "path": "Unit 4 Jobs / Lesson 1 What do they do?"
+    },
+    {
+      "id": "fe218452-9d3b-4935-82e7-84dec7c32c03",
+      "title": "Lesson 2 Jobs and our life",
+      "path": "Unit 4 Jobs / Lesson 2 Jobs and our life"
+    },
+    {
+      "id": "1840f9f2-31f5-4024-bef3-187421d0feaa",
+      "title": "Lesson 3 I am proud of my father.",
+      "path": "Unit 4 Jobs / Lesson 3 I am proud of my father."
+    },
+    {
+      "id": "1aa36466-5e10-44a3-b63c-6b47918cf3d0",
+      "title": "Lesson 4 What do you want to be?",
+      "path": "Unit 4 Jobs / Lesson 4 What do you want to be?"
+    },
+    {
+      "id": "36b14d6e-e8fa-46f6-ab2a-77b763d572fb",
+      "title": "Lesson 1 My family photo",
+      "path": "Unit 5 Meet my family / Lesson 1 My family photo"
+    },
+    {
+      "id": "6cfadae1-44c3-44fe-8955-a004f17cc544",
+      "title": "Lesson 2 A loving family",
+      "path": "Unit 5 Meet my family / Lesson 2 A loving family"
+    },
+    {
+      "id": "9accbd34-9597-40ad-ab3a-c655de37cf00",
+      "title": "Lesson 3 A birthday party",
+      "path": "Unit 5 Meet my family / Lesson 3 A birthday party"
+    },
+    {
+      "id": "5820f5f7-e377-496b-ac94-d4115cb36315",
+      "title": "Lesson 4 Visiting grandparents",
+      "path": "Unit 5 Meet my family / Lesson 4 Visiting grandparents"
+    },
+    {
+      "id": "1c10597e-f4ef-4c8c-bc02-7218f9a8ffc4",
+      "title": "Lesson 1 How tall are you?",
+      "path": "Unit 6 More about me / Lesson 1 How tall are you?"
+    },
+    {
+      "id": "8f9d6622-4c25-4e5c-8d2c-433288d9868d",
+      "title": "Lesson 2 Where do you live?",
+      "path": "Unit 6 More about me / Lesson 2 Where do you live?"
+    },
+    {
+      "id": "2bbaccfb-419f-430b-a0b5-1cba43090ed8",
+      "title": "Lesson 3 I love animals.",
+      "path": "Unit 6 More about me / Lesson 3 I love animals."
+    },
+    {
+      "id": "00008ec0-7b19-4f44-a847-67b37a4c76d5",
+      "title": "Lesson 4 About me",
+      "path": "Unit 6 More about me / Lesson 4 About me"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/eae97e99-4159-4091-8d72-3a1b202cc435.json"
+}

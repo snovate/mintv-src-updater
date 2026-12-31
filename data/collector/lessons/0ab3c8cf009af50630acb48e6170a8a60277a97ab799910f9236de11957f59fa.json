@@ -1,0 +1,203 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4a4c5d82-a9f3-6f9e-1283-287fdda2183a",
+      "title": "Lesson 1 I get up at 7:30 a.m.",
+      "unit": "Unit 2 Daily Life / Lesson 1 I get up at 7:30 a.m.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4a4c5d82-a9f3-6f9e-1283-287fdda2183a.json",
+      "publishedAt": "2026-06-03T18:28:31.529+0800",
+      "chapterIds": [
+        "0b4ad9fc-7ab7-4a1e-ac6b-90dec7dfab2a",
+        "090c5eb2-fd9a-4c45-95bd-47110de903be"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "569d914d-c3f8-00a5-b95b-9f60989b3449",
+      "title": "Lesson 2 We have new hobbies in China.",
+      "unit": "Unit 3 Our Hobbies / Lesson 2 We have new hobbies in China.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/569d914d-c3f8-00a5-b95b-9f60989b3449.json",
+      "publishedAt": "2026-06-03T18:28:31.642+0800",
+      "chapterIds": [
+        "da667d3e-b2ef-4818-9b71-546a5c490303",
+        "38d420d8-d06f-4965-9b5a-eee8f313a927"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5a355aad-6aa7-420b-3ed8-d52af2a67020",
+      "title": "Lesson 3 What do you like doing?",
+      "unit": "Unit 3 Our Hobbies / Lesson 3 What do you like doing?",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5a355aad-6aa7-420b-3ed8-d52af2a67020.json",
+      "publishedAt": "2026-06-03T18:28:31.750+0800",
+      "chapterIds": [
+        "da667d3e-b2ef-4818-9b71-546a5c490303",
+        "a7e3e191-0612-4c7d-9082-56df2af7308d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8c0b4a65-a99f-8896-21f5-83e94ad4c522",
+      "title": "Lesson 4 I have many hobbies.",
+      "unit": "Unit 3 Our Hobbies / Lesson 4 I have many hobbies.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8c0b4a65-a99f-8896-21f5-83e94ad4c522.json",
+      "publishedAt": "2026-11-06T16:01:58.230+0800",
+      "chapterIds": [
+        "da667d3e-b2ef-4818-9b71-546a5c490303",
+        "0633e023-819b-4128-a5f8-cea3fa155bbe"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7bacf114-4cd2-b256-8870-9291e2730b8d",
+      "title": "Lesson 4 We have many festivals in China.",
+      "unit": "Unit 4 Chinese Festivals / Lesson 4 We have many festivals in China.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7bacf114-4cd2-b256-8870-9291e2730b8d.json",
+      "publishedAt": "2026-06-03T18:28:31.862+0800",
+      "chapterIds": [
+        "df6d1562-600b-440f-ada0-b0b9bc111a39",
+        "b203ffb4-ff78-483b-9a8c-7875f98d4d33"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "810e997c-6128-4c56-9e68-15f4f6237adb",
+      "title": "Lesson 1 We can play sports there.",
+      "path": "Unit 1 Our School / Lesson 1 We can play sports there."
+    },
+    {
+      "id": "7f163408-8db4-4642-abe8-fa0f9d882aab",
+      "title": "Lesson 2 Which class are you in?",
+      "path": "Unit 1 Our School / Lesson 2 Which class are you in?"
+    },
+    {
+      "id": "5f21013e-73c8-400e-9c55-33643eda4acb",
+      "title": "Lesson 3 Look at the blackboard.",
+      "path": "Unit 1 Our School / Lesson 3 Look at the blackboard."
+    },
+    {
+      "id": "0cb55871-b5de-4fff-a46a-9ba95142ab41",
+      "title": "Lesson 4 I love my school.",
+      "path": "Unit 1 Our School / Lesson 4 I love my school."
+    },
+    {
+      "id": "090c5eb2-fd9a-4c45-95bd-47110de903be",
+      "title": "Lesson 1 I get up at 7:30 a.m.",
+      "path": "Unit 2 Daily Life / Lesson 1 I get up at 7:30 a.m."
+    },
+    {
+      "id": "a38140d5-fe28-4f82-a503-b217f0fefe7d",
+      "title": "Lesson 2 She has breakfast at 7:40 a.m.",
+      "path": "Unit 2 Daily Life / Lesson 2 She has breakfast at 7:40 a.m."
+    },
+    {
+      "id": "52317ef1-1b12-48a1-b26f-567a49ac8cb3",
+      "title": "Lesson 3 I can sweep the floor.",
+      "path": "Unit 2 Daily Life / Lesson 3 I can sweep the floor."
+    },
+    {
+      "id": "1435769b-3e60-431c-b123-b6a2d9a2cf16",
+      "title": "Lesson 4 I often run on the sports ground.",
+      "path": "Unit 2 Daily Life / Lesson 4 I often run on the sports ground."
+    },
+    {
+      "id": "19487d51-460a-4189-a053-567bcc0b03a6",
+      "title": "Review 1",
+      "path": "Review 1"
+    },
+    {
+      "id": "65d8fedb-88e8-4ac5-a89e-0ad3a55d4088",
+      "title": "Lesson 1 What’s your hobby?",
+      "path": "Unit 3 Our Hobbies / Lesson 1 What’s your hobby?"
+    },
+    {
+      "id": "38d420d8-d06f-4965-9b5a-eee8f313a927",
+      "title": "Lesson 2 We have new hobbies in China.",
+      "path": "Unit 3 Our Hobbies / Lesson 2 We have new hobbies in China."
+    },
+    {
+      "id": "a7e3e191-0612-4c7d-9082-56df2af7308d",
+      "title": "Lesson 3 What do you like doing?",
+      "path": "Unit 3 Our Hobbies / Lesson 3 What do you like doing?"
+    },
+    {
+      "id": "0633e023-819b-4128-a5f8-cea3fa155bbe",
+      "title": "Lesson 4 I have many hobbies.",
+      "path": "Unit 3 Our Hobbies / Lesson 4 I have many hobbies."
+    },
+    {
+      "id": "ec0696ff-81f1-417e-888a-e3b90ae5d42b",
+      "title": "Lesson 1 The Spring Festival is coming.",
+      "path": "Unit 4 Chinese Festivals / Lesson 1 The Spring Festival is coming."
+    },
+    {
+      "id": "9007dd66-67a2-4865-b39e-68a8eebf89e3",
+      "title": "Lesson 2 We have a big family dinner together.",
+      "path": "Unit 4 Chinese Festivals / Lesson 2 We have a big family dinner together."
+    },
+    {
+      "id": "9072cf95-789d-4ca1-bc24-403018b824bc",
+      "title": "Lesson 3 We guess lantern riddles.",
+      "path": "Unit 4 Chinese Festivals / Lesson 3 We guess lantern riddles."
+    },
+    {
+      "id": "b203ffb4-ff78-483b-9a8c-7875f98d4d33",
+      "title": "Lesson 4 We have many festivals in China.",
+      "path": "Unit 4 Chinese Festivals / Lesson 4 We have many festivals in China."
+    },
+    {
+      "id": "4ec16f81-c4b1-4c4a-9e3e-f63d05be79bf",
+      "title": "Review 2",
+      "path": "Review 2"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/2c549ede-7d8c-4ece-8e1d-e6974982c329.json"
+}

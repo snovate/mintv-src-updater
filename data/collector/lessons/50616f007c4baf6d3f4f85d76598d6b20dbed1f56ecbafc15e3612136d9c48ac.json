@@ -1,0 +1,633 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "557c8bfe-4d33-72de-109f-2006e75e2814",
+      "title": "1.1 从自然数到有理数",
+      "unit": "第1章 有理数 / 1.1 从自然数到有理数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/557c8bfe-4d33-72de-109f-2006e75e2814.json",
+      "publishedAt": "2026-06-03T18:29:46.557+0800",
+      "chapterIds": [
+        "83c55a0e-dbf1-4366-8029-de14b800a086",
+        "0b737996-40cc-4c1a-9eaf-1c6cf51ae7f2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ce5c0130-92bc-f56f-f1c0-7d71265c6dea",
+      "title": "1.2 数轴",
+      "unit": "第1章 有理数 / 1.2 数轴",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ce5c0130-92bc-f56f-f1c0-7d71265c6dea.json",
+      "publishedAt": "2026-01-21T22:21:41.167+0800",
+      "chapterIds": [
+        "83c55a0e-dbf1-4366-8029-de14b800a086",
+        "7d7bbf3b-fc96-40d6-b9fe-7c253830d1e7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e421296b-bc0c-ed85-5107-4dae7ef9159b",
+      "title": "1.3 绝对值",
+      "unit": "第1章 有理数 / 1.3 绝对值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e421296b-bc0c-ed85-5107-4dae7ef9159b.json",
+      "publishedAt": "2026-01-21T22:21:20.674+0800",
+      "chapterIds": [
+        "83c55a0e-dbf1-4366-8029-de14b800a086",
+        "ebae82bd-f273-4029-8ddf-57c70684db32"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7ba7b85e-dc54-e2f9-f9ac-edb1776b03a4",
+      "title": "2.6 有理数的混合运算",
+      "unit": "第2章 有理数的运算 / 2.6 有理数的混合运算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7ba7b85e-dc54-e2f9-f9ac-edb1776b03a4.json",
+      "publishedAt": "2026-06-03T18:29:46.939+0800",
+      "chapterIds": [
+        "cacd67c9-c741-486b-9841-913096faaaef",
+        "777afc2a-a570-4c94-a789-a01411d08305"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "43d4ea03-d470-9e8d-5945-f88760fc83d3",
+      "title": "3.1 平方根",
+      "unit": "第3章 实数 / 3.1 平方根",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/43d4ea03-d470-9e8d-5945-f88760fc83d3.json",
+      "publishedAt": "2026-11-06T16:02:02.325+0800",
+      "chapterIds": [
+        "df12192c-8ab3-4ffe-b2c0-3aefcb272d91",
+        "bb01f26b-22fc-42e3-b114-725ee89a3b25"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "dba425ff-89bc-4698-e7d8-8a727c51e3a4",
+      "title": "综合实践活动 寻找数和计算工具的发展足迹",
+      "unit": "第3章 实数 / 综合实践活动 寻找数和计算工具的发展足迹",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/dba425ff-89bc-4698-e7d8-8a727c51e3a4.json",
+      "publishedAt": "2026-01-21T22:21:45.720+0800",
+      "chapterIds": [
+        "df12192c-8ab3-4ffe-b2c0-3aefcb272d91",
+        "7d6210c7-75b5-4516-90de-36176d11102f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b1d98a9d-4dda-5316-cdb7-9b00e5c9c273",
+      "title": "4.1 列代数式",
+      "unit": "第4章 代数式 / 4.1 列代数式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b1d98a9d-4dda-5316-cdb7-9b00e5c9c273.json",
+      "publishedAt": "2026-01-21T22:21:06.878+0800",
+      "chapterIds": [
+        "2b75c394-7c6a-44e1-b724-31614283b60b",
+        "2d701937-1d25-45b5-8dd9-1dd4d1dc445f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "914c2df9-f48b-d8fe-3648-bde1d162f191",
+      "title": "4.4 合并同类项",
+      "unit": "第4章 代数式 / 4.4 合并同类项",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/914c2df9-f48b-d8fe-3648-bde1d162f191.json",
+      "publishedAt": "2026-01-21T22:21:07.956+0800",
+      "chapterIds": [
+        "2b75c394-7c6a-44e1-b724-31614283b60b",
+        "5e49e901-5681-44f3-a39b-c538035d6ae0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5f1b0b5a-36c6-fe36-572c-33e43c103c6f",
+      "title": "小结与反思",
+      "unit": "第4章 代数式 / 小结与反思",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5f1b0b5a-36c6-fe36-572c-33e43c103c6f.json",
+      "publishedAt": "2026-01-21T22:21:12.065+0800",
+      "chapterIds": [
+        "2b75c394-7c6a-44e1-b724-31614283b60b",
+        "0e2fcbb8-bc8d-4e63-8673-e98c16bdf541"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a74fdab9-71a3-b015-78eb-e34464c27e4d",
+      "title": "5.1 认识方程",
+      "unit": "第5章 一元一次方程 / 5.1 认识方程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a74fdab9-71a3-b015-78eb-e34464c27e4d.json",
+      "publishedAt": "2026-06-03T18:29:46.710+0800",
+      "chapterIds": [
+        "520a171a-1812-419b-b96f-c732cea83855",
+        "6b73d9e2-3034-4640-94e9-eeccd1ccb9f2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f29f5095-21c1-32af-2f9d-236195d7d461",
+      "title": "5.2 等式的基本性质",
+      "unit": "第5章 一元一次方程 / 5.2 等式的基本性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f29f5095-21c1-32af-2f9d-236195d7d461.json",
+      "publishedAt": "2026-01-21T22:21:09.698+0800",
+      "chapterIds": [
+        "520a171a-1812-419b-b96f-c732cea83855",
+        "0e8daf5b-1389-4bdf-bd3d-1b314db908c7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "113e9a8a-c0f1-1d14-8099-f337668e102c",
+      "title": "5.3 一元一次方程和它的解",
+      "unit": "第5章 一元一次方程 / 5.3 一元一次方程和它的解",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/113e9a8a-c0f1-1d14-8099-f337668e102c.json",
+      "publishedAt": "2026-06-03T18:29:46.638+0800",
+      "chapterIds": [
+        "520a171a-1812-419b-b96f-c732cea83855",
+        "a815a469-cad8-4657-9cde-924c7529c4ae"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ab4d23c8-a0da-5538-c3bb-e254a555258e",
+      "title": "小结与反思",
+      "unit": "第5章 一元一次方程 / 小结与反思",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ab4d23c8-a0da-5538-c3bb-e254a555258e.json",
+      "publishedAt": "2026-06-03T18:29:46.826+0800",
+      "chapterIds": [
+        "520a171a-1812-419b-b96f-c732cea83855",
+        "4563cf4b-ff71-4246-86da-08ff63a291cc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "30f87c4f-c9a2-8a5c-4f7d-24df593a5dc8",
+      "title": "6.1 几何图形",
+      "unit": "第6章 图形的初步知识 / 6.1 几何图形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/30f87c4f-c9a2-8a5c-4f7d-24df593a5dc8.json",
+      "publishedAt": "2026-01-21T22:21:06.325+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "b2ce0873-3e2f-4fd4-aba1-b66f81d805ee"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a39fa011-8bd1-cdd3-ca52-66a3b30d4cc7",
+      "title": "6.2 线段、射线和直线",
+      "unit": "第6章 图形的初步知识 / 6.2 线段、射线和直线",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a39fa011-8bd1-cdd3-ca52-66a3b30d4cc7.json",
+      "publishedAt": "2026-01-21T22:21:00.067+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "2cbb5bde-5d10-486e-b3ba-e40c1d17d42f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0a9be97c-85cf-8a44-4510-75b03295b249",
+      "title": "6.5 角与角的度量",
+      "unit": "第6章 图形的初步知识 / 6.5 角与角的度量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0a9be97c-85cf-8a44-4510-75b03295b249.json",
+      "publishedAt": "2026-01-21T22:21:21.891+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "12823044-58eb-4e2b-a8b1-16b6283331a3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 41,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c15a470a-6208-78c4-f7b6-a0188ca07f92",
+      "title": "6.7 角的和差",
+      "unit": "第6章 图形的初步知识 / 6.7 角的和差",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c15a470a-6208-78c4-f7b6-a0188ca07f92.json",
+      "publishedAt": "2026-11-06T16:02:02.542+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "53ce185a-be32-4aaa-abc0-684e5dcf6b9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "817a8784-d617-04cd-7764-3f674d80469b",
+      "title": "6.8 余角和补角",
+      "unit": "第6章 图形的初步知识 / 6.8 余角和补角",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/817a8784-d617-04cd-7764-3f674d80469b.json",
+      "publishedAt": "2026-01-21T22:21:41.155+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "df0b3100-a851-4840-b2fc-fb60e347ed9a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 44,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cece5be9-64a0-dd3d-f72b-2807723c9c46",
+      "title": "综合实践活动 设计小小阅读角",
+      "unit": "第6章 图形的初步知识 / 综合实践活动 设计小小阅读角",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/cece5be9-64a0-dd3d-f72b-2807723c9c46.json",
+      "publishedAt": "2026-01-21T22:21:42.552+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "d29118dd-b77c-4edf-ac43-456d201923fd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 45,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "71d045e3-105c-b338-afa7-32ccbd2faf2a",
+      "title": "小结与反思",
+      "unit": "第6章 图形的初步知识 / 小结与反思",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/71d045e3-105c-b338-afa7-32ccbd2faf2a.json",
+      "publishedAt": "2026-01-21T22:21:30.394+0800",
+      "chapterIds": [
+        "b179820f-30dd-4508-9ac7-a7f76d2bff2e",
+        "e1eb007b-baeb-44f5-8392-09179ea13a78"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 46,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "0b737996-40cc-4c1a-9eaf-1c6cf51ae7f2",
+      "title": "1.1 从自然数到有理数",
+      "path": "第1章 有理数 / 1.1 从自然数到有理数"
+    },
+    {
+      "id": "7d7bbf3b-fc96-40d6-b9fe-7c253830d1e7",
+      "title": "1.2 数轴",
+      "path": "第1章 有理数 / 1.2 数轴"
+    },
+    {
+      "id": "ebae82bd-f273-4029-8ddf-57c70684db32",
+      "title": "1.3 绝对值",
+      "path": "第1章 有理数 / 1.3 绝对值"
+    },
+    {
+      "id": "94de3662-d81b-46f4-927c-18ccdbc94c62",
+      "title": "1.4 有理数的大小比较",
+      "path": "第1章 有理数 / 1.4 有理数的大小比较"
+    },
+    {
+      "id": "8b51cc64-9529-498d-9641-50d2a1598751",
+      "title": "小结与反思",
+      "path": "第1章 有理数 / 小结与反思"
+    },
+    {
+      "id": "6df3e884-eeb9-491e-a6a6-321b77ef5c4e",
+      "title": "2.1 有理数的加法",
+      "path": "第2章 有理数的运算 / 2.1 有理数的加法"
+    },
+    {
+      "id": "37440bd9-3176-4cda-b076-6a1f1c7a57e8",
+      "title": "2.2 有理数的减法",
+      "path": "第2章 有理数的运算 / 2.2 有理数的减法"
+    },
+    {
+      "id": "0f7e6c7e-7fed-4034-baaa-f8b2566a2683",
+      "title": "2.3 有理数的乘法",
+      "path": "第2章 有理数的运算 / 2.3 有理数的乘法"
+    },
+    {
+      "id": "fd631e58-c1a8-4568-a4e1-48ae9087c412",
+      "title": "2.4 有理数的除法",
+      "path": "第2章 有理数的运算 / 2.4 有理数的除法"
+    },
+    {
+      "id": "5cc637ab-be04-4c9e-84af-588e37b621a1",
+      "title": "2.5 有理数的乘方",
+      "path": "第2章 有理数的运算 / 2.5 有理数的乘方"
+    },
+    {
+      "id": "777afc2a-a570-4c94-a789-a01411d08305",
+      "title": "2.6 有理数的混合运算",
+      "path": "第2章 有理数的运算 / 2.6 有理数的混合运算"
+    },
+    {
+      "id": "22608a29-a4fc-4537-b4e8-c3c0b3603a7e",
+      "title": "2.7 近似数",
+      "path": "第2章 有理数的运算 / 2.7 近似数"
+    },
+    {
+      "id": "5ab88999-ab26-4828-97eb-73d7af6fbbf2",
+      "title": "小结与反思",
+      "path": "第2章 有理数的运算 / 小结与反思"
+    },
+    {
+      "id": "bb01f26b-22fc-42e3-b114-725ee89a3b25",
+      "title": "3.1 平方根",
+      "path": "第3章 实数 / 3.1 平方根"
+    },
+    {
+      "id": "fedd4a35-82d8-470d-8d40-8e6e55cc52a7",
+      "title": "3.2 从有理数到实数",
+      "path": "第3章 实数 / 3.2 从有理数到实数"
+    },
+    {
+      "id": "9ff47687-85ef-4c0c-a4f8-44f440e0f56b",
+      "title": "3.3 立方根",
+      "path": "第3章 实数 / 3.3 立方根"
+    },
+    {
+      "id": "d4f7ab7d-89e5-4d24-b823-66b4581b0e28",
+      "title": "3.4 实数的运算",
+      "path": "第3章 实数 / 3.4 实数的运算"
+    },
+    {
+      "id": "7d6210c7-75b5-4516-90de-36176d11102f",
+      "title": "综合实践活动 寻找数和计算工具的发展足迹",
+      "path": "第3章 实数 / 综合实践活动 寻找数和计算工具的发展足迹"
+    },
+    {
+      "id": "5775cd70-4a64-468d-b92f-26c04135cf7a",
+      "title": "小结与反思",
+      "path": "第3章 实数 / 小结与反思"
+    },
+    {
+      "id": "2d701937-1d25-45b5-8dd9-1dd4d1dc445f",
+      "title": "4.1 列代数式",
+      "path": "第4章 代数式 / 4.1 列代数式"
+    },
+    {
+      "id": "5c49895d-e78e-4eb5-bb3f-46ea58a86682",
+      "title": "4.2 代数式的值",
+      "path": "第4章 代数式 / 4.2 代数式的值"
+    },
+    {
+      "id": "97dfd07b-3c43-4ba6-bf52-5d8f6606aeb0",
+      "title": "4.3 整式",
+      "path": "第4章 代数式 / 4.3 整式"
+    },
+    {
+      "id": "5e49e901-5681-44f3-a39b-c538035d6ae0",
+      "title": "4.4 合并同类项",
+      "path": "第4章 代数式 / 4.4 合并同类项"
+    },
+    {
+      "id": "5f60ef89-6154-4c74-bae3-55f229927108",
+      "title": "4.5 整式的加减",
+      "path": "第4章 代数式 / 4.5 整式的加减"
+    },
+    {
+      "id": "0e2fcbb8-bc8d-4e63-8673-e98c16bdf541",
+      "title": "小结与反思",
+      "path": "第4章 代数式 / 小结与反思"
+    },
+    {
+      "id": "6b73d9e2-3034-4640-94e9-eeccd1ccb9f2",
+      "title": "5.1 认识方程",
+      "path": "第5章 一元一次方程 / 5.1 认识方程"
+    },
+    {
+      "id": "0e8daf5b-1389-4bdf-bd3d-1b314db908c7",
+      "title": "5.2 等式的基本性质",
+      "path": "第5章 一元一次方程 / 5.2 等式的基本性质"
+    },
+    {
+      "id": "a815a469-cad8-4657-9cde-924c7529c4ae",
+      "title": "5.3 一元一次方程和它的解",
+      "path": "第5章 一元一次方程 / 5.3 一元一次方程和它的解"
+    },
+    {
+      "id": "666a94e0-d500-4a81-8a6e-7b7265f877da",
+      "title": "5.4 一元一次方程的解法",
+      "path": "第5章 一元一次方程 / 5.4 一元一次方程的解法"
+    },
+    {
+      "id": "f68e1193-f173-4146-ad96-21b19f0760e2",
+      "title": "5.5 一元一次方程的应用",
+      "path": "第5章 一元一次方程 / 5.5 一元一次方程的应用"
+    },
+    {
+      "id": "4563cf4b-ff71-4246-86da-08ff63a291cc",
+      "title": "小结与反思",
+      "path": "第5章 一元一次方程 / 小结与反思"
+    },
+    {
+      "id": "b2ce0873-3e2f-4fd4-aba1-b66f81d805ee",
+      "title": "6.1 几何图形",
+      "path": "第6章 图形的初步知识 / 6.1 几何图形"
+    },
+    {
+      "id": "2cbb5bde-5d10-486e-b3ba-e40c1d17d42f",
+      "title": "6.2 线段、射线和直线",
+      "path": "第6章 图形的初步知识 / 6.2 线段、射线和直线"
+    },
+    {
+      "id": "272bdd37-5851-4b44-89d2-f8a2c720fee1",
+      "title": "6.3 线段的长短比较",
+      "path": "第6章 图形的初步知识 / 6.3 线段的长短比较"
+    },
+    {
+      "id": "ce5ffa40-1c0b-47b3-be06-34cc806ea8ab",
+      "title": "6.4 线段的和差",
+      "path": "第6章 图形的初步知识 / 6.4 线段的和差"
+    },
+    {
+      "id": "12823044-58eb-4e2b-a8b1-16b6283331a3",
+      "title": "6.5 角与角的度量",
+      "path": "第6章 图形的初步知识 / 6.5 角与角的度量"
+    },
+    {
+      "id": "1f2dc2d8-c7bb-4a43-a868-aaed6a3f0d17",
+      "title": "6.6 角的大小比较",
+      "path": "第6章 图形的初步知识 / 6.6 角的大小比较"
+    },
+    {
+      "id": "53ce185a-be32-4aaa-abc0-684e5dcf6b9c",
+      "title": "6.7 角的和差",
+      "path": "第6章 图形的初步知识 / 6.7 角的和差"
+    },
+    {
+      "id": "df0b3100-a851-4840-b2fc-fb60e347ed9a",
+      "title": "6.8 余角和补角",
+      "path": "第6章 图形的初步知识 / 6.8 余角和补角"
+    },
+    {
+      "id": "d29118dd-b77c-4edf-ac43-456d201923fd",
+      "title": "综合实践活动 设计小小阅读角",
+      "path": "第6章 图形的初步知识 / 综合实践活动 设计小小阅读角"
+    },
+    {
+      "id": "e1eb007b-baeb-44f5-8392-09179ea13a78",
+      "title": "小结与反思",
+      "path": "第6章 图形的初步知识 / 小结与反思"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/54eb556a-dc4d-4f5a-8f64-afc734d0977e.json"
+}

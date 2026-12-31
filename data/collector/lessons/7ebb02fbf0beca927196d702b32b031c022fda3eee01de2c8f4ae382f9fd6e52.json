@@ -1,0 +1,177 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "5ec72b81-f63e-d20d-6fe7-03236f842610",
+      "title": "6.1 金属材料",
+      "unit": "第六单元 金属和金属材料 / 6.1 金属的物理性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5ec72b81-f63e-d20d-6fe7-03236f842610.json",
+      "publishedAt": "2026-11-06T16:02:20.117+0800",
+      "chapterIds": [
+        "b78804a1-e83d-41d7-bed3-df71ae4c1d3e",
+        "470badde-0af0-4323-971f-35b5830e47b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1d927d23-913c-33c9-829b-1011396d7c27",
+      "title": "8.3 酸和碱的反应",
+      "unit": "第八单元 常见的酸、碱、盐 / 8.3 酸和碱的反应",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1d927d23-913c-33c9-829b-1011396d7c27.json",
+      "publishedAt": "2026-11-06T16:02:20.448+0800",
+      "chapterIds": [
+        "6c765b0f-df0c-41a6-89ed-c9ceadaae946",
+        "2a450b97-d6b8-4920-90fd-82ada94aa026"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e5f08580-f97c-e396-1ba0-0c93b5be8032",
+      "title": "8.5 化学肥料",
+      "unit": "第八单元 常见的酸、碱、盐 / 8.5 化学肥料",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e5f08580-f97c-e396-1ba0-0c93b5be8032.json",
+      "publishedAt": "2026-06-03T18:30:22.843+0800",
+      "chapterIds": [
+        "6c765b0f-df0c-41a6-89ed-c9ceadaae946",
+        "a44c06c6-d71e-4e15-b0bf-fc58b7abbc7a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ea63b8da-55b7-525c-f7b6-d1744530c7f2",
+      "title": "9.4 化学与健康",
+      "unit": "第九单元 现代生活与化学 / 9.4 化学与健康",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ea63b8da-55b7-525c-f7b6-d1744530c7f2.json",
+      "publishedAt": "2026-11-06T16:02:20.730+0800",
+      "chapterIds": [
+        "8d91a589-55f9-426b-80a8-d87f2d58b474",
+        "5e64a387-2e0d-4729-9ee2-6bfa663722f8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "470badde-0af0-4323-971f-35b5830e47b9",
+      "title": "6.1 金属的物理性质",
+      "path": "第六单元 金属和金属材料 / 6.1 金属的物理性质"
+    },
+    {
+      "id": "b9b9904d-6708-4002-8600-f7e5b97bf4e0",
+      "title": "6.2 金属的化学性质",
+      "path": "第六单元 金属和金属材料 / 6.2 金属的化学性质"
+    },
+    {
+      "id": "f71b911b-1a84-4c06-abd9-93b21a43655f",
+      "title": "6.3 金属矿物与金属冶炼",
+      "path": "第六单元 金属和金属材料 / 6.3 金属矿物与金属冶炼"
+    },
+    {
+      "id": "8763f340-45b4-4725-8c2d-338bab999a86",
+      "title": "6.4 金属的腐蚀",
+      "path": "第六单元 金属和金属材料 / 6.4 金属的腐蚀"
+    },
+    {
+      "id": "fc4aaa6c-ce64-4700-b072-8993065ad6c2",
+      "title": "7.1 物质的溶解",
+      "path": "第七单元 溶液 / 7.1 物质的溶解"
+    },
+    {
+      "id": "7acea255-8f1e-440e-a131-7389410f72e2",
+      "title": "7.2 物质溶解的量",
+      "path": "第七单元 溶液 / 7.2 物质溶解的量"
+    },
+    {
+      "id": "db82277d-72e8-4e8b-88f5-827cee2e4b94",
+      "title": "7.3 溶液浓稀的表示",
+      "path": "第七单元 溶液 / 7.3 溶液浓稀的表示"
+    },
+    {
+      "id": "ec3a98f7-0616-4593-bde7-6bf1c60b35c4",
+      "title": "7.4 跨学科实践活动：海洋资源的综合利用与制盐",
+      "path": "第七单元 溶液 / 7.4 跨学科实践活动：海洋资源的综合利用与制盐"
+    },
+    {
+      "id": "f6ab998b-c995-43cf-9210-7e2ce6e0f912",
+      "title": "8.1 溶液的酸碱性",
+      "path": "第八单元 常见的酸、碱、盐 / 8.1 溶液的酸碱性"
+    },
+    {
+      "id": "10d27ffc-a8a8-4744-aee6-13f9f6954f53",
+      "title": "8.2 常见的酸和碱",
+      "path": "第八单元 常见的酸、碱、盐 / 8.2 常见的酸和碱"
+    },
+    {
+      "id": "2a450b97-d6b8-4920-90fd-82ada94aa026",
+      "title": "8.3 酸和碱的反应",
+      "path": "第八单元 常见的酸、碱、盐 / 8.3 酸和碱的反应"
+    },
+    {
+      "id": "9ad5c827-91c8-43f1-9351-a489e9df69f7",
+      "title": "8.4 常见的盐",
+      "path": "第八单元 常见的酸、碱、盐 / 8.4 常见的盐"
+    },
+    {
+      "id": "a44c06c6-d71e-4e15-b0bf-fc58b7abbc7a",
+      "title": "8.5 化学肥料",
+      "path": "第八单元 常见的酸、碱、盐 / 8.5 化学肥料"
+    },
+    {
+      "id": "9726821c-8cd3-4e7a-8733-77d62d5e62e8",
+      "title": "9.1 有机物的常识",
+      "path": "第九单元 现代生活与化学 / 9.1 有机物的常识"
+    },
+    {
+      "id": "004d5a1c-3d6c-45e2-8000-003434299835",
+      "title": "9.2 合成材料",
+      "path": "第九单元 现代生活与化学 / 9.2 合成材料"
+    },
+    {
+      "id": "c3bf46a0-a40f-4dc7-8a4d-46eabff2e709",
+      "title": "9.3 化学与能源",
+      "path": "第九单元 现代生活与化学 / 9.3 化学与能源"
+    },
+    {
+      "id": "5e64a387-2e0d-4729-9ee2-6bfa663722f8",
+      "title": "9.4 化学与健康",
+      "path": "第九单元 现代生活与化学 / 9.4 化学与健康"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5cc52da0-15d9-4f7d-a582-07370f082b64.json"
+}
