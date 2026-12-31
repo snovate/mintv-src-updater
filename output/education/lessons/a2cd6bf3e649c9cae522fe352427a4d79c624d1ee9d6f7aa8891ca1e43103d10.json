@@ -1,0 +1,117 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7686d80a9c984a3f8fda9afef7b8f677",
+      "title": "《同上一堂课》 20200902 小学五年级 数学 秦历红（北京市西城区皇城根小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEY1TaoY1mjeJHSe1EkoCq200902.shtml",
+      "publishedAt": "2020-09-02 10:51:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/7686d80a9c984a3f8fda9afef7b8f677/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3293,
+          "checkedAt": "2026-12-31T01:01:20.424607+00:00",
+          "validUntil": "2026-12-31T13:01:20.424570+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "7686d80a9c984a3f8fda9afef7b8f677"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 39
+    },
+    {
+      "id": "28c16917d23d4695a07bb136b3be23a8",
+      "title": "《同上一堂课》 20200904 小学五年级 数学 单薇洁（南京市拉萨路小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDEB1ARuSLkSeRgVn5BKVxC200904.shtml",
+      "publishedAt": "2020-09-04 09:29:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/28c16917d23d4695a07bb136b3be23a8/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3133,
+          "checkedAt": "2026-12-31T01:01:20.259617+00:00",
+          "validUntil": "2026-12-31T13:01:20.259601+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "28c16917d23d4695a07bb136b3be23a8"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 40
+    },
+    {
+      "id": "efd71036085f4a12bc683929dce3e466",
+      "title": "《同上一堂课》 20200904 小学五年级 数学 张国庆（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDE5oOqH4pSCYXurN84ySMh200904.shtml",
+      "publishedAt": "2020-09-04 15:40:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/efd71036085f4a12bc683929dce3e466/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3261,
+          "checkedAt": "2026-12-31T01:01:20.389342+00:00",
+          "validUntil": "2026-12-31T13:01:20.389327+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "efd71036085f4a12bc683929dce3e466"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 41
+    },
+    {
+      "id": "f6bfa51aef7549a09becfd8d36a15735",
+      "title": "《同上一堂课》 20200908 五年级 数学 沈晶晶（北京市西城区黄城根小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/08/VIDEijgJ6dlDk8IZn9sqZJjt200908.shtml",
+      "publishedAt": "2020-09-08 12:26:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f6bfa51aef7549a09becfd8d36a15735/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4428,
+          "checkedAt": "2026-12-31T01:01:21.553955+00:00",
+          "validUntil": "2026-12-31T13:01:21.553939+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f6bfa51aef7549a09becfd8d36a15735"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 42
+    }
+  ]
+}

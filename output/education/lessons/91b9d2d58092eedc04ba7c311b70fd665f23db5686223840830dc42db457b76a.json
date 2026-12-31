@@ -1,0 +1,61 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "72c266eb81d64699966a7bdbb4b01edf",
+      "title": "《同上一堂课·直播课堂》 20200213 高三历史知识点串讲 罗劲松（北京市第五中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/13/VIDEywHqNgG4KJoddzeVmEZ7200213.shtml",
+      "publishedAt": "2020-02-13 13:57:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/72c266eb81d64699966a7bdbb4b01edf/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3249,
+          "checkedAt": "2026-12-31T01:00:27.916711+00:00",
+          "validUntil": "2026-12-31T13:00:27.916695+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "72c266eb81d64699966a7bdbb4b01edf"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 7
+    },
+    {
+      "id": "abfd33bf765745b4a9ce8773774e4f96",
+      "title": "《同上一堂课·直播课堂》 20200219 高三历史知识点串讲 罗劲松（北京市第五中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/19/VIDEeRaLGCiGUqQZwaMaDmBD200219.shtml",
+      "publishedAt": "2020-02-19 16:17:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/abfd33bf765745b4a9ce8773774e4f96/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3138,
+          "checkedAt": "2026-12-31T01:00:27.805554+00:00",
+          "validUntil": "2026-12-31T13:00:27.805537+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "abfd33bf765745b4a9ce8773774e4f96"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 18
+    }
+  ]
+}
