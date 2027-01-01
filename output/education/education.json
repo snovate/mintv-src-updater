@@ -19540,8 +19540,8 @@
     "expiryPolicy": "validUntil为探测有效期上限，不保证链接持续可用；已知地址过期时间取更早值"
   },
   "kind": "education-index",
-  "generatedAt": "2027-01-01T08:06:40.267277+00:00",
-  "directory": "directories/20731b84bc798a75748c8cef3384bb9f02a8d9da37f6b95dff03fbaa75ba78e4.json",
+  "generatedAt": "2027-01-01T17:08:20.367021+00:00",
+  "directory": "directories/4c6364dd62106bef89b44c416acdd83c3aff0b19118db5cb85b0600c7c4f4543.json",
   "levels": [
     "province",
     "city",
@@ -19670,10 +19670,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/35fa847f9603e0f3e564ac329632b23b7456deb9da8efadf344423d4494b3374.json",
-      "lessonCount": 30,
-      "playableCount": 30,
-      "playableUntil": "2027-01-01T19:51:16.926471+00:00",
+      "lessonsUrl": "lessons/39d00b5142c8406e62b3df77ce7ee5d27a1801a9effb625a932bfe74a9e8dc43.json",
+      "lessonCount": 32,
+      "playableCount": 32,
+      "playableUntil": "2027-01-02T05:04:22.436559+00:00",
       "applicability": []
     },
     {
@@ -19759,6 +19759,47 @@
       "applicability": []
     },
     {
+      "id": "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期",
+      "title": "【同上一堂课】小学六年级语文 · 六年级 · 下学期",
+      "province": "全国通用教材",
+      "city": "",
+      "district": "",
+      "schoolYear": "未标注学年",
+      "grade": "六年级",
+      "subject": "语文",
+      "edition": "未标注版本",
+      "term": "下学期",
+      "cover": "https://p4.img.cctvpic.com/photoworkspace/2020/12/24/2020122414185258298.jpg",
+      "source": "央视网同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDA0iz1qxJ6UTZNh8s2nqw1200227.shtml",
+      "sourceRevision": "",
+      "mappingEvidence": "",
+      "yearEvidence": "",
+      "stage": "小学",
+      "resourceType": "teaching-course",
+      "courseType": "unclassified",
+      "volume": "",
+      "module": "",
+      "semester": "",
+      "classificationEvidence": "《同上一堂课·直播课堂》 20200217 小学六年级下 语文 朱丽玲（清华大学附属小学）",
+      "applicableGrades": [
+        "六年级"
+      ],
+      "rawClassification": {
+        "grade": "六年级",
+        "subject": "语文",
+        "edition": "未标注版本",
+        "term": "下学期"
+      },
+      "scope": "历史公开教学专题，非当地教材采用证明",
+      "discoveryStatus": "details-collected",
+      "lessonsUrl": "lessons/71c8cd179308f3be7553f11aba997d908def6f5b9048c3efe959bfa1790d0109.json",
+      "lessonCount": 28,
+      "playableCount": 28,
+      "playableUntil": "2027-01-02T05:03:55.223215+00:00",
+      "applicability": []
+    },
+    {
       "id": "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-下学期",
       "title": "【同上一堂课】小学一年级数学 · 一年级 · 下学期",
       "province": "全国通用教材",
@@ -19800,19 +19841,19 @@
       "applicability": []
     },
     {
-      "id": "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期",
-      "title": "【同上一堂课】小学六年级语文 · 六年级 · 下学期",
+      "id": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期",
+      "title": "【同上一堂课】小学三年级数学 · 三年级 · 下学期",
       "province": "全国通用教材",
       "city": "",
       "district": "",
       "schoolYear": "未标注学年",
-      "grade": "六年级",
-      "subject": "语文",
+      "grade": "三年级",
+      "subject": "数学",
       "edition": "未标注版本",
       "term": "下学期",
-      "cover": "https://p4.img.cctvpic.com/photoworkspace/2020/12/24/2020122414185258298.jpg",
+      "cover": "https://p4.img.cctvpic.com/photoworkspace/2020/12/24/2020122414202115350.jpg",
       "source": "央视网同上一堂课",
-      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDA0iz1qxJ6UTZNh8s2nqw1200227.shtml",
+      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDAXyklzyURzfJiODTYtIB3200227.shtml",
       "sourceRevision": "",
       "mappingEvidence": "",
       "yearEvidence": "",
@@ -19822,22 +19863,22 @@
       "volume": "",
       "module": "",
       "semester": "",
-      "classificationEvidence": "《同上一堂课·直播课堂》 20200217 小学六年级下 语文 朱丽玲（清华大学附属小学）",
+      "classificationEvidence": "《同上一堂课·直播课堂》 20200219 小学三年级下 数学 吕悦（清华大学附属小学）",
       "applicableGrades": [
-        "六年级"
+        "三年级"
       ],
       "rawClassification": {
-        "grade": "六年级",
-        "subject": "语文",
+        "grade": "三年级",
+        "subject": "数学",
         "edition": "未标注版本",
         "term": "下学期"
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/7c2323db91e048628a4bd7110f7e1d26a4dd1f2100ef0640b543a33dc63f1bd5.json",
-      "lessonCount": 26,
-      "playableCount": 26,
-      "playableUntil": "2027-01-01T19:50:02.850001+00:00",
+      "lessonsUrl": "lessons/b6f4140b17873859522ce4dd84678cbae52884dc291ba1cd5ce56321a3d85e09.json",
+      "lessonCount": 25,
+      "playableCount": 25,
+      "playableUntil": "2027-01-02T05:07:25.643447+00:00",
       "applicability": []
     },
     {
@@ -19923,47 +19964,6 @@
       "applicability": []
     },
     {
-      "id": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期",
-      "title": "【同上一堂课】小学三年级数学 · 三年级 · 下学期",
-      "province": "全国通用教材",
-      "city": "",
-      "district": "",
-      "schoolYear": "未标注学年",
-      "grade": "三年级",
-      "subject": "数学",
-      "edition": "未标注版本",
-      "term": "下学期",
-      "cover": "https://p4.img.cctvpic.com/photoworkspace/2020/12/24/2020122414202115350.jpg",
-      "source": "央视网同上一堂课",
-      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDAXyklzyURzfJiODTYtIB3200227.shtml",
-      "sourceRevision": "",
-      "mappingEvidence": "",
-      "yearEvidence": "",
-      "stage": "小学",
-      "resourceType": "teaching-course",
-      "courseType": "unclassified",
-      "volume": "",
-      "module": "",
-      "semester": "",
-      "classificationEvidence": "《同上一堂课·直播课堂》 20200219 小学三年级下 数学 吕悦（清华大学附属小学）",
-      "applicableGrades": [
-        "三年级"
-      ],
-      "rawClassification": {
-        "grade": "三年级",
-        "subject": "数学",
-        "edition": "未标注版本",
-        "term": "下学期"
-      },
-      "scope": "历史公开教学专题，非当地教材采用证明",
-      "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/582fbfe9e33e05de73dace3962ea718bea04731d41dd1560cd793258779adad0.json",
-      "lessonCount": 24,
-      "playableCount": 24,
-      "playableUntil": "2027-01-01T20:04:07.353935+00:00",
-      "applicability": []
-    },
-    {
       "id": "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-下学期",
       "title": "【同上一堂课】小学六年级数学 · 六年级 · 下学期",
       "province": "全国通用教材",
@@ -20039,10 +20039,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/1b4850e0be04671b7c249d9ec20213a6381958740387bc0360eae88ca4c2835b.json",
+      "lessonsUrl": "lessons/b641fef23614e6719fa1525431565b7245912bcfb6d365d2ffca0d79805829b7.json",
       "lessonCount": 17,
       "playableCount": 17,
-      "playableUntil": "2027-01-01T20:05:00.928758+00:00",
+      "playableUntil": "2027-01-02T05:07:45.712129+00:00",
       "applicability": []
     },
     {
@@ -20087,6 +20087,47 @@
       "applicability": []
     },
     {
+      "id": "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下册",
+      "title": "【同上一堂课】小学四年级数学 · 四年级 · 下册",
+      "province": "全国通用教材",
+      "city": "",
+      "district": "",
+      "schoolYear": "未标注学年",
+      "grade": "四年级",
+      "subject": "数学",
+      "edition": "未标注版本",
+      "term": "下册",
+      "cover": "https://p3.img.cctvpic.com/photoworkspace/2020/12/24/2020122414235968492.jpg",
+      "source": "央视网同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDAOWdINScb60323zQNVPPC200227.shtml",
+      "sourceRevision": "",
+      "mappingEvidence": "",
+      "yearEvidence": "",
+      "stage": "小学",
+      "resourceType": "teaching-course",
+      "courseType": "unclassified",
+      "volume": "下册",
+      "module": "",
+      "semester": "",
+      "classificationEvidence": "《同上一堂课·名师课堂》 20200708 小学四年级下册 数学 于振华（北京市海淀区中关村第一小学）",
+      "applicableGrades": [
+        "四年级"
+      ],
+      "rawClassification": {
+        "grade": "四年级",
+        "subject": "数学",
+        "edition": "未标注版本",
+        "term": "下册"
+      },
+      "scope": "历史公开教学专题，非当地教材采用证明",
+      "discoveryStatus": "details-collected",
+      "lessonsUrl": "lessons/f3a9dac24188c2bcd69d27d32eecc3c15a8f7eb78e6f9c494846debf32187524.json",
+      "lessonCount": 17,
+      "playableCount": 17,
+      "playableUntil": "2027-01-02T05:06:42.900904+00:00",
+      "applicability": []
+    },
+    {
       "id": "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-下学期",
       "title": "【同上一堂课】小学四年级英语 · 四年级 · 下学期",
       "province": "全国通用教材",
@@ -20125,47 +20166,6 @@
       "lessonCount": 17,
       "playableCount": 17,
       "playableUntil": "2027-01-01T20:06:04.021344+00:00",
-      "applicability": []
-    },
-    {
-      "id": "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下册",
-      "title": "【同上一堂课】小学四年级数学 · 四年级 · 下册",
-      "province": "全国通用教材",
-      "city": "",
-      "district": "",
-      "schoolYear": "未标注学年",
-      "grade": "四年级",
-      "subject": "数学",
-      "edition": "未标注版本",
-      "term": "下册",
-      "cover": "https://p3.img.cctvpic.com/photoworkspace/2020/12/24/2020122414235968492.jpg",
-      "source": "央视网同上一堂课",
-      "sourceUrl": "https://edu.cctv.com/2020/02/27/VIDAOWdINScb60323zQNVPPC200227.shtml",
-      "sourceRevision": "",
-      "mappingEvidence": "",
-      "yearEvidence": "",
-      "stage": "小学",
-      "resourceType": "teaching-course",
-      "courseType": "unclassified",
-      "volume": "下册",
-      "module": "",
-      "semester": "",
-      "classificationEvidence": "《同上一堂课·名师课堂》 20200708 小学四年级下册 数学 于振华（北京市海淀区中关村第一小学）",
-      "applicableGrades": [
-        "四年级"
-      ],
-      "rawClassification": {
-        "grade": "四年级",
-        "subject": "数学",
-        "edition": "未标注版本",
-        "term": "下册"
-      },
-      "scope": "历史公开教学专题，非当地教材采用证明",
-      "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/95bde96553c64d812cee8416193f87b03a24dd52ea448fb0bee7b2beb2fa896e.json",
-      "lessonCount": 16,
-      "playableCount": 16,
-      "playableUntil": "2027-01-01T20:02:05.551854+00:00",
       "applicability": []
     },
     {
@@ -20244,10 +20244,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/9a245378910acbf9f70f74339c9c13c8b8b154270f9504f09fab445d84416a4d.json",
+      "lessonsUrl": "lessons/67ed00f082dcf87b897f03c9ac692994b9d16f1b0a8c309787abd2db3332a886.json",
       "lessonCount": 14,
       "playableCount": 14,
-      "playableUntil": "2027-01-01T12:05:38.330978+00:00",
+      "playableUntil": "2027-01-02T05:06:37.618652+00:00",
       "applicability": []
     },
     {
@@ -20285,10 +20285,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/ef7cde8b0e1a9a3ca1f48bfecf7aac796fed2e8079dbae7d03cd51b5382dff69.json",
+      "lessonsUrl": "lessons/2f3df316e9b5557b5459cc76cca586fbf55cd0b8427a7ee786f160ac5a90c817.json",
       "lessonCount": 13,
       "playableCount": 13,
-      "playableUntil": "2027-01-01T12:04:37.424812+00:00",
+      "playableUntil": "2027-01-02T05:04:43.350054+00:00",
       "applicability": []
     },
     {
@@ -20326,10 +20326,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/c4b0fefe474c483a391fbaa985058021927d7dd29a40ca843c8d412b874c74b6.json",
+      "lessonsUrl": "lessons/7a9b7ac85a58e05ea3eadd4bcafb6a57caaf8ea272f8efb6e0448ea7ef7ff851.json",
       "lessonCount": 12,
       "playableCount": 12,
-      "playableUntil": "2027-01-01T12:04:24.697213+00:00",
+      "playableUntil": "2027-01-02T05:04:15.093180+00:00",
       "applicability": []
     },
     {
@@ -20367,10 +20367,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/ff322148efd47a5dd558ab1015cd32992d766f50ff123ae923edfe156a65540a.json",
+      "lessonsUrl": "lessons/09103b35008b564b3544184dab0808903cdb1cc251db5ce18fa317befd7a4364.json",
       "lessonCount": 12,
       "playableCount": 12,
-      "playableUntil": "2027-01-01T12:05:49.444646+00:00",
+      "playableUntil": "2027-01-02T05:07:00.111181+00:00",
       "applicability": []
     },
     {
@@ -20408,10 +20408,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/945ef2c4e39364b342e72b26e02b9fe99c3c7061e3b40841cd0a8fdd7a12ac48.json",
+      "lessonsUrl": "lessons/dfc1567dcc57b4aba10e07b265764e7425275f7003a9c4d00c20e8223071b414.json",
       "lessonCount": 11,
       "playableCount": 11,
-      "playableUntil": "2027-01-01T12:05:57.751430+00:00",
+      "playableUntil": "2027-01-02T05:07:16.396471+00:00",
       "applicability": []
     },
     {
@@ -20449,10 +20449,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/1d5cc29c74f741fbd31e6cd464d25cc6b3653a042da94476aece94ca55cd3962.json",
+      "lessonsUrl": "lessons/f030e6e0d2726b80447d53a212e85a2390c5f15a905d8116a1ac0511b34c87b7.json",
       "lessonCount": 11,
       "playableCount": 11,
-      "playableUntil": "2027-01-01T12:04:59.673661+00:00",
+      "playableUntil": "2027-01-02T05:05:20.541033+00:00",
       "applicability": []
     },
     {
@@ -20611,10 +20611,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/16cc26b6dc88e9699c0cc75e970dc0911d01c0d13ec3c53cf7df723db5945a0b.json",
+      "lessonsUrl": "lessons/66d03248dd1bd26e6cf225f6133aa7442eb6a19f93e2e11f42f1b021244d5157.json",
       "lessonCount": 10,
       "playableCount": 10,
-      "playableUntil": "2027-01-01T12:04:51.311921+00:00",
+      "playableUntil": "2027-01-02T05:05:06.150789+00:00",
       "applicability": []
     },
     {
@@ -20652,10 +20652,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/f18b5158553a2d81c29671208dfc9a9bbc5e3335d374ca0fcce03bb3c023e251.json",
+      "lessonsUrl": "lessons/83d671d9cd41eafe4479e5ce3071c672c678ee7c57e1b6fc8075efc7175b770c.json",
       "lessonCount": 10,
       "playableCount": 10,
-      "playableUntil": "2027-01-01T12:05:07.993078+00:00",
+      "playableUntil": "2027-01-02T05:05:36.820939+00:00",
       "applicability": []
     },
     {
@@ -20693,10 +20693,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/d42457d2a3dccb230601198167b144d910259891be073301d537f09c544da10c.json",
+      "lessonsUrl": "lessons/af29f79f5c7c704d5ea24dbff783d3940e3b6815fde8844380605e67d1a53e85.json",
       "lessonCount": 10,
       "playableCount": 10,
-      "playableUntil": "2027-01-01T12:05:16.269240+00:00",
+      "playableUntil": "2027-01-02T05:05:53.824439+00:00",
       "applicability": []
     },
     {
@@ -20773,10 +20773,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/01b9e9b11990dcdafe69af9d7c62e3400465dab72fd2c5c22f63e1051f8fe380.json",
+      "lessonsUrl": "lessons/61872868f02e8343c2213741a5367b1f3880ae0a6e346dfdf0e26c8b26514a43.json",
       "lessonCount": 9,
       "playableCount": 9,
-      "playableUntil": "2027-01-01T12:06:08.726139+00:00",
+      "playableUntil": "2027-01-02T05:07:39.109308+00:00",
       "applicability": []
     },
     {
@@ -20814,10 +20814,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/ac96dc63b9e736598faa3238d586f2315a06d013dd4c0575eabc66cc72863f09.json",
+      "lessonsUrl": "lessons/1cbf4d0d2437c038189d548338c05627d1fb9043e8530c8d54553185afb6c8f4.json",
       "lessonCount": 9,
       "playableCount": 9,
-      "playableUntil": "2027-01-01T12:05:24.504190+00:00",
+      "playableUntil": "2027-01-02T05:06:08.786752+00:00",
       "applicability": []
     },
     {
@@ -21060,10 +21060,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/c0f09813ae0d5704f69b7960a835c0678ef4d03a6e9cf64209144823d314c7ee.json",
+      "lessonsUrl": "lessons/8a25b455961bff927942eb15987945ca506ebca943144e17ee7212dba5305176.json",
       "lessonCount": 7,
       "playableCount": 7,
-      "playableUntil": "2027-01-01T12:04:42.993394+00:00",
+      "playableUntil": "2027-01-02T05:04:51.090073+00:00",
       "applicability": []
     },
     {
@@ -21142,10 +21142,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/e9aad0b84d053b680615590fab229e7f2e244cf01fb1cabb99afe3a47f855802.json",
+      "lessonsUrl": "lessons/119befde0afc64c6b1fa08820ccd71b0da426b12464f0b60e89a616c198e1f27.json",
       "lessonCount": 7,
       "playableCount": 7,
-      "playableUntil": "2027-01-01T12:06:25.394760+00:00",
+      "playableUntil": "2027-01-02T05:08:14.371836+00:00",
       "applicability": []
     },
     {
@@ -21548,10 +21548,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/c167307fce122c15101cc08cafd85c95005a2ee01d4124f132f4f4921e1bbf5a.json",
+      "lessonsUrl": "lessons/8be93da4ad7ca199709e8339a97a071e533a9b0e7ec879f89250342594c7c3c1.json",
       "lessonCount": 5,
       "playableCount": 5,
-      "playableUntil": "2027-01-01T12:06:16.949112+00:00",
+      "playableUntil": "2027-01-02T05:07:56.467926+00:00",
       "applicability": []
     },
     {
@@ -22081,10 +22081,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/1e0e9f06c6b1c5a2a19ffff04f337a26b952d3a3af60fc9688aebf729fc46a9f.json",
+      "lessonsUrl": "lessons/ad5f5eb0c9983cff0d5e6ab320cdadf55be614cccf066d5d17d201940ef6ee25.json",
       "lessonCount": 3,
       "playableCount": 3,
-      "playableUntil": "2027-01-01T12:05:27.289436+00:00",
+      "playableUntil": "2027-01-02T05:06:15.094773+00:00",
       "applicability": []
     },
     {
@@ -22852,10 +22852,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/fb2958efed11a7f35feb993a0d9d7d7ff7c3cec17bf205cf4057d1ccb7699e79.json",
+      "lessonsUrl": "lessons/f53e414af5a7f26b629203c3136637cc558b172f1f2795fbc97abfe646215882.json",
       "lessonCount": 1,
       "playableCount": 1,
-      "playableUntil": "2027-01-01T12:06:00.496139+00:00",
+      "playableUntil": "2027-01-02T05:07:20.284388+00:00",
       "applicability": []
     },
     {
@@ -23098,10 +23098,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/59f0f0f534925245eaa5640aac695ee1e51145af886b44ae9dca4c65966179a1.json",
+      "lessonsUrl": "lessons/29ffdc75dfe2ee2b2164169d8c73d1fa8dccffc1b3fd47bfe20e00c92904b56c.json",
       "lessonCount": 1,
       "playableCount": 1,
-      "playableUntil": "2027-01-01T12:06:28.081457+00:00",
+      "playableUntil": "2027-01-02T05:08:18.985456+00:00",
       "applicability": []
     },
     {
@@ -23256,10 +23256,10 @@
       },
       "scope": "历史公开教学专题，非当地教材采用证明",
       "discoveryStatus": "details-collected",
-      "lessonsUrl": "lessons/d7bb9d460dbf5dbf4d33117022c3067e21310777c03e463679e058f5c82a080c.json",
+      "lessonsUrl": "lessons/fd18dd59ccc6b1cba3b858033671ae4ad0dff7920300a7bd41e9d17907467cb8.json",
       "lessonCount": 1,
       "playableCount": 1,
-      "playableUntil": "2027-01-01T12:06:19.772945+00:00",
+      "playableUntil": "2027-01-02T05:08:00.371830+00:00",
       "applicability": []
     }
   ]
