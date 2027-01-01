@@ -1,6 +1,6 @@
 {
   "kind": "education-directory",
-  "generatedAt": "2027-01-01T08:06:40.267277+00:00",
+  "generatedAt": "2027-01-01T17:08:20.367021+00:00",
   "levels": [
     "province",
     "city",
@@ -332,7 +332,7 @@
                                         {
                                           "id": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-未标注册次-统编版",
                                           "title": "【同上一堂课】小学二年级语文 · 二年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/ac96dc63b9e736598faa3238d586f2315a06d013dd4c0575eabc66cc72863f09.json",
+                                          "lessonsUrl": "lessons/1cbf4d0d2437c038189d548338c05627d1fb9043e8530c8d54553185afb6c8f4.json",
                                           "lessonCount": 9,
                                           "playableCount": 9
                                         }
@@ -629,7 +629,7 @@
                                         {
                                           "id": "cctv-VIDAAn2jnH0qPJMstdFA2TTO200217-二年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学二年级数学 · 二年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/1d5cc29c74f741fbd31e6cd464d25cc6b3653a042da94476aece94ca55cd3962.json",
+                                          "lessonsUrl": "lessons/f030e6e0d2726b80447d53a212e85a2390c5f15a905d8116a1ac0511b34c87b7.json",
                                           "lessonCount": 11,
                                           "playableCount": 11
                                         }
@@ -718,7 +718,7 @@
                                         {
                                           "id": "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次-人美版",
                                           "title": "少儿美术课堂 · 二年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/d7bb9d460dbf5dbf4d33117022c3067e21310777c03e463679e058f5c82a080c.json",
+                                          "lessonsUrl": "lessons/fd18dd59ccc6b1cba3b858033671ae4ad0dff7920300a7bd41e9d17907467cb8.json",
                                           "lessonCount": 1,
                                           "playableCount": 1
                                         }
@@ -1084,7 +1084,7 @@
                                         {
                                           "id": "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-未标注册次-统编版",
                                           "title": "【同上一堂课】小学一年级语文 · 一年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/9a245378910acbf9f70f74339c9c13c8b8b154270f9504f09fab445d84416a4d.json",
+                                          "lessonsUrl": "lessons/67ed00f082dcf87b897f03c9ac692994b9d16f1b0a8c309787abd2db3332a886.json",
                                           "lessonCount": 14,
                                           "playableCount": 14
                                         }
@@ -1396,7 +1396,7 @@
                                         {
                                           "id": "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学一年级数学 · 一年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/945ef2c4e39364b342e72b26e02b9fe99c3c7061e3b40841cd0a8fdd7a12ac48.json",
+                                          "lessonsUrl": "lessons/dfc1567dcc57b4aba10e07b265764e7425275f7003a9c4d00c20e8223071b414.json",
                                           "lessonCount": 11,
                                           "playableCount": 11
                                         }
@@ -1490,9 +1490,9 @@
                                         {
                                           "id": "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-下学期",
                                           "title": "【同上一堂课】小学三年级语文 · 三年级 · 下学期",
-                                          "lessonsUrl": "lessons/35fa847f9603e0f3e564ac329632b23b7456deb9da8efadf344423d4494b3374.json",
-                                          "lessonCount": 30,
-                                          "playableCount": 30
+                                          "lessonsUrl": "lessons/39d00b5142c8406e62b3df77ce7ee5d27a1801a9effb625a932bfe74a9e8dc43.json",
+                                          "lessonCount": 32,
+                                          "playableCount": 32
                                         }
                                       ],
                                       "children": [
@@ -1570,6 +1570,11 @@
                                               "status": "available"
                                             },
                                             {
+                                              "id": "1f93c499d5a0465c875f1710e77a5a95",
+                                              "title": "《同上一堂课·直播课堂》 20200414 小学三年级下 语文 陆雨青（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
                                               "id": "0e2644c4c8e94872afd0b117a19b0551",
                                               "title": "《同上一堂课·直播课堂》 20200417 小学三年级下 语文 李雨洋（清华大学附属小学）",
                                               "status": "available"
@@ -1622,6 +1627,11 @@
                                             {
                                               "id": "dc3f8b6924784836ad5a3dc18bf077dd",
                                               "title": "《同上一堂课·直播课堂》 20200522 小学三年级下 语文 张华夏（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "c9c5cdd9620f47148855e10043df25a6",
+                                              "title": "《同上一堂课·直播课堂》 20200525 小学三年级下 语文 胡兰（清华大学附属小学）",
                                               "status": "available"
                                             },
                                             {
@@ -1718,7 +1728,7 @@
                                         {
                                           "id": "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-未标注册次-统编版",
                                           "title": "【同上一堂课】小学三年级语文 · 三年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/ef7cde8b0e1a9a3ca1f48bfecf7aac796fed2e8079dbae7d03cd51b5382dff69.json",
+                                          "lessonsUrl": "lessons/2f3df316e9b5557b5459cc76cca586fbf55cd0b8427a7ee786f160ac5a90c817.json",
                                           "lessonCount": 13,
                                           "playableCount": 13
                                         }
@@ -1817,9 +1827,9 @@
                                         {
                                           "id": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期",
                                           "title": "【同上一堂课】小学三年级数学 · 三年级 · 下学期",
-                                          "lessonsUrl": "lessons/582fbfe9e33e05de73dace3962ea718bea04731d41dd1560cd793258779adad0.json",
-                                          "lessonCount": 24,
-                                          "playableCount": 24
+                                          "lessonsUrl": "lessons/b6f4140b17873859522ce4dd84678cbae52884dc291ba1cd5ce56321a3d85e09.json",
+                                          "lessonCount": 25,
+                                          "playableCount": 25
                                         }
                                       ],
                                       "children": [
@@ -1899,6 +1909,11 @@
                                             {
                                               "id": "f79916852cbb473892a0bd37023b5931",
                                               "title": "《同上一堂课·直播课堂》 20200422 小学三年级下 数学 崔盼盼（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "4e809612049c461a9c88e557bb6a4b58",
+                                              "title": "《同上一堂课·直播课堂》 20200423 小学三年级下 数学 唐小莉（清华大学附属小学）",
                                               "status": "available"
                                             },
                                             {
@@ -2044,7 +2059,7 @@
                                         {
                                           "id": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学三年级数学 · 三年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/01b9e9b11990dcdafe69af9d7c62e3400465dab72fd2c5c22f63e1051f8fe380.json",
+                                          "lessonsUrl": "lessons/61872868f02e8343c2213741a5367b1f3880ae0a6e346dfdf0e26c8b26514a43.json",
                                           "lessonCount": 9,
                                           "playableCount": 9
                                         }
@@ -2123,7 +2138,7 @@
                                         {
                                           "id": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
                                           "title": "【同上一堂课】小学三年级英语 · 三年级 · 下学期",
-                                          "lessonsUrl": "lessons/1b4850e0be04671b7c249d9ec20213a6381958740387bc0360eae88ca4c2835b.json",
+                                          "lessonsUrl": "lessons/b641fef23614e6719fa1525431565b7245912bcfb6d365d2ffca0d79805829b7.json",
                                           "lessonCount": 17,
                                           "playableCount": 17
                                         }
@@ -2286,7 +2301,7 @@
                                         {
                                           "id": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学三年级英语 · 三年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/c167307fce122c15101cc08cafd85c95005a2ee01d4124f132f4f4921e1bbf5a.json",
+                                          "lessonsUrl": "lessons/8be93da4ad7ca199709e8339a97a071e533a9b0e7ec879f89250342594c7c3c1.json",
                                           "lessonCount": 5,
                                           "playableCount": 5
                                         }
@@ -2701,7 +2716,7 @@
                                         {
                                           "id": "cctv-VIDAD8ak5f1zHTuTsoIr6X5B200226-四年级-未标注册次-统编版",
                                           "title": "【同上一堂课】小学四年级语文 · 四年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/d42457d2a3dccb230601198167b144d910259891be073301d537f09c544da10c.json",
+                                          "lessonsUrl": "lessons/af29f79f5c7c704d5ea24dbff783d3940e3b6815fde8844380605e67d1a53e85.json",
                                           "lessonCount": 10,
                                           "playableCount": 10
                                         }
@@ -2934,9 +2949,9 @@
                                         {
                                           "id": "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下册",
                                           "title": "【同上一堂课】小学四年级数学 · 四年级 · 下册",
-                                          "lessonsUrl": "lessons/95bde96553c64d812cee8416193f87b03a24dd52ea448fb0bee7b2beb2fa896e.json",
-                                          "lessonCount": 16,
-                                          "playableCount": 16
+                                          "lessonsUrl": "lessons/f3a9dac24188c2bcd69d27d32eecc3c15a8f7eb78e6f9c494846debf32187524.json",
+                                          "lessonCount": 17,
+                                          "playableCount": 17
                                         }
                                       ],
                                       "children": [
@@ -2981,6 +2996,11 @@
                                             {
                                               "id": "ed9a43c34b5049ee8b0456fdd0e891c9",
                                               "title": "《同上一堂课·名师课堂》 20200729 小学四年级下册 数学 孙博（北京市海淀区中关村第一小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "e010a9f4a3b044cda26303df28aa3d68",
+                                              "title": "《同上一堂课·名师课堂》 20200803 小学四年级下册 数学 孙伟娜（北京市海淀区中关村第一小学）",
                                               "status": "available"
                                             },
                                             {
@@ -3121,7 +3141,7 @@
                                         {
                                           "id": "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学四年级数学 · 四年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/ff322148efd47a5dd558ab1015cd32992d766f50ff123ae923edfe156a65540a.json",
+                                          "lessonsUrl": "lessons/09103b35008b564b3544184dab0808903cdb1cc251db5ce18fa317befd7a4364.json",
                                           "lessonCount": 12,
                                           "playableCount": 12
                                         }
@@ -3506,7 +3526,7 @@
                                         {
                                           "id": "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学四年级英语 · 四年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/e9aad0b84d053b680615590fab229e7f2e244cf01fb1cabb99afe3a47f855802.json",
+                                          "lessonsUrl": "lessons/119befde0afc64c6b1fa08820ccd71b0da426b12464f0b60e89a616c198e1f27.json",
                                           "lessonCount": 7,
                                           "playableCount": 7
                                         }
@@ -3570,7 +3590,7 @@
                                         {
                                           "id": "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上册-外研版",
                                           "title": "【同上一堂课】小学四年级英语 · 四年级 · 上册",
-                                          "lessonsUrl": "lessons/59f0f0f534925245eaa5640aac695ee1e51145af886b44ae9dca4c65966179a1.json",
+                                          "lessonsUrl": "lessons/29ffdc75dfe2ee2b2164169d8c73d1fa8dccffc1b3fd47bfe20e00c92904b56c.json",
                                           "lessonCount": 1,
                                           "playableCount": 1
                                         }
@@ -3614,9 +3634,9 @@
                                         {
                                           "id": "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期",
                                           "title": "【同上一堂课】小学六年级语文 · 六年级 · 下学期",
-                                          "lessonsUrl": "lessons/7c2323db91e048628a4bd7110f7e1d26a4dd1f2100ef0640b543a33dc63f1bd5.json",
-                                          "lessonCount": 26,
-                                          "playableCount": 26
+                                          "lessonsUrl": "lessons/71c8cd179308f3be7553f11aba997d908def6f5b9048c3efe959bfa1790d0109.json",
+                                          "lessonCount": 28,
+                                          "playableCount": 28
                                         }
                                       ],
                                       "children": [
@@ -3664,6 +3684,11 @@
                                               "status": "available"
                                             },
                                             {
+                                              "id": "c05d547e93f24870a6762ac5107138c4",
+                                              "title": "《同上一堂课·直播课堂》 20200326 小学六年级下 语文 张志娟（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
                                               "id": "3e12c6a7843441deb464bddd1e154e2f",
                                               "title": "《同上一堂课·直播课堂》 20200330 小学六年级下 语文 王蕾（清华大学附属小学）",
                                               "status": "available"
@@ -3696,6 +3721,11 @@
                                             {
                                               "id": "15297ffa74394c7991cb02235b0bf6c5",
                                               "title": "《同上一堂课·直播课堂》 20200424 小学六年级下 语文 冯军可（清华大学附属小学）",
+                                              "status": "available"
+                                            },
+                                            {
+                                              "id": "08ce137c11eb4b8f9b8eb76d219e70ef",
+                                              "title": "《同上一堂课·直播课堂》 20200427 小学六年级下 语文 张亚丽（清华大学附属小学）",
                                               "status": "available"
                                             },
                                             {
@@ -3930,7 +3960,7 @@
                                         {
                                           "id": "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-未标注册次-统编版",
                                           "title": "【同上一堂课】小学六年级语文 · 六年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/c4b0fefe474c483a391fbaa985058021927d7dd29a40ca843c8d412b874c74b6.json",
+                                          "lessonsUrl": "lessons/7a9b7ac85a58e05ea3eadd4bcafb6a57caaf8ea272f8efb6e0448ea7ef7ff851.json",
                                           "lessonCount": 12,
                                           "playableCount": 12
                                         }
@@ -4320,7 +4350,7 @@
                                         {
                                           "id": "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学六年级数学 · 六年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/f18b5158553a2d81c29671208dfc9a9bbc5e3335d374ca0fcce03bb3c023e251.json",
+                                          "lessonsUrl": "lessons/83d671d9cd41eafe4479e5ce3071c672c678ee7c57e1b6fc8075efc7175b770c.json",
                                           "lessonCount": 10,
                                           "playableCount": 10
                                         }
@@ -4650,7 +4680,7 @@
                                         {
                                           "id": "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学六年级英语 · 六年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/1e0e9f06c6b1c5a2a19ffff04f337a26b952d3a3af60fc9688aebf729fc46a9f.json",
+                                          "lessonsUrl": "lessons/ad5f5eb0c9983cff0d5e6ab320cdadf55be614cccf066d5d17d201940ef6ee25.json",
                                           "lessonCount": 3,
                                           "playableCount": 3
                                         }
@@ -5020,7 +5050,7 @@
                                         {
                                           "id": "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学五年级数学 · 五年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/16cc26b6dc88e9699c0cc75e970dc0911d01c0d13ec3c53cf7df723db5945a0b.json",
+                                          "lessonsUrl": "lessons/66d03248dd1bd26e6cf225f6133aa7442eb6a19f93e2e11f42f1b021244d5157.json",
                                           "lessonCount": 10,
                                           "playableCount": 10
                                         }
@@ -5350,7 +5380,7 @@
                                         {
                                           "id": "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-未标注册次-人教版",
                                           "title": "【同上一堂课】小学五年级英语 · 五年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/c0f09813ae0d5704f69b7960a835c0678ef4d03a6e9cf64209144823d314c7ee.json",
+                                          "lessonsUrl": "lessons/8a25b455961bff927942eb15987945ca506ebca943144e17ee7212dba5305176.json",
                                           "lessonCount": 7,
                                           "playableCount": 7
                                         }
@@ -6512,7 +6542,7 @@
                                         {
                                           "id": "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-九年级-未标注册次",
                                           "title": "【同上一堂课】初中英语 · 九年级 · 未标注册次",
-                                          "lessonsUrl": "lessons/fb2958efed11a7f35feb993a0d9d7d7ff7c3cec17bf205cf4057d1ccb7699e79.json",
+                                          "lessonsUrl": "lessons/f53e414af5a7f26b629203c3136637cc558b172f1f2795fbc97abfe646215882.json",
                                           "lessonCount": 1,
                                           "playableCount": 1
                                         }

@@ -1,0 +1,594 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "6a5b7cef-9838-54b4-7140-a00812ee5b9b",
+      "title": "实数的概念与分类",
+      "unit": "第11章 数的开方 / 11.2 实数 / 实数的概念与分类",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6a5b7cef-9838-54b4-7140-a00812ee5b9b.json",
+      "publishedAt": "2026-01-21T22:21:47.942+0800",
+      "chapterIds": [
+        "b5849a57-f061-31ce-a21f-85ec6e44a3c0",
+        "60d76e6e-ca4a-3f5f-96c9-15f5bdafdf0d",
+        "32734aa8-6e9a-3c55-a388-f2c604066440"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e09aec72-9a9f-53a8-22a9-f01143a83522",
+      "title": "同底数幂的乘法",
+      "unit": "第12章 整式的乘除 / 12.1 幂的运算 / 同底数幂的乘法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e09aec72-9a9f-53a8-22a9-f01143a83522.json",
+      "publishedAt": "2026-01-21T22:21:02.694+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "28252ac5-361c-3462-a90b-d3868cac11ba",
+        "275b9b51-cdb2-3254-b6ba-a07f96735d5a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e276109b-679a-c399-5adb-080be2a0afee",
+      "title": "积的乘方",
+      "unit": "第12章 整式的乘除 / 12.1 幂的运算 / 积的乘方",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e276109b-679a-c399-5adb-080be2a0afee.json",
+      "publishedAt": "2026-01-21T22:21:24.685+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "28252ac5-361c-3462-a90b-d3868cac11ba",
+        "c4bcc4a9-6669-33b0-9fd5-34adb0518533"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4f395820-a8cf-d014-1748-974bdf921339",
+      "title": "同底数幂的除法",
+      "unit": "第12章 整式的乘除 / 12.1 幂的运算 / 同底数幂的除法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4f395820-a8cf-d014-1748-974bdf921339.json",
+      "publishedAt": "2026-01-21T22:21:51.518+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "28252ac5-361c-3462-a90b-d3868cac11ba",
+        "3d23b68e-2929-3e45-9c0b-688bb9dddeba"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5665c3e3-7f85-21f1-71dc-dafbf0d3d6ba",
+      "title": "单项式与单项式相乘",
+      "unit": "第12章 整式的乘除 / 12.2 整式的乘法 / 单项式与单项式相乘",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5665c3e3-7f85-21f1-71dc-dafbf0d3d6ba.json",
+      "publishedAt": "2026-01-21T22:21:23.284+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "2b8f3aaf-9eac-3fd2-b0d8-39fbd601a329",
+        "0a885ee2-6e0f-39be-913a-25b1975b66b1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b652e864-8c26-ae33-ed0f-c01b28faa609",
+      "title": "平方差公式",
+      "unit": "第12章 整式的乘除 / 12.3 乘法公式 / 平方差公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b652e864-8c26-ae33-ed0f-c01b28faa609.json",
+      "publishedAt": "2026-01-21T22:21:00.229+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "dc87c0bb-40a5-37f3-a1b5-a4c4abcc75dc",
+        "1615cc08-dee0-3427-afa0-77a17b5ba8f8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e6690b10-7026-f5bf-e8c6-912c42569181",
+      "title": "阅读材料 贾宪三角",
+      "unit": "第12章 整式的乘除 / 12.3 乘法公式 / 阅读材料 贾宪三角",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e6690b10-7026-f5bf-e8c6-912c42569181.json",
+      "publishedAt": "2026-01-21T22:21:06.161+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "dc87c0bb-40a5-37f3-a1b5-a4c4abcc75dc",
+        "c42935da-cf58-3a60-8e86-2608fd689e5f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "576f9f34-cb45-c764-1dbf-e1dff98c98ed",
+      "title": "综合与实践 面积与代数恒等式",
+      "unit": "第12章 整式的乘除 / 综合与实践 面积与代数恒等式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/576f9f34-cb45-c764-1dbf-e1dff98c98ed.json",
+      "publishedAt": "2026-01-21T22:21:15.541+0800",
+      "chapterIds": [
+        "c1fee30d-678a-3f9c-87e8-ea6f3e7ee2e9",
+        "e99f857c-0af4-3899-936a-00bd25964c0d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "111878d0-9602-93f0-c49c-b5a3a1270a09",
+      "title": "边角边",
+      "unit": "第13章 全等三角形 / 13.2 三角形全等的判定 / 边角边",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/111878d0-9602-93f0-c49c-b5a3a1270a09.json",
+      "publishedAt": "2026-01-21T22:21:35.885+0800",
+      "chapterIds": [
+        "3910eae2-1b16-3267-bc2b-49adb91d49b8",
+        "e82584c5-2e49-3f2b-9a9a-c6b868b07c86",
+        "99bac136-b307-3530-9320-11ac38ddbefa"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f4341b33-8772-2e0c-3925-ebac65758dc2",
+      "title": "等腰三角形的性质",
+      "unit": "第13章 全等三角形 / 13.3 等腰三角形 / 等腰三角形的性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f4341b33-8772-2e0c-3925-ebac65758dc2.json",
+      "publishedAt": "2026-01-21T22:21:23.121+0800",
+      "chapterIds": [
+        "3910eae2-1b16-3267-bc2b-49adb91d49b8",
+        "f6c37bf9-2e7e-3a02-928d-8c689f15b9af",
+        "ca92bb83-2a35-30bd-b937-13369eff0da1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 48,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "407bd38c-9b57-8afa-6279-960633bc6adf",
+      "title": "阅读材料 勾股定理的“无字证明”",
+      "unit": "第14章 勾股定理 / 14.2 勾股定理的应用 / 阅读材料 勾股定理的“无字证明”",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/407bd38c-9b57-8afa-6279-960633bc6adf.json",
+      "publishedAt": "2026-01-21T22:21:04.908+0800",
+      "chapterIds": [
+        "cb9311d5-4d32-32fd-b8a0-141768aabb4f",
+        "2f51bdbb-e414-3b81-af02-5db8d6561529",
+        "cfa45527-42e4-36aa-a4e5-735c0290c362"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 73,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "17a8ff11-7ac6-3df0-8b31-218853194726",
+      "title": "平方根",
+      "path": "第11章 数的开方 / 11.1 平方根与立方根 / 平方根"
+    },
+    {
+      "id": "e02af2e6-5789-3a52-b813-ebea6b872cc7",
+      "title": "立方根",
+      "path": "第11章 数的开方 / 11.1 平方根与立方根 / 立方根"
+    },
+    {
+      "id": "32734aa8-6e9a-3c55-a388-f2c604066440",
+      "title": "实数的概念与分类",
+      "path": "第11章 数的开方 / 11.2 实数 / 实数的概念与分类"
+    },
+    {
+      "id": "cfcafd12-de29-38d6-b240-61ef7c20d235",
+      "title": "实数的运算",
+      "path": "第11章 数的开方 / 11.2 实数 / 实数的运算"
+    },
+    {
+      "id": "8e94f6ed-2a9a-3bad-8dbd-920f5770d3ca",
+      "title": "阅读材料 为什么说根号2不是有理数",
+      "path": "第11章 数的开方 / 11.2 实数 / 阅读材料 为什么说根号2不是有理数"
+    },
+    {
+      "id": "50fa9e9e-70d6-347f-9a3d-1f988708610f",
+      "title": "根号5的算法",
+      "path": "第11章 数的开方 / 11.2 实数 / 根号5的算法"
+    },
+    {
+      "id": "ec9619e2-121d-3603-9d26-d1d746951ec9",
+      "title": "小结",
+      "path": "第11章 数的开方 / 小结"
+    },
+    {
+      "id": "18c3c03b-c8d7-3c2f-ae1e-792899b5eda0",
+      "title": "复习题",
+      "path": "第11章 数的开方 / 复习题"
+    },
+    {
+      "id": "275b9b51-cdb2-3254-b6ba-a07f96735d5a",
+      "title": "同底数幂的乘法",
+      "path": "第12章 整式的乘除 / 12.1 幂的运算 / 同底数幂的乘法"
+    },
+    {
+      "id": "1b502361-3101-3d37-93c0-1df568658a3a",
+      "title": "幂的乘方",
+      "path": "第12章 整式的乘除 / 12.1 幂的运算 / 幂的乘方"
+    },
+    {
+      "id": "c4bcc4a9-6669-33b0-9fd5-34adb0518533",
+      "title": "积的乘方",
+      "path": "第12章 整式的乘除 / 12.1 幂的运算 / 积的乘方"
+    },
+    {
+      "id": "3d23b68e-2929-3e45-9c0b-688bb9dddeba",
+      "title": "同底数幂的除法",
+      "path": "第12章 整式的乘除 / 12.1 幂的运算 / 同底数幂的除法"
+    },
+    {
+      "id": "0a885ee2-6e0f-39be-913a-25b1975b66b1",
+      "title": "单项式与单项式相乘",
+      "path": "第12章 整式的乘除 / 12.2 整式的乘法 / 单项式与单项式相乘"
+    },
+    {
+      "id": "5f434fae-b8dd-3073-9bfc-9889a58b091e",
+      "title": "单项式与多项式相乘",
+      "path": "第12章 整式的乘除 / 12.2 整式的乘法 / 单项式与多项式相乘"
+    },
+    {
+      "id": "ac1fb0bd-da55-3f7c-9a35-57b1f116c6cd",
+      "title": "多项式与多项式相乘",
+      "path": "第12章 整式的乘除 / 12.2 整式的乘法 / 多项式与多项式相乘"
+    },
+    {
+      "id": "1615cc08-dee0-3427-afa0-77a17b5ba8f8",
+      "title": "平方差公式",
+      "path": "第12章 整式的乘除 / 12.3 乘法公式 / 平方差公式"
+    },
+    {
+      "id": "ef4013fe-46e0-37a5-b243-6385b5b42c36",
+      "title": "完全平方公式",
+      "path": "第12章 整式的乘除 / 12.3 乘法公式 / 完全平方公式"
+    },
+    {
+      "id": "c42935da-cf58-3a60-8e86-2608fd689e5f",
+      "title": "阅读材料 贾宪三角",
+      "path": "第12章 整式的乘除 / 12.3 乘法公式 / 阅读材料 贾宪三角"
+    },
+    {
+      "id": "555a3440-4086-36cc-adba-dc0c29c20e96",
+      "title": "单项式除以单项式",
+      "path": "第12章 整式的乘除 / 12.4 整式的除法 / 单项式除以单项式"
+    },
+    {
+      "id": "949c9cff-5494-350c-b1c1-a87dd8d16b35",
+      "title": "多项式除以单项式",
+      "path": "第12章 整式的乘除 / 12.4 整式的除法 / 多项式除以单项式"
+    },
+    {
+      "id": "cb088f22-316c-3122-a8a4-9a48618e0ef7",
+      "title": "用提公因式法进行因式分解",
+      "path": "第12章 整式的乘除 / 12.5 因式分解 / 用提公因式法进行因式分解"
+    },
+    {
+      "id": "3acd3555-e663-3532-a9be-c0453f7e75e6",
+      "title": "用平方差公式进行因式分解",
+      "path": "第12章 整式的乘除 / 12.5 因式分解 / 用平方差公式进行因式分解"
+    },
+    {
+      "id": "bd3625d3-ad79-35ae-b8d1-17cb9bdaad22",
+      "title": "用完全平方公式进行因式分解",
+      "path": "第12章 整式的乘除 / 12.5 因式分解 / 用完全平方公式进行因式分解"
+    },
+    {
+      "id": "92ac2fba-4179-37b8-8528-b81c006716fe",
+      "title": "小结",
+      "path": "第12章 整式的乘除 / 小结"
+    },
+    {
+      "id": "d67ea4ba-90ad-3398-a58b-0e58e806159f",
+      "title": "复习题",
+      "path": "第12章 整式的乘除 / 复习题"
+    },
+    {
+      "id": "e99f857c-0af4-3899-936a-00bd25964c0d",
+      "title": "综合与实践 面积与代数恒等式",
+      "path": "第12章 整式的乘除 / 综合与实践 面积与代数恒等式"
+    },
+    {
+      "id": "43f08f55-9360-3fba-afdb-6d1077c14577",
+      "title": "命题",
+      "path": "第13章 全等三角形 / 13.1 命题、定理与证明 / 命题"
+    },
+    {
+      "id": "3fde97e4-6a62-354f-885d-8c06aeb1deb1",
+      "title": "定理与证明",
+      "path": "第13章 全等三角形 / 13.1 命题、定理与证明 / 定理与证明"
+    },
+    {
+      "id": "09ce5856-cb99-31ac-9cac-5a3b95346825",
+      "title": "全等三角形",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 全等三角形"
+    },
+    {
+      "id": "f8405c17-62ee-3cb8-9ef7-f87786125102",
+      "title": "全等三角形的判定条件",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 全等三角形的判定条件"
+    },
+    {
+      "id": "99bac136-b307-3530-9320-11ac38ddbefa",
+      "title": "边角边",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 边角边"
+    },
+    {
+      "id": "69608c44-a024-3786-a826-cba0d26840d1",
+      "title": "角边角",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 角边角"
+    },
+    {
+      "id": "9b4ed360-85a3-3e7d-b3b2-6e8ce2da3571",
+      "title": "边边边",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 边边边"
+    },
+    {
+      "id": "e378122c-3417-3853-a0b7-e3b5dc3d0638",
+      "title": "斜边直角边",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 斜边直角边"
+    },
+    {
+      "id": "00fe0c2e-bc49-317e-9998-94c58d6123bf",
+      "title": "阅读材料 图形中的“裂缝”",
+      "path": "第13章 全等三角形 / 13.2 三角形全等的判定 / 阅读材料 图形中的“裂缝”"
+    },
+    {
+      "id": "ca92bb83-2a35-30bd-b937-13369eff0da1",
+      "title": "等腰三角形的性质",
+      "path": "第13章 全等三角形 / 13.3 等腰三角形 / 等腰三角形的性质"
+    },
+    {
+      "id": "0665de04-d350-3820-b0cb-42cb9ec0a001",
+      "title": "等腰三角形的判定",
+      "path": "第13章 全等三角形 / 13.3 等腰三角形 / 等腰三角形的判定"
+    },
+    {
+      "id": "17061248-85d7-3dc9-8010-bb9ca7e3325e",
+      "title": "作一条线段等于已知线段",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 作一条线段等于已知线段"
+    },
+    {
+      "id": "d6ae0b38-9440-3b3e-9080-a5b60bccd3f0",
+      "title": "作一个角等于已知角",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 作一个角等于已知角"
+    },
+    {
+      "id": "46a6929c-7a1c-3040-9f0d-bae0fe0541ec",
+      "title": "作已知角的平分线",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 作已知角的平分线"
+    },
+    {
+      "id": "191a9713-8f91-35a3-a6bd-98b6c9b7a760",
+      "title": "经过一已知点作已知直线的垂线",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 经过一已知点作已知直线的垂线"
+    },
+    {
+      "id": "604537c7-43d6-340c-a54b-590ad0c883d1",
+      "title": "作已知线段的垂直平分线",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 作已知线段的垂直平分线"
+    },
+    {
+      "id": "7765bb76-9f5a-380c-ac84-1d10cc076168",
+      "title": "阅读材料 由尺规作图产生的三大难题",
+      "path": "第13章 全等三角形 / 13.4 尺规作图 / 阅读材料 由尺规作图产生的三大难题"
+    },
+    {
+      "id": "febdc0df-9286-3db0-afd3-ddda83240a3b",
+      "title": "互逆命题与互逆定理",
+      "path": "第13章 全等三角形 / 13.5 逆命题与逆定理 / 互逆命题与互逆定理"
+    },
+    {
+      "id": "513622e2-1be4-3586-bc0e-f17e9d7ee6ba",
+      "title": "线段垂直平分线",
+      "path": "第13章 全等三角形 / 13.5 逆命题与逆定理 / 线段垂直平分线"
+    },
+    {
+      "id": "b5171fc6-a9f0-3c21-93a1-2dbc70392bd3",
+      "title": "角平分线",
+      "path": "第13章 全等三角形 / 13.5 逆命题与逆定理 / 角平分线"
+    },
+    {
+      "id": "20411c06-5cfe-35e9-b678-13f6d77033b4",
+      "title": "阅读材料 《几何原本》",
+      "path": "第13章 全等三角形 / 13.5 逆命题与逆定理 / 阅读材料 《几何原本》"
+    },
+    {
+      "id": "d74f7df9-d7c8-387a-aa9b-c164e124dd18",
+      "title": "小结",
+      "path": "第13章 全等三角形 / 小结"
+    },
+    {
+      "id": "f71a7481-c0c9-3cdd-a08f-bd52431e0634",
+      "title": "复习题",
+      "path": "第13章 全等三角形 / 复习题"
+    },
+    {
+      "id": "dbe3ef01-33ee-31f0-a6fc-45411d96ce93",
+      "title": "直角三角形三边的关系",
+      "path": "第14章 勾股定理 / 14.1 勾股定理 / 直角三角形三边的关系"
+    },
+    {
+      "id": "e6155a2d-4769-34f3-b6b9-45c1c1017e90",
+      "title": "直角三角形的判定",
+      "path": "第14章 勾股定理 / 14.1 勾股定理 / 直角三角形的判定"
+    },
+    {
+      "id": "b53336d3-7a3f-30aa-99e4-831bda9a20ce",
+      "title": "反证法",
+      "path": "第14章 勾股定理 / 14.1 勾股定理 / 反证法"
+    },
+    {
+      "id": "e8056eff-f550-36fa-960c-43e850b10944",
+      "title": "阅读材料 勾股定理史话",
+      "path": "第14章 勾股定理 / 14.1 勾股定理 / 阅读材料 勾股定理史话"
+    },
+    {
+      "id": "2ea3a1aa-79f4-39cb-9777-0346960c5a25",
+      "title": "美丽的勾股树",
+      "path": "第14章 勾股定理 / 14.1 勾股定理 / 美丽的勾股树"
+    },
+    {
+      "id": "478714be-052b-3f27-9ef4-749f53a84ae8",
+      "title": "勾股定理的应用",
+      "path": "第14章 勾股定理 / 14.2 勾股定理的应用 / 勾股定理的应用"
+    },
+    {
+      "id": "cfa45527-42e4-36aa-a4e5-735c0290c362",
+      "title": "阅读材料 勾股定理的“无字证明”",
+      "path": "第14章 勾股定理 / 14.2 勾股定理的应用 / 阅读材料 勾股定理的“无字证明”"
+    },
+    {
+      "id": "72e50959-d010-3ed9-8b47-c21c6dc32f4f",
+      "title": "小结",
+      "path": "第14章 勾股定理 / 小结"
+    },
+    {
+      "id": "42ae9d9f-6797-39b2-8671-7f514a89fe97",
+      "title": "复习题",
+      "path": "第14章 勾股定理 / 复习题"
+    },
+    {
+      "id": "6c9f3e4c-f5da-327f-a753-29d088b13463",
+      "title": "数据有用吗",
+      "path": "第15章 数据的收集与表示 / 15.1 数据的收集 / 数据有用吗"
+    },
+    {
+      "id": "42ee11c8-10c1-30b5-9651-e9f6b213e0a3",
+      "title": "数据的收集",
+      "path": "第15章 数据的收集与表示 / 15.1 数据的收集 / 数据的收集"
+    },
+    {
+      "id": "b02f775a-bd27-3230-9997-4cc60e87a9c4",
+      "title": "阅读材料 谁是《红楼梦》的作者",
+      "path": "第15章 数据的收集与表示 / 15.1 数据的收集 / 阅读材料 谁是《红楼梦》的作者"
+    },
+    {
+      "id": "de3d16b7-edc6-36cd-9e72-24ae12be8e6a",
+      "title": "扇形统计图",
+      "path": "第15章 数据的收集与表示 / 15.2 数据的表示 / 扇形统计图"
+    },
+    {
+      "id": "30ae93bc-caaf-3cee-9cc4-01b28276951e",
+      "title": "利用统计图表传递信息",
+      "path": "第15章 数据的收集与表示 / 15.2 数据的表示 / 利用统计图表传递信息"
+    },
+    {
+      "id": "e209ae1c-afa7-3039-84bd-84e66a77c42e",
+      "title": "阅读材料 计算机帮我们画统计图",
+      "path": "第15章 数据的收集与表示 / 15.2 数据的表示 / 阅读材料 计算机帮我们画统计图"
+    },
+    {
+      "id": "71238bbe-6f0b-3ed3-b833-a9ab7e2c5925",
+      "title": "小结",
+      "path": "第15章 数据的收集与表示 / 小结"
+    },
+    {
+      "id": "2c6ad346-b9d1-31d3-b66b-866b5932e982",
+      "title": "复习题",
+      "path": "第15章 数据的收集与表示 / 复习题"
+    },
+    {
+      "id": "fe382c73-b99c-30f2-9e54-27ac7ab1a36f",
+      "title": "综合与实践 叶子的特征",
+      "path": "第15章 数据的收集与表示 / 综合与实践 叶子的特征"
+    },
+    {
+      "id": "b05026de-39a5-3b5d-ad59-b54700f563b2",
+      "title": "方格图",
+      "path": "数学实验附图 / 方格图"
+    },
+    {
+      "id": "767c80f1-63ed-30a1-98e7-eefe73c352f3",
+      "title": "格点图",
+      "path": "数学实验附图 / 格点图"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/17814fce-c6c1-3404-e054-7cc05835c0aa.json"
+}

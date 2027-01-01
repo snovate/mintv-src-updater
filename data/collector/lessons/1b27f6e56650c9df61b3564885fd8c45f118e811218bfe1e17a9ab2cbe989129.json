@@ -1,0 +1,247 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e67189f6-ab68-93d5-082c-1fc104530d27",
+      "title": "演唱 七只小鸟在唱歌",
+      "unit": "第一单元 森林音乐会 / 演唱 七只小鸟在唱歌",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e67189f6-ab68-93d5-082c-1fc104530d27.json",
+      "publishedAt": "2026-06-03T18:29:13.041+0800",
+      "chapterIds": [
+        "f84ceb5a-d34e-45ee-8a3e-ec266ec0e47c",
+        "cf534ffe-6220-4dfa-916a-cfc2afbfef46"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6fe402b1-26e3-0880-398a-f1da934613e3",
+      "title": "听赏评述 森林水车",
+      "unit": "第二单元 欢乐的浪花 / 听赏评述 森林水车",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6fe402b1-26e3-0880-398a-f1da934613e3.json",
+      "publishedAt": "2026-06-03T18:29:13.195+0800",
+      "chapterIds": [
+        "c688393a-9b67-429e-aaf3-282f9110a5d1",
+        "3a0a87fe-bf88-4960-b35b-688da0a8f0a9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "53290b67-08ae-0a54-e794-aa98591b9df4",
+      "title": "听赏评述 雷鸣电闪波尔卡",
+      "unit": "第三单元 奇幻的天空 / 听赏评述 雷鸣电闪波尔卡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/53290b67-08ae-0a54-e794-aa98591b9df4.json",
+      "publishedAt": "2026-06-03T18:29:13.306+0800",
+      "chapterIds": [
+        "bd81ea97-5dd9-41f7-aacf-41e717fd5f27",
+        "208d8faa-92d7-440b-a7e5-db77f9d501b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b18709b5-8aa9-cfe8-0206-5ca823d0a2ac",
+      "title": "听赏评述 苗岭的早晨",
+      "unit": "第六单元 家乡的歌 / 听赏评述 苗岭的早晨",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b18709b5-8aa9-cfe8-0206-5ca823d0a2ac.json",
+      "publishedAt": "2026-06-03T18:29:13.413+0800",
+      "chapterIds": [
+        "1de9d135-0e0c-499c-acaa-47934467c50f",
+        "55672d97-ecd9-4e59-a151-8d3d34fca44a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 36,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "cf534ffe-6220-4dfa-916a-cfc2afbfef46",
+      "title": "演唱 七只小鸟在唱歌",
+      "path": "第一单元 森林音乐会 / 演唱 七只小鸟在唱歌"
+    },
+    {
+      "id": "1a649433-1150-41d2-b0a8-7f4a50492a85",
+      "title": "听赏评述 荫中鸟",
+      "path": "第一单元 森林音乐会 / 听赏评述 荫中鸟"
+    },
+    {
+      "id": "054cbb97-ef28-4069-9704-dfb6e4fa5ccc",
+      "title": "演唱 小树快长高",
+      "path": "第一单元 森林音乐会 / 演唱 小树快长高"
+    },
+    {
+      "id": "e33f0e12-c16e-4d0f-8640-5ec7a063fe18",
+      "title": "听赏评述 森林狂想曲",
+      "path": "第一单元 森林音乐会 / 听赏评述 森林狂想曲"
+    },
+    {
+      "id": "1cb5d8ba-b168-4484-a77d-33d129a04969",
+      "title": "编创展演 植树歌",
+      "path": "第一单元 森林音乐会 / 编创展演 植树歌"
+    },
+    {
+      "id": "c9eb77cc-f892-425e-bfe7-e87d8dd2dafc",
+      "title": "听赏评述 浪花",
+      "path": "第二单元 欢乐的浪花 / 听赏评述 浪花"
+    },
+    {
+      "id": "b58d25e8-6a09-48b5-bed2-a98f7d863ea6",
+      "title": "听赏评述 大海的浪花",
+      "path": "第二单元 欢乐的浪花 / 听赏评述 大海的浪花"
+    },
+    {
+      "id": "1ab5ba8a-702d-4a52-9940-194e64f56ccc",
+      "title": "听赏评述 小河的呼唤（片段）",
+      "path": "第二单元 欢乐的浪花 / 听赏评述 小河的呼唤（片段）"
+    },
+    {
+      "id": "e4fd395f-57b5-4096-b973-1be509569bbf",
+      "title": "演唱 春天的小河",
+      "path": "第二单元 欢乐的浪花 / 演唱 春天的小河"
+    },
+    {
+      "id": "3a0a87fe-bf88-4960-b35b-688da0a8f0a9",
+      "title": "听赏评述 森林水车",
+      "path": "第二单元 欢乐的浪花 / 听赏评述 森林水车"
+    },
+    {
+      "id": "6644fe58-6576-4aad-a58f-f31c4c23ebcf",
+      "title": "演唱 小溪流水响叮咚",
+      "path": "第二单元 欢乐的浪花 / 演唱 小溪流水响叮咚"
+    },
+    {
+      "id": "011bf306-162d-4852-aa1b-851dcba1e3a8",
+      "title": "编创展演 节水歌",
+      "path": "第二单元 欢乐的浪花 / 编创展演 节水歌"
+    },
+    {
+      "id": "208d8faa-92d7-440b-a7e5-db77f9d501b9",
+      "title": "听赏评述 雷鸣电闪波尔卡",
+      "path": "第三单元 奇幻的天空 / 听赏评述 雷鸣电闪波尔卡"
+    },
+    {
+      "id": "a1c27556-34d2-4b04-993a-b09d1e714142",
+      "title": "演唱 彩色的云",
+      "path": "第三单元 奇幻的天空 / 演唱 彩色的云"
+    },
+    {
+      "id": "63a9b1af-c9e7-45b4-b59f-bff84382f37f",
+      "title": "听赏评述 晨景",
+      "path": "第三单元 奇幻的天空 / 听赏评述 晨景"
+    },
+    {
+      "id": "6a995501-d2b7-405d-9136-24260c1139d7",
+      "title": "演唱 两只小鸟",
+      "path": "第三单元 奇幻的天空 / 演唱 两只小鸟"
+    },
+    {
+      "id": "26b3d44a-0c45-4a18-ad67-6343e3484417",
+      "title": "编创展演 天上星亮晶晶",
+      "path": "第三单元 奇幻的天空 / 编创展演 天上星亮晶晶"
+    },
+    {
+      "id": "89e2cc2c-b3b2-4cb8-96f3-51d82df39cfc",
+      "title": "演 唱 马兰谣",
+      "path": "第四单元 田野牧歌 / 演 唱 马兰谣"
+    },
+    {
+      "id": "1a7d528d-99b6-4bbb-b193-a201a0ce7a2f",
+      "title": "听赏评述 我们的田野",
+      "path": "第四单元 田野牧歌 / 听赏评述 我们的田野"
+    },
+    {
+      "id": "6cb927f8-bec1-4963-a45c-336a2a173a08",
+      "title": "听赏评述 牧童短笛",
+      "path": "第四单元 田野牧歌 / 听赏评述 牧童短笛"
+    },
+    {
+      "id": "75b77a67-2ce0-4e60-933c-70eb2751ffe3",
+      "title": "演唱 田野妈妈爱唱歌",
+      "path": "第四单元 田野牧歌 / 演唱 田野妈妈爱唱歌"
+    },
+    {
+      "id": "be7e47d1-d4a4-4161-b288-df66f3c9540b",
+      "title": "听赏评述 间奏曲",
+      "path": "第四单元 田野牧歌 / 听赏评述 间奏曲"
+    },
+    {
+      "id": "2eb4fc1e-eb0c-4aee-a856-4e97b0b2ba10",
+      "title": "演唱 放牛山歌",
+      "path": "第五单元 大山你好 / 演唱 放牛山歌"
+    },
+    {
+      "id": "f987ee77-69a3-4d3d-9cf5-87e0f9e4b409",
+      "title": "听赏评述 山曲",
+      "path": "第五单元 大山你好 / 听赏评述 山曲"
+    },
+    {
+      "id": "968faec8-6d3d-4589-aa09-2b1844dae7c8",
+      "title": "演唱 山谷静悄悄",
+      "path": "第五单元 大山你好 / 演唱 山谷静悄悄"
+    },
+    {
+      "id": "e58fa35d-a4fc-45f1-9be8-0a9385978008",
+      "title": "听赏评述 爬山调",
+      "path": "第五单元 大山你好 / 听赏评述 爬山调"
+    },
+    {
+      "id": "11673a9d-a217-4e52-8422-04d96b5a5b43",
+      "title": "编创展演 山行",
+      "path": "第五单元 大山你好 / 编创展演 山行"
+    },
+    {
+      "id": "5fdbba54-1ac5-412d-88eb-fa76ff47eb0e",
+      "title": "演唱 布依娃娃爱唱歌",
+      "path": "第六单元 家乡的歌 / 演唱 布依娃娃爱唱歌"
+    },
+    {
+      "id": "f681a300-bd36-4a9e-a394-db8ae9b0a687",
+      "title": "听赏评述 处处蝉歌不见蝉儿面",
+      "path": "第六单元 家乡的歌 / 听赏评述 处处蝉歌不见蝉儿面"
+    },
+    {
+      "id": "36740268-a9e8-47e8-a60d-8e82e08b3bd6",
+      "title": "演唱 小山羊",
+      "path": "第六单元 家乡的歌 / 演唱 小山羊"
+    },
+    {
+      "id": "55672d97-ecd9-4e59-a151-8d3d34fca44a",
+      "title": "听赏评述 苗岭的早晨",
+      "path": "第六单元 家乡的歌 / 听赏评述 苗岭的早晨"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/71d8d62e-7342-4fbf-8d02-9d300a5d60be.json"
+}

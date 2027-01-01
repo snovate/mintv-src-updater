@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2027-01-01T08:06:40.021052+00:00",
+  "generatedAt": "2027-01-01T17:08:20.108862+00:00",
   "identity": "source course ID and lesson ID; not inferred cross-source equivalence",
-  "before": 793,
-  "after": 787,
-  "added": [],
-  "removed": [
+  "before": 787,
+  "after": 793,
+  "added": [
     {
       "course": "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期",
       "lesson": "08ce137c11eb4b8f9b8eb76d219e70ef",
@@ -60,9 +59,10 @@
       "term": "下学期"
     }
   ],
+  "removed": [],
   "routeUpdated": [],
   "excluded": {
     "courses": 2843,
-    "lessons": 14405
+    "lessons": 14716
   }
 }

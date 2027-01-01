@@ -1,0 +1,232 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "85669688-c23a-d5a2-fa5b-5f893afbd892",
+      "title": "1   测量气温",
+      "unit": "第一单元  气象观测 / 1   测量气温",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/85669688-c23a-d5a2-fa5b-5f893afbd892.json",
+      "publishedAt": "2026-06-03T18:28:38.961+0800",
+      "chapterIds": [
+        "984a4f57-b234-46e1-89af-551442bae441",
+        "29f4b906-ac89-4974-8ac9-fb3fb4411c2f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5e661820-4d5d-29e9-a3b3-26ba98a31998",
+      "title": "4   云量与降水量",
+      "unit": "第一单元  气象观测 / 4   云量与降水量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5e661820-4d5d-29e9-a3b3-26ba98a31998.json",
+      "publishedAt": "2026-06-03T18:28:39.065+0800",
+      "chapterIds": [
+        "984a4f57-b234-46e1-89af-551442bae441",
+        "5fa0f13d-866c-4f3a-b9ae-9cdd229f1a12"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e6ace84d-f2dc-8b26-8fde-f6394ae74496",
+      "title": "1   空气占据空间",
+      "unit": "第二单元  空气与风 / 1   空气占据空间",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e6ace84d-f2dc-8b26-8fde-f6394ae74496.json",
+      "publishedAt": "2026-06-03T18:28:39.185+0800",
+      "chapterIds": [
+        "a236ccd4-0b2b-42fd-b836-337adcad0d90",
+        "8414e1be-03ea-4533-9d0c-11137d2f4043"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2bdc6115-5d12-08cc-87a8-8450c13b5b71",
+      "title": "3   哺乳动物",
+      "unit": "第三单元  动物的分类 / 3   哺乳动物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2bdc6115-5d12-08cc-87a8-8450c13b5b71.json",
+      "publishedAt": "2026-06-03T18:28:39.313+0800",
+      "chapterIds": [
+        "08759500-441f-4493-a302-a782c0ce9366",
+        "24e7b674-1a3b-4bc8-a210-9925c9aa92eb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "cc6546cd-b0e5-4801-b75e-581327017018",
+      "title": "体验单元  大熊猫是猫科动物吗",
+      "path": "体验单元  大熊猫是猫科动物吗"
+    },
+    {
+      "id": "29f4b906-ac89-4974-8ac9-fb3fb4411c2f",
+      "title": "1   测量气温",
+      "path": "第一单元  气象观测 / 1   测量气温"
+    },
+    {
+      "id": "147c55b0-d147-4250-b577-28ab029ffd4d",
+      "title": "2   测量风向",
+      "path": "第一单元  气象观测 / 2   测量风向"
+    },
+    {
+      "id": "8064d101-f785-4d5e-ab78-1f60c2043be3",
+      "title": "3   测量风力大小",
+      "path": "第一单元  气象观测 / 3   测量风力大小"
+    },
+    {
+      "id": "5fa0f13d-866c-4f3a-b9ae-9cdd229f1a12",
+      "title": "4   云量与降水量",
+      "path": "第一单元  气象观测 / 4   云量与降水量"
+    },
+    {
+      "id": "1eab12b1-56e3-4681-9e42-aef88e243f70",
+      "title": "5   小小气象员",
+      "path": "第一单元  气象观测 / 5   小小气象员"
+    },
+    {
+      "id": "8414e1be-03ea-4533-9d0c-11137d2f4043",
+      "title": "1   空气占据空间",
+      "path": "第二单元  空气与风 / 1   空气占据空间"
+    },
+    {
+      "id": "6d589ea3-6003-4f65-82dd-7de7f3074613",
+      "title": "2   空气受热上升",
+      "path": "第二单元  空气与风 / 2   空气受热上升"
+    },
+    {
+      "id": "b98b2bd2-d140-4f35-a975-1fa732e78873",
+      "title": "3   风的形成",
+      "path": "第二单元  空气与风 / 3   风的形成"
+    },
+    {
+      "id": "44969cdf-86d1-47b7-afe9-5c403f684699",
+      "title": "4   大自然里的风",
+      "path": "第二单元  空气与风 / 4   大自然里的风"
+    },
+    {
+      "id": "7cffeb12-50a8-423a-9064-a0f079fc4ba8",
+      "title": "5   我们来制造风",
+      "path": "第二单元  空气与风 / 5   我们来制造风"
+    },
+    {
+      "id": "f3a290d2-ebeb-44af-b950-8025ee9641a6",
+      "title": "1   孵化小鸡",
+      "path": "第三单元  动物的分类 / 1   孵化小鸡"
+    },
+    {
+      "id": "cfb49bd3-0c62-46e4-9a48-0127ee789dc0",
+      "title": "2   鸡与鸟类",
+      "path": "第三单元  动物的分类 / 2   鸡与鸟类"
+    },
+    {
+      "id": "24e7b674-1a3b-4bc8-a210-9925c9aa92eb",
+      "title": "3   哺乳动物",
+      "path": "第三单元  动物的分类 / 3   哺乳动物"
+    },
+    {
+      "id": "dce55427-ef9d-4228-b93b-05284994c3e9",
+      "title": "4   昆虫和鱼类",
+      "path": "第三单元  动物的分类 / 4   昆虫和鱼类"
+    },
+    {
+      "id": "37862b8a-2dd7-4199-bfc5-8196446dbb61",
+      "title": "5   动物的一生",
+      "path": "第三单元  动物的分类 / 5   动物的一生"
+    },
+    {
+      "id": "37112fc8-fb9a-4d5f-9163-52acc38126c3",
+      "title": "1   “盲袋”里的物体",
+      "path": "第四单元  不一样的物体 / 1   “盲袋”里的物体"
+    },
+    {
+      "id": "3ecc1cdf-4146-41d7-a275-27dda34466e1",
+      "title": "2   固体",
+      "path": "第四单元  不一样的物体 / 2   固体"
+    },
+    {
+      "id": "c243bf0c-ec19-4f55-b5a2-24fcc9991aea",
+      "title": "3   液体",
+      "path": "第四单元  不一样的物体 / 3   液体"
+    },
+    {
+      "id": "6e40bcc0-c3c1-4001-8924-2e09cc5f2368",
+      "title": "4   气体",
+      "path": "第四单元  不一样的物体 / 4   气体"
+    },
+    {
+      "id": "fd3284b5-d3c1-422a-9361-e64b248f95cd",
+      "title": "5   混合物体的分离",
+      "path": "第四单元  不一样的物体 / 5   混合物体的分离"
+    },
+    {
+      "id": "51729848-ba34-4a10-895c-26ada5869a4e",
+      "title": "6   物质改变了吗",
+      "path": "第四单元  不一样的物体 / 6   物质改变了吗"
+    },
+    {
+      "id": "3c4fb307-a3fe-4db1-a5cb-13990d6c52ac",
+      "title": "1   学做毛笔",
+      "path": "第五单元  书籍的发展与演变 / 1   学做毛笔"
+    },
+    {
+      "id": "717a699c-646f-4df3-8380-68b5837d5b03",
+      "title": "2   手工造纸",
+      "path": "第五单元  书籍的发展与演变 / 2   手工造纸"
+    },
+    {
+      "id": "01d29c07-bc11-438b-bf7f-6cdd44158324",
+      "title": "3   体验活字印刷",
+      "path": "第五单元  书籍的发展与演变 / 3   体验活字印刷"
+    },
+    {
+      "id": "d8d6a3e9-f0bf-4c90-94b7-d4bb16ae397f",
+      "title": "4   装订我的小书",
+      "path": "第五单元  书籍的发展与演变 / 4   装订我的小书"
+    },
+    {
+      "id": "72b24e01-486c-4256-ab68-f19d312e9a1f",
+      "title": "5   纸质书与电子书",
+      "path": "第五单元  书籍的发展与演变 / 5   纸质书与电子书"
+    },
+    {
+      "id": "908ca026-4eda-4f56-8b63-f86e146bba48",
+      "title": "反思单元  不一样的星星",
+      "path": "反思单元  不一样的星星"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5a4a7586-3358-4d19-960e-6ed24e9e8346.json"
+}

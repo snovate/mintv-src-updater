@@ -1,0 +1,132 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c16d78eb-5bd8-8753-e30d-2bdfc8895b18",
+      "title": "第2课 饮料知多少",
+      "unit": "第一单元 健康生活理念 / 第2课 饮料知多少",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c16d78eb-5bd8-8753-e30d-2bdfc8895b18.json",
+      "publishedAt": "2026-06-03T18:28:54.056+0800",
+      "chapterIds": [
+        "c72c458b-07aa-464d-91e8-16707d287727",
+        "2d5c68a0-2b92-444a-a08c-ffe4c4e9c864"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2e456807-a765-b943-135a-647a0095b237",
+      "title": "第4课 向吸烟者说“不”",
+      "unit": "第一单元 健康生活理念 / 第4课 向吸烟者说“不”",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2e456807-a765-b943-135a-647a0095b237.json",
+      "publishedAt": "2026-06-03T18:28:54.194+0800",
+      "chapterIds": [
+        "c72c458b-07aa-464d-91e8-16707d287727",
+        "8b0a7ac5-ca50-45ae-beb8-49b7393c7b32"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2bbc6c56-98c4-d8de-24d3-6149736bedec",
+      "title": "第5课 畅游人体呼吸系统",
+      "unit": "第二单元 人体知识导航 / 第5课 畅游人体呼吸系统",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2bbc6c56-98c4-d8de-24d3-6149736bedec.json",
+      "publishedAt": "2026-06-03T18:28:54.315+0800",
+      "chapterIds": [
+        "b79cda5e-a702-41a2-9d43-1148a4520054",
+        "f1fe287e-48fa-4634-b595-3d480f69fd38"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e08ace54-874d-a23f-0437-0d1c0707c1ab",
+      "title": "第7课 合理的体育锻炼有益健康",
+      "unit": "第三单元 技能行为养成 / 第7课 合理的体育锻炼有益健康",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e08ace54-874d-a23f-0437-0d1c0707c1ab.json",
+      "publishedAt": "2026-11-06T16:01:56.821+0800",
+      "chapterIds": [
+        "39eb44cf-b4f5-4212-93c3-271bb0104364",
+        "da2186e3-dd0c-4740-b006-dfd5eec459d3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "557cf851-3e90-4e30-8c0f-63f21ef004b1",
+      "title": "第1课 健康是人生最宝贵的财富",
+      "path": "第一单元 健康生活理念 / 第1课 健康是人生最宝贵的财富"
+    },
+    {
+      "id": "2d5c68a0-2b92-444a-a08c-ffe4c4e9c864",
+      "title": "第2课 饮料知多少",
+      "path": "第一单元 健康生活理念 / 第2课 饮料知多少"
+    },
+    {
+      "id": "e22e856e-2c83-4b91-8f12-f11f9946c833",
+      "title": "第3课 认识食物的种类和成分",
+      "path": "第一单元 健康生活理念 / 第3课 认识食物的种类和成分"
+    },
+    {
+      "id": "8b0a7ac5-ca50-45ae-beb8-49b7393c7b32",
+      "title": "第4课 向吸烟者说“不”",
+      "path": "第一单元 健康生活理念 / 第4课 向吸烟者说“不”"
+    },
+    {
+      "id": "f1fe287e-48fa-4634-b595-3d480f69fd38",
+      "title": "第5课 畅游人体呼吸系统",
+      "path": "第二单元 人体知识导航 / 第5课 畅游人体呼吸系统"
+    },
+    {
+      "id": "b7f752e3-afb9-4ed5-860d-ba227cdd5663",
+      "title": "第6课 合理用眼防近视",
+      "path": "第三单元 技能行为养成 / 第6课 合理用眼防近视"
+    },
+    {
+      "id": "da2186e3-dd0c-4740-b006-dfd5eec459d3",
+      "title": "第7课 合理的体育锻炼有益健康",
+      "path": "第三单元 技能行为养成 / 第7课 合理的体育锻炼有益健康"
+    },
+    {
+      "id": "64afdeb1-fe02-48b1-ba49-344d38941627",
+      "title": "第8课 践行坚持不懈精神，感受中华体育文化",
+      "path": "第四单元 感悟体育文化和精神 / 第8课 践行坚持不懈精神，感受中华体育文化"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/87d23a76-db6e-4dd2-94bf-c7ca6b808fab.json"
+}

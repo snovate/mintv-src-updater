@@ -1,0 +1,152 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "351f59be-3d0a-0469-0749-f04146c9479a",
+      "title": "龙飞凤舞",
+      "unit": "第二单元 符号象征 / 龙飞凤舞",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/351f59be-3d0a-0469-0749-f04146c9479a.json",
+      "publishedAt": "2026-01-21T22:21:44.751+0800",
+      "chapterIds": [
+        "90594d79-2e72-39cd-ab10-7ab7e1d90e1f",
+        "7af8a0b6-198b-3de3-a0c0-8efc29f26bf4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "411a9d82-ca56-baa3-0608-8b6b2a7dfab6",
+      "title": "吉祥如意",
+      "unit": "第二单元 符号象征 / 吉祥如意",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/411a9d82-ca56-baa3-0608-8b6b2a7dfab6.json",
+      "publishedAt": "2026-01-21T22:21:44.806+0800",
+      "chapterIds": [
+        "90594d79-2e72-39cd-ab10-7ab7e1d90e1f",
+        "dd528971-a750-33e4-9f45-04cd0daaf382"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8de77336-11af-8c7b-4867-63fdb47d420f",
+      "title": "时空纵横",
+      "unit": "第三单元 生命节奏 / 时空纵横",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8de77336-11af-8c7b-4867-63fdb47d420f.json",
+      "publishedAt": "2026-06-03T18:32:55.827+0800",
+      "chapterIds": [
+        "5f37646c-aa5f-389b-8909-bbb7bb599b69",
+        "c41a0649-4c8a-3af2-ba6b-8414933c6129"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "44ed1145-799c-82f1-333a-86ae4614e4ec",
+      "title": "剧场相聚 第一课时情感共鸣",
+      "unit": "第四单元 剧场相聚 / 情感共鸣",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/44ed1145-799c-82f1-333a-86ae4614e4ec.json",
+      "publishedAt": "2026-06-03T18:32:55.947+0800",
+      "chapterIds": [
+        "cad93921-b949-3fb4-9e6a-f826c0bf8ff3",
+        "58b01308-e0a7-37bf-9a2b-be9f2794f84b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "de316c55-3259-3b4c-8f6a-9c19e64f1d7c",
+      "title": "笔墨线条",
+      "path": "第一单元 线的韵味 / 笔墨线条"
+    },
+    {
+      "id": "1a19fc64-5cef-3f5f-b4a8-ba278272d5ea",
+      "title": "婉转流动",
+      "path": "第一单元 线的韵味 / 婉转流动"
+    },
+    {
+      "id": "572878ac-ee59-3aab-a1b0-b45e2456ad17",
+      "title": "曲径通幽",
+      "path": "第一单元 线的韵味 / 曲径通幽"
+    },
+    {
+      "id": "7af8a0b6-198b-3de3-a0c0-8efc29f26bf4",
+      "title": "龙飞凤舞",
+      "path": "第二单元 符号象征 / 龙飞凤舞"
+    },
+    {
+      "id": "dd528971-a750-33e4-9f45-04cd0daaf382",
+      "title": "吉祥如意",
+      "path": "第二单元 符号象征 / 吉祥如意"
+    },
+    {
+      "id": "70fdf61d-e358-3c27-9681-f127fd59e9dc",
+      "title": "天地人和",
+      "path": "第二单元 符号象征 / 天地人和"
+    },
+    {
+      "id": "67eefd63-a54e-3a6d-80de-8976ac2b2722",
+      "title": "多彩律动",
+      "path": "第三单元 生命节奏 / 多彩律动"
+    },
+    {
+      "id": "c41a0649-4c8a-3af2-ba6b-8414933c6129",
+      "title": "时空纵横",
+      "path": "第三单元 生命节奏 / 时空纵横"
+    },
+    {
+      "id": "88bf22e7-1c59-338c-abb6-43961f8642d0",
+      "title": "随心而动",
+      "path": "第三单元 生命节奏 / 随心而动"
+    },
+    {
+      "id": "58b01308-e0a7-37bf-9a2b-be9f2794f84b",
+      "title": "情感共鸣",
+      "path": "第四单元 剧场相聚 / 情感共鸣"
+    },
+    {
+      "id": "48381cfb-f6b9-3a19-9ef1-2545df74da67",
+      "title": "生活镜像",
+      "path": "第四单元 剧场相聚 / 生活镜像"
+    },
+    {
+      "id": "a292d0eb-d80d-3b7f-954f-284db11c3377",
+      "title": "理想情操",
+      "path": "第四单元 剧场相聚 / 理想情操"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/14f74cf8-48c7-3c73-a7df-adbdb32f7ff6.json"
+}
