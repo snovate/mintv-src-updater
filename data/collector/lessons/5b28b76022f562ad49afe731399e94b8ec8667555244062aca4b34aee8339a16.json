@@ -1,0 +1,104 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "0b4a234c-9300-4835-7a19-bba92f547598",
+      "title": "整理与复习",
+      "unit": "第三单元 100以内数的认识 / 整理与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0b4a234c-9300-4835-7a19-bba92f547598.json",
+      "publishedAt": "2026-11-06T16:01:25.288+0800",
+      "chapterIds": [
+        "5cbd3e92-cd7f-4fea-b3a8-d9719629f647",
+        "4f8c2fae-6a17-4f1e-a252-565e714bc2f5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "b222cd37-8aca-4aaf-aac1-49bd05258f27",
+      "title": "退位减法",
+      "path": "第一单元 20以内的退位减法 / 退位减法"
+    },
+    {
+      "id": "8b36a7f9-625c-4777-a6c5-a3644c1bb091",
+      "title": "整理与复习",
+      "path": "第一单元 20以内的退位减法 / 整理与复习"
+    },
+    {
+      "id": "12aab5ec-6b13-411f-b8ff-24acf6adf897",
+      "title": "第二单元  认识平面图形",
+      "path": "第二单元  认识平面图形"
+    },
+    {
+      "id": "7cfe605a-d7de-4fb6-9f2b-4020e23020b7",
+      "title": "综合与实践：有趣的拼图",
+      "path": "综合与实践：有趣的拼图"
+    },
+    {
+      "id": "35ae4413-21e0-4340-92eb-4e9ce380c2bc",
+      "title": "100以内数的认识",
+      "path": "第三单元 100以内数的认识 / 100以内数的认识"
+    },
+    {
+      "id": "4ccc9135-f98e-4b0e-a7aa-b0837bc113fd",
+      "title": "数的顺序 大小比较",
+      "path": "第三单元 100以内数的认识 / 数的顺序 大小比较"
+    },
+    {
+      "id": "4f8c2fae-6a17-4f1e-a252-565e714bc2f5",
+      "title": "整理与复习",
+      "path": "第三单元 100以内数的认识 / 整理与复习"
+    },
+    {
+      "id": "aed8993c-eeba-42c8-bc9c-ee3b029a9e49",
+      "title": "两位数加减整十数、一位数的口算",
+      "path": "第四单元 100以内的不进位加法和不退位减法 / 两位数加减整十数、一位数的口算"
+    },
+    {
+      "id": "4bfd9fb8-2b4c-4c9d-9ebb-0fb448e64587",
+      "title": "不进位加法、不退位减法",
+      "path": "第四单元 100以内的不进位加法和不退位减法 / 不进位加法、不退位减法"
+    },
+    {
+      "id": "0dda3454-4275-4648-a8f1-db1f1c8a5cec",
+      "title": "整理与复习",
+      "path": "第四单元 100以内的不进位加法和不退位减法 / 整理与复习"
+    },
+    {
+      "id": "54f07a9c-4cee-472c-b0fa-00e1081674c7",
+      "title": "第五单元 分类",
+      "path": "第五单元 分类"
+    },
+    {
+      "id": "cd0d9199-3085-4fb5-832a-59916e6d24b2",
+      "title": "综合与实践：欢乐购物街",
+      "path": "综合与实践：欢乐购物街"
+    },
+    {
+      "id": "3b52655f-4878-4160-b73f-09c29f3618d9",
+      "title": "进位加法",
+      "path": "第六单元 100以内的进位加法 / 进位加法"
+    },
+    {
+      "id": "11f08e5d-9dd5-4651-8eb5-c4b97c12be9e",
+      "title": "整理与复习",
+      "path": "第六单元 100以内的进位加法 / 整理与复习"
+    },
+    {
+      "id": "277091b7-d35f-46b1-878d-e154d58dcee4",
+      "title": "第七单元 总复习",
+      "path": "第七单元 总复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/57649322-741a-4fb7-86e6-42e189f7a453.json"
+}

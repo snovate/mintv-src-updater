@@ -1,0 +1,411 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a56a53f6-bf6a-e902-b0b0-6d4f9ef88eda",
+      "title": "1.1.1　初识人工智能",
+      "unit": "第1章　人工智能概述 / 1.1　人工智能基础 / 1.1.1　初识人工智能",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a56a53f6-bf6a-e902-b0b0-6d4f9ef88eda.json",
+      "publishedAt": "2026-11-06T16:03:09.340+0800",
+      "chapterIds": [
+        "9883f73f-5134-3c3c-bff4-16ac25f85e59",
+        "d0804ffe-2d64-3ebd-a56d-a734dee7fa23",
+        "a8bd35e5-e711-3488-a01b-ec8b3207661f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f04f2118-ce33-145a-05eb-2d867eb8589d",
+      "title": "1.2.1　人工智能的发展历程",
+      "unit": "第1章　人工智能概述 / 1.2　人工智能发展历程和现状 / 1.2.1　人工智能的发展历程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f04f2118-ce33-145a-05eb-2d867eb8589d.json",
+      "publishedAt": "2026-01-21T22:21:27.785+0800",
+      "chapterIds": [
+        "9883f73f-5134-3c3c-bff4-16ac25f85e59",
+        "e5ff31c9-8977-3ad1-a3c6-4a89a3d3754f",
+        "23038277-37e2-3f7d-a7f1-d16a8fc5a67a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b8946d41-3cfb-ef03-df69-51a31258920b",
+      "title": "2.1.3　贝叶斯推理",
+      "unit": "第2章　人工智能技术基本原理 / 2.1　知识表示与专家系统 / 2.1.3　贝叶斯推理",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b8946d41-3cfb-ef03-df69-51a31258920b.json",
+      "publishedAt": "2026-01-21T22:21:11.630+0800",
+      "chapterIds": [
+        "c5a124fd-f92c-3b8f-b3d4-45698781c439",
+        "fb78b5e7-803a-3f34-a77a-ad39038e2ff1",
+        "05356c9e-9d93-3648-98a1-b13346834e49"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "70d8afb6-d548-81a8-f16d-1eb92bc0e6ba",
+      "title": "2.2.1　回归在学习中的应用",
+      "unit": "第2章　人工智能技术基本原理 / 2.2　回归算法 / 2.2.1　回归在学习中的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/70d8afb6-d548-81a8-f16d-1eb92bc0e6ba.json",
+      "publishedAt": "2026-11-06T16:03:09.574+0800",
+      "chapterIds": [
+        "c5a124fd-f92c-3b8f-b3d4-45698781c439",
+        "d87f53b7-b910-3db2-97de-275ff28212c4",
+        "6c80bac7-27bb-3d8c-9d02-01cad720e6d6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "010988a8-7104-fa87-87f6-e721674e99da",
+      "title": "2.5.2　卷积神经网络与循环神经网络",
+      "unit": "第2章　人工智能技术基本原理 / 2.5　神经网络与深度学习 / 2.5.2　卷积神经网络与循环神经网络",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/010988a8-7104-fa87-87f6-e721674e99da.json",
+      "publishedAt": "2026-01-21T22:21:10.808+0800",
+      "chapterIds": [
+        "c5a124fd-f92c-3b8f-b3d4-45698781c439",
+        "3afcbcf2-3f4f-384f-9987-1cd293d535ee",
+        "a0bf9c34-ea31-35e3-8cb1-722fc1195ad7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bf4f92ac-e143-dbb4-54b1-0a960a30f4a9",
+      "title": "2.5.3　深度学习及软硬件平台",
+      "unit": "第2章　人工智能技术基本原理 / 2.5　神经网络与深度学习 / 2.5.3　深度学习及软硬件平台",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/bf4f92ac-e143-dbb4-54b1-0a960a30f4a9.json",
+      "publishedAt": "2026-06-03T18:32:44.429+0800",
+      "chapterIds": [
+        "c5a124fd-f92c-3b8f-b3d4-45698781c439",
+        "3afcbcf2-3f4f-384f-9987-1cd293d535ee",
+        "93a7bf90-8c23-3365-bab6-6ddc5ee11336"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ec637f06-3f1d-5c2f-6808-8666e162b6a5",
+      "title": "3.2.2　自然语言处理的应用",
+      "unit": "第3章　人工智能领域应用 / 3.2　自然语言处理 / 3.2.2　自然语言处理的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ec637f06-3f1d-5c2f-6808-8666e162b6a5.json",
+      "publishedAt": "2026-06-03T18:32:44.890+0800",
+      "chapterIds": [
+        "624019d1-741f-3b6b-9267-047a3640504e",
+        "cc2ddcff-58c9-3901-983c-6f79ac4c424b",
+        "1878a4ee-d01f-3210-a17f-2d27206c31a2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ea452310-1df2-1437-a764-e87512f86843",
+      "title": "3.3.2　人工智能与脑科学",
+      "unit": "第3章　人工智能领域应用 / 3.3　机器理解与推理 / 3.3.2　人工智能与脑科学",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ea452310-1df2-1437-a764-e87512f86843.json",
+      "publishedAt": "2026-06-03T18:32:44.999+0800",
+      "chapterIds": [
+        "624019d1-741f-3b6b-9267-047a3640504e",
+        "10ba5b9a-16e7-3325-a3f7-3786f69e024a",
+        "2c9405ff-dc60-3fa1-a58b-30fb81cce3de"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 41,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "182dcfaf-dc46-066e-fff4-2ab6efb54708",
+      "title": "4.2.3　人工智能的伦理挑战",
+      "unit": "第4章　人工智能发展 / 4.2　伦理及安全挑战 / 4.2.3　人工智能的伦理挑战",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/182dcfaf-dc46-066e-fff4-2ab6efb54708.json",
+      "publishedAt": "2026-11-06T16:03:09.807+0800",
+      "chapterIds": [
+        "9cc15ee3-01a7-39bb-b55e-4135bcb5952c",
+        "13b10808-9e53-3aa5-ab4f-e49cab46de9e",
+        "9261fbd1-5f0e-3c18-83a3-bace303b6a9e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 57,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "9c30ac0e-771f-33e1-b633-f46bde7dbd1a",
+      "title": "主题学习项目：人工智能在身边",
+      "path": "第1章　人工智能概述 / 主题学习项目：人工智能在身边"
+    },
+    {
+      "id": "a8bd35e5-e711-3488-a01b-ec8b3207661f",
+      "title": "1.1.1　初识人工智能",
+      "path": "第1章　人工智能概述 / 1.1　人工智能基础 / 1.1.1　初识人工智能"
+    },
+    {
+      "id": "66b31356-16ca-3479-ab7c-4a89e7bcce66",
+      "title": "1.1.2　人工智能的基本特征",
+      "path": "第1章　人工智能概述 / 1.1　人工智能基础 / 1.1.2　人工智能的基本特征"
+    },
+    {
+      "id": "23038277-37e2-3f7d-a7f1-d16a8fc5a67a",
+      "title": "1.2.1　人工智能的发展历程",
+      "path": "第1章　人工智能概述 / 1.2　人工智能发展历程和现状 / 1.2.1　人工智能的发展历程"
+    },
+    {
+      "id": "02bbedee-da67-3591-927f-5352c0eb5187",
+      "title": "1.2.2　人工智能的发展现状",
+      "path": "第1章　人工智能概述 / 1.2　人工智能发展历程和现状 / 1.2.2　人工智能的发展现状"
+    },
+    {
+      "id": "5a754d7e-a4f9-3aca-b9eb-d8f6680399b0",
+      "title": "1.3.1　人工智能的主要研究内容",
+      "path": "第1章　人工智能概述 / 1.3　人工智能研究内容与应用 / 1.3.1　人工智能的主要研究内容"
+    },
+    {
+      "id": "9c0d33b3-404e-34d6-90fe-23af05d7457e",
+      "title": "1.3.2　人工智能的应用",
+      "path": "第1章　人工智能概述 / 1.3　人工智能研究内容与应用 / 1.3.2　人工智能的应用"
+    },
+    {
+      "id": "e90ba3a4-b529-3760-bb86-d84cfd89eb6f",
+      "title": "主题学习项目：智能技术初体验",
+      "path": "第2章　人工智能技术基本原理 / 主题学习项目：智能技术初体验"
+    },
+    {
+      "id": "b54c4ec0-e1c9-3664-b7f6-ea9e61507513",
+      "title": "2.1.1　知识表示",
+      "path": "第2章　人工智能技术基本原理 / 2.1　知识表示与专家系统 / 2.1.1　知识表示"
+    },
+    {
+      "id": "2ec52c10-603f-340d-b0df-255b018cfe34",
+      "title": "2.1.2　启发式搜索",
+      "path": "第2章　人工智能技术基本原理 / 2.1　知识表示与专家系统 / 2.1.2　启发式搜索"
+    },
+    {
+      "id": "05356c9e-9d93-3648-98a1-b13346834e49",
+      "title": "2.1.3　贝叶斯推理",
+      "path": "第2章　人工智能技术基本原理 / 2.1　知识表示与专家系统 / 2.1.3　贝叶斯推理"
+    },
+    {
+      "id": "75be2e84-d0e7-390b-90e7-7bccf3cd0802",
+      "title": "2.1.4　专家系统",
+      "path": "第2章　人工智能技术基本原理 / 2.1　知识表示与专家系统 / 2.1.4　专家系统"
+    },
+    {
+      "id": "6c80bac7-27bb-3d8c-9d02-01cad720e6d6",
+      "title": "2.2.1　回归在学习中的应用",
+      "path": "第2章　人工智能技术基本原理 / 2.2　回归算法 / 2.2.1　回归在学习中的应用"
+    },
+    {
+      "id": "9c08c0ea-7bc8-3667-9ea9-dc6f55af0fc6",
+      "title": "2.2.2　回归算法的一般流程",
+      "path": "第2章　人工智能技术基本原理 / 2.2　回归算法 / 2.2.2　回归算法的一般流程"
+    },
+    {
+      "id": "aeaf8a76-513c-372e-8e49-b44ea4f64274",
+      "title": "2.3.1　认识决策树",
+      "path": "第2章　人工智能技术基本原理 / 2.3　使用决策树进行分类 / 2.3.1　认识决策树"
+    },
+    {
+      "id": "135f67dc-52ac-353f-b756-0e28acb5b1a9",
+      "title": "2.3.2　构造决策树的一般流程",
+      "path": "第2章　人工智能技术基本原理 / 2.3　使用决策树进行分类 / 2.3.2　构造决策树的一般流程"
+    },
+    {
+      "id": "b4fd6c06-1e2a-3387-ac47-40541795f0de",
+      "title": "2.4.1　认识基于距离的聚类",
+      "path": "第2章　人工智能技术基本原理 / 2.4　使用K-均值算法进行聚类 / 2.4.1　认识基于距离的聚类"
+    },
+    {
+      "id": "0d77d577-eae9-34bc-9339-f5bcbeb0795c",
+      "title": "2.4.2　K- 均值聚类算法的一般流程",
+      "path": "第2章　人工智能技术基本原理 / 2.4　使用K-均值算法进行聚类 / 2.4.2　K- 均值聚类算法的一般流程"
+    },
+    {
+      "id": "63724b1b-bfc2-3294-b225-b45129ebf0da",
+      "title": "2.5.1　人工神经网络",
+      "path": "第2章　人工智能技术基本原理 / 2.5　神经网络与深度学习 / 2.5.1　人工神经网络"
+    },
+    {
+      "id": "a0bf9c34-ea31-35e3-8cb1-722fc1195ad7",
+      "title": "2.5.2　卷积神经网络与循环神经网络",
+      "path": "第2章　人工智能技术基本原理 / 2.5　神经网络与深度学习 / 2.5.2　卷积神经网络与循环神经网络"
+    },
+    {
+      "id": "93a7bf90-8c23-3365-bab6-6ddc5ee11336",
+      "title": "2.5.3　深度学习及软硬件平台",
+      "path": "第2章　人工智能技术基本原理 / 2.5　神经网络与深度学习 / 2.5.3　深度学习及软硬件平台"
+    },
+    {
+      "id": "ce9d1a54-2fc1-3da6-880f-a56967625fa9",
+      "title": "主题学习项目：智能陪伴巧实践",
+      "path": "第3章　人工智能领域应用 / 主题学习项目：智能陪伴巧实践"
+    },
+    {
+      "id": "225357f9-e979-3e58-aa35-d10bf630df6d",
+      "title": "3.1.1　计算机视觉简介",
+      "path": "第3章　人工智能领域应用 / 3.1 计算机视觉 / 3.1.1　计算机视觉简介"
+    },
+    {
+      "id": "91301890-1467-3a3c-a2a4-18bac967e3ee",
+      "title": "3.1.2　计算机视觉的应用",
+      "path": "第3章　人工智能领域应用 / 3.1 计算机视觉 / 3.1.2　计算机视觉的应用"
+    },
+    {
+      "id": "2ed11292-84de-3011-a533-9499c5ff1b1f",
+      "title": "3.2.1　自然语言处理简介",
+      "path": "第3章　人工智能领域应用 / 3.2　自然语言处理 / 3.2.1　自然语言处理简介"
+    },
+    {
+      "id": "1878a4ee-d01f-3210-a17f-2d27206c31a2",
+      "title": "3.2.2　自然语言处理的应用",
+      "path": "第3章　人工智能领域应用 / 3.2　自然语言处理 / 3.2.2　自然语言处理的应用"
+    },
+    {
+      "id": "3afbe8ff-8ff9-3360-8998-2e1d3dfd8aa8",
+      "title": "3.3.1　机器理解与推理的发展和现状",
+      "path": "第3章　人工智能领域应用 / 3.3　机器理解与推理 / 3.3.1　机器理解与推理的发展和现状"
+    },
+    {
+      "id": "2c9405ff-dc60-3fa1-a58b-30fb81cce3de",
+      "title": "3.3.2　人工智能与脑科学",
+      "path": "第3章　人工智能领域应用 / 3.3　机器理解与推理 / 3.3.2　人工智能与脑科学"
+    },
+    {
+      "id": "c75a98d7-7506-331a-9609-ef8f592a7ed4",
+      "title": "3.3.3　认知推理的实践应用与展望",
+      "path": "第3章　人工智能领域应用 / 3.3　机器理解与推理 / 3.3.3　认知推理的实践应用与展望"
+    },
+    {
+      "id": "82368aab-fddd-3174-a172-5b015234f16e",
+      "title": "3.4.1　博弈决策的发展历程",
+      "path": "第3章　人工智能领域应用 / 3.4　博弈决策 / 3.4.1　博弈决策的发展历程"
+    },
+    {
+      "id": "ebe565ff-7a96-3ac2-b914-2c29ceec1a8d",
+      "title": "3.4.2　强化学习及其应用",
+      "path": "第3章　人工智能领域应用 / 3.4　博弈决策 / 3.4.2　强化学习及其应用"
+    },
+    {
+      "id": "4c13e166-186d-35fc-855d-e1a681c3fe61",
+      "title": "3.5.1　智能机器人简介",
+      "path": "第3章　人工智能领域应用 / 3.5　智能机器人 / 3.5.1　智能机器人简介"
+    },
+    {
+      "id": "75c70157-6e60-3a9d-891e-0856f2edb09a",
+      "title": "3.5.2　智能机器人应用实践",
+      "path": "第3章　人工智能领域应用 / 3.5　智能机器人 / 3.5.2　智能机器人应用实践"
+    },
+    {
+      "id": "3e89f012-34b7-3566-a4af-dd35fdf3fb17",
+      "title": "主题学习项目：优势局限之我见",
+      "path": "第4章　人工智能发展 / 主题学习项目：优势局限之我见"
+    },
+    {
+      "id": "0831fc66-90c4-348a-beb5-555131e994fe",
+      "title": "4.1.1　人工智能的应用价值",
+      "path": "第4章　人工智能发展 / 4.1　价值和未来发展 / 4.1.1　人工智能的应用价值"
+    },
+    {
+      "id": "c0856dab-1297-309a-b973-c30e50a5a948",
+      "title": "4.1.2　人工智能的未来发展",
+      "path": "第4章　人工智能发展 / 4.1　价值和未来发展 / 4.1.2　人工智能的未来发展"
+    },
+    {
+      "id": "3e7e680b-5452-3ee8-b5a2-3f33ae4dc9cf",
+      "title": "4.2.1　人工智能的隐私挑战",
+      "path": "第4章　人工智能发展 / 4.2　伦理及安全挑战 / 4.2.1　人工智能的隐私挑战"
+    },
+    {
+      "id": "e8060a46-163f-3ce4-af60-4a393bb0f801",
+      "title": "4.2.2　人工智能的安全挑战",
+      "path": "第4章　人工智能发展 / 4.2　伦理及安全挑战 / 4.2.2　人工智能的安全挑战"
+    },
+    {
+      "id": "9261fbd1-5f0e-3c18-83a3-bace303b6a9e",
+      "title": "4.2.3　人工智能的伦理挑战",
+      "path": "第4章　人工智能发展 / 4.2　伦理及安全挑战 / 4.2.3　人工智能的伦理挑战"
+    },
+    {
+      "id": "c8062e56-516a-3b01-9737-61a9c51dfa4d",
+      "title": "4.3.1　法规与责任",
+      "path": "第4章　人工智能发展 / 4.3　法规与应用规范 / 4.3.1　法规与责任"
+    },
+    {
+      "id": "9bd9ee3e-d432-3569-a7c9-5301b16eda82",
+      "title": "4.3.2　规范与安全",
+      "path": "第4章　人工智能发展 / 4.3　法规与应用规范 / 4.3.2　规范与安全"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-7b0a-8395-017b-0f3d2dd90340.json"
+}

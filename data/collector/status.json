@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T00:06:30.757662+00:00",
+  "checkedAt": "2027-01-01T08:06:41.809388+00:00",
   "courses": 91,
   "failures": [
     {
@@ -19,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-520000",
+      "catalog": "registry-province-540000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -27,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-530000",
+      "catalog": "registry-province-610000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -233,10 +233,10 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:1c829dda-a34a-4eb5-8396-2897dfc7f627",
-        "smartedu:1cea417b-ba9c-44b7-b7c1-db53a962f2d4",
-        "smartedu:1d18f375-8a22-42dc-bafa-34c148f44899",
-        "smartedu:1dd2eefb-e7b6-4ef0-ac84-dc4b2e48dcc2"
+        "smartedu:1dfa8dd7-b0e3-4bf5-81f6-c53793d718f5",
+        "smartedu:1e40933a-9f21-4873-9659-7f70312ee5c6",
+        "smartedu:1e6d24b2-204c-4da2-89b1-5eca81959357",
+        "smartedu:1ece3e46-72c1-49a6-922a-9c68facf53c3"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -251,7 +251,7 @@
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 890
+      "remainingCompletedCourses": 931
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
@@ -262,32 +262,34 @@
     "completed": 64,
     "incomplete": 0,
     "failed": 0,
-    "remaining": 2085,
+    "remaining": 2024,
     "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 533,
+      "protected": 562,
       "deferred": 0,
       "detailFailures": 0
     },
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
-  "playableLessons": 793,
+  "playableLessons": 787,
   "mediaDiagnostics": {
-    "protected-media": 13103,
-    "legacy-unclassified": 513,
+    "protected-media": 13654,
+    "legacy-unclassified": 443,
     "detail-timeout": 3,
-    "no-public-media": 288,
-    "access-restricted": 44,
-    "verified": 793,
-    "verification-expired": 27
+    "no-public-media": 232,
+    "access-restricted": 40,
+    "verified": 787,
+    "verification-expired": 27,
+    "probe-inconclusive": 1,
+    "probe-timeout": 5
   },
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 13978
+    "lessons": 14405
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }

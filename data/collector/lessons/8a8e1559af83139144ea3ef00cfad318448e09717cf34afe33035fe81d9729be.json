@@ -1,0 +1,158 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ef50e884-ae8e-b168-2cca-cd66890789a6",
+      "title": "可触摸的历史-中国雕塑艺术",
+      "unit": "中华博览（欣赏·评述） / 第1课 可触摸的历史——中国雕塑艺术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ef50e884-ae8e-b168-2cca-cd66890789a6.json",
+      "publishedAt": "2026-01-21T23:41:25.173+0800",
+      "chapterIds": [
+        "cf4b84e0-f58e-3fc1-9f03-bd7269916594",
+        "62bfa291-03b7-313a-9b5c-9b115c979646"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d1b50087-2acf-e26d-5347-99afa3bac978",
+      "title": "有趣的夸张",
+      "unit": "造型天地（造型·表现） / 第3课 有趣的夸张",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d1b50087-2acf-e26d-5347-99afa3bac978.json",
+      "publishedAt": "2026-01-21T23:41:35.442+0800",
+      "chapterIds": [
+        "4f14293a-7ece-393b-ba37-4dc28a95c3b3",
+        "6a9eeaa0-19a8-354c-8c32-c68c2d17b6d7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "274e4922-178a-00ba-4b4d-7335f79da15e",
+      "title": "敦煌千年",
+      "unit": "经典魅力（综合·探索） / 第5课 敦煌·千年",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/274e4922-178a-00ba-4b4d-7335f79da15e.json",
+      "publishedAt": "2026-01-21T23:43:25.087+0800",
+      "chapterIds": [
+        "8cc7f70e-e04f-3017-9482-de593fc949c1",
+        "96be5714-a772-3b72-b8c5-8006937d5093"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ef1f5365-4e9a-3473-4440-46d15c84463c",
+      "title": "最亲近的家具",
+      "unit": "设计空间（设计·应用） / 第8课 最亲近的家具",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ef1f5365-4e9a-3473-4440-46d15c84463c.json",
+      "publishedAt": "2026-01-21T23:41:25.190+0800",
+      "chapterIds": [
+        "36eb0043-5bbe-388c-a3e6-a0090535adb9",
+        "67956977-a9e9-3964-b2cf-963bb9fd927a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "39b7ffbc-8681-ed97-35cd-3435a9b8eb48",
+      "title": "力量与生命",
+      "unit": "世界之旅（欣赏·评述） / 第9课 力量与生命——外国雕塑艺术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/39b7ffbc-8681-ed97-35cd-3435a9b8eb48.json",
+      "publishedAt": "2026-01-21T23:42:57.012+0800",
+      "chapterIds": [
+        "722bfdc6-cf09-33d7-9f20-8879d2ecc914",
+        "ca091186-1969-3e3c-8f65-5f433cf14d1d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "62bfa291-03b7-313a-9b5c-9b115c979646",
+      "title": "第1课 可触摸的历史——中国雕塑艺术",
+      "path": "中华博览（欣赏·评述） / 第1课 可触摸的历史——中国雕塑艺术"
+    },
+    {
+      "id": "2c9025c4-bd1f-3a16-932e-803883537a29",
+      "title": "第2课 灵动的生命",
+      "path": "造型天地（造型·表现） / 第2课 灵动的生命"
+    },
+    {
+      "id": "6a9eeaa0-19a8-354c-8c32-c68c2d17b6d7",
+      "title": "第3课 有趣的夸张",
+      "path": "造型天地（造型·表现） / 第3课 有趣的夸张"
+    },
+    {
+      "id": "a2c49d22-a86c-3fdc-9597-8d0abe275b9d",
+      "title": "第4课 与建筑相伴",
+      "path": "造型天地（造型·表现） / 第4课 与建筑相伴"
+    },
+    {
+      "id": "96be5714-a772-3b72-b8c5-8006937d5093",
+      "title": "第5课 敦煌·千年",
+      "path": "经典魅力（综合·探索） / 第5课 敦煌·千年"
+    },
+    {
+      "id": "bd69b9ed-453a-3c56-88a5-7a34a5e29e8d",
+      "title": "第6课 日用器具",
+      "path": "设计空间（设计·应用） / 第6课 日用器具"
+    },
+    {
+      "id": "6b071c52-4ea5-3a96-b99e-ad15605ccbfd",
+      "title": "第7课 霓裳之舞",
+      "path": "设计空间（设计·应用） / 第7课 霓裳之舞"
+    },
+    {
+      "id": "67956977-a9e9-3964-b2cf-963bb9fd927a",
+      "title": "第8课 最亲近的家具",
+      "path": "设计空间（设计·应用） / 第8课 最亲近的家具"
+    },
+    {
+      "id": "ca091186-1969-3e3c-8f65-5f433cf14d1d",
+      "title": "第9课 力量与生命——外国雕塑艺术",
+      "path": "世界之旅（欣赏·评述） / 第9课 力量与生命——外国雕塑艺术"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/127fae07-62c0-c2df-75e1-fe7d82dec99d.json"
+}

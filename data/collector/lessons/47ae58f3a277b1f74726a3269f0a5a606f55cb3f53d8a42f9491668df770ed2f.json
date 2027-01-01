@@ -1,0 +1,955 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "83ac07c6-300b-4801-835d-9118cb9cbc43",
+      "title": "绪言化学使世界变得更加绚丽多彩",
+      "unit": "绪言　化学使世界变得更加绚丽多彩",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/83ac07c6-300b-4801-835d-9118cb9cbc43.json",
+      "publishedAt": "2026-01-21T23:37:55.719+0800",
+      "chapterIds": [
+        "520b03b8-3c03-321b-a939-7ad03b2970d6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f5c741db-0b0f-463d-b52c-e8c5b946675a",
+      "title": "物质的变化和性质",
+      "unit": "第一单元　走进化学世界 / 课题1　物质的变化和性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f5c741db-0b0f-463d-b52c-e8c5b946675a.json",
+      "publishedAt": "2026-01-21T23:38:05.435+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "b7dfad49-d9d8-3a40-bc4e-d1b6670cae92"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "427dae04-7f16-417c-9582-cee52f2a511f",
+      "title": "化学是一门以实验为基础的科学",
+      "unit": "第一单元　走进化学世界 / 课题2　化学是一门以实验为基础的科学",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/427dae04-7f16-417c-9582-cee52f2a511f.json",
+      "publishedAt": "2026-01-21T23:37:55.726+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "3bd45f68-9e50-30a3-965f-448a209942b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4197cfeb-35e4-4617-b4e3-1dbf553a3293",
+      "title": "走进化学实验室",
+      "unit": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 实验室规则和常用化学实验仪器",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4197cfeb-35e4-4617-b4e3-1dbf553a3293.json",
+      "publishedAt": "2026-01-21T23:37:55.717+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "816154a1-11e8-308d-a73c-af913e7bbee7",
+        "c2aac1e8-d89b-3e93-9183-93d3c076a916"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b3b28e9c-b7c7-0687-d65f-f26626d7341c",
+      "title": "化学药品的取用",
+      "unit": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 化学药品的取用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b3b28e9c-b7c7-0687-d65f-f26626d7341c.json",
+      "publishedAt": "2026-01-21T22:22:03.357+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "816154a1-11e8-308d-a73c-af913e7bbee7",
+        "e7634a87-02f6-3bcd-85f4-3a7708667e9f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 31,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b65cff13-08ff-265b-2ba2-4d662673286f",
+      "title": "化学药品的取用",
+      "unit": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 化学药品的取用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b65cff13-08ff-265b-2ba2-4d662673286f.json",
+      "publishedAt": "2026-01-21T22:21:58.822+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "816154a1-11e8-308d-a73c-af913e7bbee7",
+        "e7634a87-02f6-3bcd-85f4-3a7708667e9f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 32,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "699f8180-f9c4-5eed-40e2-821fca639607",
+      "title": "物质的加热",
+      "unit": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 物质的加热",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/699f8180-f9c4-5eed-40e2-821fca639607.json",
+      "publishedAt": "2026-01-21T22:22:34.785+0800",
+      "chapterIds": [
+        "34dc51d2-6c70-3215-b39b-1b49a1f0db10",
+        "816154a1-11e8-308d-a73c-af913e7bbee7",
+        "960b4ff9-8442-3737-b02d-17896e4fa58b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2de26412-dfdf-42f0-9e06-49c0f4cfae06",
+      "title": "空气",
+      "unit": "第二单元　我们周围的空气 / 课题1　空气",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2de26412-dfdf-42f0-9e06-49c0f4cfae06.json",
+      "publishedAt": "2026-01-21T23:37:55.614+0800",
+      "chapterIds": [
+        "4991247a-e9b0-3402-b1cc-c1bc0df37d5a",
+        "8e4d5309-7154-3224-b8d7-f65f583a4572"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cb61a856-867b-416f-9206-7d9f61338c68",
+      "title": "氧气",
+      "unit": "第二单元　我们周围的空气 / 课题2　氧气",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cb61a856-867b-416f-9206-7d9f61338c68.json",
+      "publishedAt": "2026-01-21T23:38:04.895+0800",
+      "chapterIds": [
+        "4991247a-e9b0-3402-b1cc-c1bc0df37d5a",
+        "11490146-409e-33a5-a588-2a8d67f16eca"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e1c1ead8-b696-4df9-b16d-291564e2d750",
+      "title": "制取氧气",
+      "unit": "第二单元　我们周围的空气 / 课题3　制取氧气",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e1c1ead8-b696-4df9-b16d-291564e2d750.json",
+      "publishedAt": "2026-01-21T23:37:55.718+0800",
+      "chapterIds": [
+        "4991247a-e9b0-3402-b1cc-c1bc0df37d5a",
+        "2274ae25-afd5-32da-b54b-bc14cabab1e6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e496-7c42-b37d-017c-46849edd01b8",
+      "title": "实验活动1　氧气的实验室制取与性质",
+      "unit": "第二单元　我们周围的空气 / 实验活动1　氧气的实验室制取与性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e496-7c42-b37d-017c-46849edd01b8.json",
+      "publishedAt": "2026-01-21T22:23:42.508+0800",
+      "chapterIds": [
+        "4991247a-e9b0-3402-b1cc-c1bc0df37d5a",
+        "64ae253b-ffb2-35fe-9f3a-0688dc496559"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 33,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "11d3095d-ff91-46c5-b2f1-f316e1c029f3",
+      "title": "我们周围的空气复习",
+      "unit": "第二单元　我们周围的空气 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/11d3095d-ff91-46c5-b2f1-f316e1c029f3.json",
+      "publishedAt": "2026-01-21T23:37:55.741+0800",
+      "chapterIds": [
+        "4991247a-e9b0-3402-b1cc-c1bc0df37d5a",
+        "df710a4e-06c7-334a-8e69-f174ec32f223"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5f5ceb25-009a-40f7-8d45-76bd96ac1bab",
+      "title": "分子和原子",
+      "unit": "第三单元　物质构成的奥秘 / 课题1　分子和原子",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5f5ceb25-009a-40f7-8d45-76bd96ac1bab.json",
+      "publishedAt": "2026-01-21T23:37:55.760+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "ffeb5e61-822e-3b02-aede-b4c1cf583981"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c0b2ed6b-5ef0-4b68-8c11-9f81b290151f",
+      "title": "原子的结构",
+      "unit": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 原子的构成",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c0b2ed6b-5ef0-4b68-8c11-9f81b290151f.json",
+      "publishedAt": "2026-01-21T23:37:55.851+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "2c1dac51-ba9d-3c57-8e70-384ab9f3c83b",
+        "83637ba3-2aa2-31bc-b0b3-f51c91fc848e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2e43b422-ba8f-64dd-b582-b54242b9ff80",
+      "title": "原子核外电子的排布",
+      "unit": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 原子核外电子的排布",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2e43b422-ba8f-64dd-b582-b54242b9ff80.json",
+      "publishedAt": "2026-01-21T22:22:19.982+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "2c1dac51-ba9d-3c57-8e70-384ab9f3c83b",
+        "0c76c7ab-3534-3da2-9d71-76ebd71a27fd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "62d4e4df-ebf5-3ece-d7a0-e59739120934",
+      "title": "相对原子质量",
+      "unit": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 相对原子质量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/62d4e4df-ebf5-3ece-d7a0-e59739120934.json",
+      "publishedAt": "2026-01-21T22:22:38.738+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "2c1dac51-ba9d-3c57-8e70-384ab9f3c83b",
+        "b6417b9d-a255-3c95-8e57-dc14e3562ba5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f3f4bdbf-b991-4077-b3ee-77a285b0909c",
+      "title": "元素",
+      "unit": "第三单元　物质构成的奥秘 / 课题3　元素",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f3f4bdbf-b991-4077-b3ee-77a285b0909c.json",
+      "publishedAt": "2026-01-21T23:37:55.792+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "98dc2143-282d-3117-a973-5db46f11b757"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "23c5c631-9d7e-4e9f-8fb2-f44df9f016be",
+      "title": "物质构成的奥秘 复习",
+      "unit": "第三单元　物质构成的奥秘 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/23c5c631-9d7e-4e9f-8fb2-f44df9f016be.json",
+      "publishedAt": "2026-01-21T23:37:55.780+0800",
+      "chapterIds": [
+        "c98f0ff0-63cb-363c-854a-381246d59444",
+        "99c18e71-5ac3-34ae-ae4b-0db5e8df0e39"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8af01df5-6332-4010-bcb5-0cebbe388e93",
+      "title": "爱护水资源",
+      "unit": "第四单元　自然界的水 / 课题1　爱护水资源",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/8af01df5-6332-4010-bcb5-0cebbe388e93.json",
+      "publishedAt": "2026-01-21T23:37:43.031+0800",
+      "chapterIds": [
+        "dd65467d-7803-3890-ad39-99da86a917a7",
+        "339817e9-fb97-3db1-b842-379d00eb02a1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e0d2a293-993d-4fcd-a840-094710c4468b",
+      "title": "水的净化",
+      "unit": "第四单元　自然界的水 / 课题2　水的净化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e0d2a293-993d-4fcd-a840-094710c4468b.json",
+      "publishedAt": "2026-01-21T23:37:43.054+0800",
+      "chapterIds": [
+        "dd65467d-7803-3890-ad39-99da86a917a7",
+        "1338faf9-5712-31e9-85ff-9e542aa21bde"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "de4b1582-957d-4221-a00d-2fe166128467",
+      "title": "水的组成",
+      "unit": "第四单元　自然界的水 / 课题3　水的组成",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/de4b1582-957d-4221-a00d-2fe166128467.json",
+      "publishedAt": "2026-01-21T23:37:43.054+0800",
+      "chapterIds": [
+        "dd65467d-7803-3890-ad39-99da86a917a7",
+        "312805ae-0760-3dfa-b24d-60968c959164"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "24c52666-612a-46f8-8087-66f9ee5de9b0",
+      "title": "化学式与化合价",
+      "unit": "第四单元　自然界的水 / 课题4　化学式与化合价",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/24c52666-612a-46f8-8087-66f9ee5de9b0.json",
+      "publishedAt": "2026-01-21T23:37:43.032+0800",
+      "chapterIds": [
+        "dd65467d-7803-3890-ad39-99da86a917a7",
+        "3d517837-2269-335a-a039-22705d99300b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bba48012-53a7-4f9c-a0f9-67f559937471",
+      "title": "自然界的水复习",
+      "unit": "第四单元　自然界的水 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/bba48012-53a7-4f9c-a0f9-67f559937471.json",
+      "publishedAt": "2026-01-21T23:37:43.031+0800",
+      "chapterIds": [
+        "dd65467d-7803-3890-ad39-99da86a917a7",
+        "abbde181-54e0-3dcc-94db-38ac4e1d5511"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c3fe25ee-ab89-4c50-b691-f64a9d7637f7",
+      "title": "质量守恒定律",
+      "unit": "第五单元　化学方程式 / 课题1　质量守恒定律",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/c3fe25ee-ab89-4c50-b691-f64a9d7637f7.json",
+      "publishedAt": "2026-01-21T23:37:43.750+0800",
+      "chapterIds": [
+        "ed5ce7d4-ff2c-3616-9aef-751a12064e61",
+        "05fc22c7-2a16-320f-a10f-80f2023fdf33"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0344db75-ec97-4e37-a248-0bba4afe013e",
+      "title": "如何正确书写化学方程式",
+      "unit": "第五单元　化学方程式 / 课题2　如何正确书写化学方程式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/0344db75-ec97-4e37-a248-0bba4afe013e.json",
+      "publishedAt": "2026-01-21T23:37:43.182+0800",
+      "chapterIds": [
+        "ed5ce7d4-ff2c-3616-9aef-751a12064e61",
+        "336cdfce-9427-3565-bb5b-fc2fb12082a4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fa94dc58-1621-449f-b04d-b274f77ab457",
+      "title": "利用化学方程式的简单计算",
+      "unit": "第五单元　化学方程式 / 课题3　利用化学方程式的简单计算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fa94dc58-1621-449f-b04d-b274f77ab457.json",
+      "publishedAt": "2026-01-21T23:37:55.718+0800",
+      "chapterIds": [
+        "ed5ce7d4-ff2c-3616-9aef-751a12064e61",
+        "48f005df-2aac-3445-9037-d219bc07ba5a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "907118d8-4984-4094-bc5e-69dc86e7c7e4",
+      "title": "化学方程式复习",
+      "unit": "第五单元　化学方程式 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/907118d8-4984-4094-bc5e-69dc86e7c7e4.json",
+      "publishedAt": "2026-01-21T23:37:55.745+0800",
+      "chapterIds": [
+        "ed5ce7d4-ff2c-3616-9aef-751a12064e61",
+        "34829e46-8a55-3a71-95d4-d5fff2e25ea6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "72e9bbfd-f457-4c90-bad4-d0414ad56e52",
+      "title": "金刚石、石墨和C60",
+      "unit": "第六单元　碳和碳的氧化物 / 课题1　金刚石、石墨和C60",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/72e9bbfd-f457-4c90-bad4-d0414ad56e52.json",
+      "publishedAt": "2026-01-21T23:37:51.285+0800",
+      "chapterIds": [
+        "cc89214b-3128-3df5-b8ef-022894a12270",
+        "4f42e674-4bcf-3ec1-a117-b16b4cabe218"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 36,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "455fed75-cd5b-4155-bf88-768d2e6a59c1",
+      "title": "二氧化碳制取的研究",
+      "unit": "第六单元　碳和碳的氧化物 / 课题2　二氧化碳制取的研究",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/455fed75-cd5b-4155-bf88-768d2e6a59c1.json",
+      "publishedAt": "2026-01-21T23:37:51.284+0800",
+      "chapterIds": [
+        "cc89214b-3128-3df5-b8ef-022894a12270",
+        "daef5f4f-00be-3111-bcf6-7bc595349717"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "95cf5cd8-8eea-4973-a7a1-687f359aa2d3",
+      "title": "二氧化碳和一氧化碳",
+      "unit": "第六单元　碳和碳的氧化物 / 课题3　二氧化碳和一氧化碳",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/95cf5cd8-8eea-4973-a7a1-687f359aa2d3.json",
+      "publishedAt": "2026-01-21T23:37:51.281+0800",
+      "chapterIds": [
+        "cc89214b-3128-3df5-b8ef-022894a12270",
+        "3fccb36a-d84d-3640-9af1-7ce2376ccebd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4b4-7c6b-e7fc-017c-7022263209e8",
+      "title": "实验活动2　二氧化碳的实验室制取与性质",
+      "unit": "第六单元　碳和碳的氧化物 / 实验活动2　二氧化碳的实验室制取与性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4b4-7c6b-e7fc-017c-7022263209e8.json",
+      "publishedAt": "2026-01-21T22:20:51.604+0800",
+      "chapterIds": [
+        "cc89214b-3128-3df5-b8ef-022894a12270",
+        "198d79a1-d3c2-3252-b627-d398334a0dd5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 34,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "219f1291-d128-4472-bf2c-1543606d2c73",
+      "title": "碳和碳的氧化物复习",
+      "unit": "第六单元　碳和碳的氧化物 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/219f1291-d128-4472-bf2c-1543606d2c73.json",
+      "publishedAt": "2026-01-21T23:37:51.287+0800",
+      "chapterIds": [
+        "cc89214b-3128-3df5-b8ef-022894a12270",
+        "6d2ce764-3c22-3fa9-9005-f4a950330a03"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 40,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "66e3316a-7325-4728-80c2-0c7b3f2958b4",
+      "title": "燃烧和灭火",
+      "unit": "第七单元　燃料及其利用 / 课题1　燃烧和灭火",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/66e3316a-7325-4728-80c2-0c7b3f2958b4.json",
+      "publishedAt": "2026-01-21T23:37:48.222+0800",
+      "chapterIds": [
+        "d76b1c27-525d-381d-a00f-70700b190106",
+        "153303ba-487e-32e1-ace3-6d439a0ba4d4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b58b407a-2dce-483f-83c0-410894e508f6",
+      "title": "燃料的合理利用与开发",
+      "unit": "第七单元　燃料及其利用 / 课题2　燃料的合理利用与开发",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b58b407a-2dce-483f-83c0-410894e508f6.json",
+      "publishedAt": "2026-01-21T23:37:48.219+0800",
+      "chapterIds": [
+        "d76b1c27-525d-381d-a00f-70700b190106",
+        "38960873-cd89-3245-8378-9a3cd6746d7f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4a4-7c5c-7488-017c-5fc3acc108aa",
+      "title": "实验活动3　燃烧的条件",
+      "unit": "第七单元　燃料及其利用 / 实验活动3　燃烧的条件",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4a4-7c5c-7488-017c-5fc3acc108aa.json",
+      "publishedAt": "2026-01-21T22:23:42.518+0800",
+      "chapterIds": [
+        "d76b1c27-525d-381d-a00f-70700b190106",
+        "c01daa4c-8995-3a24-86d8-ac45fa4378db"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 44,
+      "lessonOrder": 35,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b49b6c43-799a-4949-9dfc-6c8845f323e8",
+      "title": "燃料及其利用复习",
+      "unit": "第七单元　燃料及其利用 / 单元复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b49b6c43-799a-4949-9dfc-6c8845f323e8.json",
+      "publishedAt": "2026-01-21T23:37:55.756+0800",
+      "chapterIds": [
+        "d76b1c27-525d-381d-a00f-70700b190106",
+        "145506c6-236b-3a15-a966-862a095deb22"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 45,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "520b03b8-3c03-321b-a939-7ad03b2970d6",
+      "title": "绪言　化学使世界变得更加绚丽多彩",
+      "path": "绪言　化学使世界变得更加绚丽多彩"
+    },
+    {
+      "id": "b7dfad49-d9d8-3a40-bc4e-d1b6670cae92",
+      "title": "课题1　物质的变化和性质",
+      "path": "第一单元　走进化学世界 / 课题1　物质的变化和性质"
+    },
+    {
+      "id": "3bd45f68-9e50-30a3-965f-448a209942b6",
+      "title": "课题2　化学是一门以实验为基础的科学",
+      "path": "第一单元　走进化学世界 / 课题2　化学是一门以实验为基础的科学"
+    },
+    {
+      "id": "c2aac1e8-d89b-3e93-9183-93d3c076a916",
+      "title": "实验室规则和常用化学实验仪器",
+      "path": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 实验室规则和常用化学实验仪器"
+    },
+    {
+      "id": "e7634a87-02f6-3bcd-85f4-3a7708667e9f",
+      "title": "化学药品的取用",
+      "path": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 化学药品的取用"
+    },
+    {
+      "id": "960b4ff9-8442-3737-b02d-17896e4fa58b",
+      "title": "物质的加热",
+      "path": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 物质的加热"
+    },
+    {
+      "id": "9b11786b-c2fb-3c86-9bb2-d264cac001d7",
+      "title": "洗涤玻璃仪器",
+      "path": "第一单元　走进化学世界 / 课题3　走进化学实验室 / 洗涤玻璃仪器"
+    },
+    {
+      "id": "0827de2e-aa3f-3046-9b62-d818e6bf7b56",
+      "title": "单元复习",
+      "path": "第一单元　走进化学世界 / 单元复习"
+    },
+    {
+      "id": "8e4d5309-7154-3224-b8d7-f65f583a4572",
+      "title": "课题1　空气",
+      "path": "第二单元　我们周围的空气 / 课题1　空气"
+    },
+    {
+      "id": "11490146-409e-33a5-a588-2a8d67f16eca",
+      "title": "课题2　氧气",
+      "path": "第二单元　我们周围的空气 / 课题2　氧气"
+    },
+    {
+      "id": "2274ae25-afd5-32da-b54b-bc14cabab1e6",
+      "title": "课题3　制取氧气",
+      "path": "第二单元　我们周围的空气 / 课题3　制取氧气"
+    },
+    {
+      "id": "64ae253b-ffb2-35fe-9f3a-0688dc496559",
+      "title": "实验活动1　氧气的实验室制取与性质",
+      "path": "第二单元　我们周围的空气 / 实验活动1　氧气的实验室制取与性质"
+    },
+    {
+      "id": "df710a4e-06c7-334a-8e69-f174ec32f223",
+      "title": "单元复习",
+      "path": "第二单元　我们周围的空气 / 单元复习"
+    },
+    {
+      "id": "ffeb5e61-822e-3b02-aede-b4c1cf583981",
+      "title": "课题1　分子和原子",
+      "path": "第三单元　物质构成的奥秘 / 课题1　分子和原子"
+    },
+    {
+      "id": "83637ba3-2aa2-31bc-b0b3-f51c91fc848e",
+      "title": "原子的构成",
+      "path": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 原子的构成"
+    },
+    {
+      "id": "0c76c7ab-3534-3da2-9d71-76ebd71a27fd",
+      "title": "原子核外电子的排布",
+      "path": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 原子核外电子的排布"
+    },
+    {
+      "id": "b6417b9d-a255-3c95-8e57-dc14e3562ba5",
+      "title": "相对原子质量",
+      "path": "第三单元　物质构成的奥秘 / 课题2　原子的结构 / 相对原子质量"
+    },
+    {
+      "id": "98dc2143-282d-3117-a973-5db46f11b757",
+      "title": "课题3　元素",
+      "path": "第三单元　物质构成的奥秘 / 课题3　元素"
+    },
+    {
+      "id": "99c18e71-5ac3-34ae-ae4b-0db5e8df0e39",
+      "title": "单元复习",
+      "path": "第三单元　物质构成的奥秘 / 单元复习"
+    },
+    {
+      "id": "339817e9-fb97-3db1-b842-379d00eb02a1",
+      "title": "课题1　爱护水资源",
+      "path": "第四单元　自然界的水 / 课题1　爱护水资源"
+    },
+    {
+      "id": "1338faf9-5712-31e9-85ff-9e542aa21bde",
+      "title": "课题2　水的净化",
+      "path": "第四单元　自然界的水 / 课题2　水的净化"
+    },
+    {
+      "id": "312805ae-0760-3dfa-b24d-60968c959164",
+      "title": "课题3　水的组成",
+      "path": "第四单元　自然界的水 / 课题3　水的组成"
+    },
+    {
+      "id": "3d517837-2269-335a-a039-22705d99300b",
+      "title": "课题4　化学式与化合价",
+      "path": "第四单元　自然界的水 / 课题4　化学式与化合价"
+    },
+    {
+      "id": "abbde181-54e0-3dcc-94db-38ac4e1d5511",
+      "title": "单元复习",
+      "path": "第四单元　自然界的水 / 单元复习"
+    },
+    {
+      "id": "05fc22c7-2a16-320f-a10f-80f2023fdf33",
+      "title": "课题1　质量守恒定律",
+      "path": "第五单元　化学方程式 / 课题1　质量守恒定律"
+    },
+    {
+      "id": "336cdfce-9427-3565-bb5b-fc2fb12082a4",
+      "title": "课题2　如何正确书写化学方程式",
+      "path": "第五单元　化学方程式 / 课题2　如何正确书写化学方程式"
+    },
+    {
+      "id": "48f005df-2aac-3445-9037-d219bc07ba5a",
+      "title": "课题3　利用化学方程式的简单计算",
+      "path": "第五单元　化学方程式 / 课题3　利用化学方程式的简单计算"
+    },
+    {
+      "id": "34829e46-8a55-3a71-95d4-d5fff2e25ea6",
+      "title": "单元复习",
+      "path": "第五单元　化学方程式 / 单元复习"
+    },
+    {
+      "id": "4f42e674-4bcf-3ec1-a117-b16b4cabe218",
+      "title": "课题1　金刚石、石墨和C60",
+      "path": "第六单元　碳和碳的氧化物 / 课题1　金刚石、石墨和C60"
+    },
+    {
+      "id": "daef5f4f-00be-3111-bcf6-7bc595349717",
+      "title": "课题2　二氧化碳制取的研究",
+      "path": "第六单元　碳和碳的氧化物 / 课题2　二氧化碳制取的研究"
+    },
+    {
+      "id": "3fccb36a-d84d-3640-9af1-7ce2376ccebd",
+      "title": "课题3　二氧化碳和一氧化碳",
+      "path": "第六单元　碳和碳的氧化物 / 课题3　二氧化碳和一氧化碳"
+    },
+    {
+      "id": "198d79a1-d3c2-3252-b627-d398334a0dd5",
+      "title": "实验活动2　二氧化碳的实验室制取与性质",
+      "path": "第六单元　碳和碳的氧化物 / 实验活动2　二氧化碳的实验室制取与性质"
+    },
+    {
+      "id": "6d2ce764-3c22-3fa9-9005-f4a950330a03",
+      "title": "单元复习",
+      "path": "第六单元　碳和碳的氧化物 / 单元复习"
+    },
+    {
+      "id": "153303ba-487e-32e1-ace3-6d439a0ba4d4",
+      "title": "课题1　燃烧和灭火",
+      "path": "第七单元　燃料及其利用 / 课题1　燃烧和灭火"
+    },
+    {
+      "id": "38960873-cd89-3245-8378-9a3cd6746d7f",
+      "title": "课题2　燃料的合理利用与开发",
+      "path": "第七单元　燃料及其利用 / 课题2　燃料的合理利用与开发"
+    },
+    {
+      "id": "c01daa4c-8995-3a24-86d8-ac45fa4378db",
+      "title": "实验活动3　燃烧的条件",
+      "path": "第七单元　燃料及其利用 / 实验活动3　燃烧的条件"
+    },
+    {
+      "id": "145506c6-236b-3a15-a966-862a095deb22",
+      "title": "单元复习",
+      "path": "第七单元　燃料及其利用 / 单元复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1304566d-68d0-43fa-ad50-7be785632038.json"
+}

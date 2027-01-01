@@ -1,0 +1,212 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "e4570945-1da8-71b5-83a4-81bd46e8c03c",
+      "title": "Lesson 1 This is my school.",
+      "unit": "Unit 2 My school / Lesson 1 This is my school.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e4570945-1da8-71b5-83a4-81bd46e8c03c.json",
+      "publishedAt": "2026-06-03T18:28:17.778+0800",
+      "chapterIds": [
+        "ff33788c-aa10-4cbe-be56-9ea52659955b",
+        "c646a839-a6cb-448e-913d-9206dcb36fce"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "efb1e54b-7f33-f6d7-f9e4-dd930931368d",
+      "title": "Lesson 1 Fun with colours",
+      "unit": "Unit 3 Colours and letters / Lesson 1 Fun with colours",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/efb1e54b-7f33-f6d7-f9e4-dd930931368d.json",
+      "publishedAt": "2026-06-03T18:28:17.886+0800",
+      "chapterIds": [
+        "3d956593-992c-4368-9e4f-6ed140d73fd4",
+        "a8f0c609-7e58-4a62-aa4d-d5fc336a5797"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c3121aeb-66cc-df81-4be2-bdd969542afb",
+      "title": "Lesson 1 Let's make a robot!",
+      "unit": "Unit 5 About me / Lesson 1 Let's make a robot!",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c3121aeb-66cc-df81-4be2-bdd969542afb.json",
+      "publishedAt": "2026-11-06T16:01:49.924+0800",
+      "chapterIds": [
+        "d4b011ca-4e96-44f8-95fd-47ae3b9325a9",
+        "cb45d541-4ef2-49bf-88b1-9d2d06477228"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "acf88a0c-932f-d851-cec0-1a3bc9e2db26",
+      "title": "Lesson 4 I love my family.",
+      "unit": "Unit 6 My family / Lesson 4 I love my family.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/acf88a0c-932f-d851-cec0-1a3bc9e2db26.json",
+      "publishedAt": "2026-06-03T18:28:18.001+0800",
+      "chapterIds": [
+        "2dc4a31f-48d7-48ac-86e6-4d9d5da9a677",
+        "b1ef49a9-872e-463c-b65e-382d731a53be"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "adea8292-e4b1-42d5-a71a-03d6cbbeea20",
+      "title": "Lesson 1 Hello！",
+      "path": "Unit 1 Hello! / Lesson 1 Hello！"
+    },
+    {
+      "id": "e65e88cc-77c3-4ed1-9b38-60c8f8700b27",
+      "title": "Lesson 2 How are you?",
+      "path": "Unit 1 Hello! / Lesson 2 How are you?"
+    },
+    {
+      "id": "1ffd4df1-d25c-49f7-9908-a1497a3c3102",
+      "title": "Lesson 3 Good morning!",
+      "path": "Unit 1 Hello! / Lesson 3 Good morning!"
+    },
+    {
+      "id": "85cef01a-78aa-4cab-9af4-3e9a374af65b",
+      "title": "Lesson 4 Nice to meet you.",
+      "path": "Unit 1 Hello! / Lesson 4 Nice to meet you."
+    },
+    {
+      "id": "c646a839-a6cb-448e-913d-9206dcb36fce",
+      "title": "Lesson 1 This is my school.",
+      "path": "Unit 2 My school / Lesson 1 This is my school."
+    },
+    {
+      "id": "60bb7499-99d4-431c-a878-6521e7ba97c8",
+      "title": "Lesson 2 In the classroom",
+      "path": "Unit 2 My school / Lesson 2 In the classroom"
+    },
+    {
+      "id": "caa309be-c526-4c72-b382-89b3623da569",
+      "title": "Lesson 3 In the library",
+      "path": "Unit 2 My school / Lesson 3 In the library"
+    },
+    {
+      "id": "d5354320-332f-48ec-a113-e499d95208fb",
+      "title": "Lesson 4 Fun with letters",
+      "path": "Unit 2 My school / Lesson 4 Fun with letters"
+    },
+    {
+      "id": "a8f0c609-7e58-4a62-aa4d-d5fc336a5797",
+      "title": "Lesson 1 Fun with colours",
+      "path": "Unit 3 Colours and letters / Lesson 1 Fun with colours"
+    },
+    {
+      "id": "2649e215-0d59-4f4b-881b-1cba130ed2fa",
+      "title": "Lesson 2 What colour is it?",
+      "path": "Unit 3 Colours and letters / Lesson 2 What colour is it?"
+    },
+    {
+      "id": "4b398031-6947-492b-a8f3-2a0df88272b2",
+      "title": "Lesson 3 Letters all around",
+      "path": "Unit 3 Colours and letters / Lesson 3 Letters all around"
+    },
+    {
+      "id": "fd34ef19-cee1-48c4-83f1-2f5eb367c644",
+      "title": "Lesson 4 My letter book",
+      "path": "Unit 3 Colours and letters / Lesson 4 My letter book"
+    },
+    {
+      "id": "f7410fb6-9155-464a-80ce-2f2fed8339ca",
+      "title": "Lesson 1 This is my friend.",
+      "path": "Unit 4 My friends / Lesson 1 This is my friend."
+    },
+    {
+      "id": "dd6c9a71-1674-4644-9080-e5ecc6138612",
+      "title": "Lesson 2 Friends share.",
+      "path": "Unit 4 My friends / Lesson 2 Friends share."
+    },
+    {
+      "id": "8db35791-d9a3-4ef4-ac35-67db6463ac9a",
+      "title": "Lesson 3 Story: Don't worry.",
+      "path": "Unit 4 My friends / Lesson 3 Story: Don't worry."
+    },
+    {
+      "id": "24d39331-2f3b-43c6-93b7-104ebf3097d9",
+      "title": "Lesson 4 We are friends.",
+      "path": "Unit 4 My friends / Lesson 4 We are friends."
+    },
+    {
+      "id": "cb45d541-4ef2-49bf-88b1-9d2d06477228",
+      "title": "Lesson 1 Let's make a robot!",
+      "path": "Unit 5 About me / Lesson 1 Let's make a robot!"
+    },
+    {
+      "id": "67941ae8-1a42-488d-87c9-966c1b196af7",
+      "title": "Lesson 2 Look at my face.",
+      "path": "Unit 5 About me / Lesson 2 Look at my face."
+    },
+    {
+      "id": "00ac3ee1-154b-4bb6-a4b7-2858d1d6d40d",
+      "title": "Lesson 3 Story: It's OK to be different.",
+      "path": "Unit 5 About me / Lesson 3 Story: It's OK to be different."
+    },
+    {
+      "id": "482623d0-61a8-4c12-bf23-6cd3526d949c",
+      "title": "Lesson 4 This is me.",
+      "path": "Unit 5 About me / Lesson 4 This is me."
+    },
+    {
+      "id": "2e3c6ffa-8b6b-4309-84d8-f737fffa5bd2",
+      "title": "Lesson 1 Li Ming's family",
+      "path": "Unit 6 My family / Lesson 1 Li Ming's family"
+    },
+    {
+      "id": "b6952f20-df95-4c6f-b2e6-e2ef0f9cfa08",
+      "title": "Lesson 2 Jenny's family",
+      "path": "Unit 6 My family / Lesson 2 Jenny's family"
+    },
+    {
+      "id": "532ccece-4178-4b25-a3ea-b2d9bfc2b89b",
+      "title": "Lesson 3 Story: A happy family",
+      "path": "Unit 6 My family / Lesson 3 Story: A happy family"
+    },
+    {
+      "id": "b1ef49a9-872e-463c-b65e-382d731a53be",
+      "title": "Lesson 4 I love my family.",
+      "path": "Unit 6 My family / Lesson 4 I love my family."
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d4811465-500d-4a4b-9622-781232bc90ff.json"
+}

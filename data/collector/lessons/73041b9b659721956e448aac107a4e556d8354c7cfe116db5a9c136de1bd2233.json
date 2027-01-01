@@ -1,0 +1,307 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "db80c185-2b6f-8a7f-1eb4-89700951a963",
+      "title": "综合与实践",
+      "unit": "一 生活中的负数 / 记录天气 / 综合与实践",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/db80c185-2b6f-8a7f-1eb4-89700951a963.json",
+      "publishedAt": "2026-01-21T22:21:19.122+0800",
+      "chapterIds": [
+        "eff11e20-590a-3f26-b942-33828b304331",
+        "69aad69d-6c5d-3b6f-8701-4bdbb7ea9eff",
+        "31262518-5fa2-31b4-97a0-ba094ea1ece0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9c3e875d-99dd-e667-20ce-9f905f5951c0",
+      "title": "圆锥和圆锥的体积公式",
+      "unit": "四 圆柱和圆锥 / 圆锥 / 圆锥和圆锥的体积公式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9c3e875d-99dd-e667-20ce-9f905f5951c0.json",
+      "publishedAt": "2026-01-21T22:21:43.266+0800",
+      "chapterIds": [
+        "7b15bea6-1807-3387-8bb1-8f819d865310",
+        "5d5f6dd9-e71d-300c-87c9-fd74f8cd63db",
+        "34fdbc22-4638-329a-8323-fb42deaa1a54"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b26210d7-edc7-d0d1-ad28-0d6146440f4c",
+      "title": "身份证号码",
+      "unit": "五 探索乐园 / 身份证号码",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b26210d7-edc7-d0d1-ad28-0d6146440f4c.json",
+      "publishedAt": "2026-01-21T22:21:08.918+0800",
+      "chapterIds": [
+        "56355b80-bfa7-3ca6-878a-e2f935f9c613",
+        "d38b82c8-9d88-3cd1-9dcc-0ef6f99c680a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e53b16c7-409a-7180-540e-0c0083eadea4",
+      "title": "数的认识",
+      "unit": "六 回顾与整理 / （一）数与代数 / 数的认识",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e53b16c7-409a-7180-540e-0c0083eadea4.json",
+      "publishedAt": "2026-01-21T22:21:31.855+0800",
+      "chapterIds": [
+        "c7e55b5c-2c6c-37d4-9997-3d77b0d9ab9a",
+        "605e39ab-b431-346e-be67-9e12bb8d69b1",
+        "3f92f2b9-33d3-31d2-8cec-734e9a626f3d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "89c996ff-e76e-15fa-d41c-960534923127",
+      "title": "节约水资源",
+      "unit": "六 回顾与整理 / （四）综合与实践 / 节约水资源",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/89c996ff-e76e-15fa-d41c-960534923127.json",
+      "publishedAt": "2026-01-21T22:21:33.528+0800",
+      "chapterIds": [
+        "c7e55b5c-2c6c-37d4-9997-3d77b0d9ab9a",
+        "cda6a81a-a9cd-31c2-b9b5-3935ee0d2942",
+        "21d625dd-7696-37d5-a9e8-e78edf4cbe36"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 52,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "17545532-8847-3eff-b84d-5b558b0916a4",
+      "title": "天气预报中的负数",
+      "path": "一 生活中的负数 / 天气预报中的负数"
+    },
+    {
+      "id": "cb30e27a-23e1-3617-9445-480eec11171c",
+      "title": "认识负数和整数",
+      "path": "一 生活中的负数 / 认识负数和整数"
+    },
+    {
+      "id": "15f5c591-abfb-31c2-b2fb-7f5df95588ea",
+      "title": "用正、负数表示意义相反的量",
+      "path": "一 生活中的负数 / 用正、负数表示意义相反的量"
+    },
+    {
+      "id": "94d36e43-8198-3d89-8d10-dd5c0953e440",
+      "title": "用正、负数表示事物",
+      "path": "一 生活中的负数 / 用正、负数表示事物"
+    },
+    {
+      "id": "bbe77618-3d25-30d1-b53f-0481a0df3934",
+      "title": "用正、负数表示事物的变化",
+      "path": "一 生活中的负数 / 用正、负数表示事物的变化"
+    },
+    {
+      "id": "31262518-5fa2-31b4-97a0-ba094ea1ece0",
+      "title": "综合与实践",
+      "path": "一 生活中的负数 / 记录天气 / 综合与实践"
+    },
+    {
+      "id": "67efbd81-86e2-3bf2-ac64-d9b40d5a9d08",
+      "title": "认识数对",
+      "path": "二 位置 / 认识数对"
+    },
+    {
+      "id": "a4810b68-eb26-36b2-81c4-51410e6dabbb",
+      "title": "在方格纸上用数对表示位置",
+      "path": "二 位置 / 在方格纸上用数对表示位置"
+    },
+    {
+      "id": "3d61ba33-ff50-379d-9f74-7d64b75e67cd",
+      "title": "成正比例的量",
+      "path": "三 正比例  反比例 / 成正比例的量"
+    },
+    {
+      "id": "4979eb3e-1f6c-3841-9e92-6e2358fabf60",
+      "title": "画图表示成正比例的量",
+      "path": "三 正比例  反比例 / 画图表示成正比例的量"
+    },
+    {
+      "id": "98200a4a-9e38-3775-8410-cc2fedcf6eca",
+      "title": "成反比例的量",
+      "path": "三 正比例  反比例 / 成反比例的量"
+    },
+    {
+      "id": "235b7a62-846f-3ae6-8d31-44020f7fafac",
+      "title": "复习与练习",
+      "path": "三 正比例  反比例 / 整理与复习 / 复习与练习"
+    },
+    {
+      "id": "bd4b2c0e-546d-3e17-b02e-77802e9fb27b",
+      "title": "圆柱和圆柱的侧面积",
+      "path": "四 圆柱和圆锥 / 圆柱的表面积 / 圆柱和圆柱的侧面积"
+    },
+    {
+      "id": "bec62215-c7a7-3aba-8e49-5ba24776cf28",
+      "title": "圆柱的表面积",
+      "path": "四 圆柱和圆锥 / 圆柱的表面积 / 圆柱的表面积"
+    },
+    {
+      "id": "5b04dcd6-dd32-389c-ad4b-a7af6075a20a",
+      "title": "探索圆柱的体积公式",
+      "path": "四 圆柱和圆锥 / 圆柱的体积 / 探索圆柱的体积公式"
+    },
+    {
+      "id": "1ebc9d1d-52c4-3286-84d4-11d6d1b65d8b",
+      "title": "测量并计算圆柱的体积",
+      "path": "四 圆柱和圆锥 / 圆柱的体积 / 测量并计算圆柱的体积"
+    },
+    {
+      "id": "a688319d-1b1c-32d6-b0b8-499dd9ebe23e",
+      "title": "计算容积",
+      "path": "四 圆柱和圆锥 / 容积 / 计算容积"
+    },
+    {
+      "id": "d2e66b4e-544d-3c58-8826-ada3098fbb21",
+      "title": "实际测量",
+      "path": "四 圆柱和圆锥 / 容积 / 实际测量"
+    },
+    {
+      "id": "34fdbc22-4638-329a-8323-fb42deaa1a54",
+      "title": "圆锥和圆锥的体积公式",
+      "path": "四 圆柱和圆锥 / 圆锥 / 圆锥和圆锥的体积公式"
+    },
+    {
+      "id": "f563c9ed-e012-3f84-8f84-e3ce4d987bf6",
+      "title": "简单实际问题",
+      "path": "四 圆柱和圆锥 / 圆锥 / 简单实际问题"
+    },
+    {
+      "id": "8a418a8c-19a8-3cb6-984b-a55d7fc52383",
+      "title": "整理与复习",
+      "path": "四 圆柱和圆锥 / 整理与复习"
+    },
+    {
+      "id": "ffafd40d-c564-3633-948e-09f6629133d6",
+      "title": "综合与实践",
+      "path": "四 圆柱和圆锥 / 木材加工问题 / 综合与实践"
+    },
+    {
+      "id": "d38b82c8-9d88-3cd1-9dcc-0ef6f99c680a",
+      "title": "身份证号码",
+      "path": "五 探索乐园 / 身份证号码"
+    },
+    {
+      "id": "3581bb19-4940-3956-8b15-3a1c00e789ff",
+      "title": "数字密码锁",
+      "path": "五 探索乐园 / 数字密码锁"
+    },
+    {
+      "id": "3f92f2b9-33d3-31d2-8cec-734e9a626f3d",
+      "title": "数的认识",
+      "path": "六 回顾与整理 / （一）数与代数 / 数的认识"
+    },
+    {
+      "id": "b7dbb15f-5bb9-37fd-9c21-041e5fea87be",
+      "title": "数的运算",
+      "path": "六 回顾与整理 / （一）数与代数 / 数的运算"
+    },
+    {
+      "id": "4a75d5ac-008e-318d-b603-f3118051e545",
+      "title": "式与方程",
+      "path": "六 回顾与整理 / （一）数与代数 / 式与方程"
+    },
+    {
+      "id": "bcc1be1e-421e-3f98-b032-fad564add912",
+      "title": "正比例 反比例",
+      "path": "六 回顾与整理 / （一）数与代数 / 正比例 反比例"
+    },
+    {
+      "id": "4b91f793-cee3-38c9-a33d-e5c8a19c3154",
+      "title": "探索规律",
+      "path": "六 回顾与整理 / （一）数与代数 / 探索规律"
+    },
+    {
+      "id": "68c2a41c-7fc4-35e0-b764-b67e03b75aef",
+      "title": "图形的认识",
+      "path": "六 回顾与整理 / （二）图形与几何 / 图形的认识"
+    },
+    {
+      "id": "c6cc36df-e855-3c52-b5a9-89b41f51160b",
+      "title": "测量",
+      "path": "六 回顾与整理 / （二）图形与几何 / 测量"
+    },
+    {
+      "id": "827d9206-0603-3253-bb23-29d2100c1136",
+      "title": "图形的运动",
+      "path": "六 回顾与整理 / （二）图形与几何 / 图形的运动"
+    },
+    {
+      "id": "397180d3-8eec-3793-875d-54e4baf84fc1",
+      "title": "图形与位置",
+      "path": "六 回顾与整理 / （二）图形与几何 / 图形与位置"
+    },
+    {
+      "id": "acc66ec9-3523-3c32-a04b-431366f06d73",
+      "title": "简单的数据统计过程",
+      "path": "六 回顾与整理 / （三）统计与概率 / 简单的数据统计过程"
+    },
+    {
+      "id": "28367dfb-3635-3904-a41d-085b0fc9fa8b",
+      "title": "可能性",
+      "path": "六 回顾与整理 / （三）统计与概率 / 可能性"
+    },
+    {
+      "id": "21d625dd-7696-37d5-a9e8-e78edf4cbe36",
+      "title": "节约水资源",
+      "path": "六 回顾与整理 / （四）综合与实践 / 节约水资源"
+    },
+    {
+      "id": "ce46133c-2162-3da3-8ca2-f84493459b62",
+      "title": "开发绿色资源",
+      "path": "六 回顾与整理 / （四）综合与实践 / 开发绿色资源"
+    },
+    {
+      "id": "782801a6-6773-3ead-a6bb-b4e82b3ffa2c",
+      "title": "生活小区",
+      "path": "六 回顾与整理 / （四）综合与实践 / 生活小区"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e50e0aca-7e7a-9e0b-54d7-35ac0239c185.json"
+}

@@ -1,0 +1,120 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a9c3c7db-b56e-09b8-ed7d-890de18e2d5a",
+      "title": "3  识别植物",
+      "unit": "第三单元  认识身边的植物 / 3  识别植物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a9c3c7db-b56e-09b8-ed7d-890de18e2d5a.json",
+      "publishedAt": "2026-06-03T18:28:38.514+0800",
+      "chapterIds": [
+        "c189ca7f-916f-4abd-9178-c13daf97551d",
+        "da4921f4-8e93-402e-9d5d-7b38c3874f03"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3074ea96-30d0-3e51-0c16-bf51a3adf0d9",
+      "title": "1  磁铁能吸什么",
+      "unit": "第四单元  神奇的磁铁 / 1  磁铁能吸什么",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3074ea96-30d0-3e51-0c16-bf51a3adf0d9.json",
+      "publishedAt": "2026-06-03T18:28:38.623+0800",
+      "chapterIds": [
+        "efaadc84-c94d-4f45-b94b-9717a32fb0a0",
+        "9ffb5c51-c08f-4e75-8079-e708d890510c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "967d2cf2-4ca1-4fea-912a-85a592f9666e",
+      "title": "体验单元   冷热与温度",
+      "path": "体验单元   冷热与温度"
+    },
+    {
+      "id": "a2b2ee90-173b-4986-95ab-ff0268fbd5d7",
+      "title": "1  做一个小水车",
+      "path": "第一单元  水 / 1  做一个小水车"
+    },
+    {
+      "id": "1d50ac37-6243-41bd-ba7d-f82024a8e9dd",
+      "title": "2  运水比赛",
+      "path": "第一单元  水 / 2  运水比赛"
+    },
+    {
+      "id": "2d21bca5-227e-4594-aa4e-943fc68f6a2a",
+      "title": "3  水的特征",
+      "path": "第一单元  水 / 3  水的特征"
+    },
+    {
+      "id": "db92cdbf-5597-4725-8a45-51865fbe1161",
+      "title": "1  空瓶不空",
+      "path": "第二单元 空气 / 1  空瓶不空"
+    },
+    {
+      "id": "c9379f4e-2ee5-4c69-8ccf-a71f2d131f3a",
+      "title": "2  找空气",
+      "path": "第二单元 空气 / 2  找空气"
+    },
+    {
+      "id": "b6aa9c36-594f-42b0-b1c9-ff9cd80eea8e",
+      "title": "3  空气的特征",
+      "path": "第二单元 空气 / 3  空气的特征"
+    },
+    {
+      "id": "b7060bea-cbe1-4158-ab13-b78b4820f46e",
+      "title": "1  认识小麦",
+      "path": "第三单元  认识身边的植物 / 1  认识小麦"
+    },
+    {
+      "id": "aa8f56de-120e-4d8c-90d7-4ba098e07dd3",
+      "title": "2  常见植物的特征",
+      "path": "第三单元  认识身边的植物 / 2  常见植物的特征"
+    },
+    {
+      "id": "da4921f4-8e93-402e-9d5d-7b38c3874f03",
+      "title": "3  识别植物",
+      "path": "第三单元  认识身边的植物 / 3  识别植物"
+    },
+    {
+      "id": "9ffb5c51-c08f-4e75-8079-e708d890510c",
+      "title": "1  磁铁能吸什么",
+      "path": "第四单元  神奇的磁铁 / 1  磁铁能吸什么"
+    },
+    {
+      "id": "3870aba9-de55-43ea-80d7-f6f5ba34aa23",
+      "title": "2  隔空吸铁",
+      "path": "第四单元  神奇的磁铁 / 2  隔空吸铁"
+    },
+    {
+      "id": "81514c36-e6e1-4842-b49a-e15224fe9923",
+      "title": "3  磁铁游戏",
+      "path": "第四单元  神奇的磁铁 / 3  磁铁游戏"
+    },
+    {
+      "id": "edb127bc-5a85-4c1c-a69f-e5a3be3a03a5",
+      "title": "反思单元  从肉眼到“天眼”",
+      "path": "反思单元  从肉眼到“天眼”"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e712f7a3-5cb4-4d3f-9d23-ffa4e4a85896.json"
+}

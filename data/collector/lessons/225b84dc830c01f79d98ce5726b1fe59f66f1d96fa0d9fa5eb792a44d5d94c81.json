@@ -1,0 +1,828 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "266fae31-ae00-7df7-df30-e5e357efc301",
+      "title": "1.1 具有相反意义的量",
+      "unit": "第1章 有理数 / 1.1 具有相反意义的量",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/266fae31-ae00-7df7-df30-e5e357efc301.json",
+      "publishedAt": "2026-01-21T23:38:13.807+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "1925443a-dc17-32d4-a7ae-d973b4a1b6e3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "105ba163-9359-b8a6-b50e-f132fb520f87",
+      "title": "1.2.1数轴",
+      "unit": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.1数轴",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/105ba163-9359-b8a6-b50e-f132fb520f87.json",
+      "publishedAt": "2026-01-21T23:43:33.225+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "6add8dcd-c1f4-3da9-a7cd-2c2301e73a01",
+        "3f91eea9-dcdb-3f68-86de-cb8333e3d229"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6e84aae3-5093-c5bb-6e59-cdf2dd1abdd8",
+      "title": "1.2.2相反数",
+      "unit": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.2相反数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/6e84aae3-5093-c5bb-6e59-cdf2dd1abdd8.json",
+      "publishedAt": "2026-01-21T23:42:26.675+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "6add8dcd-c1f4-3da9-a7cd-2c2301e73a01",
+        "d082d16d-b132-3c10-8a24-e37e34d3f2a6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d212131f-1a8e-230b-5e73-b74fab996188",
+      "title": "1.2.3绝对值",
+      "unit": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.3绝对值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/d212131f-1a8e-230b-5e73-b74fab996188.json",
+      "publishedAt": "2026-01-21T23:41:35.433+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "6add8dcd-c1f4-3da9-a7cd-2c2301e73a01",
+        "f7f053d5-c886-3ed1-9f8b-9bbc362f4d82"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "663f0c74-586d-48c4-dbf8-08d48e55b084",
+      "title": "1.3 有理数大小的比较",
+      "unit": "第1章 有理数 / 1.3 有理数大小的比较",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/663f0c74-586d-48c4-dbf8-08d48e55b084.json",
+      "publishedAt": "2026-01-21T23:38:13.806+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "122a810a-1478-39fd-9b2e-39ecd96f7bcd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ded72ea1-0290-2779-9ad3-36e5f144c749",
+      "title": "1.4.1有理数的加法",
+      "unit": "第1章 有理数 / 1.4 有理数的加法和减法 / 1.4.1有理数的加法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ded72ea1-0290-2779-9ad3-36e5f144c749.json",
+      "publishedAt": "2026-01-21T23:38:11.092+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "b27c8c03-eacc-3b6c-ae92-eb674970b785",
+        "c59e7eae-6d3e-3a50-af6e-ddc812e06335"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 8,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ac4d5aab-83c9-c88f-0ffe-f73ccafcdf86",
+      "title": "1.4.2有理数的减法",
+      "unit": "第1章 有理数 / 1.4 有理数的加法和减法 / 1.4.2有理数的减法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/ac4d5aab-83c9-c88f-0ffe-f73ccafcdf86.json",
+      "publishedAt": "2026-01-21T23:41:54.333+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "b27c8c03-eacc-3b6c-ae92-eb674970b785",
+        "e7466928-6cce-370d-9128-e46821556a9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5ce765a5-55a8-8a0b-ec17-023f0e9d6de2",
+      "title": "1.5.1有理数的乘法",
+      "unit": "第1章 有理数 / 1.5 有理数的乘法和除法 / 1.5.1有理数的乘法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/5ce765a5-55a8-8a0b-ec17-023f0e9d6de2.json",
+      "publishedAt": "2026-01-21T23:42:32.850+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "f80bd5d5-a068-334e-bd90-6099eaf95a49",
+        "babc711c-34f2-38c2-b8ff-0b57800fd72a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b21c41e4-c0b4-33f6-2d16-8f9760c9bb82",
+      "title": "1.5.2有理数的除法",
+      "unit": "第1章 有理数 / 1.5 有理数的乘法和除法 / 1.5.2有理数的除法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b21c41e4-c0b4-33f6-2d16-8f9760c9bb82.json",
+      "publishedAt": "2026-01-21T23:41:51.902+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "f80bd5d5-a068-334e-bd90-6099eaf95a49",
+        "f9de9fc2-2213-30a6-82cb-7014f028a61d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4e7b3014-8ad8-c5ae-aadb-7ac6de115010",
+      "title": "1.6 有理数的乘方",
+      "unit": "第1章 有理数 / 1.6 有理数的乘方",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/4e7b3014-8ad8-c5ae-aadb-7ac6de115010.json",
+      "publishedAt": "2026-01-21T23:38:08.744+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "29c23a85-d8bf-380b-b7f5-b33b7d2ff9b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "af1d7b9a-6656-de7e-9878-e1024fd14ffa",
+      "title": "1.7 有理数的混合运算",
+      "unit": "第1章 有理数 / 1.7 有理数的混合运算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/af1d7b9a-6656-de7e-9878-e1024fd14ffa.json",
+      "publishedAt": "2026-01-21T23:38:08.743+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "90240848-f216-333a-a8e2-05889e5427e6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e2cb7be4-c77c-8157-cd64-c6fc111c996a",
+      "title": "第1章 有理数 小结与复习",
+      "unit": "第1章 有理数 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/e2cb7be4-c77c-8157-cd64-c6fc111c996a.json",
+      "publishedAt": "2026-01-21T23:37:49.488+0800",
+      "chapterIds": [
+        "ca478007-8870-3768-8dd1-51b1277d7c85",
+        "314d92f4-8659-3061-9e78-11194a75e3d2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b7127255-54d1-aeeb-a70e-b8e528a12a43",
+      "title": "2.1 用字母表示数",
+      "unit": "第2章 代数式 / 2.1 用字母表示数",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b7127255-54d1-aeeb-a70e-b8e528a12a43.json",
+      "publishedAt": "2026-01-21T23:41:49.746+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "efd91a0f-3bb7-3571-bd9d-edda7a8cb467"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "673cf5cd-97ff-bffb-9cbd-a1ea33fd7a6a",
+      "title": "2.2 列代数式",
+      "unit": "第2章 代数式 / 2.2 列代数式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/673cf5cd-97ff-bffb-9cbd-a1ea33fd7a6a.json",
+      "publishedAt": "2026-01-21T23:42:29.322+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "2fa54fc7-5a13-3016-a005-7ba0fc4a3917"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2dae6016-a197-d546-fe03-b43b85e6d507",
+      "title": "2.3 代数式的值",
+      "unit": "第2章 代数式 / 2.3 代数式的值",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2dae6016-a197-d546-fe03-b43b85e6d507.json",
+      "publishedAt": "2026-01-21T23:43:23.207+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "2302ed7d-c3e1-355a-b314-1cea0a23195c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2a4cff4f-b0e5-3b7f-e37c-d0ac6bf2a18b",
+      "title": "2.4 整式",
+      "unit": "第2章 代数式 / 2.4 整式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2a4cff4f-b0e5-3b7f-e37c-d0ac6bf2a18b.json",
+      "publishedAt": "2026-01-21T23:43:23.909+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "235f5bcd-7fe0-3fd0-b396-1c4a97a09cf9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "771ea463-7ea4-fa90-8e64-b2b72b0efc23",
+      "title": "2.5 整式的加法和减法",
+      "unit": "第2章 代数式 / 2.5 整式的加法和减法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/771ea463-7ea4-fa90-8e64-b2b72b0efc23.json",
+      "publishedAt": "2026-01-21T23:42:23.618+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "dc3fb273-626b-3fa3-a295-2c162b014b22"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 21,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "edc55f2e-4019-3a68-47ba-d8d58c035661",
+      "title": "第2章 代数式 小结与复习",
+      "unit": "第2章 代数式 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/edc55f2e-4019-3a68-47ba-d8d58c035661.json",
+      "publishedAt": "2026-01-21T23:41:25.509+0800",
+      "chapterIds": [
+        "f0b9dd58-c632-37af-93cb-0c89baf8f0c3",
+        "eaf4ed2f-0a93-332e-90ba-88a1bd6e0387"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f7335d9b-b949-267c-98b1-05c1cbb36b86",
+      "title": "3.1 建立一元一次方程模型",
+      "unit": "第3章 一元一次方程 / 3.1 建立一元一次方程模型",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/f7335d9b-b949-267c-98b1-05c1cbb36b86.json",
+      "publishedAt": "2026-01-21T23:41:22.258+0800",
+      "chapterIds": [
+        "e4e72071-4ed5-3d36-ad75-6be00c88f06a",
+        "1e598e1d-8f62-3eda-b02d-f9b66b2a5cd6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "41ad1f39-f410-4431-c9a1-47afdf234725",
+      "title": "3.2 等式的性质",
+      "unit": "第3章 一元一次方程 / 3.2 等式的性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/41ad1f39-f410-4431-c9a1-47afdf234725.json",
+      "publishedAt": "2026-01-21T23:42:42.248+0800",
+      "chapterIds": [
+        "e4e72071-4ed5-3d36-ad75-6be00c88f06a",
+        "c0753cae-af61-3204-b7f1-32636e323148"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "16670afd-d9fb-b3a5-6448-37d3d424cdac",
+      "title": "3.3 一元一次方程的解法",
+      "unit": "第3章 一元一次方程 / 3.3 一元一次方程的解法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/16670afd-d9fb-b3a5-6448-37d3d424cdac.json",
+      "publishedAt": "2026-01-21T23:43:31.423+0800",
+      "chapterIds": [
+        "e4e72071-4ed5-3d36-ad75-6be00c88f06a",
+        "a1a83380-5155-315c-b819-51a7513d2daf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 26,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "df2f1847-baea-343a-1a58-1716065bd26d",
+      "title": "3.4 一元一次方程模型的应用",
+      "unit": "第3章 一元一次方程 / 3.4 一元一次方程模型的应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/df2f1847-baea-343a-1a58-1716065bd26d.json",
+      "publishedAt": "2026-01-21T23:41:31.220+0800",
+      "chapterIds": [
+        "e4e72071-4ed5-3d36-ad75-6be00c88f06a",
+        "fbd3135c-53df-3c25-8ca5-0508bba5b2f3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 27,
+      "lessonOrder": 21,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "79bee490-cc66-9866-5ea7-77d23ddf4eab",
+      "title": "第3章 一元一次方程 小结与复习",
+      "unit": "第3章 一元一次方程 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/79bee490-cc66-9866-5ea7-77d23ddf4eab.json",
+      "publishedAt": "2026-01-21T23:42:22.541+0800",
+      "chapterIds": [
+        "e4e72071-4ed5-3d36-ad75-6be00c88f06a",
+        "e575ee36-e22f-3d72-97ff-3165d3cecfc0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 22,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b1431560-1c51-a5b7-849f-5a100e6c83c0",
+      "title": "4.1 几何图形",
+      "unit": "第4章 图形的认识 / 4.1 几何图形",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b1431560-1c51-a5b7-849f-5a100e6c83c0.json",
+      "publishedAt": "2026-01-21T23:38:21.725+0800",
+      "chapterIds": [
+        "9e1ee609-b9b3-3bed-94de-45d759711c2e",
+        "3c2cc92b-b2c9-3d3f-9a42-369ebb1b596c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 23,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7ced8773-3909-6fe3-85d7-a8c00b45de72",
+      "title": "4.2 线段、射线、直线",
+      "unit": "第4章 图形的认识 / 4.2 线段、射线、直线",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/7ced8773-3909-6fe3-85d7-a8c00b45de72.json",
+      "publishedAt": "2026-01-21T23:42:21.811+0800",
+      "chapterIds": [
+        "9e1ee609-b9b3-3bed-94de-45d759711c2e",
+        "01fba9d1-4a4c-3ea3-a356-0ed0b5838f0e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 24,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9d057529-6e12-5626-6462-902216a9692e",
+      "title": "4.3.1角与角的大小比较",
+      "unit": "第4章 图形的认识 / 4.3 角 / 4.3.1角与角的大小比较",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/9d057529-6e12-5626-6462-902216a9692e.json",
+      "publishedAt": "2026-01-21T23:42:01.890+0800",
+      "chapterIds": [
+        "9e1ee609-b9b3-3bed-94de-45d759711c2e",
+        "f5a8c052-b1d9-3284-bbe6-34df7a643063",
+        "8a992614-ec66-3a02-8f90-35f1e7e4f0b8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 25,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fe0b502b-894c-afd9-eac2-6edb9df2aa52",
+      "title": "4.3.2角的度量与计算",
+      "unit": "第4章 图形的认识 / 4.3 角 / 4.3.2角的度量与计算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fe0b502b-894c-afd9-eac2-6edb9df2aa52.json",
+      "publishedAt": "2026-01-21T23:41:20.515+0800",
+      "chapterIds": [
+        "9e1ee609-b9b3-3bed-94de-45d759711c2e",
+        "f5a8c052-b1d9-3284-bbe6-34df7a643063",
+        "4c753283-9698-336b-82d5-ea9ecf349d88"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 34,
+      "lessonOrder": 26,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "667afb12-7fa5-bccb-2053-f17cbe2844b7",
+      "title": "第4章 图形的认识 小结与复习",
+      "unit": "第4章 图形的认识 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/667afb12-7fa5-bccb-2053-f17cbe2844b7.json",
+      "publishedAt": "2026-01-21T23:42:29.643+0800",
+      "chapterIds": [
+        "9e1ee609-b9b3-3bed-94de-45d759711c2e",
+        "abaa2a64-74dc-3c5e-93dc-dcc985629df3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 35,
+      "lessonOrder": 27,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b0a8cfa2-dfaf-a85e-d8c3-b7131b4ff453",
+      "title": "5.1 数据的收集与抽样",
+      "unit": "第5章 数据的收集与统计图 / 5.1 数据的收集与抽样",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b0a8cfa2-dfaf-a85e-d8c3-b7131b4ff453.json",
+      "publishedAt": "2026-01-21T23:41:52.740+0800",
+      "chapterIds": [
+        "1da3c949-3842-3542-8528-4f57952327f2",
+        "8e60ac1e-8107-388f-bf7e-20639ef520e2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 28,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2efc7684-efc6-a916-17cd-cd640c6d33c7",
+      "title": "5.2 统计图",
+      "unit": "第5章 数据的收集与统计图 / 5.2 统计图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/2efc7684-efc6-a916-17cd-cd640c6d33c7.json",
+      "publishedAt": "2026-01-21T23:43:23.006+0800",
+      "chapterIds": [
+        "1da3c949-3842-3542-8528-4f57952327f2",
+        "c754e4a6-896b-308b-915f-391303db1a54"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 29,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a7ef95e0-fc59-1ff9-aabe-647a614b0e65",
+      "title": "第5章 数据的收集与统计图 小结与复习",
+      "unit": "第5章 数据的收集与统计图 / 小结与复习",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a7ef95e0-fc59-1ff9-aabe-647a614b0e65.json",
+      "publishedAt": "2026-01-21T23:41:55.813+0800",
+      "chapterIds": [
+        "1da3c949-3842-3542-8528-4f57952327f2",
+        "be5770ad-ad1e-31af-857a-2e5654b821c7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 40,
+      "lessonOrder": 30,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "1925443a-dc17-32d4-a7ae-d973b4a1b6e3",
+      "title": "1.1 具有相反意义的量",
+      "path": "第1章 有理数 / 1.1 具有相反意义的量"
+    },
+    {
+      "id": "3f91eea9-dcdb-3f68-86de-cb8333e3d229",
+      "title": "1.2.1数轴",
+      "path": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.1数轴"
+    },
+    {
+      "id": "d082d16d-b132-3c10-8a24-e37e34d3f2a6",
+      "title": "1.2.2相反数",
+      "path": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.2相反数"
+    },
+    {
+      "id": "f7f053d5-c886-3ed1-9f8b-9bbc362f4d82",
+      "title": "1.2.3绝对值",
+      "path": "第1章 有理数 / 1.2 数轴、相反数与绝对值 / 1.2.3绝对值"
+    },
+    {
+      "id": "122a810a-1478-39fd-9b2e-39ecd96f7bcd",
+      "title": "1.3 有理数大小的比较",
+      "path": "第1章 有理数 / 1.3 有理数大小的比较"
+    },
+    {
+      "id": "c59e7eae-6d3e-3a50-af6e-ddc812e06335",
+      "title": "1.4.1有理数的加法",
+      "path": "第1章 有理数 / 1.4 有理数的加法和减法 / 1.4.1有理数的加法"
+    },
+    {
+      "id": "e7466928-6cce-370d-9128-e46821556a9c",
+      "title": "1.4.2有理数的减法",
+      "path": "第1章 有理数 / 1.4 有理数的加法和减法 / 1.4.2有理数的减法"
+    },
+    {
+      "id": "babc711c-34f2-38c2-b8ff-0b57800fd72a",
+      "title": "1.5.1有理数的乘法",
+      "path": "第1章 有理数 / 1.5 有理数的乘法和除法 / 1.5.1有理数的乘法"
+    },
+    {
+      "id": "f9de9fc2-2213-30a6-82cb-7014f028a61d",
+      "title": "1.5.2有理数的除法",
+      "path": "第1章 有理数 / 1.5 有理数的乘法和除法 / 1.5.2有理数的除法"
+    },
+    {
+      "id": "29c23a85-d8bf-380b-b7f5-b33b7d2ff9b9",
+      "title": "1.6 有理数的乘方",
+      "path": "第1章 有理数 / 1.6 有理数的乘方"
+    },
+    {
+      "id": "90240848-f216-333a-a8e2-05889e5427e6",
+      "title": "1.7 有理数的混合运算",
+      "path": "第1章 有理数 / 1.7 有理数的混合运算"
+    },
+    {
+      "id": "314d92f4-8659-3061-9e78-11194a75e3d2",
+      "title": "小结与复习",
+      "path": "第1章 有理数 / 小结与复习"
+    },
+    {
+      "id": "efd91a0f-3bb7-3571-bd9d-edda7a8cb467",
+      "title": "2.1 用字母表示数",
+      "path": "第2章 代数式 / 2.1 用字母表示数"
+    },
+    {
+      "id": "2fa54fc7-5a13-3016-a005-7ba0fc4a3917",
+      "title": "2.2 列代数式",
+      "path": "第2章 代数式 / 2.2 列代数式"
+    },
+    {
+      "id": "2302ed7d-c3e1-355a-b314-1cea0a23195c",
+      "title": "2.3 代数式的值",
+      "path": "第2章 代数式 / 2.3 代数式的值"
+    },
+    {
+      "id": "235f5bcd-7fe0-3fd0-b396-1c4a97a09cf9",
+      "title": "2.4 整式",
+      "path": "第2章 代数式 / 2.4 整式"
+    },
+    {
+      "id": "dc3fb273-626b-3fa3-a295-2c162b014b22",
+      "title": "2.5 整式的加法和减法",
+      "path": "第2章 代数式 / 2.5 整式的加法和减法"
+    },
+    {
+      "id": "eaf4ed2f-0a93-332e-90ba-88a1bd6e0387",
+      "title": "小结与复习",
+      "path": "第2章 代数式 / 小结与复习"
+    },
+    {
+      "id": "1e598e1d-8f62-3eda-b02d-f9b66b2a5cd6",
+      "title": "3.1 建立一元一次方程模型",
+      "path": "第3章 一元一次方程 / 3.1 建立一元一次方程模型"
+    },
+    {
+      "id": "c0753cae-af61-3204-b7f1-32636e323148",
+      "title": "3.2 等式的性质",
+      "path": "第3章 一元一次方程 / 3.2 等式的性质"
+    },
+    {
+      "id": "a1a83380-5155-315c-b819-51a7513d2daf",
+      "title": "3.3 一元一次方程的解法",
+      "path": "第3章 一元一次方程 / 3.3 一元一次方程的解法"
+    },
+    {
+      "id": "fbd3135c-53df-3c25-8ca5-0508bba5b2f3",
+      "title": "3.4 一元一次方程模型的应用",
+      "path": "第3章 一元一次方程 / 3.4 一元一次方程模型的应用"
+    },
+    {
+      "id": "e575ee36-e22f-3d72-97ff-3165d3cecfc0",
+      "title": "小结与复习",
+      "path": "第3章 一元一次方程 / 小结与复习"
+    },
+    {
+      "id": "3c2cc92b-b2c9-3d3f-9a42-369ebb1b596c",
+      "title": "4.1 几何图形",
+      "path": "第4章 图形的认识 / 4.1 几何图形"
+    },
+    {
+      "id": "01fba9d1-4a4c-3ea3-a356-0ed0b5838f0e",
+      "title": "4.2 线段、射线、直线",
+      "path": "第4章 图形的认识 / 4.2 线段、射线、直线"
+    },
+    {
+      "id": "8a992614-ec66-3a02-8f90-35f1e7e4f0b8",
+      "title": "4.3.1角与角的大小比较",
+      "path": "第4章 图形的认识 / 4.3 角 / 4.3.1角与角的大小比较"
+    },
+    {
+      "id": "4c753283-9698-336b-82d5-ea9ecf349d88",
+      "title": "4.3.2角的度量与计算",
+      "path": "第4章 图形的认识 / 4.3 角 / 4.3.2角的度量与计算"
+    },
+    {
+      "id": "abaa2a64-74dc-3c5e-93dc-dcc985629df3",
+      "title": "小结与复习",
+      "path": "第4章 图形的认识 / 小结与复习"
+    },
+    {
+      "id": "340d744a-cadc-380b-b280-1a7798e4a9b3",
+      "title": "综合与实践 神奇的七巧板",
+      "path": "综合与实践 神奇的七巧板"
+    },
+    {
+      "id": "8e60ac1e-8107-388f-bf7e-20639ef520e2",
+      "title": "5.1 数据的收集与抽样",
+      "path": "第5章 数据的收集与统计图 / 5.1 数据的收集与抽样"
+    },
+    {
+      "id": "c754e4a6-896b-308b-915f-391303db1a54",
+      "title": "5.2 统计图",
+      "path": "第5章 数据的收集与统计图 / 5.2 统计图"
+    },
+    {
+      "id": "be5770ad-ad1e-31af-857a-2e5654b821c7",
+      "title": "小结与复习",
+      "path": "第5章 数据的收集与统计图 / 小结与复习"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1211e6a6-ec1d-d95c-a7fc-7eee3eb1c3fe.json"
+}

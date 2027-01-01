@@ -1,0 +1,263 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "75fd044b-52fa-569d-aa31-2cd9eb7e23a5",
+      "title": "Unit 1 Hello!(Period 1)",
+      "unit": "Unit 1 Hello! / Period 1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/75fd044b-52fa-569d-aa31-2cd9eb7e23a5.json",
+      "publishedAt": "2026-01-21T23:42:23.884+0800",
+      "chapterIds": [
+        "1373101a-e5cc-4317-a75a-166095a89db7",
+        "82fa1bad-75dc-47eb-b22d-186848cc5e89"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "64ee5c67-9173-d5a1-285e-2c11518a9a25",
+      "title": "Unit 1 Hello!(Period 2)",
+      "unit": "Unit 1 Hello! / Period 2",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/64ee5c67-9173-d5a1-285e-2c11518a9a25.json",
+      "publishedAt": "2026-01-21T23:42:30.050+0800",
+      "chapterIds": [
+        "1373101a-e5cc-4317-a75a-166095a89db7",
+        "b2897d39-04e5-4379-86bb-aaf425e92d50"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "85d29354-30e0-6837-dbaa-da48a8eef1c3",
+      "title": "Unit 1 Hello!(Period 3)",
+      "unit": "Unit 1 Hello! / Period 3",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/85d29354-30e0-6837-dbaa-da48a8eef1c3.json",
+      "publishedAt": "2026-01-21T23:42:10.213+0800",
+      "chapterIds": [
+        "1373101a-e5cc-4317-a75a-166095a89db7",
+        "14b6c30b-9467-4906-ae72-b21b0784d36a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8f91ac05-7000-ec2b-251f-d49fd8559e62",
+      "title": "Period 1",
+      "unit": "Unit 10 Happy birthday! /  Period 1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8f91ac05-7000-ec2b-251f-d49fd8559e62.json",
+      "publishedAt": "2026-01-21T22:20:59.431+0800",
+      "chapterIds": [
+        "4ab1acfe-384c-414b-bbc8-7da89654d4df",
+        "4941b6a4-8aad-4ff6-9c00-8e62ce2faa0c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7b048881-80b9-90d0-7d54-0b6c276c22a2",
+      "title": "Period 2",
+      "unit": "Unit 10 Happy birthday! /  Period 2",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7b048881-80b9-90d0-7d54-0b6c276c22a2.json",
+      "publishedAt": "2026-11-06T16:01:49.266+0800",
+      "chapterIds": [
+        "4ab1acfe-384c-414b-bbc8-7da89654d4df",
+        "c2b52208-d213-42d8-a57d-fdf9325cca68"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 38,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "82fa1bad-75dc-47eb-b22d-186848cc5e89",
+      "title": "Period 1",
+      "path": "Unit 1 Hello! / Period 1"
+    },
+    {
+      "id": "b2897d39-04e5-4379-86bb-aaf425e92d50",
+      "title": "Period 2",
+      "path": "Unit 1 Hello! / Period 2"
+    },
+    {
+      "id": "14b6c30b-9467-4906-ae72-b21b0784d36a",
+      "title": "Period 3",
+      "path": "Unit 1 Hello! / Period 3"
+    },
+    {
+      "id": "267cf7f1-f411-42ca-af42-9a6f1879bf22",
+      "title": " Period 1",
+      "path": "Unit 2 What’s your name? /  Period 1"
+    },
+    {
+      "id": "b4597473-ec9d-4ce4-9270-d85620f0e694",
+      "title": " Period 2",
+      "path": "Unit 2 What’s your name? /  Period 2"
+    },
+    {
+      "id": "10060cdf-b94e-4f28-876b-c40948102e74",
+      "title": " Period 3",
+      "path": "Unit 2 What’s your name? /  Period 3"
+    },
+    {
+      "id": "c4fd6c22-9e46-4ebd-928f-d8441d9fa4af",
+      "title": " Period 1",
+      "path": "Unit 3 How old are you? /  Period 1"
+    },
+    {
+      "id": "1be7cc27-e8e0-4b7e-84f6-26d834c4b4ca",
+      "title": " Period 2",
+      "path": "Unit 3 How old are you? /  Period 2"
+    },
+    {
+      "id": "7955691a-5b2d-46a1-9431-40bf369ab791",
+      "title": " Period 3",
+      "path": "Unit 3 How old are you? /  Period 3"
+    },
+    {
+      "id": "9559b1ef-5735-43fe-b5ee-1cc6f537d482",
+      "title": " Period 1",
+      "path": "Unit 4 This is my family /  Period 1"
+    },
+    {
+      "id": "6ed277f3-5501-445f-ba01-baae3491e4f3",
+      "title": " Period 2",
+      "path": "Unit 4 This is my family /  Period 2"
+    },
+    {
+      "id": "477a7b28-d0c6-4c2d-a390-dc7786debf7f",
+      "title": " Period 3",
+      "path": "Unit 4 This is my family /  Period 3"
+    },
+    {
+      "id": "0771bd75-9263-4f97-9f64-edcfc875bbad",
+      "title": " Period 1",
+      "path": "Unit 5 Is this your pen? /  Period 1"
+    },
+    {
+      "id": "6d7d9c97-72bd-4d61-a8e5-3ff935b882dd",
+      "title": " Period 2",
+      "path": "Unit 5 Is this your pen? /  Period 2"
+    },
+    {
+      "id": "8605baba-5f09-43f6-94b7-46a514d902f1",
+      "title": " Period 3",
+      "path": "Unit 5 Is this your pen? /  Period 3"
+    },
+    {
+      "id": "d12e25ce-3922-478d-bb3c-fe136fe712ac",
+      "title": " Period 1",
+      "path": "Unit 6 Touch your head /  Period 1"
+    },
+    {
+      "id": "50b08366-77d5-4df3-9c6a-6a20c2eaedf9",
+      "title": " Period 2",
+      "path": "Unit 6 Touch your head /  Period 2"
+    },
+    {
+      "id": "af954d3e-20c1-4870-8d7d-90c5cd5cdef5",
+      "title": " Period 3",
+      "path": "Unit 6 Touch your head /  Period 3"
+    },
+    {
+      "id": "efd8ea26-76d5-4b12-af15-96cca26e8c2d",
+      "title": " Period 1",
+      "path": "Unit 7 What colour is it? /  Period 1"
+    },
+    {
+      "id": "0bf56e9e-94c7-4318-9f59-eb630d0785b6",
+      "title": " Period 2",
+      "path": "Unit 7 What colour is it? /  Period 2"
+    },
+    {
+      "id": "f4eaeee6-5399-4ce9-9101-3b03d29a3528",
+      "title": " Period 3",
+      "path": "Unit 7 What colour is it? /  Period 3"
+    },
+    {
+      "id": "b819a55e-b89e-4194-9fbb-ba593a74fd23",
+      "title": " Period 1",
+      "path": "Unit 8 What’s this? /  Period 1"
+    },
+    {
+      "id": "64bfbd2d-b68b-478d-98c4-ade69c1cbd36",
+      "title": " Period 2",
+      "path": "Unit 8 What’s this? /  Period 2"
+    },
+    {
+      "id": "974380a0-b852-48e4-9e10-42ef4270915a",
+      "title": " Period 3",
+      "path": "Unit 8 What’s this? /  Period 3"
+    },
+    {
+      "id": "93f0bc4d-8045-43c8-8622-47fce36cf962",
+      "title": " Period 1",
+      "path": "Unit 9 I like apples /  Period 1"
+    },
+    {
+      "id": "acf9371f-42ae-470a-a78c-05eb48a5c63d",
+      "title": " Period 2",
+      "path": "Unit 9 I like apples /  Period 2"
+    },
+    {
+      "id": "2ea04b73-bb86-44b0-b326-962dfec10718",
+      "title": " Period 3",
+      "path": "Unit 9 I like apples /  Period 3"
+    },
+    {
+      "id": "4941b6a4-8aad-4ff6-9c00-8e62ce2faa0c",
+      "title": " Period 1",
+      "path": "Unit 10 Happy birthday! /  Period 1"
+    },
+    {
+      "id": "c2b52208-d213-42d8-a57d-fdf9325cca68",
+      "title": " Period 2",
+      "path": "Unit 10 Happy birthday! /  Period 2"
+    },
+    {
+      "id": "1bae28e2-34af-4cc0-b7f2-a23de726fb9d",
+      "title": " Period 3",
+      "path": "Unit 10 Happy birthday! /  Period 3"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/3f4078ca-aa6d-4b91-884a-3aa75b32085f.json"
+}

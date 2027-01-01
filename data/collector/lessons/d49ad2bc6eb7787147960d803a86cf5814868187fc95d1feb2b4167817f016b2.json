@@ -1,0 +1,103 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4edde49162cd4311a5035f252ba366b2",
+      "title": "《同上一堂课·直播课堂》 20200211 高三化学知识点串讲 叶长军（北京市第四中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/11/VIDETjFTePC9cmFzPGAJYasX200211.shtml",
+      "publishedAt": "2020-02-11 12:35:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4edde49162cd4311a5035f252ba366b2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6486,
+          "checkedAt": "2027-01-01T07:52:26.417517+00:00",
+          "validUntil": "2027-01-01T19:52:26.417503+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4edde49162cd4311a5035f252ba366b2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 1,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "8a81b5854b8949c487a213db92722eef",
+      "title": "《同上一堂课·直播课堂》 20200217 高三化学知识点串讲 叶长军（北京市第四中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/17/VIDEuY6sBfZy0nAquFbsgtJL200217.shtml",
+      "publishedAt": "2020-02-17 18:55:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/8a81b5854b8949c487a213db92722eef/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3671,
+          "checkedAt": "2027-01-01T07:52:23.610153+00:00",
+          "validUntil": "2027-01-01T19:52:23.610139+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "8a81b5854b8949c487a213db92722eef"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 13,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "f504c786075e4287a1f7487aaffef795",
+      "title": "《同上一堂课·直播课堂》 20200221 高三化学知识点串讲 赵浏（北京市第二中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/21/VIDEwADXqbFQpcWl6faw4pKE200221.shtml",
+      "publishedAt": "2020-02-21 17:51:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f504c786075e4287a1f7487aaffef795/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 8035,
+          "checkedAt": "2027-01-01T07:52:27.951822+00:00",
+          "validUntil": "2027-01-01T19:52:27.951809+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f504c786075e4287a1f7487aaffef795"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 26,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

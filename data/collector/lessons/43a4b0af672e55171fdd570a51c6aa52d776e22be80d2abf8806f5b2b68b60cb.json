@@ -1,0 +1,103 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "638637d42669489894ef51641bd92152",
+      "title": "《同上一堂课·名师课堂》 20200724 小学四年级上册 数学 于振华（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/24/VIDEAP64l5six5aGMEoEGpv9200724.shtml",
+      "publishedAt": "2020-07-24 11:20:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/638637d42669489894ef51641bd92152/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4707,
+          "checkedAt": "2027-01-01T08:02:10.363909+00:00",
+          "validUntil": "2027-01-01T20:02:10.363895+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "638637d42669489894ef51641bd92152"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 32,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "637102fffd32456ebb43fe2b32112931",
+      "title": "《同上一堂课·名师课堂》 20200806 小学四年级上册 数学 孙伟娜（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/06/VIDEH3PolowdW84Arcei4OqZ200806.shtml",
+      "publishedAt": "2020-08-06 16:08:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/637102fffd32456ebb43fe2b32112931/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4311,
+          "checkedAt": "2027-01-01T08:02:09.969726+00:00",
+          "validUntil": "2027-01-01T20:02:09.969713+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "637102fffd32456ebb43fe2b32112931"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 36,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "63ae83612e60484bb33b324525c46ea0",
+      "title": "《同上一堂课·名师课堂》 20200824 小学四年级上册 数学 魏小英（湖北省武昌实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/24/VIDEw0OEeibhve04NpnM5utf200824.shtml",
+      "publishedAt": "2020-08-24 16:52:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/63ae83612e60484bb33b324525c46ea0/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6129,
+          "checkedAt": "2027-01-01T08:02:11.787653+00:00",
+          "validUntil": "2027-01-01T20:02:11.787639+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "63ae83612e60484bb33b324525c46ea0"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 42,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

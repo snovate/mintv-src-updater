@@ -1,0 +1,33 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ecbef1d08bc34b299bca618a0b582eed",
+      "title": "《同上一堂课·直播课堂》 20200210 高考英语知识点串讲 陈林林（北京师范大学附属实验中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/10/VIDEFTkmom2GW0A7NFlJ8340200210.shtml",
+      "publishedAt": "2020-02-10 17:48:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ecbef1d08bc34b299bca618a0b582eed/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3351,
+          "checkedAt": "2027-01-01T07:53:28.775505+00:00",
+          "validUntil": "2027-01-01T19:53:28.775491+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ecbef1d08bc34b299bca618a0b582eed"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 2
+    }
+  ]
+}
