@@ -1,0 +1,281 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "eec448b5-a9a0-0ef0-2e47-8ef529297918",
+      "title": "Lesson 15",
+      "unit": "Unit 3 We should obey the rules. / Lesson 15",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/eec448b5-a9a0-0ef0-2e47-8ef529297918.json",
+      "publishedAt": "2026-01-21T22:21:21.755+0800",
+      "chapterIds": [
+        "26599a20-6db5-3d83-b73e-03e4edd21e99",
+        "e80ac436-ff01-385a-919a-d1be81efc18a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0ab655f0-013e-2e2e-d4f9-70e3a882762a",
+      "title": "Lesson 25",
+      "unit": "Unit 5 I'm cleaning my room. / Lesson 25",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0ab655f0-013e-2e2e-d4f9-70e3a882762a.json",
+      "publishedAt": "2026-01-21T22:21:24.107+0800",
+      "chapterIds": [
+        "1ea70e44-5d08-39f3-b8e1-98798e3574e7",
+        "6ec78b7b-581e-3cb4-b303-9f220682e698"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 33,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3901ff42-a53b-c467-fb9d-1f5e31297c71",
+      "title": "Lesson 29",
+      "unit": "Unit 5 I'm cleaning my room. / Lesson 29",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3901ff42-a53b-c467-fb9d-1f5e31297c71.json",
+      "publishedAt": "2026-01-21T22:21:21.928+0800",
+      "chapterIds": [
+        "1ea70e44-5d08-39f3-b8e1-98798e3574e7",
+        "77fa807e-3695-3f3a-a330-651e7ffc7e8a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "46e40914-f6e4-3514-88ad-af0450b99b96",
+      "title": "Lesson 1",
+      "path": "Unit 1 Welcome to our school! / Lesson 1"
+    },
+    {
+      "id": "daa2292d-1d86-37b2-93aa-72c462cc7dd6",
+      "title": "Lesson 2",
+      "path": "Unit 1 Welcome to our school! / Lesson 2"
+    },
+    {
+      "id": "a422f7ba-1e8e-33c7-bf99-049e278f6bf4",
+      "title": "Lesson 3",
+      "path": "Unit 1 Welcome to our school! / Lesson 3"
+    },
+    {
+      "id": "37c8cb3e-4cd0-3c9e-a441-284648a6abbb",
+      "title": "Lesson 4",
+      "path": "Unit 1 Welcome to our school! / Lesson 4"
+    },
+    {
+      "id": "72de7bf0-e68b-38c2-87de-40eb72c603f8",
+      "title": "Lesson 5",
+      "path": "Unit 1 Welcome to our school! / Lesson 5"
+    },
+    {
+      "id": "00237cad-0ddc-32a4-9b4a-cf4a7ad9c76d",
+      "title": "Lesson 6",
+      "path": "Unit 1 Welcome to our school! / Lesson 6"
+    },
+    {
+      "id": "6d3365fb-07a6-3e49-9fd6-9d25fc4bfa7a",
+      "title": "Lesson 7",
+      "path": "Unit 2 Can I help you? / Lesson 7"
+    },
+    {
+      "id": "45ad8a01-686f-3077-a543-58c6efa8f615",
+      "title": "Lesson 8",
+      "path": "Unit 2 Can I help you? / Lesson 8"
+    },
+    {
+      "id": "cc2c6f86-5361-3fb7-bee2-a7b2e87fd790",
+      "title": "Lesson 9",
+      "path": "Unit 2 Can I help you? / Lesson 9"
+    },
+    {
+      "id": "3d20d76f-bef7-3e4e-9996-1015d82c0402",
+      "title": "Lesson 10",
+      "path": "Unit 2 Can I help you? / Lesson 10"
+    },
+    {
+      "id": "3ea5e5f8-6bd8-332d-a789-f6afed828a7c",
+      "title": "Lesson 11",
+      "path": "Unit 2 Can I help you? / Lesson 11"
+    },
+    {
+      "id": "14676658-f11b-3166-b017-6ab86e151e2a",
+      "title": "Lesson 12",
+      "path": "Unit 2 Can I help you? / Lesson 12"
+    },
+    {
+      "id": "481ad1dd-02ae-31ce-912a-e59b0bee89d6",
+      "title": "Lesson 13",
+      "path": "Unit 3 We should obey the rules. / Lesson 13"
+    },
+    {
+      "id": "fda3f55f-a302-3f09-a6c7-6e3b27ffe1ce",
+      "title": "Lesson 14",
+      "path": "Unit 3 We should obey the rules. / Lesson 14"
+    },
+    {
+      "id": "e80ac436-ff01-385a-919a-d1be81efc18a",
+      "title": "Lesson 15",
+      "path": "Unit 3 We should obey the rules. / Lesson 15"
+    },
+    {
+      "id": "757cdde6-f25a-317c-a6ee-c8decbdee6c8",
+      "title": "Lesson 16",
+      "path": "Unit 3 We should obey the rules. / Lesson 16"
+    },
+    {
+      "id": "64b6b152-22af-360f-8119-982d233edafc",
+      "title": "Lesson 17",
+      "path": "Unit 3 We should obey the rules. / Lesson 17"
+    },
+    {
+      "id": "16449333-e1dc-3660-8158-dadec78041a2",
+      "title": "Lesson 18",
+      "path": "Unit 3 We should obey the rules. / Lesson 18"
+    },
+    {
+      "id": "817631f4-58d0-36d4-9ad9-ab297e35395c",
+      "title": "Fun time 1 Recycle 1",
+      "path": "Fun time 1 / Fun time 1 Recycle 1"
+    },
+    {
+      "id": "9581aa84-7b6e-3008-8baf-fccb1656a644",
+      "title": "Fun time 1 Recycle 2",
+      "path": "Fun time 1 / Fun time 1 Recycle 2"
+    },
+    {
+      "id": "cc177c35-bde8-3e0c-81cd-6840c9246b29",
+      "title": "Fun time 1 Fun Reading",
+      "path": "Fun time 1 / Fun time 1 Fun Reading"
+    },
+    {
+      "id": "46e9b21c-6a5a-398d-8480-47a449d2b448",
+      "title": "Lesson 19",
+      "path": "Unit 4 What's wrong with you? / Lesson 19"
+    },
+    {
+      "id": "cb70a64b-f76f-3bcb-8d13-05141729a2fb",
+      "title": "Lesson 20",
+      "path": "Unit 4 What's wrong with you? / Lesson 20"
+    },
+    {
+      "id": "019009c7-58ee-31b5-a4a1-9ba779e37100",
+      "title": "Lesson 21",
+      "path": "Unit 4 What's wrong with you? / Lesson 21"
+    },
+    {
+      "id": "72f6162d-4e99-3630-8eef-ae5d7c957590",
+      "title": "Lesson 22",
+      "path": "Unit 4 What's wrong with you? / Lesson 22"
+    },
+    {
+      "id": "0712631e-c2b5-3218-9d7f-386f867ec570",
+      "title": "Lesson 23",
+      "path": "Unit 4 What's wrong with you? / Lesson 23"
+    },
+    {
+      "id": "96233da1-1d49-367b-b793-129b083d9bc2",
+      "title": "Lesson 24",
+      "path": "Unit 4 What's wrong with you? / Lesson 24"
+    },
+    {
+      "id": "6ec78b7b-581e-3cb4-b303-9f220682e698",
+      "title": "Lesson 25",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 25"
+    },
+    {
+      "id": "a70c6bff-864b-351e-803b-69e24e23ce08",
+      "title": "Lesson 26",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 26"
+    },
+    {
+      "id": "361b62f2-5fe3-3733-b523-42344900223d",
+      "title": "Lesson 27",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 27"
+    },
+    {
+      "id": "a695125d-eaff-36d3-a327-b1d963bae510",
+      "title": "Lesson 28",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 28"
+    },
+    {
+      "id": "77fa807e-3695-3f3a-a330-651e7ffc7e8a",
+      "title": "Lesson 29",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 29"
+    },
+    {
+      "id": "e28c653f-e012-3292-b988-6c1e2ee5729f",
+      "title": "Lesson 30",
+      "path": "Unit 5 I'm cleaning my room. / Lesson 30"
+    },
+    {
+      "id": "07fc0de9-8f61-35df-a9ee-ec2ef6316207",
+      "title": "Lesson 31",
+      "path": "Unit 6 We are watching the games. / Lesson 31"
+    },
+    {
+      "id": "8736a40e-f67a-347f-9e20-c1215b8d17ba",
+      "title": "Lesson 32",
+      "path": "Unit 6 We are watching the games. / Lesson 32"
+    },
+    {
+      "id": "001b4d71-501a-3736-8dad-3edc88956393",
+      "title": "Lesson 33",
+      "path": "Unit 6 We are watching the games. / Lesson 33"
+    },
+    {
+      "id": "7a515abd-39de-3370-ab1a-65c5f6e5f379",
+      "title": "Lesson 34",
+      "path": "Unit 6 We are watching the games. / Lesson 34"
+    },
+    {
+      "id": "6868f2bb-7b10-37ce-8cff-5a6c1fa83615",
+      "title": "Lesson 35",
+      "path": "Unit 6 We are watching the games. / Lesson 35"
+    },
+    {
+      "id": "a42d11f7-9a88-3072-8f39-defd4f7e7cc1",
+      "title": "Lesson 36",
+      "path": "Unit 6 We are watching the games. / Lesson 36"
+    },
+    {
+      "id": "8aaa98b2-e2ee-3f04-9d44-a2db9aac1d15",
+      "title": "Fun time 2 Recycle 1",
+      "path": "Fun time 2 / Fun time 2 Recycle 1"
+    },
+    {
+      "id": "9e255b3d-8fd2-3ed1-aa0e-eb427108ef44",
+      "title": "Fun time 2 Recycle 2",
+      "path": "Fun time 2 / Fun time 2 Recycle 2"
+    },
+    {
+      "id": "f0a4d959-07ea-3b08-8e94-2c51c6c10041",
+      "title": "Fun time 2 Fun Reading",
+      "path": "Fun time 2 / Fun time 2 Fun Reading"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/0e7fb1c6-242a-c8d9-26da-598169553bbd.json"
+}

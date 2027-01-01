@@ -1,0 +1,88 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "82faf1aa-04f4-c95c-202b-0b7bd2a93efe",
+      "title": "第1课 画布上的阳光",
+      "unit": "第1课 画布上的阳光",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82faf1aa-04f4-c95c-202b-0b7bd2a93efe.json",
+      "publishedAt": "2026-11-12T15:26:39.482+0800",
+      "chapterIds": [
+        "112a5f31-cc6c-3e36-875f-23abb03a4811"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 0,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "effc6a79-29c1-b276-4e3e-218e4cbaea50",
+      "title": "第5课 小产品 巧创意",
+      "unit": "第5课 小产品 巧创意",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/effc6a79-29c1-b276-4e3e-218e4cbaea50.json",
+      "publishedAt": "2026-11-12T15:24:38.968+0800",
+      "chapterIds": [
+        "1555f3bc-cf5e-3724-a7d5-f56b4f7113a9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "112a5f31-cc6c-3e36-875f-23abb03a4811",
+      "title": "第1课 画布上的阳光",
+      "path": "第1课 画布上的阳光"
+    },
+    {
+      "id": "ae94a3da-9310-330f-981d-a757c569157a",
+      "title": "第2课 用雕塑记录时光",
+      "path": "第2课 用雕塑记录时光"
+    },
+    {
+      "id": "0b39491c-1506-3bb3-84bc-13f307ff36f5",
+      "title": "第3课 画布上的抽象",
+      "path": "第3课 画布上的抽象"
+    },
+    {
+      "id": "29f46b44-8a6d-3e45-8278-8407b03cebc1",
+      "title": "第4课 设计美丽服装",
+      "path": "第4课 设计美丽服装"
+    },
+    {
+      "id": "1555f3bc-cf5e-3724-a7d5-f56b4f7113a9",
+      "title": "第5课 小产品 巧创意",
+      "path": "第5课 小产品 巧创意"
+    },
+    {
+      "id": "2b89cae2-768e-35bb-b53f-e673787ee258",
+      "title": "第6课 我的网页",
+      "path": "第6课 我的网页"
+    },
+    {
+      "id": "06fe4e6b-f6cf-34cf-91c6-f69e2c130b2c",
+      "title": "第7课 走近收藏",
+      "path": "第7课 走近收藏"
+    },
+    {
+      "id": "fe1be0f2-ca7b-39cf-afb0-bbbc02fa9101",
+      "title": "美术的门类",
+      "path": "美术的门类"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/0c2cdfcf-8f09-dde2-3e6e-ae24a2eccbc6.json"
+}

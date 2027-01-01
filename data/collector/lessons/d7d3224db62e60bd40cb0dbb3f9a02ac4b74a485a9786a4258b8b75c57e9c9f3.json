@@ -1,0 +1,183 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "39b80158-5457-146c-2e7d-9d1b5ce62194",
+      "title": "二维动画及游戏制作",
+      "unit": "第一章 二维设计与创意 / 二维动画及游戏制作",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/39b80158-5457-146c-2e7d-9d1b5ce62194.json",
+      "publishedAt": "2026-01-21T22:21:32.347+0800",
+      "chapterIds": [
+        "fd119595-3329-3a86-9763-26cc902f9b41",
+        "08365c3d-04d2-31c9-86cb-3e30fd32d9b9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6fce55e9-efb0-b356-4f83-96c6b1a9d6f9",
+      "title": "三维建模基本思路",
+      "unit": "第二章 三维建模与数字化发布 / 三维建模基本思路",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6fce55e9-efb0-b356-4f83-96c6b1a9d6f9.json",
+      "publishedAt": "2026-06-03T18:32:45.819+0800",
+      "chapterIds": [
+        "4408dbc2-1b5f-3a75-8e44-e425569c00eb",
+        "b27381ea-018d-3974-9cb7-cfd3d30f085e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c224d071-84bd-876a-644d-16f643b90d06",
+      "title": "三维建模创意实践",
+      "unit": "第二章 三维建模与数字化发布 / 三维建模创意实践",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c224d071-84bd-876a-644d-16f643b90d06.json",
+      "publishedAt": "2026-01-21T22:21:47.623+0800",
+      "chapterIds": [
+        "4408dbc2-1b5f-3a75-8e44-e425569c00eb",
+        "bc4f6861-5ec7-3680-8cf1-ee86c6354509"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6b7be7f6-6399-ade9-cc26-5d3c56e15c17",
+      "title": "三维建模项目实践",
+      "unit": "第二章 三维建模与数字化发布 / 三维建模项目实践",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6b7be7f6-6399-ade9-cc26-5d3c56e15c17.json",
+      "publishedAt": "2026-01-21T22:21:47.767+0800",
+      "chapterIds": [
+        "4408dbc2-1b5f-3a75-8e44-e425569c00eb",
+        "bf9d17c5-b545-3222-a9e6-e60a32e7858a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "b533fa35-5d8c-90ff-f7f3-92eb7e98044b",
+      "title": "增强现实技术",
+      "unit": "第三章 虚拟现实与增强现实 / 增强现实技术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/b533fa35-5d8c-90ff-f7f3-92eb7e98044b.json",
+      "publishedAt": "2026-01-21T22:21:36.185+0800",
+      "chapterIds": [
+        "353b1cf4-4277-30d4-b664-ebe6b4686ab1",
+        "9156be67-6c49-35be-a38e-162a9545eefd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "31469b98-c8a2-365e-a24b-128992de5c18",
+      "title": "二维设计基本认识",
+      "path": "第一章 二维设计与创意 / 二维设计基本认识"
+    },
+    {
+      "id": "1defe569-a611-3058-a9a6-e23117917180",
+      "title": "二维设计创意实践",
+      "path": "第一章 二维设计与创意 / 二维设计创意实践"
+    },
+    {
+      "id": "08365c3d-04d2-31c9-86cb-3e30fd32d9b9",
+      "title": "二维动画及游戏制作",
+      "path": "第一章 二维设计与创意 / 二维动画及游戏制作"
+    },
+    {
+      "id": "b27381ea-018d-3974-9cb7-cfd3d30f085e",
+      "title": "三维建模基本思路",
+      "path": "第二章 三维建模与数字化发布 / 三维建模基本思路"
+    },
+    {
+      "id": "bc4f6861-5ec7-3680-8cf1-ee86c6354509",
+      "title": "三维建模创意实践",
+      "path": "第二章 三维建模与数字化发布 / 三维建模创意实践"
+    },
+    {
+      "id": "bf9d17c5-b545-3222-a9e6-e60a32e7858a",
+      "title": "三维建模项目实践",
+      "path": "第二章 三维建模与数字化发布 / 三维建模项目实践"
+    },
+    {
+      "id": "708bcaeb-e8da-31b3-b7b5-cbb33874f5b1",
+      "title": "三维数字动画发布",
+      "path": "第二章 三维建模与数字化发布 / 三维数字动画发布"
+    },
+    {
+      "id": "bd259375-d826-3374-94c6-ac44332b06d0",
+      "title": "虚拟现实技术",
+      "path": "第三章 虚拟现实与增强现实 / 虚拟现实技术"
+    },
+    {
+      "id": "9156be67-6c49-35be-a38e-162a9545eefd",
+      "title": "增强现实技术",
+      "path": "第三章 虚拟现实与增强现实 / 增强现实技术"
+    },
+    {
+      "id": "b5f6a415-0418-3417-8e4d-1b34850cb7be",
+      "title": "虚实结合创意设计技术",
+      "path": "第三章 虚拟现实与增强现实 / 虚实结合创意设计技术"
+    },
+    {
+      "id": "1f5b8149-7d13-30c7-b6c5-38198c2e540d",
+      "title": "创意设计方法",
+      "path": "第四章 综合创意设计 / 创意设计方法"
+    },
+    {
+      "id": "5742858e-b53b-3336-829f-486dd6e5dd01",
+      "title": "创意设计实践和评价",
+      "path": "第四章 综合创意设计 / 创意设计实践和评价"
+    },
+    {
+      "id": "c1baec86-2c90-3ac9-a8c1-7788f0878978",
+      "title": "项目实践",
+      "path": "第四章 综合创意设计 / 项目实践"
+    },
+    {
+      "id": "4d6e6208-f013-3a8d-874e-d203cf351328",
+      "title": "项目评价与优化",
+      "path": "第四章 综合创意设计 / 项目评价与优化"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/0fb6f411-3af9-3ec0-8f60-5f42337efe16.json"
+}

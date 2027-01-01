@@ -1,0 +1,547 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "efe5465c-4a66-151a-cfb7-d8f4b01b8573",
+      "title": "A",
+      "unit": "Unit 1 Hello! / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/efe5465c-4a66-151a-cfb7-d8f4b01b8573.json",
+      "publishedAt": "2026-01-21T22:22:40.193+0800",
+      "chapterIds": [
+        "cb84b70f-6fef-3eab-bc0a-56280890411c",
+        "dad646ee-5ec4-3929-b13b-96e34a250e99"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e494-7c77-77d8-017c-79e13ae308b7",
+      "title": "B",
+      "unit": "Unit 1 Hello! / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e494-7c77-77d8-017c-79e13ae308b7.json",
+      "publishedAt": "2026-01-21T22:23:30.756+0800",
+      "chapterIds": [
+        "cb84b70f-6fef-3eab-bc0a-56280890411c",
+        "163a71c3-80bc-3a98-9089-cbf8812d3717"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ab-7c3d-8db9-017c-414552ac01d0",
+      "title": "C",
+      "unit": "Unit 1 Hello! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ab-7c3d-8db9-017c-414552ac01d0.json",
+      "publishedAt": "2026-01-21T22:23:30.660+0800",
+      "chapterIds": [
+        "cb84b70f-6fef-3eab-bc0a-56280890411c",
+        "6291b86d-21f9-3e00-aa8f-2f0c7e698738"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4a1-7c7b-5b4c-017c-7c1863990044",
+      "title": "A",
+      "unit": "Unit 2 Colours! / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4a1-7c7b-5b4c-017c-7c1863990044.json",
+      "publishedAt": "2026-01-21T22:23:30.754+0800",
+      "chapterIds": [
+        "2a0879dc-2d98-3873-a116-4a3bf2ec3a5b",
+        "6346c129-9d98-36e5-95b8-ee97164532b0"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4a8-7c77-78ea-017c-783b72bc0257",
+      "title": "B",
+      "unit": "Unit 2 Colours! / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4a8-7c77-78ea-017c-783b72bc0257.json",
+      "publishedAt": "2026-01-21T22:23:30.756+0800",
+      "chapterIds": [
+        "2a0879dc-2d98-3873-a116-4a3bf2ec3a5b",
+        "d1c2a0a1-0cb9-3f90-91aa-1fe416ff3012"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4a7-8422-f894-0184-232417230012",
+      "title": "C",
+      "unit": "Unit 2 Colours! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4a7-8422-f894-0184-232417230012.json",
+      "publishedAt": "2026-01-21T22:22:58.539+0800",
+      "chapterIds": [
+        "2a0879dc-2d98-3873-a116-4a3bf2ec3a5b",
+        "98535b63-7abf-3fe4-9a30-6a935b33bd22"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 19,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ad-7c71-0e6c-017c-723edd500135",
+      "title": "A",
+      "unit": "Unit 3 Look at me! / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ad-7c71-0e6c-017c-723edd500135.json",
+      "publishedAt": "2026-01-21T22:23:30.756+0800",
+      "chapterIds": [
+        "01c696f4-4e83-3980-830b-9949e9a2a933",
+        "62e806bc-79ee-328c-8aa5-07cfe3ad8629"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ab-7c7b-5b55-017c-7dc4b96305cf",
+      "title": "B",
+      "unit": "Unit 3 Look at me! / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ab-7c7b-5b55-017c-7dc4b96305cf.json",
+      "publishedAt": "2026-01-21T22:23:30.753+0800",
+      "chapterIds": [
+        "01c696f4-4e83-3980-830b-9949e9a2a933",
+        "b1d2e11e-1d7d-34c6-b6a3-b18856a65221"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e49f-7cae-dbfd-017c-b16ca905011a",
+      "title": "C",
+      "unit": "Unit 3 Look at me! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e49f-7cae-dbfd-017c-b16ca905011a.json",
+      "publishedAt": "2026-01-21T22:23:50.443+0800",
+      "chapterIds": [
+        "01c696f4-4e83-3980-830b-9949e9a2a933",
+        "ca2c5236-5ae0-3b42-bf25-b48507d366cf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ad-7c26-21a9-017c-27bc1955024e",
+      "title": "C",
+      "unit": "Unit 3 Look at me! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ad-7c26-21a9-017c-27bc1955024e.json",
+      "publishedAt": "2026-01-21T22:23:30.622+0800",
+      "chapterIds": [
+        "01c696f4-4e83-3980-830b-9949e9a2a933",
+        "ca2c5236-5ae0-3b42-bf25-b48507d366cf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 13,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "33bf4358-0bdc-984b-8259-08543e2ea50b",
+      "title": "Recycle 1",
+      "unit": "Recycle 1",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/33bf4358-0bdc-984b-8259-08543e2ea50b.json",
+      "publishedAt": "2026-01-21T22:22:07.019+0800",
+      "chapterIds": [
+        "8c6f3e53-b5d3-36ad-b799-efe081a039ed"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e493-7c8a-dc77-017c-8e1cd254056e",
+      "title": "A",
+      "unit": "Unit 4 We love animals / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e493-7c8a-dc77-017c-8e1cd254056e.json",
+      "publishedAt": "2026-01-21T22:23:30.756+0800",
+      "chapterIds": [
+        "bea48e7e-4e3d-3cb6-a618-e7d83a2481b1",
+        "4af59adb-7ab5-3be4-b075-fe6ad019d1d5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 14,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ae-7c5d-a219-017c-60a6e3db0898",
+      "title": "B",
+      "unit": "Unit 4 We love animals / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ae-7c5d-a219-017c-60a6e3db0898.json",
+      "publishedAt": "2026-01-21T22:23:30.670+0800",
+      "chapterIds": [
+        "bea48e7e-4e3d-3cb6-a618-e7d83a2481b1",
+        "3fa2c6b1-12c9-3f66-830b-1a06b55641a9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 15,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ab-7c5c-748a-017c-629885d20aa8",
+      "title": "C",
+      "unit": "Unit 4 We love animals / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ab-7c5c-748a-017c-629885d20aa8.json",
+      "publishedAt": "2026-01-21T22:23:30.755+0800",
+      "chapterIds": [
+        "bea48e7e-4e3d-3cb6-a618-e7d83a2481b1",
+        "3d038b6a-c11f-3620-b495-ade44f9eaa26"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 16,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4b4-7c7b-5b5d-017c-7ed9b8bb0793",
+      "title": "A",
+      "unit": "Unit 5 Let's eat ! / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4b4-7c7b-5b5d-017c-7ed9b8bb0793.json",
+      "publishedAt": "2026-01-21T22:23:30.756+0800",
+      "chapterIds": [
+        "456cb378-594b-389d-b1d3-d00e1ad29a17",
+        "f28903d0-c33e-3151-bd9b-7f43758467f7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 18,
+      "lessonOrder": 17,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e495-83ef-1dc4-0183-f3d28be20de0",
+      "title": "B",
+      "unit": "Unit 5 Let's eat ! / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e495-83ef-1dc4-0183-f3d28be20de0.json",
+      "publishedAt": "2026-01-21T22:22:58.532+0800",
+      "chapterIds": [
+        "456cb378-594b-389d-b1d3-d00e1ad29a17",
+        "57a052a2-ae9c-379d-91d5-b28d7ee92abf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 20,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e491-7c77-7746-017c-7972cc4a0526",
+      "title": "C",
+      "unit": "Unit 5 Let's eat ! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e491-7c77-7746-017c-7972cc4a0526.json",
+      "publishedAt": "2026-01-21T22:23:30.752+0800",
+      "chapterIds": [
+        "456cb378-594b-389d-b1d3-d00e1ad29a17",
+        "a865a5a6-18de-38a0-8697-0c8d2dab75f3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 18,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ae7e4ae-7c47-daa9-017c-4afb5c57026e",
+      "title": "A",
+      "unit": "Unit 6 Happy birthday! / A",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ae7e4ae-7c47-daa9-017c-4afb5c57026e.json",
+      "publishedAt": "2026-01-21T22:23:30.691+0800",
+      "chapterIds": [
+        "f803e895-0a9e-35ec-9dca-86391dd2db50",
+        "6aa197cc-66bf-35e3-9957-acdc353165bf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 22,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ec8f7083-db13-33ce-dc4e-bb871d90fde1",
+      "title": " Unit6 Happy birthday!（B）人教（PEP）2011课标版三年级起点（吴欣主编）三年级上册",
+      "unit": "Unit 6 Happy birthday! / B",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ec8f7083-db13-33ce-dc4e-bb871d90fde1.json",
+      "publishedAt": "2026-01-21T22:22:08.586+0800",
+      "chapterIds": [
+        "f803e895-0a9e-35ec-9dca-86391dd2db50",
+        "17c988fb-b858-32e0-90c2-1c06a15dddba"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 23,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c63ba0b1-6ae0-b2c3-ecb7-2be787310e29",
+      "title": "C",
+      "unit": "Unit 6 Happy birthday! / C",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c63ba0b1-6ae0-b2c3-ecb7-2be787310e29.json",
+      "publishedAt": "2026-01-21T22:22:24.346+0800",
+      "chapterIds": [
+        "f803e895-0a9e-35ec-9dca-86391dd2db50",
+        "e68ea565-b5b5-39b3-a8d2-952413bddb5c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e1a84384-72a4-b0da-8833-32ff2baa704a",
+      "title": "Recycle 2",
+      "unit": "Recycle 2",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e1a84384-72a4-b0da-8833-32ff2baa704a.json",
+      "publishedAt": "2026-01-21T22:21:59.286+0800",
+      "chapterIds": [
+        "039f134f-1193-3bb1-a065-570790ac544f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 25,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "dad646ee-5ec4-3929-b13b-96e34a250e99",
+      "title": "A",
+      "path": "Unit 1 Hello! / A"
+    },
+    {
+      "id": "163a71c3-80bc-3a98-9089-cbf8812d3717",
+      "title": "B",
+      "path": "Unit 1 Hello! / B"
+    },
+    {
+      "id": "6291b86d-21f9-3e00-aa8f-2f0c7e698738",
+      "title": "C",
+      "path": "Unit 1 Hello! / C"
+    },
+    {
+      "id": "6346c129-9d98-36e5-95b8-ee97164532b0",
+      "title": "A",
+      "path": "Unit 2 Colours! / A"
+    },
+    {
+      "id": "d1c2a0a1-0cb9-3f90-91aa-1fe416ff3012",
+      "title": "B",
+      "path": "Unit 2 Colours! / B"
+    },
+    {
+      "id": "98535b63-7abf-3fe4-9a30-6a935b33bd22",
+      "title": "C",
+      "path": "Unit 2 Colours! / C"
+    },
+    {
+      "id": "62e806bc-79ee-328c-8aa5-07cfe3ad8629",
+      "title": "A",
+      "path": "Unit 3 Look at me! / A"
+    },
+    {
+      "id": "b1d2e11e-1d7d-34c6-b6a3-b18856a65221",
+      "title": "B",
+      "path": "Unit 3 Look at me! / B"
+    },
+    {
+      "id": "ca2c5236-5ae0-3b42-bf25-b48507d366cf",
+      "title": "C",
+      "path": "Unit 3 Look at me! / C"
+    },
+    {
+      "id": "8c6f3e53-b5d3-36ad-b799-efe081a039ed",
+      "title": "Recycle 1",
+      "path": "Recycle 1"
+    },
+    {
+      "id": "4af59adb-7ab5-3be4-b075-fe6ad019d1d5",
+      "title": "A",
+      "path": "Unit 4 We love animals / A"
+    },
+    {
+      "id": "3fa2c6b1-12c9-3f66-830b-1a06b55641a9",
+      "title": "B",
+      "path": "Unit 4 We love animals / B"
+    },
+    {
+      "id": "3d038b6a-c11f-3620-b495-ade44f9eaa26",
+      "title": "C",
+      "path": "Unit 4 We love animals / C"
+    },
+    {
+      "id": "f28903d0-c33e-3151-bd9b-7f43758467f7",
+      "title": "A",
+      "path": "Unit 5 Let's eat ! / A"
+    },
+    {
+      "id": "57a052a2-ae9c-379d-91d5-b28d7ee92abf",
+      "title": "B",
+      "path": "Unit 5 Let's eat ! / B"
+    },
+    {
+      "id": "a865a5a6-18de-38a0-8697-0c8d2dab75f3",
+      "title": "C",
+      "path": "Unit 5 Let's eat ! / C"
+    },
+    {
+      "id": "6aa197cc-66bf-35e3-9957-acdc353165bf",
+      "title": "A",
+      "path": "Unit 6 Happy birthday! / A"
+    },
+    {
+      "id": "17c988fb-b858-32e0-90c2-1c06a15dddba",
+      "title": "B",
+      "path": "Unit 6 Happy birthday! / B"
+    },
+    {
+      "id": "e68ea565-b5b5-39b3-a8d2-952413bddb5c",
+      "title": "C",
+      "path": "Unit 6 Happy birthday! / C"
+    },
+    {
+      "id": "039f134f-1193-3bb1-a065-570790ac544f",
+      "title": "Recycle 2",
+      "path": "Recycle 2"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/0f1d3cc3-831f-43a5-e742-03c7a4ffdf8d.json"
+}

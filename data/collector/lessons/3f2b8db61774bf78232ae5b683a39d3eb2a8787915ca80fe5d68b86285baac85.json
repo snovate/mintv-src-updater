@@ -1,0 +1,100 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "1ccfa2d7-b7e8-7314-0985-006387089007",
+      "title": "1 运动讲科学",
+      "unit": "第四单元 科学运动防受伤 / 1 运动讲科学",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1ccfa2d7-b7e8-7314-0985-006387089007.json",
+      "publishedAt": "2026-06-03T18:28:53.393+0800",
+      "chapterIds": [
+        "bfe82b59-4f01-4e5a-a5b6-306b05e898d5",
+        "a5d6569e-f1b3-497a-8ab1-50c774594e3a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "1320998f-a473-02f2-5523-04120fcd9cc7",
+      "title": "2 受伤不慌张",
+      "unit": "第四单元 科学运动防受伤 / 2 受伤不慌张",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/1320998f-a473-02f2-5523-04120fcd9cc7.json",
+      "publishedAt": "2026-06-03T18:28:53.503+0800",
+      "chapterIds": [
+        "bfe82b59-4f01-4e5a-a5b6-306b05e898d5",
+        "8547f39d-60c1-4d81-81ad-62d536436fe2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "eab4880d-bdd8-4650-be7c-f17231171689",
+      "title": "1 养成好习惯",
+      "path": "第一单元 我的健康我做主 / 1 养成好习惯"
+    },
+    {
+      "id": "a2b2f1d3-a191-477e-86d7-6928f7d17400",
+      "title": "2 保持好姿态",
+      "path": "第一单元 我的健康我做主 / 2 保持好姿态"
+    },
+    {
+      "id": "ff6f029b-260a-47aa-9b07-d8774a7e149d",
+      "title": "1 我从哪里来",
+      "path": "第二单元 生命奇妙又珍贵 / 1 我从哪里来"
+    },
+    {
+      "id": "56bb7f0a-a33f-42fb-ac72-5dbfb623e583",
+      "title": "2 身体真奇妙",
+      "path": "第二单元 生命奇妙又珍贵 / 2 身体真奇妙"
+    },
+    {
+      "id": "c3f8a178-a2ac-4f7d-a97b-966318d1152f",
+      "title": "1 流感早预防",
+      "path": "第三单元 预防疾病保健康 / 1 流感早预防"
+    },
+    {
+      "id": "92d0905a-86c0-4e5b-a7d3-bd2ce8b311d6",
+      "title": "2 主动打疫苗",
+      "path": "第三单元 预防疾病保健康 / 2 主动打疫苗"
+    },
+    {
+      "id": "a5d6569e-f1b3-497a-8ab1-50c774594e3a",
+      "title": "1 运动讲科学",
+      "path": "第四单元 科学运动防受伤 / 1 运动讲科学"
+    },
+    {
+      "id": "8547f39d-60c1-4d81-81ad-62d536436fe2",
+      "title": "2 受伤不慌张",
+      "path": "第四单元 科学运动防受伤 / 2 受伤不慌张"
+    },
+    {
+      "id": "6202f218-c649-4e70-92e7-6b4acb53eb74",
+      "title": "1 中华有功夫",
+      "path": "第五单元 中国功夫传四海 / 1 中华有功夫"
+    },
+    {
+      "id": "fbc24fff-8372-49e9-90d7-cbcea6da9290",
+      "title": "2 习武先修德",
+      "path": "第五单元 中国功夫传四海 / 2 习武先修德"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/96d73c71-ea70-460c-b5d4-5de733054ac5.json"
+}

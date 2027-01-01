@@ -1,0 +1,311 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "cc5739a1-bf3c-68ee-5f04-cb191d61b6f2",
+      "title": "聆听  但愿人长久",
+      "unit": "第1课 古风新韵 / 聆听  但愿人长久",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/cc5739a1-bf3c-68ee-5f04-cb191d61b6f2.json",
+      "publishedAt": "2026-01-21T22:21:16.941+0800",
+      "chapterIds": [
+        "4ccb0ac7-097f-361f-8e5f-a9d2c7c01149",
+        "ba14dbcf-0c08-3bdd-9046-058c802d869d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fe928e99-f477-f776-5c4b-5caba0ff7e83",
+      "title": "演唱  DO RE MI",
+      "unit": "第3课 银屏之声 / 演唱  DO RE MI",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/fe928e99-f477-f776-5c4b-5caba0ff7e83.json",
+      "publishedAt": "2026-01-21T22:21:09.408+0800",
+      "chapterIds": [
+        "8e9097c5-c750-369c-ae4f-aa53898bd22e",
+        "b3ee6aad-4418-39ab-8ca2-48b6c72510dd"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "62298ff8-e3ad-3098-384b-2f316e66cf92",
+      "title": "聆听  欢乐颂",
+      "unit": "第7课 放飞梦想 / 聆听  欢乐颂",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/62298ff8-e3ad-3098-384b-2f316e66cf92.json",
+      "publishedAt": "2026-01-21T22:21:30.249+0800",
+      "chapterIds": [
+        "ddf492fe-0e65-34ff-9d37-74ce8026e1bd",
+        "2df837d2-4ea5-3fa4-9d35-eb30e057beb6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 46,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "80d21fb5-7623-39f3-8f27-3147fc194233",
+      "title": "聆听  关山月",
+      "path": "第1课 古风新韵 / 聆听  关山月"
+    },
+    {
+      "id": "ba14dbcf-0c08-3bdd-9046-058c802d869d",
+      "title": "聆听  但愿人长久",
+      "path": "第1课 古风新韵 / 聆听  但愿人长久"
+    },
+    {
+      "id": "a0e2a35d-1143-363e-bdd1-f96a6f71a2f0",
+      "title": "演唱  游子吟",
+      "path": "第1课 古风新韵 / 演唱  游子吟"
+    },
+    {
+      "id": "676e9cc1-be72-35e8-af4b-1692a813f206",
+      "title": "演唱  花非花",
+      "path": "第1课 古风新韵 / 演唱  花非花"
+    },
+    {
+      "id": "cbc7f0d4-33d3-3051-a539-ec1c9b394e82",
+      "title": "知识与技能  古琴",
+      "path": "第1课 古风新韵 / 知识与技能  古琴"
+    },
+    {
+      "id": "01fc5114-d7be-32e2-9637-86c34dc81444",
+      "title": "演奏  学吹竖笛",
+      "path": "第1课 古风新韵 / 演奏  学吹竖笛"
+    },
+    {
+      "id": "1eaf7604-93f7-37fd-88d7-e1c7daf09f2a",
+      "title": "编创与活动",
+      "path": "第1课 古风新韵 / 编创与活动"
+    },
+    {
+      "id": "eabbf7bc-e931-3751-97ce-79fe30541b2e",
+      "title": "聆听  阿细跳月",
+      "path": "第2课 月下踏歌 / 聆听  阿细跳月"
+    },
+    {
+      "id": "12675e94-07d4-35a6-89a1-263dd352174a",
+      "title": "聆听  火把节（片段）",
+      "path": "第2课 月下踏歌 / 聆听  火把节（片段）"
+    },
+    {
+      "id": "270e58cf-38e0-307e-bffa-d4cfebf7b40b",
+      "title": "演唱  转圆圈",
+      "path": "第2课 月下踏歌 / 演唱  转圆圈"
+    },
+    {
+      "id": "43d12147-b8f6-35ef-b7ab-5f07397bd429",
+      "title": "演唱  我抱着月光，月光抱着我",
+      "path": "第2课 月下踏歌 / 演唱  我抱着月光，月光抱着我"
+    },
+    {
+      "id": "54857b29-82a5-357a-9fc0-13527ba598f6",
+      "title": "知识与技能  发声练习、民族乐器分类（一）",
+      "path": "第2课 月下踏歌 / 知识与技能  发声练习、民族乐器分类（一）"
+    },
+    {
+      "id": "c88c7abd-2735-338e-8fb3-8cc17a58142e",
+      "title": "编创与活动",
+      "path": "第2课 月下踏歌 / 编创与活动"
+    },
+    {
+      "id": "0d29ed92-bc0b-3491-8245-9bd160311748",
+      "title": "聆听  爱是一首歌",
+      "path": "第3课 银屏之声 / 聆听  爱是一首歌"
+    },
+    {
+      "id": "d1f23ec3-be51-32be-a554-fda400a4f0e4",
+      "title": "聆听  两颗小星星",
+      "path": "第3课 银屏之声 / 聆听  两颗小星星"
+    },
+    {
+      "id": "51d711fe-5e72-3af7-97a0-0d63e05ff857",
+      "title": "演唱  滑雪歌",
+      "path": "第3课 银屏之声 / 演唱  滑雪歌"
+    },
+    {
+      "id": "b3ee6aad-4418-39ab-8ca2-48b6c72510dd",
+      "title": "演唱  DO RE MI",
+      "path": "第3课 银屏之声 / 演唱  DO RE MI"
+    },
+    {
+      "id": "a609a2c8-b179-340a-8b21-031e94c20f6d",
+      "title": "知识与技能",
+      "path": "第3课 银屏之声 / 知识与技能"
+    },
+    {
+      "id": "fe4f2684-e8de-3925-9faa-ebf67db8e983",
+      "title": "演奏  学吹竖笛",
+      "path": "第3课 银屏之声 / 演奏  学吹竖笛"
+    },
+    {
+      "id": "c3476d09-8b1b-3742-bd7f-e2a549c6daf9",
+      "title": "编创与活动",
+      "path": "第3课 银屏之声 / 编创与活动"
+    },
+    {
+      "id": "29fe0979-441d-3609-8b51-eb020c749e23",
+      "title": "聆听  龙腾虎跃",
+      "path": "第4课 美好祝愿 / 聆听  龙腾虎跃"
+    },
+    {
+      "id": "bca2e9e9-0e9d-312f-8d40-125cb5590dd4",
+      "title": "演唱  拍手拍手",
+      "path": "第4课 美好祝愿 / 演唱  拍手拍手"
+    },
+    {
+      "id": "de9a55de-6fcd-396b-9412-2a31e932c1a9",
+      "title": "演唱  明天会更好",
+      "path": "第4课 美好祝愿 / 演唱  明天会更好"
+    },
+    {
+      "id": "c985bda4-50f0-382d-84a8-33a587b9659d",
+      "title": "知识与技能  发声练习、民族乐器分类（二）",
+      "path": "第4课 美好祝愿 / 知识与技能  发声练习、民族乐器分类（二）"
+    },
+    {
+      "id": "7caa7716-6b4b-3ff2-9dd1-7156a0b7f60f",
+      "title": "编创与活动",
+      "path": "第4课 美好祝愿 / 编创与活动"
+    },
+    {
+      "id": "cb5a9475-d18a-3d0f-b1ef-e73579499435",
+      "title": "聆听  守住这一片阳光",
+      "path": "第5课 快乐的阳光 / 聆听  守住这一片阳光"
+    },
+    {
+      "id": "00c75bd6-2bd9-3d96-8c1b-120ac9ea85c5",
+      "title": "聆听  光辉的太阳",
+      "path": "第5课 快乐的阳光 / 聆听  光辉的太阳"
+    },
+    {
+      "id": "5c166b31-7ff7-3f5d-9a9f-9c075aac6668",
+      "title": "演唱  榕树爷爷",
+      "path": "第5课 快乐的阳光 / 演唱  榕树爷爷"
+    },
+    {
+      "id": "1a30b449-b353-3f83-b9d3-53434bc756ed",
+      "title": "演唱  一把雨伞圆溜溜",
+      "path": "第5课 快乐的阳光 / 演唱  一把雨伞圆溜溜"
+    },
+    {
+      "id": "71206300-1781-36f1-908c-364cae9eb995",
+      "title": "知识与技能  变声期嗓音保护、发声练习",
+      "path": "第5课 快乐的阳光 / 知识与技能  变声期嗓音保护、发声练习"
+    },
+    {
+      "id": "fd76bc1e-72e5-35f2-ba0b-c5c6d503dc56",
+      "title": "演奏  学吹竖笛",
+      "path": "第5课 快乐的阳光 / 演奏  学吹竖笛"
+    },
+    {
+      "id": "1672281f-2f1e-3fdb-b663-a6cb4bceeda0",
+      "title": "编创与活动",
+      "path": "第5课 快乐的阳光 / 编创与活动"
+    },
+    {
+      "id": "895c5b15-333e-3c88-9370-b4ffc508a906",
+      "title": "聆听  海德薇格主题",
+      "path": "第6课 神奇的印象 / 聆听  海德薇格主题"
+    },
+    {
+      "id": "11b29c4c-b6f8-3392-b263-440da22ff6eb",
+      "title": "聆听  瀑布（片段）",
+      "path": "第6课 神奇的印象 / 聆听  瀑布（片段）"
+    },
+    {
+      "id": "31ce8cdb-3b4c-3057-b535-7fda380c4198",
+      "title": "演唱  火车来了",
+      "path": "第6课 神奇的印象 / 演唱  火车来了"
+    },
+    {
+      "id": "1d237d7f-bf1c-3fae-86fd-fde371969fee",
+      "title": "演唱  飞天曲",
+      "path": "第6课 神奇的印象 / 演唱  飞天曲"
+    },
+    {
+      "id": "e4bf52a8-0307-33fd-9aeb-5118a7e9ccb3",
+      "title": "知识与技能  民族管弦乐队演奏图",
+      "path": "第6课 神奇的印象 / 知识与技能  民族管弦乐队演奏图"
+    },
+    {
+      "id": "6a2fa1fa-c4c4-372b-bf88-eb6e1d61d112",
+      "title": "编创与活动",
+      "path": "第6课 神奇的印象 / 编创与活动"
+    },
+    {
+      "id": "3583f46a-1d68-3140-b2de-a0f9f33a1e08",
+      "title": "聆听  和平颂（片段）",
+      "path": "第7课 放飞梦想 / 聆听  和平颂（片段）"
+    },
+    {
+      "id": "2df837d2-4ea5-3fa4-9d35-eb30e057beb6",
+      "title": "聆听  欢乐颂",
+      "path": "第7课 放飞梦想 / 聆听  欢乐颂"
+    },
+    {
+      "id": "8fcfc71b-62ba-37fa-9674-41ca45a32a11",
+      "title": "演唱  永远是朋友",
+      "path": "第7课 放飞梦想 / 演唱  永远是朋友"
+    },
+    {
+      "id": "98cf09ea-5b55-3865-b349-7ab66efb44ee",
+      "title": "演唱  我们是朋友",
+      "path": "第7课 放飞梦想 / 演唱  我们是朋友"
+    },
+    {
+      "id": "ca45b6b0-600f-3b43-a28b-ba0b9a733cb3",
+      "title": "知识与技能  贝多芬",
+      "path": "第7课 放飞梦想 / 知识与技能  贝多芬"
+    },
+    {
+      "id": "9c08d539-141e-349e-b2ef-7e9b2f91eb24",
+      "title": "编创与活动",
+      "path": "第7课 放飞梦想 / 编创与活动"
+    },
+    {
+      "id": "78ff1884-80a3-3706-903e-414e18facfcf",
+      "title": "聆听  再见了，大别山",
+      "path": "第8课 乡音乡情 / 聆听  再见了，大别山"
+    },
+    {
+      "id": "4badf0ee-594b-30e1-8a39-1bfece5c2545",
+      "title": "聆听  豫西风情",
+      "path": "第8课 乡音乡情 / 聆听  豫西风情"
+    },
+    {
+      "id": "f69735b1-135a-33f5-8c41-5809fd673ba2",
+      "title": "演唱  游春",
+      "path": "第8课 乡音乡情 / 演唱  游春"
+    },
+    {
+      "id": "b9bd978b-abf8-32f0-ade5-d9a177b41cbf",
+      "title": "编创与活动",
+      "path": "第8课 乡音乡情 / 编创与活动"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/f444c9aa-81f7-9096-7170-40ef09c6558f.json"
+}

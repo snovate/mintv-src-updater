@@ -1,0 +1,123 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "96e5f34f-976e-512a-c101-7d4c88b8ce7f",
+      "title": "第2单元　童谣新唱",
+      "unit": "第2单元　童谣新唱",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/96e5f34f-976e-512a-c101-7d4c88b8ce7f.json",
+      "publishedAt": "2026-06-03T18:29:10.921+0800",
+      "chapterIds": [
+        "fcd1aceb-f3f9-4b3a-a0a5-37d602e579f3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3a0b3dcb-dd0c-96dc-7e3b-d8701b603551",
+      "title": "第4单元　发现身边的音乐：高和低（二） 亮火虫",
+      "unit": "第4单元　发现身边的音乐：高和低（二）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/3a0b3dcb-dd0c-96dc-7e3b-d8701b603551.json",
+      "publishedAt": "2026-11-06T16:01:41.384+0800",
+      "chapterIds": [
+        "87d6c738-d52b-4d31-942d-ac0762aa3764"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4bee26cf-e0d2-24ec-d042-d7300e4aad42",
+      "title": "第5单元　幸福的一家",
+      "unit": "第5单元　幸福的一家",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4bee26cf-e0d2-24ec-d042-d7300e4aad42.json",
+      "publishedAt": "2026-06-03T18:29:10.818+0800",
+      "chapterIds": [
+        "2952e663-2966-4d39-92fa-904307c9fff7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "74b606a4-fbba-d82e-2bd1-3491f637c6c0",
+      "title": "第6单元　发现身边的音乐：高和低（三）",
+      "unit": "第6单元　发现身边的音乐：高和低（三）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/74b606a4-fbba-d82e-2bd1-3491f637c6c0.json",
+      "publishedAt": "2026-06-03T18:29:11.033+0800",
+      "chapterIds": [
+        "9a8e40b8-11e4-4215-b64e-1eea532ee1cf"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "6f6b1ce4-1714-4bec-bccd-9d68fec86600",
+      "title": "第1单元　升国旗，唱国歌",
+      "path": "第1单元　升国旗，唱国歌"
+    },
+    {
+      "id": "fcd1aceb-f3f9-4b3a-a0a5-37d602e579f3",
+      "title": "第2单元　童谣新唱",
+      "path": "第2单元　童谣新唱"
+    },
+    {
+      "id": "fce1bb85-9dd5-45ae-b675-341e59404d73",
+      "title": "第3单元  探索自然界的声音",
+      "path": "第3单元  探索自然界的声音"
+    },
+    {
+      "id": "87d6c738-d52b-4d31-942d-ac0762aa3764",
+      "title": "第4单元　发现身边的音乐：高和低（二）",
+      "path": "第4单元　发现身边的音乐：高和低（二）"
+    },
+    {
+      "id": "2952e663-2966-4d39-92fa-904307c9fff7",
+      "title": "第5单元　幸福的一家",
+      "path": "第5单元　幸福的一家"
+    },
+    {
+      "id": "9a8e40b8-11e4-4215-b64e-1eea532ee1cf",
+      "title": "第6单元　发现身边的音乐：高和低（三）",
+      "path": "第6单元　发现身边的音乐：高和低（三）"
+    },
+    {
+      "id": "3267726a-7e0c-4c44-b0fc-a3f63a8262df",
+      "title": "第7单元  诗乐画舞（二）",
+      "path": "第7单元  诗乐画舞（二）"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/e97c182d-21d0-4719-ab2d-0e0795bebe6a.json"
+}
