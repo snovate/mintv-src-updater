@@ -1,0 +1,89 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "2515ae957ec54dfc96af4ca3933422b3",
+      "title": "《同上一堂课·名师课堂》 20200819 小学六年级上册 数学 熊瞻（湖北省武昌实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/20/VIDEx3av8LLQbgskP5496cOt200820.shtml",
+      "publishedAt": "2020-08-20 17:33:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/2515ae957ec54dfc96af4ca3933422b3/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3020,
+          "checkedAt": "2026-12-31T18:41:45.926261+00:00",
+          "validUntil": "2027-01-01T06:41:45.926228+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "2515ae957ec54dfc96af4ca3933422b3"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30
+    },
+    {
+      "id": "ff85c09e63614486a53ffb1f4f17eef6",
+      "title": "《同上一堂课·名师课堂》 20200827 小学六年级上册 数学 王向征（清华大学附属中学上地小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/27/VIDEMQJxKj4lN6ac5dtiAGrN200827.shtml",
+      "publishedAt": "2020-08-27 10:32:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ff85c09e63614486a53ffb1f4f17eef6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3576,
+          "checkedAt": "2026-12-31T18:41:46.479190+00:00",
+          "validUntil": "2027-01-01T06:41:46.479176+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ff85c09e63614486a53ffb1f4f17eef6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31
+    },
+    {
+      "id": "1dc016a7a2db47618d7b9c8853aaf795",
+      "title": "《同上一堂课·名师课堂》 20200904 六年级上册 数学 张继青（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDECev8VA8gdHVr6vBl5AP0200904.shtml",
+      "publishedAt": "2020-09-04 11:47:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1dc016a7a2db47618d7b9c8853aaf795/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3097,
+          "checkedAt": "2026-12-31T18:41:46.002623+00:00",
+          "validUntil": "2027-01-01T06:41:46.002609+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1dc016a7a2db47618d7b9c8853aaf795"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 36
+    }
+  ]
+}
