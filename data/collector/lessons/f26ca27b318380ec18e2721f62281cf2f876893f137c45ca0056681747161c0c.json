@@ -1,0 +1,157 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "bbc36c76-c5df-7a90-1065-97c6dd044157",
+      "title": "1 岁月更迭观变迁",
+      "unit": "第一单元 清游领略——故宫与卢浮宫 / 1 岁月更迭观变迁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/bbc36c76-c5df-7a90-1065-97c6dd044157.json",
+      "publishedAt": "2026-06-03T18:30:46.600+0800",
+      "chapterIds": [
+        "6753e89a-a8b3-472e-b16c-a5cd12c83d7c",
+        "1fbee02b-44b8-4ab8-b894-adafeedd443b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "292cc878-d179-f5c5-26e1-6724e72af112",
+      "title": "3 艺术殿堂探瑰宝",
+      "unit": "第一单元 清游领略——故宫与卢浮宫 / 3 艺术殿堂探瑰宝",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/292cc878-d179-f5c5-26e1-6724e72af112.json",
+      "publishedAt": "2026-06-03T18:30:46.714+0800",
+      "chapterIds": [
+        "6753e89a-a8b3-472e-b16c-a5cd12c83d7c",
+        "8da5db4e-0d3a-466d-b478-cdbc3504ef38"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "7a11e701-99f1-da66-4052-e7117968357f",
+      "title": "7 设计北京礼物",
+      "unit": "第三单元 时代风貌——我的家在北京 / 7 设计北京礼物",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7a11e701-99f1-da66-4052-e7117968357f.json",
+      "publishedAt": "2026-06-03T18:30:46.837+0800",
+      "chapterIds": [
+        "4f5c1477-3013-40e8-859d-fea85a8e9fb3",
+        "218282d3-6e3e-4190-b9c8-ccec6456ab60"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "0c9d58eb-ab53-1b76-0f3e-953c6a0e3b7b",
+      "title": "13 我在故宫拍电影",
+      "unit": "第五单元 创编实践——花期应许等你来 / 13 我在故宫拍电影",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/0c9d58eb-ab53-1b76-0f3e-953c6a0e3b7b.json",
+      "publishedAt": "2026-06-03T18:30:46.954+0800",
+      "chapterIds": [
+        "2a4e2353-b2c4-4f13-a073-77cc2a9e0127",
+        "f8888eaf-2667-4c5c-b994-67e6f2b17d7e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "1fbee02b-44b8-4ab8-b894-adafeedd443b",
+      "title": "1 岁月更迭观变迁",
+      "path": "第一单元 清游领略——故宫与卢浮宫 / 1 岁月更迭观变迁"
+    },
+    {
+      "id": "f3c55426-42de-429e-90b1-5d8ab72b3310",
+      "title": "2 宫阙巍峨寻胜迹",
+      "path": "第一单元 清游领略——故宫与卢浮宫 / 2 宫阙巍峨寻胜迹"
+    },
+    {
+      "id": "8da5db4e-0d3a-466d-b478-cdbc3504ef38",
+      "title": "3 艺术殿堂探瑰宝",
+      "path": "第一单元 清游领略——故宫与卢浮宫 / 3 艺术殿堂探瑰宝"
+    },
+    {
+      "id": "88294e30-63a6-4f94-b751-95f1597bb41d",
+      "title": "4 云游故宫叹精彩",
+      "path": "第二单元 感知再现——走进故宫博物院 / 4 云游故宫叹精彩"
+    },
+    {
+      "id": "164c3568-ff82-40a4-8556-0cbcd705582a",
+      "title": "5 笔情墨韵绘珍宝",
+      "path": "第二单元 感知再现——走进故宫博物院 / 5 笔情墨韵绘珍宝"
+    },
+    {
+      "id": "0b0a63d4-217a-4793-9ed5-4c1c17c38581",
+      "title": "6 记录北京风情",
+      "path": "第三单元 时代风貌——我的家在北京 / 6 记录北京风情"
+    },
+    {
+      "id": "218282d3-6e3e-4190-b9c8-ccec6456ab60",
+      "title": "7 设计北京礼物",
+      "path": "第三单元 时代风貌——我的家在北京 / 7 设计北京礼物"
+    },
+    {
+      "id": "a12eccc2-91c4-4cf5-b838-270979d64f70",
+      "title": "8  展现北京魅力",
+      "path": "第三单元 时代风貌——我的家在北京 / 8  展现北京魅力"
+    },
+    {
+      "id": "406510d9-9578-4e64-868e-1a2e453c7bc7",
+      "title": "9 “燕京八绝”与民间工艺",
+      "path": "第四单元 京韵留芳——北京传统工艺美术 / 9 “燕京八绝”与民间工艺"
+    },
+    {
+      "id": "9d53471d-c112-4f94-9592-e52b9610fa3e",
+      "title": "10 北京传统工艺的魅力",
+      "path": "第四单元 京韵留芳——北京传统工艺美术 / 10 北京传统工艺的魅力"
+    },
+    {
+      "id": "2de79b4c-c0bb-4a27-a4f7-61256d7247aa",
+      "title": "11 传统工艺的新创意",
+      "path": "第四单元 京韵留芳——北京传统工艺美术 / 11 传统工艺的新创意"
+    },
+    {
+      "id": "65968eeb-2e84-4706-8d79-5e9f543caa34",
+      "title": "12 我与故宫的故事",
+      "path": "第五单元 创编实践——花期应许等你来 / 12 我与故宫的故事"
+    },
+    {
+      "id": "f8888eaf-2667-4c5c-b994-67e6f2b17d7e",
+      "title": "13 我在故宫拍电影",
+      "path": "第五单元 创编实践——花期应许等你来 / 13 我在故宫拍电影"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/fb00c264-707a-439b-8dc1-cd806e7d981e.json"
+}

@@ -1,0 +1,323 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "aa8131ef-4843-0900-8c6e-75aa61408f36",
+      "title": "（演唱）老师呀请你别生气",
+      "unit": "第二课 / （演唱）老师呀请你别生气",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/aa8131ef-4843-0900-8c6e-75aa61408f36.json",
+      "publishedAt": "2026-01-21T22:21:22.814+0800",
+      "chapterIds": [
+        "91b9b923-567d-30b8-9071-7841c2fe6fa1",
+        "1d326422-ca32-349c-91de-19d2855d2af9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "490f81bf-814e-ab83-ab11-7b022e30cd95",
+      "title": "（演唱）乃哟乃",
+      "unit": "第三课 / （演唱）乃哟乃",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/490f81bf-814e-ab83-ab11-7b022e30cd95.json",
+      "publishedAt": "2026-01-21T22:21:34.654+0800",
+      "chapterIds": [
+        "d5dbdf53-d97c-368e-845f-40de5d291fdb",
+        "da38b13e-cce1-3520-aa4e-00eb70978ce3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "997a24b0-cfcc-f372-0de4-a7dd2da1ba52",
+      "title": "（集体舞）摆手舞",
+      "unit": "第三课 / （集体舞）摆手舞",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/997a24b0-cfcc-f372-0de4-a7dd2da1ba52.json",
+      "publishedAt": "2026-01-21T22:22:23.120+0800",
+      "chapterIds": [
+        "d5dbdf53-d97c-368e-845f-40de5d291fdb",
+        "9e1c9837-84d3-3c4d-ae99-dc8994f5b193"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6a0a103a-d3e1-428f-c2a6-99d249681900",
+      "title": "（认识乐器）二胡",
+      "unit": "第七课 / （认识乐器）二胡",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6a0a103a-d3e1-428f-c2a6-99d249681900.json",
+      "publishedAt": "2026-01-21T22:22:09.989+0800",
+      "chapterIds": [
+        "74602b96-2e7a-354c-80a7-33fb3062956d",
+        "9ba398e6-3504-37b9-9cb6-3e2d7aa288e1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 30,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8b7a6b46-e412-8ae9-1686-75fb9f6c078c",
+      "title": "（听赏）喜洋洋",
+      "unit": "第十一课 / （听赏）喜洋洋",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8b7a6b46-e412-8ae9-1686-75fb9f6c078c.json",
+      "publishedAt": "2026-01-21T22:22:32.611+0800",
+      "chapterIds": [
+        "b2ef9207-5eaf-32be-8032-a11abfafe882",
+        "14686b73-f0ec-3d22-a154-69dc597993de"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 51,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "8b3b38b7-25ff-3cdc-999b-66cd9a0461c9",
+      "title": "（演唱）猜谜谣",
+      "path": "第一课 / （演唱）猜谜谣"
+    },
+    {
+      "id": "5e7f07ad-5cdd-3bfd-bb27-e2366feb017d",
+      "title": "（欣赏）山村来了售货员",
+      "path": "第一课 / （欣赏）山村来了售货员"
+    },
+    {
+      "id": "c621b0b5-5e77-31c6-b3a3-b98a605a6f84",
+      "title": "（认识乐器）唢呐",
+      "path": "第一课 / （认识乐器）唢呐"
+    },
+    {
+      "id": "6c468b7e-51b0-304c-9ca8-17145f958c25",
+      "title": "（音乐游戏）小乌鸦爱妈妈",
+      "path": "第一课 / （音乐游戏）小乌鸦爱妈妈"
+    },
+    {
+      "id": "1d326422-ca32-349c-91de-19d2855d2af9",
+      "title": "（演唱）老师呀请你别生气",
+      "path": "第二课 / （演唱）老师呀请你别生气"
+    },
+    {
+      "id": "a1d845ad-7e05-39bb-8303-a8a95444adc2",
+      "title": "（听赏）长大后我就成了你",
+      "path": "第二课 / （听赏）长大后我就成了你"
+    },
+    {
+      "id": "ae250583-98a7-3867-a62e-1e81307f9e09",
+      "title": "（听赏与跟唱）每当我走过老师的窗前",
+      "path": "第二课 / （听赏与跟唱）每当我走过老师的窗前"
+    },
+    {
+      "id": "b3dd22f4-3a5e-3485-a97b-a9fe33b50cf8",
+      "title": "（听赏）老师我想你",
+      "path": "第二课 / （听赏）老师我想你"
+    },
+    {
+      "id": "1379cf6b-4161-3ac7-add0-834258ce0397",
+      "title": "（音乐知识）人声的分类（一）",
+      "path": "第二课 / （音乐知识）人声的分类（一）"
+    },
+    {
+      "id": "afca3154-4a27-3588-b25e-1123c8dcdbee",
+      "title": "（听赏）苗岭的早晨",
+      "path": "第三课 / （听赏）苗岭的早晨"
+    },
+    {
+      "id": "da38b13e-cce1-3520-aa4e-00eb70978ce3",
+      "title": "（演唱）乃哟乃",
+      "path": "第三课 / （演唱）乃哟乃"
+    },
+    {
+      "id": "9e1c9837-84d3-3c4d-ae99-dc8994f5b193",
+      "title": "（集体舞）摆手舞",
+      "path": "第三课 / （集体舞）摆手舞"
+    },
+    {
+      "id": "a3bf38be-1596-37bf-a2a6-356f790a9d45",
+      "title": "（演唱）多年以前",
+      "path": "第四课 / （演唱）多年以前"
+    },
+    {
+      "id": "b38db474-7a52-3c81-841c-271c22564fa5",
+      "title": "（演唱）音乐与我同行",
+      "path": "第四课 / （演唱）音乐与我同行"
+    },
+    {
+      "id": "a96a6257-ce88-334b-8863-2c62c9416ce3",
+      "title": "（听赏）森林的歌声",
+      "path": "第四课 / （听赏）森林的歌声"
+    },
+    {
+      "id": "63a9271d-7e1b-3352-af89-ae43246d0a98",
+      "title": "（音乐游戏）跳格子",
+      "path": "第四课 / （音乐游戏）跳格子"
+    },
+    {
+      "id": "75cb688b-d129-340d-ac2e-1c40585e9bef",
+      "title": "（综合表演）小猫钓鱼",
+      "path": "第五课 / （综合表演）小猫钓鱼"
+    },
+    {
+      "id": "9331492a-7fc2-3460-8f57-2369a36b6ff7",
+      "title": "（演唱）读书郎",
+      "path": "第六课 / （演唱）读书郎"
+    },
+    {
+      "id": "fe8b09a8-fdba-367f-bf6f-9a387b3d775b",
+      "title": "（音乐知识）四二拍子",
+      "path": "第六课 / （音乐知识）四二拍子"
+    },
+    {
+      "id": "feb0025f-bb88-3145-bca4-58b60339b6d0",
+      "title": "（读谱唱歌）小河边长的花朵不要摘",
+      "path": "第六课 / （读谱唱歌）小河边长的花朵不要摘"
+    },
+    {
+      "id": "4b9df196-2be4-3a67-a5b5-53ab90586c66",
+      "title": "（演奏）吹竖笛",
+      "path": "第六课 / （演奏）吹竖笛"
+    },
+    {
+      "id": "f225fa86-2300-3ac5-90df-aa80d62f210b",
+      "title": "（演唱）打秋千",
+      "path": "第七课 / （演唱）打秋千"
+    },
+    {
+      "id": "83a5c327-51c4-3618-84bd-e0b06c7c9ecc",
+      "title": "（听赏）赛马",
+      "path": "第七课 / （听赏）赛马"
+    },
+    {
+      "id": "9ba398e6-3504-37b9-9cb6-3e2d7aa288e1",
+      "title": "（认识乐器）二胡",
+      "path": "第七课 / （认识乐器）二胡"
+    },
+    {
+      "id": "df578b9b-61bd-3590-9c92-abdb00c08e8f",
+      "title": "（音乐游戏）唱唱拍拍",
+      "path": "第七课 / （音乐游戏）唱唱拍拍"
+    },
+    {
+      "id": "b59ba86f-d7f1-3f02-8d45-4f6e04b44471",
+      "title": "（演奏）吹竖笛",
+      "path": "第七课 / （演奏）吹竖笛"
+    },
+    {
+      "id": "de8d9a5d-f494-3d5b-a31c-37e83ad87991",
+      "title": "（听赏与跟唱）中华人民共和国国歌",
+      "path": "第八课 / （听赏与跟唱）中华人民共和国国歌"
+    },
+    {
+      "id": "47d42da3-18b6-3773-a707-df0fa99bfd81",
+      "title": "（演唱）卖报歌",
+      "path": "第八课 / （演唱）卖报歌"
+    },
+    {
+      "id": "cb97a3d9-55f7-3e8b-9dce-ce1939100ae5",
+      "title": "（音乐家故事）小毛头与《卖报歌》",
+      "path": "第八课 / （音乐家故事）小毛头与《卖报歌》"
+    },
+    {
+      "id": "f3e8b89e-6767-3ee7-a45a-47f8810c76d9",
+      "title": "（听赏）金蛇狂舞",
+      "path": "第八课 / （听赏）金蛇狂舞"
+    },
+    {
+      "id": "c536db1c-ebb8-3ce1-b299-3051fb2b2e45",
+      "title": "（演唱）在卡吉德洛森林里",
+      "path": "第九课 / （演唱）在卡吉德洛森林里"
+    },
+    {
+      "id": "441ef556-acc4-3949-ba74-eeb449e2345a",
+      "title": "（集体舞）快乐小舞曲",
+      "path": "第九课 / （集体舞）快乐小舞曲"
+    },
+    {
+      "id": "c523775b-6b50-3201-a84f-a98bfae34f30",
+      "title": "（听赏）微笑波尔卡",
+      "path": "第九课 / （听赏）微笑波尔卡"
+    },
+    {
+      "id": "05fb44a9-7e11-3e72-971f-00dcfd7e3c7c",
+      "title": "（认识乐器）手风琴",
+      "path": "第九课 / （认识乐器）手风琴"
+    },
+    {
+      "id": "8d5ed06a-5ce2-36b7-975e-00fab51244eb",
+      "title": "（演唱）采贝歌",
+      "path": "第十课 / （演唱）采贝歌"
+    },
+    {
+      "id": "18e3d2eb-e311-3b3b-b9b6-b3965da41c89",
+      "title": "（听赏）种海菜",
+      "path": "第十课 / （听赏）种海菜"
+    },
+    {
+      "id": "ffd635ea-8c9f-3fd3-8833-7a061e82ba46",
+      "title": "（演奏）吹竖笛",
+      "path": "第十课 / （演奏）吹竖笛"
+    },
+    {
+      "id": "1599cef9-a9d5-3db7-96e2-861d9972f8e6",
+      "title": "（演唱）银色的桦树林",
+      "path": "第十课 / （演唱）银色的桦树林"
+    },
+    {
+      "id": "e408b16d-f40c-3cc3-b23f-4dbb07bb655e",
+      "title": "（听赏）牧场上的家",
+      "path": "第十课 / （听赏）牧场上的家"
+    },
+    {
+      "id": "1fd5a993-1fdd-3d58-8c9a-815938781a3e",
+      "title": "（演唱）如今家乡山连山",
+      "path": "第十一课 / （演唱）如今家乡山连山"
+    },
+    {
+      "id": "14686b73-f0ec-3d22-a154-69dc597993de",
+      "title": "（听赏）喜洋洋",
+      "path": "第十一课 / （听赏）喜洋洋"
+    },
+    {
+      "id": "8717af77-3c4d-3141-b495-70488c6ade3c",
+      "title": "音乐七巧板",
+      "path": "第十二课 / 音乐七巧板"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/224ef6ef-da9a-a74d-d55d-7a4d2b6298c5.json"
+}

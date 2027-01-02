@@ -1,0 +1,132 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "5e98ef9f-93bf-a36e-f399-2af0ef0b3ce4",
+      "title": "第3课 远离烟酒、毒品和兴奋剂",
+      "unit": "健康生活理念 / 第3课 远离烟酒、毒品和兴奋剂",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5e98ef9f-93bf-a36e-f399-2af0ef0b3ce4.json",
+      "publishedAt": "2026-06-03T18:30:44.468+0800",
+      "chapterIds": [
+        "94b93478-02ba-42a9-b93a-5b04f4ca79e5",
+        "22889ca9-979f-473a-8e44-3aac3ca4301a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "92c1c486-54a6-ce45-c8d7-950466020e67",
+      "title": "第5课 畅游人体神经系统",
+      "unit": "人体知识导航 / 第5课 畅游人体神经系统",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/92c1c486-54a6-ce45-c8d7-950466020e67.json",
+      "publishedAt": "2026-06-03T18:30:44.346+0800",
+      "chapterIds": [
+        "f78877bb-18ca-4caf-ae5a-41968f5e0f35",
+        "1a236355-2d10-4081-b267-86d5ec0b8aec"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4137bd3e-cd3b-20b3-fe13-02bc6f0b4e12",
+      "title": "第7课 如何避免脊柱侧弯",
+      "unit": "技能行为养成 / 第7课 如何避免脊柱侧弯",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4137bd3e-cd3b-20b3-fe13-02bc6f0b4e12.json",
+      "publishedAt": "2026-06-03T18:30:44.711+0800",
+      "chapterIds": [
+        "cbfba321-f436-4428-a971-58d378e1b041",
+        "8d623952-5d1d-4d8e-b042-6daa2dbbadca"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4554681e-c64e-4e55-273c-981d7214df61",
+      "title": "践行人本主义精神，体验传统体育文化",
+      "unit": "感悟体育文化和精神 / 第8课 践行人本主义精神，体验中国传统体育文化",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4554681e-c64e-4e55-273c-981d7214df61.json",
+      "publishedAt": "2026-06-03T18:30:44.586+0800",
+      "chapterIds": [
+        "26b3945f-a25f-48e7-9c5c-31e9019786df",
+        "97d016f6-2bc8-44fa-a673-eb6a0824331e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "e8ea5319-3be7-4e8e-a222-bd8ec9ffe876",
+      "title": "第1课 了解和评估影响健康的因素",
+      "path": "健康生活理念 / 第1课 了解和评估影响健康的因素"
+    },
+    {
+      "id": "eec008ad-04b6-426d-9a9f-934dca70ff2b",
+      "title": "第2课 科学锻炼，增强体质",
+      "path": "健康生活理念 / 第2课 科学锻炼，增强体质"
+    },
+    {
+      "id": "22889ca9-979f-473a-8e44-3aac3ca4301a",
+      "title": "第3课 远离烟酒、毒品和兴奋剂",
+      "path": "健康生活理念 / 第3课 远离烟酒、毒品和兴奋剂"
+    },
+    {
+      "id": "65d78da1-378a-4382-b943-210a7533fc9c",
+      "title": "第4课 正确认识肥胖",
+      "path": "健康生活理念 / 第4课 正确认识肥胖"
+    },
+    {
+      "id": "1a236355-2d10-4081-b267-86d5ec0b8aec",
+      "title": "第5课 畅游人体神经系统",
+      "path": "人体知识导航 / 第5课 畅游人体神经系统"
+    },
+    {
+      "id": "5e35b2bc-f2d6-4723-99f1-9f15248c0e3e",
+      "title": "第6课 视力不良对未来职业发展的影响",
+      "path": "技能行为养成 / 第6课 视力不良对未来职业发展的影响"
+    },
+    {
+      "id": "8d623952-5d1d-4d8e-b042-6daa2dbbadca",
+      "title": "第7课 如何避免脊柱侧弯",
+      "path": "技能行为养成 / 第7课 如何避免脊柱侧弯"
+    },
+    {
+      "id": "97d016f6-2bc8-44fa-a673-eb6a0824331e",
+      "title": "第8课 践行人本主义精神，体验中国传统体育文化",
+      "path": "感悟体育文化和精神 / 第8课 践行人本主义精神，体验中国传统体育文化"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/5e7e6807-c1b7-4e0b-84b0-fce4e80c2827.json"
+}

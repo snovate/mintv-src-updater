@@ -1,0 +1,231 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "681c6de34fe243b9b38b4734dfb49635",
+      "title": "《同上一堂课·名师课堂》 20200629 小学四年级下册 语文 谢英琦（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/06/30/VIDEIcpazmYD65Gxxx0h0FAX200630.shtml",
+      "publishedAt": "2020-06-30 02:06:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/681c6de34fe243b9b38b4734dfb49635/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4803,
+          "checkedAt": "2027-01-02T16:12:23.968457+00:00",
+          "validUntil": "2027-01-03T04:12:23.968443+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "681c6de34fe243b9b38b4734dfb49635"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "17ef2c5145e44bb4bda81956d16052cd",
+      "title": "《同上一堂课·名师课堂》 20200702 小学四年级下册 语文 谢英琦（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/02/VIDEs4tWIeT1CgSkEfvpa4xH200702.shtml",
+      "publishedAt": "2020-07-02 11:12:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/17ef2c5145e44bb4bda81956d16052cd/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6396,
+          "checkedAt": "2027-01-02T16:12:25.562340+00:00",
+          "validUntil": "2027-01-03T04:12:25.562326+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "17ef2c5145e44bb4bda81956d16052cd"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "5540e40399224b42a0c44e68376ade14",
+      "title": "《同上一堂课·名师课堂》 20200707 小学四年级下册 语文 赵雪涛（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/07/VIDECkJgNVYQgj6W1GTW6Obm200707.shtml",
+      "publishedAt": "2020-07-07 11:21:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/5540e40399224b42a0c44e68376ade14/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 5821,
+          "checkedAt": "2027-01-02T16:12:24.989097+00:00",
+          "validUntil": "2027-01-03T04:12:24.989082+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "5540e40399224b42a0c44e68376ade14"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "233d594c820a46c3ab79ea4f76d9098c",
+      "title": "《同上一堂课·名师课堂》 20200707 小学四年级下册 语文 张竞予（北京市海淀区中关村第一小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/07/VIDECN9MEihxhjWWwDDV8s4n200707.shtml",
+      "publishedAt": "2020-07-07 11:35:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/233d594c820a46c3ab79ea4f76d9098c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4553,
+          "checkedAt": "2027-01-02T16:12:23.722695+00:00",
+          "validUntil": "2027-01-03T04:12:23.722676+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "233d594c820a46c3ab79ea4f76d9098c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 32,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "d177aafbf65a4c32930a696073bd1c55",
+      "title": "《同上一堂课·名师课堂》 20200710 小学四年级下册 语文 赵雪涛（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/10/VIDE0OvMSBTvszcjWU1I7F9C200710.shtml",
+      "publishedAt": "2020-07-10 11:22:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d177aafbf65a4c32930a696073bd1c55/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4371,
+          "checkedAt": "2027-01-02T16:12:28.186047+00:00",
+          "validUntil": "2027-01-03T04:12:28.186033+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d177aafbf65a4c32930a696073bd1c55"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 33,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4d720b85e65d478182bbd1e514f44e8a",
+      "title": "《同上一堂课·名师课堂》 20200813 小学四年级下册 语文 高江丽（史家教育集团）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/13/VIDEuGVkG5YLAhR79ZA1K34g200813.shtml",
+      "publishedAt": "2020-08-13 11:05:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4d720b85e65d478182bbd1e514f44e8a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 4661,
+          "checkedAt": "2027-01-02T16:12:28.719299+00:00",
+          "validUntil": "2027-01-03T04:12:28.719279+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4d720b85e65d478182bbd1e514f44e8a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 37,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "88fd7c3d570d44cc86aae94ea737e93a",
+      "title": "《同上一堂课·名师课堂》 20200826 小学四年级下册 语文 宋晨芳（湖北省武昌实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/08/26/VIDEdYUhCfL3iDELqSoTnDP4200826.shtml",
+      "publishedAt": "2020-08-26 17:05:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/88fd7c3d570d44cc86aae94ea737e93a/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 8397,
+          "checkedAt": "2027-01-02T16:12:33.480565+00:00",
+          "validUntil": "2027-01-03T04:12:33.480550+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "88fd7c3d570d44cc86aae94ea737e93a"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 40,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

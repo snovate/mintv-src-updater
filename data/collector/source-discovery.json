@@ -528,8 +528,8 @@
         {
           "host": "www.cetv.cn",
           "path": "/contents/dxpp/108.html",
-          "type": "HTTPError",
-          "httpStatus": 405
+          "type": "URLError",
+          "httpStatus": null
         }
       ],
       "jsonPages": 0,
@@ -560,17 +560,17 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-xpcc-portal",
+      "id": "registry-pep-textbooks",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
       "courses": 0,
       "errors": [
         {
-          "host": "www.smartedu.cn",
-          "path": "/home/province",
+          "host": "jc.pep.com.cn",
+          "path": "/",
           "type": "HTTPError",
-          "httpStatus": 403
+          "httpStatus": 405
         }
       ],
       "jsonPages": 0,
@@ -584,17 +584,17 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-cetv-public",
+      "id": "registry-wuhan-resources",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
       "courses": 0,
       "errors": [
         {
-          "host": "www.cetv.cn",
-          "path": "/contents/dxpp/108.html",
-          "type": "HTTPError",
-          "httpStatus": 405
+          "host": "res.wuhaneduyun.cn",
+          "path": "/cms-portal/teachResListPage.html",
+          "type": "URLError",
+          "httpStatus": null
         }
       ],
       "jsonPages": 0,

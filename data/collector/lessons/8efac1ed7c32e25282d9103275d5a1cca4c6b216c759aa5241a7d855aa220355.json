@@ -1,0 +1,312 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "020aa6ef-cde3-241f-7648-041114b35ef2",
+      "title": "7.5  平行线的性质",
+      "unit": "第七章  相交线与平行线 / 7.5  平行线的性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/020aa6ef-cde3-241f-7648-041114b35ef2.json",
+      "publishedAt": "2026-06-03T18:29:39.717+0800",
+      "chapterIds": [
+        "68ae9918-45b8-44fc-9a21-84e9238379c4",
+        "452660cf-8f62-4fcd-a217-26b0f5e67f7f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "ff317a19-0acd-4880-afed-786e0866e14d",
+      "title": "9.2  提公因式法",
+      "unit": "第九章  因式分解 / 9.2  提公因式法",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ff317a19-0acd-4880-afed-786e0866e14d.json",
+      "publishedAt": "2026-06-03T18:29:39.821+0800",
+      "chapterIds": [
+        "333edf5a-ea07-4298-ade9-5471e8a133e5",
+        "1bc11d48-465b-4c9e-aefc-e2d2f70c3f5f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6edf6e31-876b-a5c1-d528-54c4b3d58f7f",
+      "title": "10.2  三角形的内角和外角",
+      "unit": "第十章  三角形 / 10.2  三角形的内角和外角",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6edf6e31-876b-a5c1-d528-54c4b3d58f7f.json",
+      "publishedAt": "2026-06-03T18:29:39.949+0800",
+      "chapterIds": [
+        "bce83499-3c8a-4c5c-920b-5a10302f2174",
+        "16e7250b-30ce-47df-9b3d-c4d59bedd401"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 36,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "85863ab5-0d0c-85e8-7793-630daf76a51f",
+      "title": "11.2  不等式的基本性质",
+      "unit": "第十一章  一元一次不等式和一元一次不等式组 / 11.2  不等式的基本性质",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/85863ab5-0d0c-85e8-7793-630daf76a51f.json",
+      "publishedAt": "2026-06-03T18:29:40.058+0800",
+      "chapterIds": [
+        "7a736675-aa62-4424-b167-f8109d5d67f1",
+        "318b4315-7df2-4bc3-8e48-b1b469b11f7b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 42,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "31fb02c8-88f8-418c-aed3-d9c47282e56b",
+      "title": "6.1  二元一次方程组",
+      "path": "第六章  二元一次方程组 / 6.1  二元一次方程组"
+    },
+    {
+      "id": "81f7e4eb-2a8d-49b5-bb9b-afa1dda591d5",
+      "title": "6.2  二元一次方程组的解法",
+      "path": "第六章  二元一次方程组 / 6.2  二元一次方程组的解法"
+    },
+    {
+      "id": "cdd75458-d711-4a91-b571-5be1baca7f7d",
+      "title": "6.3  二元一次方程组的应用",
+      "path": "第六章  二元一次方程组 / 6.3  二元一次方程组的应用"
+    },
+    {
+      "id": "8e79ed64-e2c7-419b-b4a5-1040bbc3c410",
+      "title": "6.4  三元一次方程组",
+      "path": "第六章  二元一次方程组 / 6.4  三元一次方程组"
+    },
+    {
+      "id": "2396c8de-2016-4b1c-b468-ab31367aa04e",
+      "title": "数学活动  用“试位法”解一元一次方程",
+      "path": "第六章  二元一次方程组 / 数学活动  用“试位法”解一元一次方程"
+    },
+    {
+      "id": "1cc5b3ce-1b8e-49fb-b040-8b29b5e27cea",
+      "title": "回顾与反思",
+      "path": "第六章  二元一次方程组 / 回顾与反思"
+    },
+    {
+      "id": "e008a96d-55fb-4bd5-a866-93b3562164d4",
+      "title": "复习题",
+      "path": "第六章  二元一次方程组 / 复习题"
+    },
+    {
+      "id": "297e0108-8150-4abc-8feb-cc77dc403c83",
+      "title": "7.1  命题",
+      "path": "第七章  相交线与平行线 / 7.1  命题"
+    },
+    {
+      "id": "2376c61c-eaab-44c0-91eb-dc9e625a02f5",
+      "title": "7.2  相交线",
+      "path": "第七章  相交线与平行线 / 7.2  相交线"
+    },
+    {
+      "id": "26b0043f-d423-40ed-a01e-04e5042b0fd9",
+      "title": "7.3  平行线",
+      "path": "第七章  相交线与平行线 / 7.3  平行线"
+    },
+    {
+      "id": "b0f1cea1-b696-403c-9fb1-24e80298902b",
+      "title": "7.4  平行线的判定",
+      "path": "第七章  相交线与平行线 / 7.4  平行线的判定"
+    },
+    {
+      "id": "452660cf-8f62-4fcd-a217-26b0f5e67f7f",
+      "title": "7.5  平行线的性质",
+      "path": "第七章  相交线与平行线 / 7.5  平行线的性质"
+    },
+    {
+      "id": "000f013c-428c-42da-800a-2a489166951c",
+      "title": "7.6  平面图形的平移",
+      "path": "第七章  相交线与平行线 / 7.6  平面图形的平移"
+    },
+    {
+      "id": "92e6462a-c8ac-422a-8f46-201704a8a640",
+      "title": "回顾与反思",
+      "path": "第七章  相交线与平行线 / 回顾与反思"
+    },
+    {
+      "id": "9517e8b4-e883-46b2-ab2e-177388f74888",
+      "title": "复习题",
+      "path": "第七章  相交线与平行线 / 复习题"
+    },
+    {
+      "id": "b82130e7-1130-40da-9f0c-150fc9f51931",
+      "title": "8.1  同底数幂的乘法",
+      "path": "第八章  整式的乘法 / 8.1  同底数幂的乘法"
+    },
+    {
+      "id": "922208ba-bb7c-4952-acf3-49a167029ec6",
+      "title": "8.2  幂的乘方与积的乘方",
+      "path": "第八章  整式的乘法 / 8.2  幂的乘方与积的乘方"
+    },
+    {
+      "id": "e119360f-f059-45d3-bb29-416074a60d8a",
+      "title": "8.3  同底数幂的除法",
+      "path": "第八章  整式的乘法 / 8.3  同底数幂的除法"
+    },
+    {
+      "id": "f88043ee-5a3b-490c-a14f-511a6c6e7f77",
+      "title": "8.4  整式的乘法",
+      "path": "第八章  整式的乘法 / 8.4  整式的乘法"
+    },
+    {
+      "id": "8531cd21-db65-448a-9b10-b5d2ece699b8",
+      "title": "8.5  乘法公式",
+      "path": "第八章  整式的乘法 / 8.5  乘法公式"
+    },
+    {
+      "id": "c7c00d6d-64a3-4fcf-98ff-a59b12f09ebf",
+      "title": "读一读  杨辉三角",
+      "path": "第八章  整式的乘法 / 读一读  杨辉三角"
+    },
+    {
+      "id": "70eaf5c8-4f63-45d7-95e3-3bcf8d4a5e08",
+      "title": "8.6  科学记数法",
+      "path": "第八章  整式的乘法 / 8.6  科学记数法"
+    },
+    {
+      "id": "c4d8a94e-1a6a-4dfa-83f4-cf7e373af594",
+      "title": "回顾与反思",
+      "path": "第八章  整式的乘法 / 回顾与反思"
+    },
+    {
+      "id": "5c59e999-2192-44f0-8868-d939af913d5f",
+      "title": "复习题",
+      "path": "第八章  整式的乘法 / 复习题"
+    },
+    {
+      "id": "be9fe844-3a3d-49bf-8c2b-8503510b3b56",
+      "title": "9.1  因式分解",
+      "path": "第九章  因式分解 / 9.1  因式分解"
+    },
+    {
+      "id": "1bc11d48-465b-4c9e-aefc-e2d2f70c3f5f",
+      "title": "9.2  提公因式法",
+      "path": "第九章  因式分解 / 9.2  提公因式法"
+    },
+    {
+      "id": "fadfcb97-645e-4bd0-b968-efc8532b7ba0",
+      "title": "9.3  公式法",
+      "path": "第九章  因式分解 / 9.3  公式法"
+    },
+    {
+      "id": "8aa98fb7-671b-4ee5-890d-aee43e79d4e4",
+      "title": "数学活动  拼图与分解因式",
+      "path": "第九章  因式分解 / 数学活动  拼图与分解因式"
+    },
+    {
+      "id": "7b6098d2-a4b1-4414-91e3-0c51d593e304",
+      "title": "回顾与反思",
+      "path": "第九章  因式分解 / 回顾与反思"
+    },
+    {
+      "id": "3d74e8a1-f7d0-4f7b-b1e3-8ab4b4b9f798",
+      "title": "复习题",
+      "path": "第九章  因式分解 / 复习题"
+    },
+    {
+      "id": "7af6b880-9d04-48f0-bfe9-dda2e9578445",
+      "title": "10.1  三角形的边",
+      "path": "第十章  三角形 / 10.1  三角形的边"
+    },
+    {
+      "id": "16e7250b-30ce-47df-9b3d-c4d59bedd401",
+      "title": "10.2  三角形的内角和外角",
+      "path": "第十章  三角形 / 10.2  三角形的内角和外角"
+    },
+    {
+      "id": "6e0ca224-2812-4011-9846-f5896eacd444",
+      "title": "10.3  三角形的角平分线、中线和高线",
+      "path": "第十章  三角形 / 10.3  三角形的角平分线、中线和高线"
+    },
+    {
+      "id": "f095289d-fcb0-4694-b13f-5ef0a7bd1b13",
+      "title": "回顾与反思",
+      "path": "第十章  三角形 / 回顾与反思"
+    },
+    {
+      "id": "aed9079e-36bc-49c3-81a2-1ba0bbac2054",
+      "title": "复习题",
+      "path": "第十章  三角形 / 复习题"
+    },
+    {
+      "id": "ae6cc45b-5b6d-4e2d-b743-ddd5b97c0f20",
+      "title": "11.1  不等式",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 11.1  不等式"
+    },
+    {
+      "id": "318b4315-7df2-4bc3-8e48-b1b469b11f7b",
+      "title": "11.2  不等式的基本性质",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 11.2  不等式的基本性质"
+    },
+    {
+      "id": "f181bc58-6e97-46dd-90ce-ceae87fde26b",
+      "title": "11.3  解一元一次不等式",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 11.3  解一元一次不等式"
+    },
+    {
+      "id": "0a61507c-f591-4045-8703-dbff293c16b0",
+      "title": "11.4  一元一次不等式的应用",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 11.4  一元一次不等式的应用"
+    },
+    {
+      "id": "d58dda91-8041-437a-8707-cbc53a335681",
+      "title": "11.5  一元一次不等式组",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 11.5  一元一次不等式组"
+    },
+    {
+      "id": "c7faca63-d335-4cca-9a61-8ad1e3a50565",
+      "title": "回顾与反思",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 回顾与反思"
+    },
+    {
+      "id": "7bb3ffd8-d96a-4990-8b48-12639abad12e",
+      "title": "复习题",
+      "path": "第十一章  一元一次不等式和一元一次不等式组 / 复习题"
+    },
+    {
+      "id": "defb6374-43d0-4a1d-a502-3af38bcad001",
+      "title": "项目学习  主题活动(一)潜望镜里的数学",
+      "path": "项目学习  主题活动(一)潜望镜里的数学"
+    },
+    {
+      "id": "3b975ce1-d07e-40e7-a6c8-746d2c7ac631",
+      "title": "项目学习  主题活动(二)水管出水口设置在哪里最好",
+      "path": "项目学习  主题活动(二)水管出水口设置在哪里最好"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/30a8079b-bbd4-4819-8bfe-90fef9e01637.json"
+}

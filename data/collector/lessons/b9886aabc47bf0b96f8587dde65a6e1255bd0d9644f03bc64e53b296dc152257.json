@@ -1,0 +1,178 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ff0e10d2-90d3-ca7c-42ec-7967c666d580",
+      "title": "12.动画片的今昔",
+      "unit": "12.动画片的今昔",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ff0e10d2-90d3-ca7c-42ec-7967c666d580.json",
+      "publishedAt": "2026-01-21T22:20:54.272+0800",
+      "chapterIds": [
+        "4306b132-3eff-3234-a19a-b29fc426e5e4"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9d71d421-5243-6358-c6d5-f6f3244985f9",
+      "title": "17.绣在服装上的故事",
+      "unit": "17.绣在服装上的故事",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9d71d421-5243-6358-c6d5-f6f3244985f9.json",
+      "publishedAt": "2026-01-21T22:21:14.334+0800",
+      "chapterIds": [
+        "abd96944-2290-3bdc-ac73-597fc51972d5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "d328dbba-dfbd-38c8-8e09-b218750de8cd",
+      "title": "人民和总理",
+      "path": "人民和总理"
+    },
+    {
+      "id": "913fd2cd-f069-307c-a253-c5d652f07681",
+      "title": "1.追寻文明的足迹",
+      "path": "1.追寻文明的足迹"
+    },
+    {
+      "id": "4fd5cc93-6bdb-339d-9c94-085c140c6c2b",
+      "title": "2.探访自然的奇观",
+      "path": "2.探访自然的奇观"
+    },
+    {
+      "id": "10ed63f9-e6f3-3de5-9e63-eebe45a89193",
+      "title": "3.装饰色彩",
+      "path": "3.装饰色彩"
+    },
+    {
+      "id": "bde6107d-24c8-3fd2-ab60-974d0fda8467",
+      "title": "4.装饰画",
+      "path": "4.装饰画"
+    },
+    {
+      "id": "7ede7e94-25e4-3b11-aecf-1a787af25cb6",
+      "title": "5.彩球的设计",
+      "path": "5.彩球的设计"
+    },
+    {
+      "id": "d0a14ba8-efc8-3a21-b5d4-3f23a6545daa",
+      "title": "6.城市雕塑",
+      "path": "6.城市雕塑"
+    },
+    {
+      "id": "39711b25-d7b4-3c4b-b121-f0f51e906427",
+      "title": "7.用各种材料制版",
+      "path": "7.用各种材料制版"
+    },
+    {
+      "id": "cc51b256-6a0d-36ac-b00a-9c53cacb056f",
+      "title": "8.装饰柱",
+      "path": "8.装饰柱"
+    },
+    {
+      "id": "b110f402-e7c2-3464-bf1a-5ad047c0e894",
+      "title": "9.精彩的戏曲",
+      "path": "9.精彩的戏曲"
+    },
+    {
+      "id": "a5205ea7-43c3-3784-ac82-71e0d1cb4f61",
+      "title": "10.戏曲人物",
+      "path": "10.戏曲人物"
+    },
+    {
+      "id": "46708c59-e2b1-3d21-9e10-1f0b4792e907",
+      "title": "11.画故事",
+      "path": "11.画故事"
+    },
+    {
+      "id": "4306b132-3eff-3234-a19a-b29fc426e5e4",
+      "title": "12.动画片的今昔",
+      "path": "12.动画片的今昔"
+    },
+    {
+      "id": "fdc9a887-b10a-3b43-b9bb-002de5fb9216",
+      "title": "13.拟人化的动漫形象",
+      "path": "13.拟人化的动漫形象"
+    },
+    {
+      "id": "4d2d0548-f39c-307a-9fa2-b90807a2c45a",
+      "title": "14.留给母校的纪念",
+      "path": "14.留给母校的纪念"
+    },
+    {
+      "id": "a15336ed-a32f-3447-b24c-42b2b8b6ad0c",
+      "title": "15.我的成长记录",
+      "path": "15.我的成长记录"
+    },
+    {
+      "id": "136a8e13-3491-3dd1-ab0e-1e6395737514",
+      "title": "16.剪纸中的古老记忆",
+      "path": "16.剪纸中的古老记忆"
+    },
+    {
+      "id": "abd96944-2290-3bdc-ac73-597fc51972d5",
+      "title": "17.绣在服装上的故事",
+      "path": "17.绣在服装上的故事"
+    },
+    {
+      "id": "efd48444-00c9-31fa-8731-21fe6a3310fa",
+      "title": "18.复制与传播",
+      "path": "18.复制与传播"
+    },
+    {
+      "id": "33137ce9-787c-3bcb-87d6-9da72b8c01af",
+      "title": "综合练习",
+      "path": "综合练习"
+    },
+    {
+      "id": "1b4cd16a-4bdd-303c-a66f-391b2aa95182",
+      "title": "19.滚灯",
+      "path": "其他 / 19.滚灯"
+    },
+    {
+      "id": "16c3c444-12df-3701-a8d1-6d7c4143633b",
+      "title": "20.成都宽窄巷子",
+      "path": "其他 / 20.成都宽窄巷子"
+    },
+    {
+      "id": "83ce53fd-113b-3083-ade3-15e0a3ed18e3",
+      "title": "21.漂亮的藏刀",
+      "path": "其他 / 21.漂亮的藏刀"
+    },
+    {
+      "id": "3238b7f9-a185-3b77-90bf-987a70fecbab",
+      "title": "19.红色旅游印象（河南）",
+      "path": "其他 / 19.红色旅游印象（河南）"
+    },
+    {
+      "id": "0576a9c2-c3bf-3634-a9bd-60058875acf3",
+      "title": "20.巧妙的标志创意（河南）",
+      "path": "其他 / 20.巧妙的标志创意（河南）"
+    },
+    {
+      "id": "bfda91e2-65a9-30cf-a19b-aebff0d58b3d",
+      "title": "21.《锦绣中原》全景画（河南）",
+      "path": "其他 / 21.《锦绣中原》全景画（河南）"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a422f7d6-7ef7-f4b9-6fbf-8a0900fadfed.json"
+}

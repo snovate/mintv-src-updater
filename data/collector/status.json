@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T07:20:38.660097+00:00",
+  "checkedAt": "2027-01-02T16:23:10.648680+00:00",
   "courses": 91,
   "failures": [
     {
@@ -19,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-xpcc-portal",
+      "catalog": "registry-pep-textbooks",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -27,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-cetv-public",
+      "catalog": "registry-wuhan-resources",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -233,10 +233,10 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:22707f9a-a593-44a7-89ee-3f4d78905f2e",
-        "smartedu:22caf2de-3f6e-47e2-bc35-1e62a661aaa4",
-        "smartedu:22def093-0966-4e67-8f50-6de4aecb35a2",
-        "smartedu:235c89ae-9f15-4cfe-9a04-b1578da2432f"
+        "smartedu:23a558b3-6fe8-4cb4-9c6e-e8cf72cbdf13",
+        "smartedu:23af99bd-855a-4932-8576-6129a1c21751",
+        "smartedu:2400a73c-0da9-4536-804c-cb01f99f03fb",
+        "smartedu:24a19d1f-432a-439b-a309-d49cd882d628"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
@@ -247,11 +247,12 @@
         "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上学期",
         "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上学期",
         "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期",
+        "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-未标注册次-人教版",
         "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次",
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 1064
+      "remainingCompletedCourses": 1105
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
@@ -262,33 +263,33 @@
     "completed": 64,
     "incomplete": 0,
     "failed": 0,
-    "remaining": 1843,
+    "remaining": 1783,
     "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 335,
+      "protected": 426,
       "deferred": 0,
       "detailFailures": 0
     },
     "scope": "Public metadata, not verified provincial textbook assignments"
   },
-  "playableLessons": 792,
+  "playableLessons": 783,
   "mediaDiagnostics": {
-    "protected-media": 14809,
-    "legacy-unclassified": 315,
+    "protected-media": 15231,
+    "legacy-unclassified": 307,
     "detail-timeout": 3,
-    "no-public-media": 171,
+    "no-public-media": 128,
     "access-restricted": 32,
-    "verified": 792,
+    "verified": 783,
     "verification-expired": 27,
-    "probe-timeout": 1
+    "probe-timeout": 10
   },
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 15358
+    "lessons": 15738
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }

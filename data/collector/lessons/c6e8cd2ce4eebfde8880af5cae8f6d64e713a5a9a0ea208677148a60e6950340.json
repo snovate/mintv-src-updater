@@ -1,0 +1,140 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "24a7589b-3725-845b-02dc-5a9ddbec6426",
+      "title": "第五节",
+      "unit": "第二单元　无升降号的调与四三拍 / 第五节",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/24a7589b-3725-845b-02dc-5a9ddbec6426.json",
+      "publishedAt": "2026-11-06T16:03:34.761+0800",
+      "chapterIds": [
+        "473bbab3-aeba-3e78-91a0-cd8c5ebf8dd8",
+        "7193bdd1-dcc8-3107-8458-66d493d4ff42"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "9aaa76b0-1d03-61f0-89ea-1413b4ae77bf",
+      "title": "一个升号的调与四四拍",
+      "unit": "第三单元　一个升号的调与四四拍 / 第七节",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9aaa76b0-1d03-61f0-89ea-1413b4ae77bf.json",
+      "publishedAt": "2026-01-21T22:21:13.537+0800",
+      "chapterIds": [
+        "03a07deb-d6cc-3adb-a4f0-8b9c2a13b444",
+        "151b7444-db9f-3ae7-a1cc-e1baf6f31bea"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "019f842a-e52b-3b5d-876b-946d8c97a951",
+      "title": "第一节",
+      "path": "第一单元　无升降号的调与四二拍 / 第一节"
+    },
+    {
+      "id": "bace382c-d46a-348f-81ae-8d7a66fce4f6",
+      "title": "第二节",
+      "path": "第一单元　无升降号的调与四二拍 / 第二节"
+    },
+    {
+      "id": "863c556f-b2f6-3fec-8f33-0c3220b0a9b5",
+      "title": "第三节",
+      "path": "第一单元　无升降号的调与四二拍 / 第三节"
+    },
+    {
+      "id": "fc0fc084-086b-3a3b-9597-bd16557aa17e",
+      "title": "第四节",
+      "path": "第二单元　无升降号的调与四三拍 / 第四节"
+    },
+    {
+      "id": "7193bdd1-dcc8-3107-8458-66d493d4ff42",
+      "title": "第五节",
+      "path": "第二单元　无升降号的调与四三拍 / 第五节"
+    },
+    {
+      "id": "af8df5a7-2aa6-3553-84ec-b3ec032a86c6",
+      "title": "第六节",
+      "path": "第二单元　无升降号的调与四三拍 / 第六节"
+    },
+    {
+      "id": "151b7444-db9f-3ae7-a1cc-e1baf6f31bea",
+      "title": "第七节",
+      "path": "第三单元　一个升号的调与四四拍 / 第七节"
+    },
+    {
+      "id": "d94d1b84-1b7c-385a-844d-01c6c4fffdac",
+      "title": "第八节",
+      "path": "第三单元　一个升号的调与四四拍 / 第八节"
+    },
+    {
+      "id": "c277340d-8ab2-3c61-b760-082ec8c422bc",
+      "title": "第九节",
+      "path": "第三单元　一个升号的调与四四拍 / 第九节"
+    },
+    {
+      "id": "6210bc7c-ac55-36e0-a6c9-3dbef233d04e",
+      "title": "第十节",
+      "path": "第四单元　一个降号的调与综合拍 / 第十节"
+    },
+    {
+      "id": "d2f62c83-1fb1-3ad9-9add-81eb4b4ae6b9",
+      "title": "第十一节",
+      "path": "第四单元　一个降号的调与综合拍 / 第十一节"
+    },
+    {
+      "id": "1b54dd1c-46b3-319f-b2b2-0f87c9e4f084",
+      "title": "第十二节",
+      "path": "第四单元　一个降号的调与综合拍 / 第十二节"
+    },
+    {
+      "id": "5eb2c422-994f-3218-b678-368d4f133f4c",
+      "title": "第十三节",
+      "path": "第五单元　两个升号的调与八三拍 / 第十三节"
+    },
+    {
+      "id": "e5e84407-ea05-3994-b742-ce9cc8cd4794",
+      "title": "第十四节",
+      "path": "第五单元　两个升号的调与八三拍 / 第十四节"
+    },
+    {
+      "id": "69ab0748-9ece-3be3-87c3-eb3b756d11ae",
+      "title": "第十五节",
+      "path": "第五单元　两个升号的调与八三拍 / 第十五节"
+    },
+    {
+      "id": "41fd7c89-78af-337d-8caa-6628e3b1abde",
+      "title": "第十六节",
+      "path": "第六单元　两个降号的调与八六拍 / 第十六节"
+    },
+    {
+      "id": "524c7d3e-7d81-3348-a67c-d3c6aa3d200a",
+      "title": "第十七节",
+      "path": "第六单元　两个降号的调与八六拍 / 第十七节"
+    },
+    {
+      "id": "4064128e-7d78-3b18-98e6-4cc830ca5266",
+      "title": "第十八节",
+      "path": "第六单元　两个降号的调与八六拍 / 第十八节"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/217af695-8df8-36b4-a7a3-95b4803e8c3e.json"
+}

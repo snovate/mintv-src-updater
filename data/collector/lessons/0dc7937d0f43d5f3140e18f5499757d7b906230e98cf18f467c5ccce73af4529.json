@@ -1,0 +1,333 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "632d6b5e-3ee8-298b-69ef-e17c3e7fdf2c",
+      "title": "青春舞曲",
+      "unit": "第一单元 歌舞青春 / *唱歌 / 青春舞曲",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/632d6b5e-3ee8-298b-69ef-e17c3e7fdf2c.json",
+      "publishedAt": "2026-01-21T22:21:11.772+0800",
+      "chapterIds": [
+        "c6f4a97f-7ce7-3ad6-943c-d3455361727a",
+        "61908a9f-c059-3782-9375-e63d96338609",
+        "b3f62a75-cce4-37df-8542-22a511f1e2e2"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "fcd0b879-23fd-a839-ae99-f12d3dddbdd8",
+      "title": "卡门序曲",
+      "unit": "第三单元 歌剧之夜 / 欣赏 / 卡门序曲",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/fcd0b879-23fd-a839-ae99-f12d3dddbdd8.json",
+      "publishedAt": "2026-01-21T22:21:16.893+0800",
+      "chapterIds": [
+        "f29a8907-0bbd-37ea-92bd-27e2c68da570",
+        "2819acba-18a8-39fe-afe1-83d160301604",
+        "59abafe9-eaf2-37e1-83ed-4d27ea640b0b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 31,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "51b6605d-ed94-b3ae-d734-84c5fd0fd92e",
+      "title": "跳月歌",
+      "unit": "第四单元 神州音韵（三） / 竖笛演奏 / 跳月歌",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/51b6605d-ed94-b3ae-d734-84c5fd0fd92e.json",
+      "publishedAt": "2026-01-21T22:21:16.460+0800",
+      "chapterIds": [
+        "2010016c-dc08-3e3d-bddd-ae34b7304dbd",
+        "ca00eed4-abc1-33ce-88a5-7aaa6ba27d4c",
+        "225cc9ed-046d-3da3-95e0-1de940e4f952"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 43,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e8272b71-2ea9-b5fe-ccae-ab28a9d2f291",
+      "title": "依呀呀噢咧噢",
+      "unit": "第五单元 环球之旅（三）——非洲与美洲 / 唱歌 / 依呀呀噢咧噢",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e8272b71-2ea9-b5fe-ccae-ab28a9d2f291.json",
+      "publishedAt": "2026-01-21T22:21:12.838+0800",
+      "chapterIds": [
+        "e3abd8bb-17e6-3b17-acac-a9f9f22038ec",
+        "e6c4142a-0143-3aab-9d3b-252351543049",
+        "c70e9b55-aaaa-34f6-a2bf-c55959666414"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 46,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e4ee9f07-7e94-0bcb-5f0d-307b98038676",
+      "title": "探戈舞曲",
+      "unit": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 探戈舞曲",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e4ee9f07-7e94-0bcb-5f0d-307b98038676.json",
+      "publishedAt": "2026-01-21T22:21:01.353+0800",
+      "chapterIds": [
+        "e3abd8bb-17e6-3b17-acac-a9f9f22038ec",
+        "3330d42b-2754-376c-ab0d-acc4025ea24b",
+        "ded0698c-09e8-3c3d-a39b-442c435760a9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 53,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "b3f62a75-cce4-37df-8542-22a511f1e2e2",
+      "title": "青春舞曲",
+      "path": "第一单元 歌舞青春 / *唱歌 / 青春舞曲"
+    },
+    {
+      "id": "540fd15e-c703-3320-a451-1d6ff40f13f2",
+      "title": "共青团团员之歌",
+      "path": "第一单元 歌舞青春 / 选唱 / 共青团团员之歌"
+    },
+    {
+      "id": "0bb206b2-6123-33d8-8d5d-43772fa99458",
+      "title": "校园圆舞曲",
+      "path": "第一单元 歌舞青春 / 集体舞 / 校园圆舞曲"
+    },
+    {
+      "id": "46bfd65e-d06a-3d2d-a22b-529032a47b8e",
+      "title": "拉起手",
+      "path": "第一单元 歌舞青春 / 唱歌 / 拉起手"
+    },
+    {
+      "id": "8746b068-ae4a-3acb-af54-7f374ad8cbfc",
+      "title": "青春舞曲",
+      "path": "第一单元 歌舞青春 / 竖笛演奏 / 青春舞曲"
+    },
+    {
+      "id": "1a9d0198-43f3-3d76-a808-96b768aa99ca",
+      "title": "西班牙斗牛舞曲",
+      "path": "第二单元 电子空间站 / 欣赏 / 西班牙斗牛舞曲"
+    },
+    {
+      "id": "692ca32e-9b88-30e8-9dd5-0c95bc1cfe8e",
+      "title": "我的未来不是梦",
+      "path": "第二单元 电子空间站 / 唱歌 / 我的未来不是梦"
+    },
+    {
+      "id": "d5cf9e09-fad9-3826-812c-50aa08cb234d",
+      "title": "丝绸之路",
+      "path": "第二单元 电子空间站 / 欣赏 / 丝绸之路"
+    },
+    {
+      "id": "cd7ed396-1f91-3e50-9327-5f84f44440eb",
+      "title": "《动物世界》片头曲",
+      "path": "第二单元 电子空间站 / 欣赏 / 《动物世界》片头曲"
+    },
+    {
+      "id": "b9f0971d-abe2-33c3-a01e-5ee7580adc9a",
+      "title": "雨林",
+      "path": "第二单元 电子空间站 / 欣赏 / 雨林"
+    },
+    {
+      "id": "1ff2e02b-0920-38d3-85ce-888c4d4e7049",
+      "title": "音乐工作站",
+      "path": "第二单元 电子空间站 / 音乐工作站"
+    },
+    {
+      "id": "eb875ffb-c4b4-3e5a-8af6-cedfeb9d68cc",
+      "title": "橄榄树",
+      "path": "第二单元 电子空间站 / 欣赏 / 橄榄树"
+    },
+    {
+      "id": "8f0fec31-2581-3c0e-ba41-d19d3a5c426c",
+      "title": "夜莺",
+      "path": "第二单元 电子空间站 / 选听 / 夜莺"
+    },
+    {
+      "id": "a80e6352-acca-3425-ac10-b309cc6429a6",
+      "title": "洪湖水，浪打浪",
+      "path": "第三单元 歌剧之夜 / 唱歌 / 洪湖水，浪打浪"
+    },
+    {
+      "id": "a6bf6928-d20b-3cf5-82bc-f54a8d5e7a0f",
+      "title": "歌剧《白毛女》选段",
+      "path": "第三单元 歌剧之夜 / 欣赏 / 歌剧《白毛女》选段"
+    },
+    {
+      "id": "c69daf2c-b342-3728-80c7-9c103c42fdde",
+      "title": "今夜无人入睡",
+      "path": "第三单元 歌剧之夜 / 欣赏 / 今夜无人入睡"
+    },
+    {
+      "id": "59abafe9-eaf2-37e1-83ed-4d27ea640b0b",
+      "title": "卡门序曲",
+      "path": "第三单元 歌剧之夜 / 欣赏 / 卡门序曲"
+    },
+    {
+      "id": "af2afcfe-32b9-34ae-a88a-267bc27f6916",
+      "title": "猎人合唱",
+      "path": "第三单元 歌剧之夜 / 欣赏 / 猎人合唱"
+    },
+    {
+      "id": "696c42f7-8c42-3ad7-a5ea-008bf55e4fd9",
+      "title": "回忆",
+      "path": "第三单元 歌剧之夜 / 欣赏 / 回忆"
+    },
+    {
+      "id": "7d329c6a-716b-3339-b03c-595ba31ffc01",
+      "title": "采花",
+      "path": "第四单元 神州音韵（三） / *唱歌 / 采花"
+    },
+    {
+      "id": "8f178c20-b702-3c4c-b860-0b11002f946c",
+      "title": "火把节",
+      "path": "第四单元 神州音韵（三） / 欣赏 / 火把节"
+    },
+    {
+      "id": "2f201756-ab0a-3af4-88ad-5d94c99f5994",
+      "title": "远方的客人请你留下来",
+      "path": "第四单元 神州音韵（三） / 欣赏 / 远方的客人请你留下来"
+    },
+    {
+      "id": "dafa171d-42ce-3362-9cf7-f98e15b76c74",
+      "title": "北方水草茂盛的家乡",
+      "path": "第四单元 神州音韵（三） / 欣赏 / 北方水草茂盛的家乡"
+    },
+    {
+      "id": "a7b1dad9-5f61-3038-aeb9-989b7b3d9b05",
+      "title": "蝉虫歌",
+      "path": "第四单元 神州音韵（三） / 欣赏 / 蝉虫歌"
+    },
+    {
+      "id": "225cc9ed-046d-3da3-95e0-1de940e4f952",
+      "title": "跳月歌",
+      "path": "第四单元 神州音韵（三） / 竖笛演奏 / 跳月歌"
+    },
+    {
+      "id": "c70e9b55-aaaa-34f6-a2bf-c55959666414",
+      "title": "依呀呀噢咧噢",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 唱歌 / 依呀呀噢咧噢"
+    },
+    {
+      "id": "0003db7b-9b31-3f76-956b-b61d454c175d",
+      "title": "鼓的语言",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 鼓的语言"
+    },
+    {
+      "id": "6d8d327e-efb0-36a6-b3e6-b70bd464d756",
+      "title": "丰多姆佛洛姆的舞蹈",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 丰多姆佛洛姆的舞蹈"
+    },
+    {
+      "id": "ae8fc09c-f7b7-38bd-a119-5d38a16783f1",
+      "title": "当太阳降落",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 当太阳降落"
+    },
+    {
+      "id": "6777b989-6486-3f7e-a891-00444d7d1e70",
+      "title": "依内妈妈",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 依内妈妈"
+    },
+    {
+      "id": "083551ab-3fd9-3ce1-a1ea-3fca2b6183e2",
+      "title": "桑巴",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 桑巴"
+    },
+    {
+      "id": "ded0698c-09e8-3c3d-a39b-442c435760a9",
+      "title": "探戈舞曲",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 探戈舞曲"
+    },
+    {
+      "id": "6a2a743f-18a6-329d-84e5-9114bdf8c24f",
+      "title": "红河谷",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 红河谷"
+    },
+    {
+      "id": "192fb2fd-290e-3a93-be0a-5fff126331cb",
+      "title": "红河谷",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / *唱歌 / 红河谷"
+    },
+    {
+      "id": "ed0ab0ea-be31-3e77-b6fe-f05cf1da792c",
+      "title": "老黑奴",
+      "path": "第五单元 环球之旅（三）——非洲与美洲 / 欣赏 / 老黑奴"
+    },
+    {
+      "id": "a2f59522-bbdb-3c42-afef-d48395ad14a6",
+      "title": "踏雪寻梅",
+      "path": "第六单元 冬之旅 / 唱歌 / 踏雪寻梅"
+    },
+    {
+      "id": "ba482a40-2532-3432-84f9-fb18cc56f6ff",
+      "title": "溜冰圆舞曲",
+      "path": "第六单元 冬之旅 / 欣赏 / 溜冰圆舞曲"
+    },
+    {
+      "id": "75aac7f6-5e6a-3bd2-8898-c682167cc9e7",
+      "title": "沁园春·雪",
+      "path": "第六单元 冬之旅 / 欣赏 / 沁园春·雪"
+    },
+    {
+      "id": "7dd2a89f-9c4b-3a17-87df-2f51d4e8759f",
+      "title": "十一月·雪橇",
+      "path": "第六单元 冬之旅 / 欣赏 / 十一月·雪橇"
+    },
+    {
+      "id": "dae10afe-3290-3180-9134-c54d1e7f3c3d",
+      "title": "菩提树",
+      "path": "第六单元 冬之旅 / 欣赏 / 菩提树"
+    },
+    {
+      "id": "190f515a-7897-38a3-84a5-8ea7a53c3f18",
+      "title": "飞雪迎春",
+      "path": "第六单元 冬之旅 / 选听 / 飞雪迎春"
+    },
+    {
+      "id": "8f9bd624-be89-3cb0-85f4-26160d1d7359",
+      "title": "我爱你，塞北的雪",
+      "path": "第六单元 冬之旅 / 选听 / 我爱你，塞北的雪"
+    },
+    {
+      "id": "ed4ce914-41db-3fd5-9417-a27387b5efcc",
+      "title": "我像雪花天上来",
+      "path": "第六单元 冬之旅 / 选听 / 我像雪花天上来"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1e5f2337-44d8-c9bd-28ea-215cf5831378.json"
+}

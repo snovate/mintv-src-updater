@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2027-01-02T07:20:37.294292+00:00",
+  "generatedAt": "2027-01-02T16:23:08.722271+00:00",
   "identity": "source course ID and lesson ID; not inferred cross-source equivalence",
-  "before": 793,
-  "after": 792,
-  "added": [],
-  "removed": [
+  "before": 792,
+  "after": 783,
+  "added": [
     {
       "course": "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-未标注册次-人教版",
       "lesson": "68335744afae4077850727113c664b35",
@@ -15,9 +14,101 @@
       "term": "未标注册次"
     }
   ],
+  "removed": [
+    {
+      "course": "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-下学期",
+      "lesson": "0b22878af8514b2e8ca5f61cb083cd70",
+      "title": "《同上一堂课·直播课堂》 20200421 小学三年级下 语文 于杰（清华大学附属小学）",
+      "grade": "三年级",
+      "subject": "语文",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAAn2jnH0qPJMstdFA2TTO200217-二年级-下学期",
+      "lesson": "51ed655293334ca59f92e1ddbaae1c46",
+      "title": "《同上一堂课·直播课堂》 20200519 小学二年级下 数学 尹红丹（清华大学附属小学）",
+      "grade": "二年级",
+      "subject": "数学",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-下学期",
+      "lesson": "26b24596da944c94abf434ebc9cdd3f2",
+      "title": "《同上一堂课·直播课堂》 20200526 小学六年级下 数学 玄海圣（清华大学附属小学）",
+      "grade": "六年级",
+      "subject": "数学",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-下学期",
+      "lesson": "e4e312da4f7a4970b3e7b6c40242befb",
+      "title": "《同上一堂课·直播课堂》 20200506 小学二年级下 语文 苏文惠（清华大学附属小学）",
+      "grade": "二年级",
+      "subject": "语文",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAGX4QuKdiZhZO3b4h4HV2200226-二年级-下学期",
+      "lesson": "f27dda396ead4edd899f0ddd5222556c",
+      "title": "《同上一堂课·直播课堂》 20200225 小学二年级下 语文 何秀华（清华大学附属小学）",
+      "grade": "二年级",
+      "subject": "语文",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-下学期",
+      "lesson": "60f526b44bd24edca2f37abe56ba25ce",
+      "title": "《同上一堂课·直播课堂》 20200529 小学一年级下 语文 张晖（清华大学附属小学）",
+      "grade": "一年级",
+      "subject": "语文",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期",
+      "lesson": "82746c48f4c5498aa3bc7c579ba7224c",
+      "title": "《同上一堂课·直播课堂》 20200306 小学三年级下 数学 唐小莉（清华大学附属小学）",
+      "grade": "三年级",
+      "subject": "数学",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAeCbwtLEFPycS88MUgLUK200226-三年级-下学期",
+      "lesson": "1d8de5d567e845208a3439f49efd1285",
+      "title": "《同上一堂课·直播课堂》 20200323 小学三年级下 英语 黄耀华（清华大学附属小学）",
+      "grade": "三年级",
+      "subject": "英语",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-下学期",
+      "lesson": "93954665a4e74f3fa1ea651883dc4dfd",
+      "title": "《同上一堂课·直播课堂》 20200603 小学四年级下 英语 范敏（清华大学附属小学）",
+      "grade": "四年级",
+      "subject": "英语",
+      "edition": "未标注版本",
+      "term": "下学期"
+    },
+    {
+      "course": "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-下学期",
+      "lesson": "e8c378705d804a37a38949c6d208033d",
+      "title": "《同上一堂课·直播课堂》 20200428 小学四年级下 英语 隋敏方（清华大学附属小学）",
+      "grade": "四年级",
+      "subject": "英语",
+      "edition": "未标注版本",
+      "term": "下学期"
+    }
+  ],
   "routeUpdated": [],
   "excluded": {
     "courses": 2843,
-    "lessons": 15358
+    "lessons": 15738
   }
 }
