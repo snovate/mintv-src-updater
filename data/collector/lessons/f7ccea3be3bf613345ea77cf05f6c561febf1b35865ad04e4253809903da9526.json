@@ -1,0 +1,230 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "d92ba1a4-7dc5-6531-f115-16e69f356cdf",
+      "title": "Let's do it!",
+      "unit": "Unit 2 From head to toe / Let's do it!",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d92ba1a4-7dc5-6531-f115-16e69f356cdf.json",
+      "publishedAt": "2026-06-03T18:28:21.518+0800",
+      "chapterIds": [
+        "e9af6f03-70f3-4e91-856c-2ce444b4f304",
+        "30cfdd7a-6e0c-43ec-9100-fde47e804879"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d0783793-63fa-c5b8-2b30-6a39a017ed39",
+      "title": "Let's do it!",
+      "unit": "Unit 6 Time to eat! / Let's do it!",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d0783793-63fa-c5b8-2b30-6a39a017ed39.json",
+      "publishedAt": "2026-06-03T18:28:21.743+0800",
+      "chapterIds": [
+        "c438d8de-9dfd-44f4-a2df-e55f52a8dfcf",
+        "65fe7f09-b7b1-4704-8db8-733b19148403"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 39,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ea623d55-dd61-4a4d-a08d-01050138213d",
+      "title": "Ready to learn",
+      "path": "Unit 1 All about feelings / Ready to learn"
+    },
+    {
+      "id": "3c0b1450-24bb-4159-8dc4-f6962803380a",
+      "title": "Story time",
+      "path": "Unit 1 All about feelings / Story time"
+    },
+    {
+      "id": "cdc79d27-65df-421d-84ca-619300a03b66",
+      "title": "Language in use",
+      "path": "Unit 1 All about feelings / Language in use"
+    },
+    {
+      "id": "44c64064-7ac3-449f-822f-7c652f36dd30",
+      "title": "Let's do it!",
+      "path": "Unit 1 All about feelings / Let's do it!"
+    },
+    {
+      "id": "280bc5ad-e3ba-4bb9-81cb-c43cd0b4d52e",
+      "title": "Phonics",
+      "path": "Unit 1 All about feelings / Phonics"
+    },
+    {
+      "id": "8c92a5cc-9b8f-47c2-8263-ffc0990fa968",
+      "title": "Reflection",
+      "path": "Unit 1 All about feelings / Reflection"
+    },
+    {
+      "id": "85e23c8a-bdaa-40b7-82a0-17c194464c59",
+      "title": "Ready to learn",
+      "path": "Unit 2 From head to toe / Ready to learn"
+    },
+    {
+      "id": "0eaf670b-1896-40c8-a3c5-0d0c8b1e20d8",
+      "title": "Story time",
+      "path": "Unit 2 From head to toe / Story time"
+    },
+    {
+      "id": "d0e9db1f-cab4-4ee1-a0a6-f909fe797711",
+      "title": "Language in use",
+      "path": "Unit 2 From head to toe / Language in use"
+    },
+    {
+      "id": "30cfdd7a-6e0c-43ec-9100-fde47e804879",
+      "title": "Let's do it!",
+      "path": "Unit 2 From head to toe / Let's do it!"
+    },
+    {
+      "id": "4b339daf-7dff-4edd-bf14-11a8d38804eb",
+      "title": "Phonics",
+      "path": "Unit 2 From head to toe / Phonics"
+    },
+    {
+      "id": "923e94eb-21a8-4dac-8016-17ddb27459ce",
+      "title": "Reflection",
+      "path": "Unit 2 From head to toe / Reflection"
+    },
+    {
+      "id": "cf1182ed-9cd9-4d35-92a2-cd4a4b215805",
+      "title": "Ready to learn",
+      "path": "Unit 3 Looking good! / Ready to learn"
+    },
+    {
+      "id": "782644d7-8082-4540-94ce-c982518ac775",
+      "title": "Story time",
+      "path": "Unit 3 Looking good! / Story time"
+    },
+    {
+      "id": "ca43d15a-5caf-4600-91cd-d80be11c63db",
+      "title": "Language in use",
+      "path": "Unit 3 Looking good! / Language in use"
+    },
+    {
+      "id": "aaf12380-c017-498a-bc46-64e26c2b6867",
+      "title": "Let's do it!",
+      "path": "Unit 3 Looking good! / Let's do it!"
+    },
+    {
+      "id": "588348ed-9744-4837-8ff3-7ad4e588366a",
+      "title": "Phonics",
+      "path": "Unit 3 Looking good! / Phonics"
+    },
+    {
+      "id": "a7f6b200-157a-4f74-a8d9-a998ee204c13",
+      "title": "Reflection",
+      "path": "Unit 3 Looking good! / Reflection"
+    },
+    {
+      "id": "9d07e6fa-8056-4245-841d-7c2034c91d13",
+      "title": "Ready to learn",
+      "path": "Unit 4 Rain or shine / Ready to learn"
+    },
+    {
+      "id": "71cda765-a768-4e27-b998-a5b93825639b",
+      "title": "Story time",
+      "path": "Unit 4 Rain or shine / Story time"
+    },
+    {
+      "id": "6f3b7795-8d39-460d-87a0-368f86594e7f",
+      "title": "Language in use",
+      "path": "Unit 4 Rain or shine / Language in use"
+    },
+    {
+      "id": "5ad5f817-6567-4c44-b260-1b020411f839",
+      "title": "Let's do it!",
+      "path": "Unit 4 Rain or shine / Let's do it!"
+    },
+    {
+      "id": "1ecb3aeb-5b94-43d8-b101-1da32e6c9e17",
+      "title": "Phonics",
+      "path": "Unit 4 Rain or shine / Phonics"
+    },
+    {
+      "id": "461d5669-3e9f-45e2-acd3-8595547f1fdd",
+      "title": "Reflection",
+      "path": "Unit 4 Rain or shine / Reflection"
+    },
+    {
+      "id": "2cb6a01d-076e-414a-a6df-724bf6900ceb",
+      "title": "Ready to learn",
+      "path": "Unit 5 Days of the week / Ready to learn"
+    },
+    {
+      "id": "0fdcff74-53f5-47c8-bd1b-a6f015c33ed1",
+      "title": "Story time",
+      "path": "Unit 5 Days of the week / Story time"
+    },
+    {
+      "id": "5b39dbcf-9cb9-4f31-92de-21996ae9c9e4",
+      "title": "Language in use",
+      "path": "Unit 5 Days of the week / Language in use"
+    },
+    {
+      "id": "85dee971-1067-44a3-8b53-75635e142a82",
+      "title": "Let's do it!",
+      "path": "Unit 5 Days of the week / Let's do it!"
+    },
+    {
+      "id": "feae0111-3be2-4c1f-8968-38e4a2302516",
+      "title": "Phonics",
+      "path": "Unit 5 Days of the week / Phonics"
+    },
+    {
+      "id": "bd806c39-1be8-43bd-819e-d1616b66ac5a",
+      "title": "Reflection",
+      "path": "Unit 5 Days of the week / Reflection"
+    },
+    {
+      "id": "f60a39fa-606f-4822-877f-d989853ee44b",
+      "title": "Ready to learn",
+      "path": "Unit 6 Time to eat! / Ready to learn"
+    },
+    {
+      "id": "7699e625-9975-4060-8007-00314447b422",
+      "title": "Story time",
+      "path": "Unit 6 Time to eat! / Story time"
+    },
+    {
+      "id": "9ec08d20-1646-4c8c-b90c-72c5bbcc4118",
+      "title": "Language in use",
+      "path": "Unit 6 Time to eat! / Language in use"
+    },
+    {
+      "id": "65fe7f09-b7b1-4704-8db8-733b19148403",
+      "title": "Let's do it!",
+      "path": "Unit 6 Time to eat! / Let's do it!"
+    },
+    {
+      "id": "3ec38efc-9cad-4bb4-b78d-0755b93bb431",
+      "title": "Phonics",
+      "path": "Unit 6 Time to eat! / Phonics"
+    },
+    {
+      "id": "573df06c-c909-410c-b452-34230298c332",
+      "title": "Reflection",
+      "path": "Unit 6 Time to eat! / Reflection"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/999bc7be-cc8c-483d-8a42-47fadb669b74.json"
+}

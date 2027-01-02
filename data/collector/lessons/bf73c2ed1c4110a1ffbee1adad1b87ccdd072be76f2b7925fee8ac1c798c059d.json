@@ -1,0 +1,167 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ffbf06d1079f47b6a65f7d6717e7d9cf",
+      "title": "《同上一堂课》 20200901 小学二年级 语文 马英（北京市海淀区太平路小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDEN3Oi5QKdewEQRC2duMuA200901.shtml",
+      "publishedAt": "2020-09-01 16:10:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ffbf06d1079f47b6a65f7d6717e7d9cf/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3437,
+          "checkedAt": "2027-01-02T00:26:20.503442+00:00",
+          "validUntil": "2027-01-02T12:26:20.503430+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ffbf06d1079f47b6a65f7d6717e7d9cf"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 42,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "09fa79fa0fab4d7dac31683d04d4f44d",
+      "title": "《同上一堂课》 20200902 小学二年级 语文 刘娟（北京市海淀国际小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEDIp8NP3yyBwKAQzbz6Oj200902.shtml",
+      "publishedAt": "2020-09-02 12:04:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/09fa79fa0fab4d7dac31683d04d4f44d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3550,
+          "checkedAt": "2027-01-02T00:26:20.609633+00:00",
+          "validUntil": "2027-01-02T12:26:20.609617+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "09fa79fa0fab4d7dac31683d04d4f44d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 43,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "ed8355ce49a440028d510ea0bc833805",
+      "title": "《同上一堂课》 20200902 小学二年级 语文 刘娟（北京市海淀国际学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/02/VIDEobuaI2SMXW2sWuoMMxDw200902.shtml",
+      "publishedAt": "2020-09-02 14:23:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ed8355ce49a440028d510ea0bc833805/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3422,
+          "checkedAt": "2027-01-02T00:26:20.491073+00:00",
+          "validUntil": "2027-01-02T12:26:20.491052+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ed8355ce49a440028d510ea0bc833805"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 44,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "85cdd4123066455181cf3b02454ef4fe",
+      "title": "《同上一堂课》 20200903 小学二年级 语文 陆晓帆（北京市海淀外国语实验学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/03/VIDEOGumABR9wBYpBUimaLrB200903.shtml",
+      "publishedAt": "2020-09-03 12:29:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/85cdd4123066455181cf3b02454ef4fe/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3523,
+          "checkedAt": "2027-01-02T00:26:20.584151+00:00",
+          "validUntil": "2027-01-02T12:26:20.584126+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "85cdd4123066455181cf3b02454ef4fe"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 45,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "29e560197ca34791b63d697bd3e45b61",
+      "title": "《同上一堂课》 20200909 小学二年级 语文 刘娟（北京市海淀国际学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/09/VIDEQOcsmZiJI1UoFnSa6WiY200909.shtml",
+      "publishedAt": "2020-09-09 11:12:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/29e560197ca34791b63d697bd3e45b61/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3345,
+          "checkedAt": "2027-01-02T00:26:23.921765+00:00",
+          "validUntil": "2027-01-02T12:26:23.921750+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "29e560197ca34791b63d697bd3e45b61"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 46,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

@@ -1,0 +1,103 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "c617a05533b447658f6bb7daf693a565",
+      "title": "《同上一堂课》 20200901 小学四年级 数学 王伟（北京小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/01/VIDEku6rEkxzcI8F28rBBwNy200901.shtml",
+      "publishedAt": "2020-09-01 16:47:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/c617a05533b447658f6bb7daf693a565/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3498,
+          "checkedAt": "2027-01-02T00:28:47.339221+00:00",
+          "validUntil": "2027-01-02T12:28:47.339204+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "c617a05533b447658f6bb7daf693a565"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 45,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "23821c96dce14f71902b2cf675f9cfe6",
+      "title": "《同上一堂课》 20200904 小学四年级 数学 王伟（北京小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/04/VIDE2QfdqaSbikp0YzEQQyhi200904.shtml",
+      "publishedAt": "2020-09-04 15:38:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/23821c96dce14f71902b2cf675f9cfe6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3773,
+          "checkedAt": "2027-01-02T00:28:47.606119+00:00",
+          "validUntil": "2027-01-02T12:28:47.606105+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "23821c96dce14f71902b2cf675f9cfe6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 46,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "45a359068911423f93fbdae02a9b11a2",
+      "title": "《同上一堂课》 20200911 数学四年级《有趣的算式》 蔡立革（中国人民大学附属小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/11/VIDEfdp50sKiXiwTIBzqwIFe200911.shtml",
+      "publishedAt": "2020-09-11 12:37:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/45a359068911423f93fbdae02a9b11a2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3426,
+          "checkedAt": "2027-01-02T00:28:47.270817+00:00",
+          "validUntil": "2027-01-02T12:28:47.270795+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "45a359068911423f93fbdae02a9b11a2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 50,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

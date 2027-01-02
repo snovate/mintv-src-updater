@@ -1,0 +1,359 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "82736c7b-96ea-11ec-92ef-246e9675e50c",
+      "title": "计算机程序及其设计过程",
+      "unit": "第3章 程序设计 / 第1节 程序设计简介 / 计算机程序及其设计过程",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736c7b-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.401+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "ec0781f2-53a0-3c78-ab50-bb9b3549a105",
+        "9cb963db-6adc-3970-b478-771a1fd5878a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 9,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736cec-96ea-11ec-92ef-246e9675e50c",
+      "title": "认识Visual Basic",
+      "unit": "第3章 程序设计 / 第1节 程序设计简介 / 认识Visual Basic",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736cec-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.275+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "ec0781f2-53a0-3c78-ab50-bb9b3549a105",
+        "e5174fad-b244-3986-9d52-24c35cd0a3e3"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 10,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736c41-96ea-11ec-92ef-246e9675e50c",
+      "title": "VB中的程序代码",
+      "unit": "第3章 程序设计 / 第1节 程序设计简介 / VB中的程序代码",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736c41-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.400+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "ec0781f2-53a0-3c78-ab50-bb9b3549a105",
+        "b6441c87-d529-3a19-bf0e-65e64d5cad57"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736d5f-96ea-11ec-92ef-246e9675e50c",
+      "title": "面向对象程序设计",
+      "unit": "第3章 程序设计 / 第1节 程序设计简介 / 面向对象程序设计",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736d5f-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.284+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "ec0781f2-53a0-3c78-ab50-bb9b3549a105",
+        "ff701481-6bcb-3025-adce-9f7b9cba35a1"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736d99-96ea-11ec-92ef-246e9675e50c",
+      "title": "信息的输入、处理与输出",
+      "unit": "第3章 程序设计 / 第2节 程序基本知识 / 信息的输入、处理与输出",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736d99-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.265+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "9c9611a2-2e71-30f4-b148-5ed0493e9f4d",
+        "d3710b1e-7656-365b-b04d-428a5bf61788"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736e0a-96ea-11ec-92ef-246e9675e50c",
+      "title": "综合实例",
+      "unit": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 综合实例",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736e0a-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.280+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "a26df347-aa12-34bb-bd52-30c41e3b46bc",
+        "93f8800a-ea39-3947-8c75-04b5e4277485"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736e41-96ea-11ec-92ef-246e9675e50c",
+      "title": "逻辑运算",
+      "unit": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 逻辑运算",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736e41-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.391+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "a26df347-aa12-34bb-bd52-30c41e3b46bc",
+        "0851ba59-75ce-3d3a-b549-57e243eb9004"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736dd2-96ea-11ec-92ef-246e9675e50c",
+      "title": "条件语句",
+      "unit": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 条件语句",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736dd2-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.289+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "a26df347-aa12-34bb-bd52-30c41e3b46bc",
+        "8fdbe8fd-7410-3e50-9cb2-bdf6720e2b4a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736efb-96ea-11ec-92ef-246e9675e50c",
+      "title": "循环语句",
+      "unit": "第3章 程序设计 / 第4节 程序中的循环 / 循环语句",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736efb-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.275+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "0d06a027-a880-3dc3-9163-1405b355df0d",
+        "89978043-1574-3746-85e0-3a7608cec9b6"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736e89-96ea-11ec-92ef-246e9675e50c",
+      "title": "VB中的定时器",
+      "unit": "第3章 程序设计 / 第4节 程序中的循环 / VB中的定时器",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736e89-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.385+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "0d06a027-a880-3dc3-9163-1405b355df0d",
+        "05366b4d-3e77-3225-ba08-255fc02be090"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 11,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736fa3-96ea-11ec-92ef-246e9675e50c",
+      "title": "算法的概念及其描述",
+      "unit": "第3章 程序设计 / 第5节 算法 / 算法的概念及其描述",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736fa3-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.263+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "a98744c1-61ff-3cb0-a788-af622f14a8df",
+        "111c6eae-24e3-330a-bb4b-4fb233136f25"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736f33-96ea-11ec-92ef-246e9675e50c",
+      "title": "算法实例",
+      "unit": "第3章 程序设计 / 第5节 算法 / 算法实例",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736f33-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.301+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "a98744c1-61ff-3cb0-a788-af622f14a8df",
+        "d4b447c9-36fc-3911-b4ef-af63fa53fba8"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 17,
+      "lessonOrder": 12,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "82736fdd-96ea-11ec-92ef-246e9675e50c",
+      "title": "定义通用过程（一）",
+      "unit": "第3章 程序设计 / 第6节 结构化程序设计 / 定义通用过程（一）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/82736fdd-96ea-11ec-92ef-246e9675e50c.json",
+      "publishedAt": "2026-01-21T23:42:19.269+0800",
+      "chapterIds": [
+        "c5370a6c-6f9e-3da1-949e-030ad9232ee4",
+        "f59dcefd-f03e-3f99-bece-a10efd6c80ba",
+        "57626fbe-7d1a-3d46-bc96-2b40e8e49eda"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 8,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "9cb963db-6adc-3970-b478-771a1fd5878a",
+      "title": "计算机程序及其设计过程",
+      "path": "第3章 程序设计 / 第1节 程序设计简介 / 计算机程序及其设计过程"
+    },
+    {
+      "id": "e5174fad-b244-3986-9d52-24c35cd0a3e3",
+      "title": "认识Visual Basic",
+      "path": "第3章 程序设计 / 第1节 程序设计简介 / 认识Visual Basic"
+    },
+    {
+      "id": "b6441c87-d529-3a19-bf0e-65e64d5cad57",
+      "title": "VB中的程序代码",
+      "path": "第3章 程序设计 / 第1节 程序设计简介 / VB中的程序代码"
+    },
+    {
+      "id": "ff701481-6bcb-3025-adce-9f7b9cba35a1",
+      "title": "面向对象程序设计",
+      "path": "第3章 程序设计 / 第1节 程序设计简介 / 面向对象程序设计"
+    },
+    {
+      "id": "d3710b1e-7656-365b-b04d-428a5bf61788",
+      "title": "信息的输入、处理与输出",
+      "path": "第3章 程序设计 / 第2节 程序基本知识 / 信息的输入、处理与输出"
+    },
+    {
+      "id": "93f8800a-ea39-3947-8c75-04b5e4277485",
+      "title": "综合实例",
+      "path": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 综合实例"
+    },
+    {
+      "id": "0851ba59-75ce-3d3a-b549-57e243eb9004",
+      "title": "逻辑运算",
+      "path": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 逻辑运算"
+    },
+    {
+      "id": "8fdbe8fd-7410-3e50-9cb2-bdf6720e2b4a",
+      "title": "条件语句",
+      "path": "第3章 程序设计 / 第3节 程序中的逻辑判断 / 条件语句"
+    },
+    {
+      "id": "89978043-1574-3746-85e0-3a7608cec9b6",
+      "title": "循环语句",
+      "path": "第3章 程序设计 / 第4节 程序中的循环 / 循环语句"
+    },
+    {
+      "id": "05366b4d-3e77-3225-ba08-255fc02be090",
+      "title": "VB中的定时器",
+      "path": "第3章 程序设计 / 第4节 程序中的循环 / VB中的定时器"
+    },
+    {
+      "id": "111c6eae-24e3-330a-bb4b-4fb233136f25",
+      "title": "算法的概念及其描述",
+      "path": "第3章 程序设计 / 第5节 算法 / 算法的概念及其描述"
+    },
+    {
+      "id": "d4b447c9-36fc-3911-b4ef-af63fa53fba8",
+      "title": "算法实例",
+      "path": "第3章 程序设计 / 第5节 算法 / 算法实例"
+    },
+    {
+      "id": "57626fbe-7d1a-3d46-bc96-2b40e8e49eda",
+      "title": "定义通用过程（一）",
+      "path": "第3章 程序设计 / 第6节 结构化程序设计 / 定义通用过程（一）"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1a5659f6-2e1b-43ea-8818-58067c29b396.json"
+}

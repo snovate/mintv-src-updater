@@ -1,0 +1,161 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ed10e2ba-d3f0-d874-7aed-31f2b286adb2",
+      "title": "Lesson 3 I have an animal friend.",
+      "unit": "Unit 1 Our Animal Friends / Lesson 3 I have an animal friend.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ed10e2ba-d3f0-d874-7aed-31f2b286adb2.json",
+      "publishedAt": "2026-06-03T18:28:31.193+0800",
+      "chapterIds": [
+        "03da592b-4095-435c-b105-96d613600db6",
+        "bc37c563-07b6-4162-a26c-d07c5c25ffde"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "578b4792-a813-7709-ea4b-bdd74dfece68",
+      "title": "Lesson 4 Look! It’s a cat.",
+      "unit": "Unit 1 Our Animal Friends / Lesson 4 Look! It’s a cat.",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/578b4792-a813-7709-ea4b-bdd74dfece68.json",
+      "publishedAt": "2026-06-03T18:28:31.304+0800",
+      "chapterIds": [
+        "03da592b-4095-435c-b105-96d613600db6",
+        "18314ad0-0521-474d-a54a-04f7f605f5cc"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 4,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c1bb8263-e9f7-2f1b-0af1-85d99995f181",
+      "title": "Lesson 2 Whose shirt is this?",
+      "unit": "Unit 2 My Clothes / Lesson 2 Whose shirt is this?",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c1bb8263-e9f7-2f1b-0af1-85d99995f181.json",
+      "publishedAt": "2026-06-03T18:28:31.420+0800",
+      "chapterIds": [
+        "b917c778-ab39-41bb-a643-f85a078b1cc6",
+        "a67b1059-db47-4fb9-9038-ab6143fd7c91"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 7,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ef42a79f-85d5-46ea-93dd-8cc4721fef2e",
+      "title": "Lesson 1 This is a bear.",
+      "path": "Unit 1 Our Animal Friends / Lesson 1 This is a bear."
+    },
+    {
+      "id": "1686dbaa-8f9a-4160-9fb7-f385f92a6598",
+      "title": "Lesson 2 These are pandas.",
+      "path": "Unit 1 Our Animal Friends / Lesson 2 These are pandas."
+    },
+    {
+      "id": "bc37c563-07b6-4162-a26c-d07c5c25ffde",
+      "title": "Lesson 3 I have an animal friend.",
+      "path": "Unit 1 Our Animal Friends / Lesson 3 I have an animal friend."
+    },
+    {
+      "id": "18314ad0-0521-474d-a54a-04f7f605f5cc",
+      "title": "Lesson 4 Look! It’s a cat.",
+      "path": "Unit 1 Our Animal Friends / Lesson 4 Look! It’s a cat."
+    },
+    {
+      "id": "ad54ed3b-7479-4d4a-9f0b-854d9f2eea85",
+      "title": "Lesson 1 What size do you wear?",
+      "path": "Unit 2 My Clothes / Lesson 1 What size do you wear?"
+    },
+    {
+      "id": "a67b1059-db47-4fb9-9038-ab6143fd7c91",
+      "title": "Lesson 2 Whose shirt is this?",
+      "path": "Unit 2 My Clothes / Lesson 2 Whose shirt is this?"
+    },
+    {
+      "id": "708fd75e-50e4-4b2c-92a3-dd61db089eb8",
+      "title": "Lesson 3 Where is my sweater?",
+      "path": "Unit 2 My Clothes / Lesson 3 Where is my sweater?"
+    },
+    {
+      "id": "f4a45be5-db59-4b17-8abc-1197b61d5a6e",
+      "title": "Lesson 4 Put on your sports shoes.",
+      "path": "Unit 2 My Clothes / Lesson 4 Put on your sports shoes."
+    },
+    {
+      "id": "eaf2b560-4a0f-4390-b13a-a3ce6d31836e",
+      "title": "Review 1",
+      "path": "Review 1"
+    },
+    {
+      "id": "df42cfe2-ebe0-4028-ba88-3794d51d729e",
+      "title": "Lesson 1 It’s eleven o’clock in Beijing.",
+      "path": "Unit 3 Time / Lesson 1 It’s eleven o’clock in Beijing."
+    },
+    {
+      "id": "f7e06bf1-3b5f-42a5-b5ed-c4c54401c6a0",
+      "title": "Lesson 2 What’s the time in New York?",
+      "path": "Unit 3 Time / Lesson 2 What’s the time in New York?"
+    },
+    {
+      "id": "26f6e047-5274-4dc5-8c6e-156219305244",
+      "title": "Lesson 3 It’s five twenty.",
+      "path": "Unit 3 Time / Lesson 3 It’s five twenty."
+    },
+    {
+      "id": "9421e798-446c-43cc-8ce1-b060a2f134ff",
+      "title": "Lesson 4 It’s time to do my homework.",
+      "path": "Unit 3 Time / Lesson 4 It’s time to do my homework."
+    },
+    {
+      "id": "fd4566be-16db-48f8-b625-56f36f904615",
+      "title": "Lesson 1 What do you like for breakfast?",
+      "path": "Unit 4 Healthy Eating / Lesson 1 What do you like for breakfast?"
+    },
+    {
+      "id": "14d84198-ccb7-4092-8a89-978bd0e09c48",
+      "title": "Lesson 2 Do you want some apple juice?",
+      "path": "Unit 4 Healthy Eating / Lesson 2 Do you want some apple juice?"
+    },
+    {
+      "id": "2696006f-a997-472f-8cca-d72af0a5a984",
+      "title": "Lesson 3 What’s your favorite drink?",
+      "path": "Unit 4 Healthy Eating / Lesson 3 What’s your favorite drink?"
+    },
+    {
+      "id": "b26f354e-4f03-4c58-ae16-d5710c219246",
+      "title": "Lesson 4 What’s for dinner?",
+      "path": "Unit 4 Healthy Eating / Lesson 4 What’s for dinner?"
+    },
+    {
+      "id": "a082c390-5d66-4a61-b151-b974c574e6a5",
+      "title": "Review 2",
+      "path": "Review 2"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d2c365c6-9ef6-4328-9c63-c8cd8e0b1dd6.json"
+}

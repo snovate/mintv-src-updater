@@ -1,0 +1,188 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "72d1ff2b-8110-06f9-a771-5e11570606d3",
+      "title": "第4课 学构图",
+      "unit": "第4课 学构图",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/72d1ff2b-8110-06f9-a771-5e11570606d3.json",
+      "publishedAt": "2026-01-21T22:20:56.731+0800",
+      "chapterIds": [
+        "bb5105df-21f6-31a1-b044-fa2acc25510a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2a851d05-5de2-fdf1-fbfd-79ac00d83c44",
+      "title": "第6课 喜怒哀乐",
+      "unit": "第6课 喜怒哀乐",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2a851d05-5de2-fdf1-fbfd-79ac00d83c44.json",
+      "publishedAt": "2026-01-21T22:21:23.422+0800",
+      "chapterIds": [
+        "f1966f6b-7be5-3623-a7b3-6d7aaf5ea26d"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "2bbf72b8-fef6-d987-f287-3e4b17b91352",
+      "title": "第14课 微观世界",
+      "unit": "第14课 微观世界",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/2bbf72b8-fef6-d987-f287-3e4b17b91352.json",
+      "publishedAt": "2026-01-21T22:21:37.798+0800",
+      "chapterIds": [
+        "d468fa97-95d1-3850-bf02-533ce029e292"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "c8f93ca2-68f2-923c-01a7-4de465ca546f",
+      "title": "第20课 珍爱国宝——古代的青铜艺术",
+      "unit": "第20课 珍爱国宝——古代的青铜艺术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/c8f93ca2-68f2-923c-01a7-4de465ca546f.json",
+      "publishedAt": "2026-01-21T22:21:10.681+0800",
+      "chapterIds": [
+        "50d526ef-356f-33fc-8931-69b56ce26685"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "c234ac9e-08c5-3b52-97fd-18af0919feb6",
+      "title": "第1课 形的魅力",
+      "path": "第1课 形的魅力"
+    },
+    {
+      "id": "45d13239-8e89-3d92-b9dd-54300078fb6b",
+      "title": "第2课 形体的组合",
+      "path": "第2课 形体的组合"
+    },
+    {
+      "id": "550f8752-99f6-31db-a10c-21399fc42480",
+      "title": "第3课 抽象的雕塑",
+      "path": "第3课 抽象的雕塑"
+    },
+    {
+      "id": "bb5105df-21f6-31a1-b044-fa2acc25510a",
+      "title": "第4课 学构图",
+      "path": "第4课 学构图"
+    },
+    {
+      "id": "df68c737-10ad-3b7d-a128-f7a33628d8af",
+      "title": "第5课 静物写生",
+      "path": "第5课 静物写生"
+    },
+    {
+      "id": "f1966f6b-7be5-3623-a7b3-6d7aaf5ea26d",
+      "title": "第6课 喜怒哀乐",
+      "path": "第6课 喜怒哀乐"
+    },
+    {
+      "id": "cd354ea9-110d-362d-a5bc-c90ea46f21b7",
+      "title": "第7课 夸张的脸",
+      "path": "第7课 夸张的脸"
+    },
+    {
+      "id": "e4792a1a-49fd-3037-ba12-b606e9eccc7d",
+      "title": "第8课 神奇的肥皂粉",
+      "path": "第8课 神奇的肥皂粉"
+    },
+    {
+      "id": "a0f1b484-6674-34c5-babe-0944d0c96093",
+      "title": "第9课 写意蔬果",
+      "path": "第9课 写意蔬果"
+    },
+    {
+      "id": "1c4d6cc5-e8f1-38b4-9e84-c8f1430ba954",
+      "title": "第10课 写意动物",
+      "path": "第10课 写意动物"
+    },
+    {
+      "id": "34ac1dc5-39e3-34d7-ae8f-7fff0b9844e1",
+      "title": "第11课 学画松树",
+      "path": "第11课 学画松树"
+    },
+    {
+      "id": "f877cc2a-b070-3e47-a24f-d17df7206d57",
+      "title": "第12课 十二生肖",
+      "path": "第12课 十二生肖"
+    },
+    {
+      "id": "5bf4a47b-d915-31d2-be0b-2e72cd0e181e",
+      "title": "第13课 风筝的魅力",
+      "path": "第13课 风筝的魅力"
+    },
+    {
+      "id": "d468fa97-95d1-3850-bf02-533ce029e292",
+      "title": "第14课 微观世界",
+      "path": "第14课 微观世界"
+    },
+    {
+      "id": "ea2211ca-83bc-39ff-a103-7d4e9c4c1f26",
+      "title": "第15课 会亮的玩具",
+      "path": "第15课 会亮的玩具"
+    },
+    {
+      "id": "aaac43d3-afc9-333c-86df-dd82e58b3722",
+      "title": "第16课 小布偶",
+      "path": "第16课 小布偶"
+    },
+    {
+      "id": "1f0911fa-fb22-3009-b7b9-95e357f68c1c",
+      "title": "第17课 电脑美术——对称图形",
+      "path": "第17课 电脑美术——对称图形"
+    },
+    {
+      "id": "d50a4901-7a93-3b84-8e45-e2dcc950e69a",
+      "title": "第18课 旅游节",
+      "path": "第18课 旅游节"
+    },
+    {
+      "id": "bcb0222c-0f43-38aa-90c6-fa82b2034946",
+      "title": "第19课 舞台上的布景",
+      "path": "第19课 舞台上的布景"
+    },
+    {
+      "id": "50d526ef-356f-33fc-8931-69b56ce26685",
+      "title": "第20课 珍爱国宝——古代的青铜艺术",
+      "path": "第20课 珍爱国宝——古代的青铜艺术"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/d8672d52-569b-6dd3-05f8-21eaecfbdeff.json"
+}

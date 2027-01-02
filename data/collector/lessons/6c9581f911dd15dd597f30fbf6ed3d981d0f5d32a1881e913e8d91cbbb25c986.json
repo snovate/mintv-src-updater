@@ -1,0 +1,71 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "1af8f0d182ae43e58071056d0cab263e",
+      "title": "《同上一堂课·直播课堂》 20200213 高三地理知识点串讲 徐亚辉（北京市八一学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/13/VIDE9Xai492fzuxtvE35e8yY200213.shtml",
+      "publishedAt": "2020-02-13 14:30:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1af8f0d182ae43e58071056d0cab263e/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3411,
+          "checkedAt": "2027-01-02T00:22:43.244739+00:00",
+          "validUntil": "2027-01-02T12:22:43.244717+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1af8f0d182ae43e58071056d0cab263e"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 8,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "1db85e5dc35f42418a3933105bbea515",
+      "title": "《同上一堂课·直播课堂》 20200219 高三地理知识点串讲 徐亚辉（北京市八一学校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/19/VIDEQuDeCsdByXE4gGGTgYWH200219.shtml",
+      "publishedAt": "2020-02-19 17:03:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1db85e5dc35f42418a3933105bbea515/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3421,
+          "checkedAt": "2027-01-02T00:22:43.251466+00:00",
+          "validUntil": "2027-01-02T12:22:43.251452+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1db85e5dc35f42418a3933105bbea515"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

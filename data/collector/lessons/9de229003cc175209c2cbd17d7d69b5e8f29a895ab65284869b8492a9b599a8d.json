@@ -1,0 +1,172 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "fc539e3d-d588-bb4e-65ee-8b17a014f3de",
+      "title": "提手旁",
+      "unit": "单元一 偏旁（5） / 1 提手旁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/fc539e3d-d588-bb4e-65ee-8b17a014f3de.json",
+      "publishedAt": "2026-02-27T21:53:45.689+0800",
+      "chapterIds": [
+        "5519d86b-5306-3141-9ae3-29106ab5ed03",
+        "17e54837-2c2c-3d81-be51-cd9314f760e5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "99158b18-4477-1c78-e4b2-b2d2d51bf8d5",
+      "title": "欠字旁",
+      "unit": "单元二 偏旁（6） / 4 欠字旁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/99158b18-4477-1c78-e4b2-b2d2d51bf8d5.json",
+      "publishedAt": "2026-02-27T21:53:38.644+0800",
+      "chapterIds": [
+        "49a3d99b-5169-339b-a7df-3bac83e60bff",
+        "2889a92f-450b-3f48-ab83-8182685e44e9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 6,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a18630b6-ff78-8d8d-3741-ef588c26220e",
+      "title": "戈字旁",
+      "unit": "单元三 偏旁（7） / 7 戈字旁",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/a18630b6-ff78-8d8d-3741-ef588c26220e.json",
+      "publishedAt": "2026-02-27T21:53:40.115+0800",
+      "chapterIds": [
+        "eeaacb99-da61-384e-8a0d-74a88b0497c3",
+        "859a8741-9bbc-33ba-8f58-02ad5e92fc58"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "cdbafb9d-5b1a-965e-33d5-bc938d8268ab",
+      "title": "心字底",
+      "unit": "单元四 偏旁（8） / 10 心字底",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/cdbafb9d-5b1a-965e-33d5-bc938d8268ab.json",
+      "publishedAt": "2026-02-27T21:53:44.223+0800",
+      "chapterIds": [
+        "0a385248-cd50-39f9-a2a6-a68fca64d4b0",
+        "230f80ba-3496-3df8-81f6-8db94570a59b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "17e54837-2c2c-3d81-be51-cd9314f760e5",
+      "title": "1 提手旁",
+      "path": "单元一 偏旁（5） / 1 提手旁"
+    },
+    {
+      "id": "a7881972-98fd-3628-94fa-7b78ad935c6e",
+      "title": "2 左耳旁与右耳旁",
+      "path": "单元一 偏旁（5） / 2 左耳旁与右耳旁"
+    },
+    {
+      "id": "63c4d5ef-452f-359d-9903-01b2adf7d7a9",
+      "title": "3 立刀旁",
+      "path": "单元一 偏旁（5） / 3 立刀旁"
+    },
+    {
+      "id": "2107695d-d20c-3f06-a92e-02e37f1942e7",
+      "title": "学习与运用（一）",
+      "path": "单元一 偏旁（5） / 学习与运用（一）"
+    },
+    {
+      "id": "2889a92f-450b-3f48-ab83-8182685e44e9",
+      "title": "4 欠字旁",
+      "path": "单元二 偏旁（6） / 4 欠字旁"
+    },
+    {
+      "id": "5a23c35d-fc39-3902-8a86-7cc8905259f3",
+      "title": "5 反文旁",
+      "path": "单元二 偏旁（6） / 5 反文旁"
+    },
+    {
+      "id": "c83061e2-1f29-3bbc-872f-3c013fa3032b",
+      "title": "6 提土旁与王字旁",
+      "path": "单元二 偏旁（6） / 6 提土旁与王字旁"
+    },
+    {
+      "id": "c4927005-21cd-316e-a309-554bd83dcb69",
+      "title": "学习与运用（二）",
+      "path": "单元二 偏旁（6） / 学习与运用（二）"
+    },
+    {
+      "id": "859a8741-9bbc-33ba-8f58-02ad5e92fc58",
+      "title": "7 戈字旁",
+      "path": "单元三 偏旁（7） / 7 戈字旁"
+    },
+    {
+      "id": "8d82421f-0041-3019-ae8b-d9d4f7ab5f5c",
+      "title": "8 木字旁与禾字旁",
+      "path": "单元三 偏旁（7） / 8 木字旁与禾字旁"
+    },
+    {
+      "id": "d9cfe833-9456-33d9-84ed-9b62cdbf8d4d",
+      "title": "9 走之底",
+      "path": "单元三 偏旁（7） / 9 走之底"
+    },
+    {
+      "id": "64d1f6f7-f7b0-3028-beec-fc816627d11a",
+      "title": "学习与运用（三）",
+      "path": "单元三 偏旁（7） / 学习与运用（三）"
+    },
+    {
+      "id": "230f80ba-3496-3df8-81f6-8db94570a59b",
+      "title": "10 心字底",
+      "path": "单元四 偏旁（8） / 10 心字底"
+    },
+    {
+      "id": "b46b6c61-a14d-3855-8f8e-b1e70bf0b041",
+      "title": "11 皿字底",
+      "path": "单元四 偏旁（8） / 11 皿字底"
+    },
+    {
+      "id": "c3288f2e-e47f-3233-9cf0-189bda799bea",
+      "title": "12 火字旁",
+      "path": "单元四 偏旁（8） / 12 火字旁"
+    },
+    {
+      "id": "ff5e2235-375c-3e88-9eee-50d22e69735f",
+      "title": "学习与运用（四）",
+      "path": "单元四 偏旁（8） / 学习与运用（四）"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/19ec8226-9228-17c0-43b3-52c71eaddbe6.json"
+}

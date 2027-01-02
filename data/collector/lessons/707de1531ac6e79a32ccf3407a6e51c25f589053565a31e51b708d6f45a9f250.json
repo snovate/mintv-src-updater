@@ -1,0 +1,39 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "d14a61caba7c4313bfd40d115081aa5f",
+      "title": "《同上一堂课·名师课堂》 20200730 小学五年级上册 英语 曲瑞（北京第二实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/07/30/VIDEU5BBJ5mxaNo85eqeGHuI200730.shtml",
+      "publishedAt": "2020-07-30 10:55:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d14a61caba7c4313bfd40d115081aa5f/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3487,
+          "checkedAt": "2027-01-02T00:22:04.287255+00:00",
+          "validUntil": "2027-01-02T12:22:04.287242+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d14a61caba7c4313bfd40d115081aa5f"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 19,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

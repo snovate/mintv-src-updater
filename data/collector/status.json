@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T17:08:21.979821+00:00",
+  "checkedAt": "2027-01-02T00:31:41.841856+00:00",
   "courses": 91,
   "failures": [
     {
@@ -19,7 +19,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-620000",
+      "catalog": "registry-province-640000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -27,7 +27,7 @@
       "linkLimitReached": false
     },
     {
-      "catalog": "registry-province-630000",
+      "catalog": "registry-province-650000",
       "error": "Public discovery incomplete",
       "errorCount": 1,
       "paginationTruncated": false,
@@ -233,15 +233,13 @@
     },
     "backfillExecution": {
       "reopenedCourses": [
-        "smartedu:1ee21606-7822-4542-8cc4-1ccb13e6a37e",
-        "smartedu:1f450353-0697-4e89-b0d6-538d51fae578",
-        "smartedu:1fa84972-522a-43d7-9a8c-3b63c292cf86",
-        "smartedu:20193cb6-2319-4c21-88c5-9327c11b9c6a"
+        "smartedu:20251051-4c81-128b-8b38-d65f1b4e0fe6",
+        "smartedu:202b324a-d874-42ea-9e99-a4506dfb72a4",
+        "smartedu:20e0654d-1510-4fed-a58e-f2a324be709d",
+        "smartedu:20e21e3d-9651-4333-adb8-75419a227a9e"
       ],
       "unsupportedCourses": [
         "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-上学期",
-        "cctv-VIDA0iz1qxJ6UTZNh8s2nqw1200227-六年级-下学期",
-        "cctv-VIDA4DqEdssZBtCbABBm9j9Y200227-三年级-下学期",
         "cctv-VIDA4KzITQfduw2wlXcULiUm200227-五年级-上学期",
         "cctv-VIDA9A556noAucUJZjffy2n2200217-五年级-上学期",
         "cctv-VIDABWEGjCb9mlGLvmUCstdt200227-六年级-上学期",
@@ -249,13 +247,11 @@
         "cctv-VIDAGx5LMDX6KgLAM5LTzwOg200227-六年级-上学期",
         "cctv-VIDAO3vl9ESbQguQWRtX63ob200218-一年级-上学期",
         "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-上学期",
-        "cctv-VIDAOWdINScb60323zQNVPPC200227-四年级-下册",
         "cctv-VIDAW2xqgVUx4jOnfzp4tALB200213-未标注年级-未标注册次",
-        "cctv-VIDAXyklzyURzfJiODTYtIB3200227-三年级-下学期",
         "cctv-VIDAg9seZlaiOYKLtwGfnyP9200209-二年级-未标注册次",
         "cctv-VIDAu4qg2dLoAFABDKWIl5pe200227-四年级-上学期"
       ],
-      "remainingCompletedCourses": 971
+      "remainingCompletedCourses": 1013
     },
     "moduleVersion": 57461745,
     "parserRevision": "public-detail-5",
@@ -266,13 +262,13 @@
     "completed": 64,
     "incomplete": 0,
     "failed": 0,
-    "remaining": 1964,
+    "remaining": 1903,
     "errors": [],
     "detailOutcomes": {
       "catalogCandidates": 0,
       "publicDetailCandidates": 0,
       "noExplicitPublicMedia": 0,
-      "protected": 400,
+      "protected": 445,
       "deferred": 0,
       "detailFailures": 0
     },
@@ -280,18 +276,18 @@
   },
   "playableLessons": 793,
   "mediaDiagnostics": {
-    "protected-media": 14054,
-    "legacy-unclassified": 384,
+    "protected-media": 14479,
+    "legacy-unclassified": 355,
     "detail-timeout": 3,
-    "no-public-media": 208,
-    "access-restricted": 40,
+    "no-public-media": 191,
+    "access-restricted": 38,
     "verified": 793,
     "verification-expired": 27
   },
   "publication": "ready",
   "excluded": {
     "courses": 2843,
-    "lessons": 14716
+    "lessons": 15093
   },
   "playableRequirement": "only current verified media; framework remains independent"
 }

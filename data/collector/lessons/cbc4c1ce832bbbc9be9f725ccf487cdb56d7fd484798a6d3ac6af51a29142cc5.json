@@ -1,0 +1,236 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "7a4be837-6412-26d0-c4f0-095d9776a9e6",
+      "title": "Lesson 3 Fish and Birds",
+      "unit": "Unit 1 Animals on the Farm / Lesson 3 Fish and Birds",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/7a4be837-6412-26d0-c4f0-095d9776a9e6.json",
+      "publishedAt": "2026-06-01T17:52:27.500+0800",
+      "chapterIds": [
+        "514b2ac0-e509-3d08-87f6-c94dd5db9814",
+        "20bb6058-1199-3df0-a287-471e4c737734"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "a7cd73c5-873e-5de8-c55b-4efd5ac68be8",
+      "title": "Lesson 19 I Like Fruit!",
+      "unit": "Unit 4 Food and Restaurants / Lesson 19 I Like Fruit!",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a7cd73c5-873e-5de8-c55b-4efd5ac68be8.json",
+      "publishedAt": "2026-06-01T17:52:27.673+0800",
+      "chapterIds": [
+        "78243a03-295e-3b2c-8b55-362617a68c95",
+        "52c0d0b5-4495-321e-a873-9c96685ba40b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 28,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "85a9c305-ac78-f54c-e040-7ab4e114d7db",
+      "title": "Lesson 20 Hamburgers and Hot Dogs",
+      "unit": "Unit 4 Food and Restaurants / Lesson 20 Hamburgers and Hot Dogs",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/85a9c305-ac78-f54c-e040-7ab4e114d7db.json",
+      "publishedAt": "2026-06-01T17:52:27.841+0800",
+      "chapterIds": [
+        "78243a03-295e-3b2c-8b55-362617a68c95",
+        "7afb31e1-578f-3f5f-8e63-199c85f4a156"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 29,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "1c55386d-71ec-3891-a09e-2fb05f671054",
+      "title": "Lesson 1 On the Farm",
+      "path": "Unit 1 Animals on the Farm / Lesson 1 On the Farm"
+    },
+    {
+      "id": "54ad58eb-36e3-35fc-b969-253ba9102d18",
+      "title": "Lesson 2 Cats and Dogs",
+      "path": "Unit 1 Animals on the Farm / Lesson 2 Cats and Dogs"
+    },
+    {
+      "id": "20bb6058-1199-3df0-a287-471e4c737734",
+      "title": "Lesson 3 Fish and Birds",
+      "path": "Unit 1 Animals on the Farm / Lesson 3 Fish and Birds"
+    },
+    {
+      "id": "4319ae4d-0331-3583-90ad-70005ee71b25",
+      "title": "Lesson 4 Horses and Rabbits",
+      "path": "Unit 1 Animals on the Farm / Lesson 4 Horses and Rabbits"
+    },
+    {
+      "id": "fcfd2ac4-0ad4-334d-8141-df70d094ef79",
+      "title": "Lesson 5 Where?",
+      "path": "Unit 1 Animals on the Farm / Lesson 5 Where?"
+    },
+    {
+      "id": "6402e9a3-9f92-3f74-9e78-ea75c24a95a9",
+      "title": "Lesson 6 Can I Help You?",
+      "path": "Unit 1 Animals on the Farm / Lesson 6 Can I Help You?"
+    },
+    {
+      "id": "02952676-11a3-3e8c-a520-6cff7e94c648",
+      "title": "Again, Please!",
+      "path": "Unit 1 Animals on the Farm / Again, Please!"
+    },
+    {
+      "id": "8ebaa014-0ce0-3307-a11d-b09145aa05d1",
+      "title": "Unit 1 Review",
+      "path": "Unit 1 Animals on the Farm / Unit 1 Review"
+    },
+    {
+      "id": "8107ef5b-cb87-3d1b-b418-a6f693208358",
+      "title": "Lesson 7 At the Zoo",
+      "path": "Unit 2 Animals at the Zoo / Lesson 7 At the Zoo"
+    },
+    {
+      "id": "92610802-3298-399c-bb09-1492257dd097",
+      "title": "Lesson 8 Tigers and Bears",
+      "path": "Unit 2 Animals at the Zoo / Lesson 8 Tigers and Bears"
+    },
+    {
+      "id": "5f3242cc-eed7-3784-8b8f-746248e1be70",
+      "title": "Lesson 9 How Many?",
+      "path": "Unit 2 Animals at the Zoo / Lesson 9 How Many?"
+    },
+    {
+      "id": "4939be4c-b142-3d44-93fd-1a2ce8e02672",
+      "title": "Lesson 10 Where Do They Live?",
+      "path": "Unit 2 Animals at the Zoo / Lesson 10 Where Do They Live?"
+    },
+    {
+      "id": "343a55f2-55ee-3542-9727-88ee19d3c15d",
+      "title": "Lesson 11 What Do They Eat?",
+      "path": "Unit 2 Animals at the Zoo / Lesson 11 What Do They Eat?"
+    },
+    {
+      "id": "3c1e1dfe-cc38-3049-aa55-74ef1fdf9ea5",
+      "title": "Lesson 12 The Clever Monkey",
+      "path": "Unit 2 Animals at the Zoo / Lesson 12 The Clever Monkey"
+    },
+    {
+      "id": "a5d55c79-2487-3205-a0f4-ec7e1872aea4",
+      "title": "Again, Please!",
+      "path": "Unit 2 Animals at the Zoo / Again, Please!"
+    },
+    {
+      "id": "0590367b-e7f5-39a1-9b4e-52f093980dbc",
+      "title": "Unit 2 Review",
+      "path": "Unit 2 Animals at the Zoo / Unit 2 Review"
+    },
+    {
+      "id": "ff3ffcb6-c206-31a7-ba81-87d66787d70d",
+      "title": "Lesson 13 I’m Hungry!",
+      "path": "Unit 3 Food and Meals / Lesson 13 I’m Hungry!"
+    },
+    {
+      "id": "53ceb758-167a-38e5-a480-270e8f3977f5",
+      "title": "Lesson 14 Would You Like Some Soup?",
+      "path": "Unit 3 Food and Meals / Lesson 14 Would You Like Some Soup?"
+    },
+    {
+      "id": "01ef3b27-52e0-3da0-9f9a-3996d503a9da",
+      "title": "Lesson 15 What’s Your Favourite Food?",
+      "path": "Unit 3 Food and Meals / Lesson 15 What’s Your Favourite Food?"
+    },
+    {
+      "id": "e4e3ee2d-f05a-3fc8-91a1-477b46de3d08",
+      "title": "Lesson 16 Breakfast, Lunch and Dinner",
+      "path": "Unit 3 Food and Meals / Lesson 16 Breakfast, Lunch and Dinner"
+    },
+    {
+      "id": "9ddda653-71f1-36c7-b47e-56cac16f84f1",
+      "title": "Lesson 17 What’s for Breakfast?",
+      "path": "Unit 3 Food and Meals / Lesson 17 What’s for Breakfast?"
+    },
+    {
+      "id": "555b68d6-ba02-3ec2-a370-f59b68e238df",
+      "title": "Lesson 18 The Magic Stone",
+      "path": "Unit 3 Food and Meals / Lesson 18 The Magic Stone"
+    },
+    {
+      "id": "4e74b8fd-551e-34e5-a0b1-833f795475a7",
+      "title": "Again, Please！",
+      "path": "Unit 3 Food and Meals / Again, Please！"
+    },
+    {
+      "id": "dbcec7f4-3af5-315a-bf57-ce4b72d6ae2f",
+      "title": "Unit 3 Review",
+      "path": "Unit 3 Food and Meals / Unit 3 Review"
+    },
+    {
+      "id": "52c0d0b5-4495-321e-a873-9c96685ba40b",
+      "title": "Lesson 19 I Like Fruit!",
+      "path": "Unit 4 Food and Restaurants / Lesson 19 I Like Fruit!"
+    },
+    {
+      "id": "7afb31e1-578f-3f5f-8e63-199c85f4a156",
+      "title": "Lesson 20 Hamburgers and Hot Dogs",
+      "path": "Unit 4 Food and Restaurants / Lesson 20 Hamburgers and Hot Dogs"
+    },
+    {
+      "id": "887d8be2-b6b5-37ec-b4bc-309ac38bf1ed",
+      "title": "Lesson 21 In the Restaurant",
+      "path": "Unit 4 Food and Restaurants / Lesson 21 In the Restaurant"
+    },
+    {
+      "id": "350aa1f9-0c8b-3b0a-907b-791efb811ccb",
+      "title": "Lesson 22 How Much Is It?",
+      "path": "Unit 4 Food and Restaurants / Lesson 22 How Much Is It?"
+    },
+    {
+      "id": "befdfbee-387a-349e-adfb-4f3f34f1ee79",
+      "title": "Lesson 23 How Much Are They?",
+      "path": "Unit 4 Food and Restaurants / Lesson 23 How Much Are They?"
+    },
+    {
+      "id": "83a3b7ec-ce38-3188-a32f-8851363db90a",
+      "title": "Lesson 24 A Little Monkey",
+      "path": "Unit 4 Food and Restaurants / Lesson 24 A Little Monkey"
+    },
+    {
+      "id": "3caf826e-fc8f-342d-976c-9ad6ccb2de4f",
+      "title": "Again, Please！",
+      "path": "Unit 4 Food and Restaurants / Again, Please！"
+    },
+    {
+      "id": "c109dc41-d522-396d-a7fc-f51e83423db4",
+      "title": "Unit 4 Review",
+      "path": "Unit 4 Food and Restaurants / Unit 4 Review"
+    },
+    {
+      "id": "6a22341d-6555-3d13-9c4a-79059334790e",
+      "title": "其他",
+      "path": "其他"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b0f59e0f-7eed-4201-09e4-110d12b71d73.json"
+}
