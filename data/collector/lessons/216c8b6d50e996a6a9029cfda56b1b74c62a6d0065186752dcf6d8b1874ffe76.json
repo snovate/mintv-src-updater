@@ -1,0 +1,146 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b6d62891-512d-af3b-e2d1-7910688da4c8",
+      "title": "第7课 书法作品幅式",
+      "unit": "临摹经典局部 / 第7课 书法作品幅式",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/b6d62891-512d-af3b-e2d1-7910688da4c8.json",
+      "publishedAt": "2026-11-18T10:16:30.161+0800",
+      "chapterIds": [
+        "6eed0a5d-3b82-34b7-9e34-96ff29c7199f",
+        "de157997-2b1f-3791-a7e4-1903a9732cac"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 9,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "3fef702f-d82f-9c57-1acf-f74a0f24d51a",
+      "title": "第8课 集字练习（一）",
+      "unit": "集字练习 / 第8课 集字练习（一）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/3fef702f-d82f-9c57-1acf-f74a0f24d51a.json",
+      "publishedAt": "2026-11-18T10:22:31.011+0800",
+      "chapterIds": [
+        "0847a887-c713-3153-8188-b6655d885f34",
+        "a28af1c0-9581-3f90-a6c3-30741ed23f9c"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "798ac83b-4f6b-c74c-b685-e1c0023b45c7",
+      "title": "第9课 集字练习（二）",
+      "unit": "集字练习 / 第9课 集字练习（二）",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/resources/details/798ac83b-4f6b-c74c-b685-e1c0023b45c7.json",
+      "publishedAt": "2026-11-18T10:28:31.928+0800",
+      "chapterIds": [
+        "0847a887-c713-3153-8188-b6655d885f34",
+        "13891ca6-808e-389e-ad2a-cf0cbb864089"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 12,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "225514d8-5017-3f17-bdfd-e1cc2ee6f338",
+      "title": "第1课 点与横的重与变",
+      "path": "结构•避重化板 / 第1课 点与横的重与变"
+    },
+    {
+      "id": "438926f8-36cf-367b-9d2d-f5ca1de237b5",
+      "title": "第2课 竖与撇的重与变",
+      "path": "结构•避重化板 / 第2课 竖与撇的重与变"
+    },
+    {
+      "id": "9e18be7d-9b89-30e0-84cc-c380aba61d70",
+      "title": "第3课 捺与钩的重与变",
+      "path": "结构•避重化板 / 第3课 捺与钩的重与变"
+    },
+    {
+      "id": "38f0bc6f-5ca9-35c3-ba4a-baa23c36d92f",
+      "title": "第4课 并、重、堆",
+      "path": "结构•避重化板 / 第4课 并、重、堆"
+    },
+    {
+      "id": "ab64cc1a-e1ee-3999-84d0-d3ad0410b0ec",
+      "title": "名碑名帖欣赏 古诗四帖",
+      "path": "结构•避重化板 / 名碑名帖欣赏 古诗四帖"
+    },
+    {
+      "id": "28b255a0-455c-33dd-b9b8-08c4d3f86c64",
+      "title": "第5课 颜真卿《颜勤礼碑》原碑节临训练（一）",
+      "path": "临摹经典局部 / 第5课 颜真卿《颜勤礼碑》原碑节临训练（一）"
+    },
+    {
+      "id": "f3b70a64-95b5-346d-8d8f-495e25bf503c",
+      "title": "第6课 颜真卿《颜勤礼碑》原碑节临训练（二）",
+      "path": "临摹经典局部 / 第6课 颜真卿《颜勤礼碑》原碑节临训练（二）"
+    },
+    {
+      "id": "de157997-2b1f-3791-a7e4-1903a9732cac",
+      "title": "第7课 书法作品幅式",
+      "path": "临摹经典局部 / 第7课 书法作品幅式"
+    },
+    {
+      "id": "a28af1c0-9581-3f90-a6c3-30741ed23f9c",
+      "title": "第8课 集字练习（一）",
+      "path": "集字练习 / 第8课 集字练习（一）"
+    },
+    {
+      "id": "13891ca6-808e-389e-ad2a-cf0cbb864089",
+      "title": "第9课 集字练习（二）",
+      "path": "集字练习 / 第9课 集字练习（二）"
+    },
+    {
+      "id": "d35e2aa0-44b3-3240-a2d0-b64aff0ce61b",
+      "title": "第10课 集字练习（三）",
+      "path": "集字练习 / 第10课 集字练习（三）"
+    },
+    {
+      "id": "49ba5750-83b0-3a03-9063-31a99b338277",
+      "title": "第11课 集字练习（四）",
+      "path": "集字练习 / 第11课 集字练习（四）"
+    },
+    {
+      "id": "561d5dd7-6b65-3886-aa18-5d871be0f6ee",
+      "title": "第12课 认识篆书",
+      "path": "综合•探索 / 第12课 认识篆书"
+    },
+    {
+      "id": "8e328d1d-e79e-32cf-add5-10aef4ace8c2",
+      "title": "第13课 认识草书",
+      "path": "综合•探索 / 第13课 认识草书"
+    },
+    {
+      "id": "997ddf2c-57d3-3aa3-a104-4b05295deaa9",
+      "title": "综合实践 毕业赠言",
+      "path": "综合•探索 / 综合实践 毕业赠言"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/c24b7ad1-8cf6-fac4-adaf-5aed3d115712.json"
+}

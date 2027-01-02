@@ -1,0 +1,39 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "9c802bc5a36f4b6487872ffe5145ec1c",
+      "title": "《同上一堂课·名师课堂》 20200918 外研版教材英语四年级上册第六模块 宋紫燕（北京小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/18/VIDEcM9FCIJ93BCbDSwyyeHx200918.shtml",
+      "publishedAt": "2020-09-18 16:10:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/9c802bc5a36f4b6487872ffe5145ec1c/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3537,
+          "checkedAt": "2027-01-02T07:20:36.705866+00:00",
+          "validUntil": "2027-01-02T19:20:36.705851+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "9c802bc5a36f4b6487872ffe5145ec1c"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 42,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

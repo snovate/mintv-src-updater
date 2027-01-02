@@ -1,0 +1,103 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "b4fe5d1f244c42dc991f3a090ab40244",
+      "title": "《同上一堂课》 20200911 人教版六年级英语《Unit 1 In China》（第五课时） 王欢（北京市海淀区上地实验小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/11/VIDETWXo2568M5p5WtO07w3d200911.shtml",
+      "publishedAt": "2020-09-11 21:56:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/b4fe5d1f244c42dc991f3a090ab40244/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 6715,
+          "checkedAt": "2027-01-02T07:18:37.166505+00:00",
+          "validUntil": "2027-01-02T19:18:37.166490+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "b4fe5d1f244c42dc991f3a090ab40244"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 29,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "4c27173449e74b65ac9d64c70341a69d",
+      "title": "《同上一堂课》 20200915 人教版六年级英语《Unit 1 In China》（第六课时） 杨瑞欢（北京市海淀区中关村第二小学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/15/VIDEThfzn8lnwdUv3AKCjA0F200915.shtml",
+      "publishedAt": "2020-09-15 22:26:04",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/4c27173449e74b65ac9d64c70341a69d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3815,
+          "checkedAt": "2027-01-02T07:18:34.264745+00:00",
+          "validUntil": "2027-01-02T19:18:34.264730+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "4c27173449e74b65ac9d64c70341a69d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 30,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    },
+    {
+      "id": "83fbb47bcb5d44a5965ea89e207ecb0d",
+      "title": "《同上一堂课》 20200925 人教版六年级英语《Unit 2 Around  the World》（第五课时） 孙琳（清华大学附属小学清河分校）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/09/25/VIDEL8as5TIqHrC2Lawe3MWT200925.shtml",
+      "publishedAt": "2020-09-25 18:59:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/83fbb47bcb5d44a5965ea89e207ecb0d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3601,
+          "checkedAt": "2027-01-02T07:18:34.053459+00:00",
+          "validUntil": "2027-01-02T19:18:34.053444+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "83fbb47bcb5d44a5965ea89e207ecb0d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 31,
+      "diagnosticCode": "verified",
+      "candidateCount": 1,
+      "probeErrors": [],
+      "reason": ""
+    }
+  ],
+  "curriculum": [],
+  "curriculumEvidence": ""
+}

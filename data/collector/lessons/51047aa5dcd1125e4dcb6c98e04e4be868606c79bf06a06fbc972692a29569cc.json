@@ -1,0 +1,203 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "9cceda64-e79a-ad05-d9bb-f903ddf25662",
+      "title": "1 多样的美术门类",
+      "unit": "领略世界美术的多样性-第一单元 绚丽的美术星空 / 1 多样的美术门类",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/9cceda64-e79a-ad05-d9bb-f903ddf25662.json",
+      "publishedAt": "2026-11-06T16:02:09.107+0800",
+      "chapterIds": [
+        "2ae92078-be62-4359-b8ac-87eb13540071",
+        "30b68dfc-9292-4af0-b768-25f4962fa2c9"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 1,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "e85c8181-1107-d43c-91b7-30b95b3fb855",
+      "title": "2 概览中外民间美术",
+      "unit": "领略世界美术的多样性-第二单元 质朴的民间美术 / 2 概览中外民间美术",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/e85c8181-1107-d43c-91b7-30b95b3fb855.json",
+      "publishedAt": "2026-06-03T18:30:50.639+0800",
+      "chapterIds": [
+        "ea68f34c-3d1f-46ea-8510-080902430c51",
+        "5dbabce6-c97a-499f-bea1-56c938e09f64"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8ac142b4-b88a-1355-1185-85dbe1b08929",
+      "title": "8 有故事的建筑",
+      "unit": "传递我们的创意-第四单元 画当年 / 8 有故事的建筑",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8ac142b4-b88a-1355-1185-85dbe1b08929.json",
+      "publishedAt": "2026-06-03T18:30:50.703+0800",
+      "chapterIds": [
+        "9af5ed5c-9158-4f01-99f7-3a13f55f2072",
+        "bd166e88-f74a-487c-a1b2-3829f2cbb89f"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 11,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "aac3e8c0-f3db-4073-3ea6-22ca78c0a08e",
+      "title": "14 传统纹饰的魅力",
+      "unit": "传承传统工艺-第六单元 传统纹样 / 14 传统纹饰的魅力",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/aac3e8c0-f3db-4073-3ea6-22ca78c0a08e.json",
+      "publishedAt": "2026-06-03T18:30:50.813+0800",
+      "chapterIds": [
+        "1e601659-159a-41cb-8602-9e4d481df984",
+        "3da56fe9-87d4-44e6-a691-69fa616cd18a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "5e5c3dcf-f439-32ec-9f25-10b05da434a1",
+      "title": "15 锦上添花",
+      "unit": "传承传统工艺-第六单元 传统纹样 / 15 锦上添花",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/5e5c3dcf-f439-32ec-9f25-10b05da434a1.json",
+      "publishedAt": "2026-11-06T16:02:09.352+0800",
+      "chapterIds": [
+        "1e601659-159a-41cb-8602-9e4d481df984",
+        "130a36be-e44c-4f21-b0ce-23bc888b4ba5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 20,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "30b68dfc-9292-4af0-b768-25f4962fa2c9",
+      "title": "1 多样的美术门类",
+      "path": "领略世界美术的多样性-第一单元 绚丽的美术星空 / 1 多样的美术门类"
+    },
+    {
+      "id": "5dbabce6-c97a-499f-bea1-56c938e09f64",
+      "title": "2 概览中外民间美术",
+      "path": "领略世界美术的多样性-第二单元 质朴的民间美术 / 2 概览中外民间美术"
+    },
+    {
+      "id": "35ea8881-c4dd-4954-a78d-440d67e1f137",
+      "title": "3 走近地域民间美术",
+      "path": "领略世界美术的多样性-第二单元 质朴的民间美术 / 3 走近地域民间美术"
+    },
+    {
+      "id": "51d4fa1f-eb6e-4437-9493-e597c886a3d9",
+      "title": "4 体验民间艺术表演",
+      "path": "领略世界美术的多样性-第二单元 质朴的民间美术 / 4 体验民间艺术表演"
+    },
+    {
+      "id": "129030e9-8362-46fd-96fc-f640e44c0ff2",
+      "title": "5 动物的世界",
+      "path": "传递我们的创意-第三单元 可爱的动物形象 / 5 动物的世界"
+    },
+    {
+      "id": "a548943c-f4ab-4346-8f76-994afcffa7b1",
+      "title": "6 吉祥千年",
+      "path": "传递我们的创意-第三单元 可爱的动物形象 / 6 吉祥千年"
+    },
+    {
+      "id": "1f10fdaf-36f9-4e94-91a3-a943a9a0f14b",
+      "title": "7 会动的画",
+      "path": "传递我们的创意-第三单元 可爱的动物形象 / 7 会动的画"
+    },
+    {
+      "id": "bd166e88-f74a-487c-a1b2-3829f2cbb89f",
+      "title": "8 有故事的建筑",
+      "path": "传递我们的创意-第四单元 画当年 / 8 有故事的建筑"
+    },
+    {
+      "id": "1fdf5ff7-e1cf-44ff-b5c8-4b88aa386ff1",
+      "title": "9 有历史的老物件",
+      "path": "传递我们的创意-第四单元 画当年 / 9 有历史的老物件"
+    },
+    {
+      "id": "d0875bdf-798d-4e2b-be4d-db779950af5a",
+      "title": "10 四季的山水",
+      "path": "传递我们的创意-第四单元 画当年 / 10 四季的山水"
+    },
+    {
+      "id": "ea95226f-82e9-4ff1-8b8c-fc4a77b430c3",
+      "title": "11 我的校园",
+      "path": "营造环境-第五单元 畅想校园空间 / 11 我的校园"
+    },
+    {
+      "id": "a4a8abbd-e6af-4cf7-8926-f65fbac17e87",
+      "title": "12 理想的校园",
+      "path": "营造环境-第五单元 畅想校园空间 / 12 理想的校园"
+    },
+    {
+      "id": "c25e5816-a79e-4038-921a-ffad91a312f9",
+      "title": "13 校园改造",
+      "path": "营造环境-第五单元 畅想校园空间 / 13 校园改造"
+    },
+    {
+      "id": "3da56fe9-87d4-44e6-a691-69fa616cd18a",
+      "title": "14 传统纹饰的魅力",
+      "path": "传承传统工艺-第六单元 传统纹样 / 14 传统纹饰的魅力"
+    },
+    {
+      "id": "130a36be-e44c-4f21-b0ce-23bc888b4ba5",
+      "title": "15 锦上添花",
+      "path": "传承传统工艺-第六单元 传统纹样 / 15 锦上添花"
+    },
+    {
+      "id": "62411e19-9869-447a-9f16-a6bc43cec1b5",
+      "title": "16 发现校园故事",
+      "path": "创编校园微电影-第七单元 校园里的故事 / 16 发现校园故事"
+    },
+    {
+      "id": "89600b5c-2198-44ce-b8bf-67532bc8e843",
+      "title": "17 镜头中的校园",
+      "path": "创编校园微电影-第七单元 校园里的故事 / 17 镜头中的校园"
+    },
+    {
+      "id": "5931737d-76a9-402b-9755-fef3bbeef2bc",
+      "title": "18 剪辑微电影",
+      "path": "创编校园微电影-第七单元 校园里的故事 / 18 剪辑微电影"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/a16cd6b6-e54e-4c2d-9a08-3edf1152cebc.json"
+}

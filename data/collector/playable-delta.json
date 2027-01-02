@@ -1,13 +1,23 @@
 {
-  "generatedAt": "2027-01-02T00:31:40.442364+00:00",
+  "generatedAt": "2027-01-02T07:20:37.294292+00:00",
   "identity": "source course ID and lesson ID; not inferred cross-source equivalence",
   "before": 793,
-  "after": 793,
+  "after": 792,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "course": "cctv-VIDAS1ZwHV9RLXmtEZGtkDXa200218-一年级-未标注册次-人教版",
+      "lesson": "68335744afae4077850727113c664b35",
+      "title": "《同上一堂课》 20200922 人教版一年级数学《0的认识》 玉欣（北京第一实验小学）",
+      "grade": "一年级",
+      "subject": "数学",
+      "edition": "人教版",
+      "term": "未标注册次"
+    }
+  ],
   "routeUpdated": [],
   "excluded": {
     "courses": 2843,
-    "lessons": 15093
+    "lessons": 15358
   }
 }

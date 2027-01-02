@@ -1,0 +1,104 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "a9cc13a9-b92a-9cca-d437-886cde5a4135",
+      "title": "lesson3 A happy me",
+      "unit": "Unit 1 My body / lesson3 A happy me",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/a9cc13a9-b92a-9cca-d437-886cde5a4135.json",
+      "publishedAt": "2026-11-06T16:01:50.142+0800",
+      "chapterIds": [
+        "7df511b0-de32-4caf-b37c-8f642567a0f2",
+        "00f678c8-b70a-4107-b979-266db0b8ee9a"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 3,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "d1024b4a-b585-4c8c-a805-9e91ce984ae4",
+      "title": "lesson1 This is me",
+      "path": "Unit 1 My body / lesson1 This is me"
+    },
+    {
+      "id": "b9998fa2-91fb-4601-b0de-1023c1067da5",
+      "title": "lesson2 Look at me",
+      "path": "Unit 1 My body / lesson2 Look at me"
+    },
+    {
+      "id": "00f678c8-b70a-4107-b979-266db0b8ee9a",
+      "title": "lesson3 A happy me",
+      "path": "Unit 1 My body / lesson3 A happy me"
+    },
+    {
+      "id": "a2c41a59-9d06-43ea-bf7c-fd84309425ff",
+      "title": "lesson1 My classroom",
+      "path": "Unit 2 At school / lesson1 My classroom"
+    },
+    {
+      "id": "c807a976-cbdc-4b39-958c-db1aa56d9c29",
+      "title": "lesson2 Rules at school",
+      "path": "Unit 2 At school / lesson2 Rules at school"
+    },
+    {
+      "id": "8bc60236-a763-4a0a-b851-cfb26d3ab69f",
+      "title": "lesson3 Be kind",
+      "path": "Unit 2 At school / lesson3 Be kind"
+    },
+    {
+      "id": "914206be-f0f8-49bf-9204-ae3af787bb89",
+      "title": "lesson1 I like food",
+      "path": "Unit 3 My favourite food / lesson1 I like food"
+    },
+    {
+      "id": "f39273f7-e6e9-439f-a5ca-d7ae8eb53dcb",
+      "title": "lesson2 Happy birthday, Amber!",
+      "path": "Unit 3 My favourite food / lesson2 Happy birthday, Amber!"
+    },
+    {
+      "id": "01457df8-e6d1-4a44-a492-fba24d94c910",
+      "title": "lesson3 My food plan",
+      "path": "Unit 3 My favourite food / lesson3 My food plan"
+    },
+    {
+      "id": "5e50491c-5325-4fe7-bbd8-bb3caf8550ae",
+      "title": "lesson1 Welcome to the zoo",
+      "path": "Unit 4 We love animals / lesson1 Welcome to the zoo"
+    },
+    {
+      "id": "879b034b-6e6d-46dc-8a87-9f707f70356e",
+      "title": "lesson2 Look at the zoo animals",
+      "path": "Unit 4 We love animals / lesson2 Look at the zoo animals"
+    },
+    {
+      "id": "6ab5978a-1119-4c60-be42-9c3779433d02",
+      "title": "lesson3 Hi, panda!",
+      "path": "Unit 4 We love animals / lesson3 Hi, panda!"
+    },
+    {
+      "id": "cc731455-b454-403a-927f-2d9e1acc5b2d",
+      "title": "lesson1 Getting to know pets",
+      "path": "Unit 5 Hello, pets! / lesson1 Getting to know pets"
+    },
+    {
+      "id": "4381a03c-5840-4010-aa22-5c4d29bb9e18",
+      "title": "lesson2 Our pets",
+      "path": "Unit 5 Hello, pets! / lesson2 Our pets"
+    },
+    {
+      "id": "31388170-501b-4163-ab41-9e28ba7f115b",
+      "title": "lesson3 Pets and me",
+      "path": "Unit 5 Hello, pets! / lesson3 Pets and me"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/b01e5cc1-540f-437e-a59d-fcbded2ec515.json"
+}

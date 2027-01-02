@@ -520,18 +520,14 @@
     },
     {
       "id": "cetv-public",
-      "pages": 1,
-      "attempted": 2,
-      "discovered": [
-        "http://www.centv.cn/z/497626/",
-        "https://www.cetv.cn/channels/pptg.html",
-        "https://www.cetv.cn/index.html"
-      ],
+      "pages": 0,
+      "attempted": 1,
+      "discovered": [],
       "courses": 0,
       "errors": [
         {
-          "host": "www.centv.cn",
-          "path": "/z/497626/",
+          "host": "www.cetv.cn",
+          "path": "/contents/dxpp/108.html",
           "type": "HTTPError",
           "httpStatus": 405
         }
@@ -541,7 +537,7 @@
       "embeddedJsonLinks": 0,
       "restrictedResponses": 0,
       "paginationTruncated": false,
-      "discoveredCount": 3,
+      "discoveredCount": 0,
       "reportTruncated": false,
       "linkLimitReached": false,
       "budgetExhausted": false
@@ -564,7 +560,7 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-province-640000",
+      "id": "registry-xpcc-portal",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
@@ -588,17 +584,17 @@
       "budgetExhausted": false
     },
     {
-      "id": "registry-province-650000",
+      "id": "registry-cetv-public",
       "pages": 0,
       "attempted": 1,
       "discovered": [],
       "courses": 0,
       "errors": [
         {
-          "host": "www.smartedu.cn",
-          "path": "/home/province",
+          "host": "www.cetv.cn",
+          "path": "/contents/dxpp/108.html",
           "type": "HTTPError",
-          "httpStatus": 403
+          "httpStatus": 405
         }
       ],
       "jsonPages": 0,

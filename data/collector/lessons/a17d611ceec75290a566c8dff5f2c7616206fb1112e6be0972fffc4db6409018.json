@@ -1,0 +1,256 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "f416d394-58e8-bf9e-1ee5-354bee8d53b2",
+      "title": "1.2 人工智能的起源和发展",
+      "unit": "第1单元 初识人工智能 / 1.2 人工智能的起源和发展",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f416d394-58e8-bf9e-1ee5-354bee8d53b2.json",
+      "publishedAt": "2026-06-03T18:32:46.530+0800",
+      "chapterIds": [
+        "68ac5d8e-4f3f-3c02-9f1c-0ca275ca6a48",
+        "cbe902ad-a387-380f-9495-aca21c139676"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 2,
+      "lessonOrder": 4,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "bf0d3053-5caf-555e-55df-f5d58832cc7e",
+      "title": "2.2 知识的状态-过程表示",
+      "unit": "第2单元 知识表示及其应用 / 2.2 知识的状态-过程表示",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/bf0d3053-5caf-555e-55df-f5d58832cc7e.json",
+      "publishedAt": "2026-06-03T18:32:46.877+0800",
+      "chapterIds": [
+        "3718d106-2f44-3eeb-90f3-a95493a48eca",
+        "d5933f15-7052-3364-a963-f3683a0ed5a7"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 5,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "4f3e3174-097a-073b-b5da-54f38b0a68f0",
+      "title": "3.2 机器学习的原理、分类与内涵",
+      "unit": "第3单元 机器学习与深度学习 / 3.2 机器学习的原理、分类与内涵",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4f3e3174-097a-073b-b5da-54f38b0a68f0.json",
+      "publishedAt": "2026-01-21T22:21:25.939+0800",
+      "chapterIds": [
+        "31d06bda-c9b6-3a9e-b22d-aa2c9ea97e3d",
+        "a4aa5129-5970-323f-8a81-28c0d7af826b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 10,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "60cc39e3-21f3-eafc-d390-aa1025d33f7c",
+      "title": "4.1 体验人工智能开放平台",
+      "unit": "第4单元 体验人工智能应用 / 4.1 体验人工智能开放平台",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/60cc39e3-21f3-eafc-d390-aa1025d33f7c.json",
+      "publishedAt": "2026-11-06T16:03:12.349+0800",
+      "chapterIds": [
+        "899f20cc-5c44-3de6-95ed-158a852eb24a",
+        "58f26c70-9886-3ea2-ae73-e222960974f5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 13,
+      "lessonOrder": 6,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "52299f71-3e82-1041-1bc0-c8e08639ac07",
+      "title": "4.2 体验中文文本挖掘",
+      "unit": "第4单元 体验人工智能应用 / 4.2 体验中文文本挖掘",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/52299f71-3e82-1041-1bc0-c8e08639ac07.json",
+      "publishedAt": "2026-01-21T22:21:11.629+0800",
+      "chapterIds": [
+        "899f20cc-5c44-3de6-95ed-158a852eb24a",
+        "229f7dc6-6bd3-35af-aca6-75e5afe1969e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "10a8152f-9c50-8ad8-072f-f4e350bb9597",
+      "title": "4.2 体验中文文本挖掘",
+      "unit": "第4单元 体验人工智能应用 / 4.2 体验中文文本挖掘",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/10a8152f-9c50-8ad8-072f-f4e350bb9597.json",
+      "publishedAt": "2026-01-21T22:21:00.229+0800",
+      "chapterIds": [
+        "899f20cc-5c44-3de6-95ed-158a852eb24a",
+        "229f7dc6-6bd3-35af-aca6-75e5afe1969e"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 14,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "d7d0a51c-9a5f-561a-fd9f-69d0a1362be0",
+      "title": "4.3 字符识别及其应用",
+      "unit": "第4单元 体验人工智能应用 / 4.3 字符识别及其应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/d7d0a51c-9a5f-561a-fd9f-69d0a1362be0.json",
+      "publishedAt": "2026-11-06T16:03:12.601+0800",
+      "chapterIds": [
+        "899f20cc-5c44-3de6-95ed-158a852eb24a",
+        "0d04df7c-448f-3928-8c73-1500e1cce468"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 15,
+      "lessonOrder": 7,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "30afebfb-763f-2601-831f-1c98c36c8657",
+      "title": "4.4 人脸识别及其应用",
+      "unit": "第4单元 体验人工智能应用 / 4.4 人脸识别及其应用",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/30afebfb-763f-2601-831f-1c98c36c8657.json",
+      "publishedAt": "2026-01-21T22:21:12.069+0800",
+      "chapterIds": [
+        "899f20cc-5c44-3de6-95ed-158a852eb24a",
+        "72992189-992a-33af-b614-a7c3f8819d59"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 16,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "f32a30ac-2905-3546-9694-c7f25001e0e3",
+      "title": "1.1 人工智能的概念",
+      "path": "第1单元 初识人工智能 / 1.1 人工智能的概念"
+    },
+    {
+      "id": "cbe902ad-a387-380f-9495-aca21c139676",
+      "title": "1.2 人工智能的起源和发展",
+      "path": "第1单元 初识人工智能 / 1.2 人工智能的起源和发展"
+    },
+    {
+      "id": "59cae172-27cc-3381-99ef-c60242072378",
+      "title": "2.1 知识表示发展史",
+      "path": "第2单元 知识表示及其应用 / 2.1 知识表示发展史"
+    },
+    {
+      "id": "d5933f15-7052-3364-a963-f3683a0ed5a7",
+      "title": "2.2 知识的状态-过程表示",
+      "path": "第2单元 知识表示及其应用 / 2.2 知识的状态-过程表示"
+    },
+    {
+      "id": "974cd66c-9968-32df-9678-fb4215ee4406",
+      "title": "2.3 知识的逻辑表示",
+      "path": "第2单元 知识表示及其应用 / 2.3 知识的逻辑表示"
+    },
+    {
+      "id": "d8f64799-7b39-3be6-8e58-a57ac91c3abf",
+      "title": "2.4 搜索技术",
+      "path": "第2单元 知识表示及其应用 / 2.4 搜索技术"
+    },
+    {
+      "id": "19aa0157-1ada-3cd0-b8c0-f69e72a6a22b",
+      "title": "3.1 机器学习的起源与发展",
+      "path": "第3单元 机器学习与深度学习 / 3.1 机器学习的起源与发展"
+    },
+    {
+      "id": "a4aa5129-5970-323f-8a81-28c0d7af826b",
+      "title": "3.2 机器学习的原理、分类与内涵",
+      "path": "第3单元 机器学习与深度学习 / 3.2 机器学习的原理、分类与内涵"
+    },
+    {
+      "id": "20311a6f-377c-35eb-8681-f58ac82d4755",
+      "title": "3.3 人工神经网络与深度学习",
+      "path": "第3单元 机器学习与深度学习 / 3.3 人工神经网络与深度学习"
+    },
+    {
+      "id": "58f26c70-9886-3ea2-ae73-e222960974f5",
+      "title": "4.1 体验人工智能开放平台",
+      "path": "第4单元 体验人工智能应用 / 4.1 体验人工智能开放平台"
+    },
+    {
+      "id": "229f7dc6-6bd3-35af-aca6-75e5afe1969e",
+      "title": "4.2 体验中文文本挖掘",
+      "path": "第4单元 体验人工智能应用 / 4.2 体验中文文本挖掘"
+    },
+    {
+      "id": "0d04df7c-448f-3928-8c73-1500e1cce468",
+      "title": "4.3 字符识别及其应用",
+      "path": "第4单元 体验人工智能应用 / 4.3 字符识别及其应用"
+    },
+    {
+      "id": "72992189-992a-33af-b614-a7c3f8819d59",
+      "title": "4.4 人脸识别及其应用",
+      "path": "第4单元 体验人工智能应用 / 4.4 人脸识别及其应用"
+    },
+    {
+      "id": "f2c23c62-62c6-3116-ba87-8e577c79f184",
+      "title": "4.5 语音识别及其应用",
+      "path": "第4单元 体验人工智能应用 / 4.5 语音识别及其应用"
+    },
+    {
+      "id": "eae78a42-749b-3d7a-a14d-4da5370f6943",
+      "title": "5.1 智能系统的应用体验",
+      "path": "第5单元 人工智能的辩证思考 / 5.1 智能系统的应用体验"
+    },
+    {
+      "id": "11e6269f-7f3a-389d-abd6-31b3dcfe618b",
+      "title": "5.2 人工智能的巨大价值和潜在威胁",
+      "path": "第5单元 人工智能的辩证思考 / 5.2 人工智能的巨大价值和潜在威胁"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/ff808081-8214-b259-0182-1a8ca419233f.json"
+}

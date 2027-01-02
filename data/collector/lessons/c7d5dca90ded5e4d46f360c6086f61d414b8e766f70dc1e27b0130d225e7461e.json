@@ -1,0 +1,272 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "ee7e6124-3c15-c6da-68f8-429e865b00e1",
+      "title": "唱歌　小螺号",
+      "unit": "第一单元　东海渔歌 / 唱歌　小螺号",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/ee7e6124-3c15-c6da-68f8-429e865b00e1.json",
+      "publishedAt": "2026-01-21T22:21:10.983+0800",
+      "chapterIds": [
+        "bd6d4322-3bc7-30c9-9282-b67f66b69deb",
+        "79016294-ebb6-38a4-bbd2-819c97a63057"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 5,
+      "lessonOrder": 3,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f4d143bd-f942-06c0-efc5-396496b23258",
+      "title": "唱歌　村晚",
+      "unit": "第四单元　山乡牧童 / 唱歌　村晚",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f4d143bd-f942-06c0-efc5-396496b23258.json",
+      "publishedAt": "2026-01-21T22:21:21.606+0800",
+      "chapterIds": [
+        "e269c211-0fb0-3268-83ad-c63a2cd73afb",
+        "334df326-eeda-3f32-a6d7-9056f33cdf2b"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 2,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "8e4be6c3-41aa-cd12-4d63-041871bb4c46",
+      "title": "唱歌　快乐的泼水节",
+      "unit": "第五单元　欢腾的节目 / 唱歌　快乐的泼水节",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/8e4be6c3-41aa-cd12-4d63-041871bb4c46.json",
+      "publishedAt": "2026-01-21T22:21:27.040+0800",
+      "chapterIds": [
+        "cbda856c-3c9c-3965-8801-dfdaf608c753",
+        "c4c4ba56-4582-31f0-8ea1-641c5da1df84"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 32,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "f3c32e44-3a6a-94c9-2313-72b2a7ec9970",
+      "title": "唱歌　侗家儿童多快乐",
+      "unit": "第六单元　八音盒 / 唱歌　侗家儿童多快乐",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/f3c32e44-3a6a-94c9-2313-72b2a7ec9970.json",
+      "publishedAt": "2026-01-21T22:21:27.935+0800",
+      "chapterIds": [
+        "d22cd999-6223-3ea5-adc4-98621e0a19dc",
+        "a102e9ed-690c-312f-aaf7-e41f73037dfb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 37,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "92246ebb-d7cf-3be5-b5b5-44ded6af5f24",
+      "title": "唱歌　赶海的小姑娘",
+      "path": "第一单元　东海渔歌 / 唱歌　赶海的小姑娘"
+    },
+    {
+      "id": "89459611-9e18-3acd-a4bf-6c99d7b5536d",
+      "title": "音乐知识  F大调  降记号 还原记号",
+      "path": "第一单元　东海渔歌 / 音乐知识  F大调  降记号 还原记号"
+    },
+    {
+      "id": "c48f7b45-6f7b-3b08-87bb-581852e56458",
+      "title": "欣赏　大海啊，故乡",
+      "path": "第一单元　东海渔歌 / 欣赏　大海啊，故乡"
+    },
+    {
+      "id": "adcaa5cc-71e3-3f86-9420-8532c563aa6a",
+      "title": "音乐知识　附点四分音符",
+      "path": "第一单元　东海渔歌 / 音乐知识　附点四分音符"
+    },
+    {
+      "id": "79016294-ebb6-38a4-bbd2-819c97a63057",
+      "title": "唱歌　小螺号",
+      "path": "第一单元　东海渔歌 / 唱歌　小螺号"
+    },
+    {
+      "id": "da639b1f-8b26-3b3d-9766-667d26980216",
+      "title": "音乐知识　反复记号",
+      "path": "第一单元　东海渔歌 / 音乐知识　反复记号"
+    },
+    {
+      "id": "0c2e91b8-e806-3872-94f4-9467c6fab20d",
+      "title": "欣赏　丰收欢乐而归",
+      "path": "第一单元　东海渔歌 / 欣赏　丰收欢乐而归"
+    },
+    {
+      "id": "adb53a55-8d73-3676-8d22-f958f10dfa0c",
+      "title": "活动　捕鱼归来",
+      "path": "第一单元　东海渔歌 / 活动　捕鱼归来"
+    },
+    {
+      "id": "888a28f2-fb84-3a8d-a95d-5e4ff0b12b05",
+      "title": "音乐实践",
+      "path": "第一单元　东海渔歌 / 音乐实践"
+    },
+    {
+      "id": "57bfa65b-5990-3a6f-9920-e6c16636e734",
+      "title": "欣赏　草原放牧",
+      "path": "第二单元　音乐中的故事 / 欣赏　草原放牧"
+    },
+    {
+      "id": "e0bcf296-1c6b-3429-be97-b2ddb9d7ac34",
+      "title": "歌表演　老鼠和大象",
+      "path": "第二单元　音乐中的故事 / 歌表演　老鼠和大象"
+    },
+    {
+      "id": "33cd2cbb-4c53-381e-87da-c12ec81837f4",
+      "title": "欣赏　哪吒再生",
+      "path": "第二单元　音乐中的故事 / 欣赏　哪吒再生"
+    },
+    {
+      "id": "a04eecee-b796-3012-af2e-cb55d656c91e",
+      "title": "唱歌　守株待兔的老农夫",
+      "path": "第二单元　音乐中的故事 / 唱歌　守株待兔的老农夫"
+    },
+    {
+      "id": "ada88fdc-6afe-3f41-a861-57041d60a727",
+      "title": "音乐知识　倚音记号",
+      "path": "第二单元　音乐中的故事 / 音乐知识　倚音记号"
+    },
+    {
+      "id": "f9e20fd2-98a6-3c87-aa2e-34b4aa2e5bc5",
+      "title": "唱歌　我们的田野",
+      "path": "第三单元　我们的田野 / 唱歌　我们的田野"
+    },
+    {
+      "id": "7ff562ea-7653-317c-816e-e4b033f88aa3",
+      "title": "音乐知识　连线",
+      "path": "第三单元　我们的田野 / 音乐知识　连线"
+    },
+    {
+      "id": "470e1480-30a5-3b7d-a2a5-495a37288d35",
+      "title": "唱歌　田野在召唤",
+      "path": "第三单元　我们的田野 / 唱歌　田野在召唤"
+    },
+    {
+      "id": "8b7dc563-3f74-3c69-89f3-252d1bc5c0f0",
+      "title": "音乐知识　力度记号",
+      "path": "第三单元　我们的田野 / 音乐知识　力度记号"
+    },
+    {
+      "id": "2c419e4c-0162-3218-af88-4750454dcc73",
+      "title": "活动　田园随想",
+      "path": "第三单元　我们的田野 / 活动　田园随想"
+    },
+    {
+      "id": "e939bf4b-da1f-35f0-b294-eec826c5345c",
+      "title": "音乐实践",
+      "path": "第三单元　我们的田野 / 音乐实践"
+    },
+    {
+      "id": "334df326-eeda-3f32-a6d7-9056f33cdf2b",
+      "title": "唱歌　村晚",
+      "path": "第四单元　山乡牧童 / 唱歌　村晚"
+    },
+    {
+      "id": "32f8eb03-6b7a-3419-a226-187e94a43cda",
+      "title": "音乐知识　反复跳跃几号",
+      "path": "第四单元　山乡牧童 / 音乐知识　反复跳跃几号"
+    },
+    {
+      "id": "1e459736-5077-35b5-85f8-1998114b4c28",
+      "title": "欣赏　牧童短笛",
+      "path": "第四单元　山乡牧童 / 欣赏　牧童短笛"
+    },
+    {
+      "id": "9f04206a-63b4-3506-af15-bbb7dcff4521",
+      "title": "音乐家故事　贺渌汀《牧童短笛》",
+      "path": "第四单元　山乡牧童 / 音乐家故事　贺渌汀《牧童短笛》"
+    },
+    {
+      "id": "8c05e9d9-ba67-3e11-9139-750866e354d1",
+      "title": "唱歌　牧童",
+      "path": "第四单元　山乡牧童 / 唱歌　牧童"
+    },
+    {
+      "id": "ac8b00e2-71d3-3566-97a1-47743a106f4d",
+      "title": "音乐知识　升记号",
+      "path": "第四单元　山乡牧童 / 音乐知识　升记号"
+    },
+    {
+      "id": "60bf7bde-7c79-34cc-8c06-3dca80f00ffd",
+      "title": "欣赏  牧羊姑娘  山童",
+      "path": "第四单元　山乡牧童 / 欣赏  牧羊姑娘  山童"
+    },
+    {
+      "id": "c4c4ba56-4582-31f0-8ea1-641c5da1df84",
+      "title": "唱歌　快乐的泼水节",
+      "path": "第五单元　欢腾的节目 / 唱歌　快乐的泼水节"
+    },
+    {
+      "id": "a3a54675-ee43-3023-8f2f-99763a37d60f",
+      "title": "欣赏  金蛇狂舞  火把节之夜",
+      "path": "第五单元　欢腾的节目 / 欣赏  金蛇狂舞  火把节之夜"
+    },
+    {
+      "id": "339d35c9-78a6-346a-b0fc-2c1691648b73",
+      "title": "唱歌　那达慕之歌",
+      "path": "第五单元　欢腾的节目 / 唱歌　那达慕之歌"
+    },
+    {
+      "id": "ace3da81-bfe3-376e-bafc-21aa281e99d7",
+      "title": "活动　欢腾的那达慕",
+      "path": "第五单元　欢腾的节目 / 活动　欢腾的那达慕"
+    },
+    {
+      "id": "a102e9ed-690c-312f-aaf7-e41f73037dfb",
+      "title": "唱歌　侗家儿童多快乐",
+      "path": "第六单元　八音盒 / 唱歌　侗家儿童多快乐"
+    },
+    {
+      "id": "99fdb290-3983-3c29-bef2-d0163e69d63c",
+      "title": "唱歌　愉快的梦",
+      "path": "第六单元　八音盒 / 唱歌　愉快的梦"
+    },
+    {
+      "id": "eb94cdef-81bf-3c48-9765-5204eb239cfc",
+      "title": "音乐知识　八六拍",
+      "path": "第六单元　八音盒 / 音乐知识　八六拍"
+    },
+    {
+      "id": "b6b032f4-aac6-342c-bee0-3319eb272e42",
+      "title": "欣赏  匈牙利舞曲第五号  马刀舞曲",
+      "path": "第六单元　八音盒 / 欣赏  匈牙利舞曲第五号  马刀舞曲"
+    },
+    {
+      "id": "023c858b-92d1-3a91-b531-8e0e46763eae",
+      "title": "音乐实践",
+      "path": "第六单元　八音盒 / 音乐实践"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/1e5ae823-74c0-e127-577c-25206d504d1a.json"
+}

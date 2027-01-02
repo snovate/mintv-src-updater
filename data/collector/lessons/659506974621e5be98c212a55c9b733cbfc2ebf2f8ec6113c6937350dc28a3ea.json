@@ -1,0 +1,170 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "4abfcbfc-9250-ecfe-5479-40bb115c96af",
+      "title": "16.它们占据空间吗",
+      "unit": "第三单元 固体、液体和气体 / 16.它们占据空间吗",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/4abfcbfc-9250-ecfe-5479-40bb115c96af.json",
+      "publishedAt": "2026-01-21T22:21:36.321+0800",
+      "chapterIds": [
+        "881e906e-01b4-3770-b247-8bd09aa1db62",
+        "56d30c6b-cd0d-3ba2-891f-a3c3cef95cd5"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 19,
+      "lessonOrder": 0,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    },
+    {
+      "id": "6f356e72-cde3-2397-0b37-6cacaff3b17d",
+      "title": "20.液体的热胀冷缩",
+      "unit": "第四单元 热与温度 / 20.液体的热胀冷缩",
+      "sourceUrl": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/resources/6f356e72-cde3-2397-0b37-6cacaff3b17d.json",
+      "publishedAt": "2026-01-21T22:21:19.409+0800",
+      "chapterIds": [
+        "4facda42-0107-36e4-a851-68b32f906387",
+        "8a7d638c-8fc8-3aae-8813-f172e6e1defb"
+      ],
+      "media": [],
+      "status": "unavailable",
+      "unitOrder": 24,
+      "lessonOrder": 1,
+      "diagnosticCode": "protected-media",
+      "candidateCount": 0,
+      "probeErrors": [
+        "Protected media requires supported authorized playback"
+      ],
+      "reason": "Protected media requires supported authorized playback"
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "ad4bea7c-3f2c-3709-9dba-9b1c1f6ea401",
+      "title": "1.鲫鱼与青蛙",
+      "path": "第一单元 观察动物 / 1.鲫鱼与青蛙"
+    },
+    {
+      "id": "b9f9d0f6-9498-3d20-a5b5-61e248aea737",
+      "title": "2.蜻蜓与麻雀",
+      "path": "第一单元 观察动物 / 2.蜻蜓与麻雀"
+    },
+    {
+      "id": "99bb0efe-dd12-3231-b208-a0e95fdca0db",
+      "title": "3.壁虎与小猫",
+      "path": "第一单元 观察动物 / 3.壁虎与小猫"
+    },
+    {
+      "id": "e36a3a0f-9284-3e1a-af8f-c5804588a889",
+      "title": "4.草地里的小动物",
+      "path": "第一单元 观察动物 / 4.草地里的小动物"
+    },
+    {
+      "id": "a3d73c93-da6c-3a63-a601-fd653a3a0203",
+      "title": "5.海洋里的动物",
+      "path": "第一单元 观察动物 / 5.海洋里的动物"
+    },
+    {
+      "id": "fa0c9a17-28ea-3c8a-9380-63c5b212165c",
+      "title": "6.森林里的动物",
+      "path": "第一单元 观察动物 / 6.森林里的动物"
+    },
+    {
+      "id": "95179e6b-aa47-31b2-8c78-07f58dd162a1",
+      "title": "7.网上学习：保护动物",
+      "path": "第一单元 观察动物 / 7.网上学习：保护动物"
+    },
+    {
+      "id": "d1333750-1744-30ff-a5d5-df75b6f92390",
+      "title": "探究技能　观察",
+      "path": "第一单元 观察动物 / 探究技能　观察"
+    },
+    {
+      "id": "28608c7f-33a9-3942-bdda-dbc9267bc90e",
+      "title": "8.物质的溶解",
+      "path": "第二单元 水与溶解 / 8.物质的溶解"
+    },
+    {
+      "id": "4d289ba6-0652-3f7d-bbe7-7f85eb2773fe",
+      "title": "9.能溶解得更快一些吗",
+      "path": "第二单元 水与溶解 / 9.能溶解得更快一些吗"
+    },
+    {
+      "id": "5f1b8971-a438-376d-938b-47f76ede6562",
+      "title": "10.专题探究：能溶解多少物质",
+      "path": "第二单元 水与溶解 / 10.专题探究：能溶解多少物质"
+    },
+    {
+      "id": "1d4760f8-0e8d-322c-8b7d-ec5b5491ebf9",
+      "title": "11.食盐还能分离出来吗",
+      "path": "第二单元 水与溶解 / 11.食盐还能分离出来吗"
+    },
+    {
+      "id": "d67039e0-f12e-33df-81a3-337f85cf4abb",
+      "title": "12.认识固体",
+      "path": "第三单元 固体、液体和气体 / 12.认识固体"
+    },
+    {
+      "id": "a1199c7c-b4b0-3db8-8ac8-f2bccc002d3d",
+      "title": "13.认识液体",
+      "path": "第三单元 固体、液体和气体 / 13.认识液体"
+    },
+    {
+      "id": "f7176bf0-605c-3ce1-ba72-181046d441fb",
+      "title": "14.怎样测量液体的体积",
+      "path": "第三单元 固体、液体和气体 / 14.怎样测量液体的体积"
+    },
+    {
+      "id": "90ba4e1e-e188-3767-96b4-c3791625f63f",
+      "title": "15.认识气体",
+      "path": "第三单元 固体、液体和气体 / 15.认识气体"
+    },
+    {
+      "id": "56d30c6b-cd0d-3ba2-891f-a3c3cef95cd5",
+      "title": "16.它们占据空间吗",
+      "path": "第三单元 固体、液体和气体 / 16.它们占据空间吗"
+    },
+    {
+      "id": "48c926f7-8d7c-3514-a735-a690c3a52ccf",
+      "title": "17.它们的状态会变化吗",
+      "path": "第三单元 固体、液体和气体 / 17.它们的状态会变化吗"
+    },
+    {
+      "id": "01520b7b-8e10-3e78-9cf1-f0fa195d14ef",
+      "title": "18.感受冷和热",
+      "path": "第四单元 热与温度 / 18.感受冷和热"
+    },
+    {
+      "id": "d3b2f076-36f6-3566-bee0-94622a1ae3df",
+      "title": "19.测量温度",
+      "path": "第四单元 热与温度 / 19.测量温度"
+    },
+    {
+      "id": "8a7d638c-8fc8-3aae-8813-f172e6e1defb",
+      "title": "20.液体的热胀冷缩",
+      "path": "第四单元 热与温度 / 20.液体的热胀冷缩"
+    },
+    {
+      "id": "b0e42d12-bdf4-3394-836b-67f7a04e3f82",
+      "title": "21.气体的热胀冷缩",
+      "path": "第四单元 热与温度 / 21.气体的热胀冷缩"
+    },
+    {
+      "id": "59dd5c74-dda1-34a2-9827-b0c804291d67",
+      "title": "22.设计与制作：自制“小喷泉”",
+      "path": "第四单元 热与温度 / 22.设计与制作：自制“小喷泉”"
+    },
+    {
+      "id": "a42b8c8b-e706-3e54-93ec-e09937f98ff3",
+      "title": "23.固体也会热胀冷缩吗",
+      "path": "第四单元 热与温度 / 23.固体也会热胀冷缩吗"
+    }
+  ],
+  "curriculumEvidence": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrv2/national_lesson/trees/8ae7e58b-6e16-b80f-016e-c1a32ec10333.json"
+}
