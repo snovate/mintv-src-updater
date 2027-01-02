@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2027-01-02T03:39:23.152102+00:00",
+  "updatedAt": "2027-01-02T11:33:20.030653+00:00",
   "results": {
     "vod": {
-      "updatedAt": "2027-01-01T08:14:27.651339+00:00",
-      "candidateCount": 165,
-      "sourceCount": 197,
-      "retainedLastGoodCandidates": 153,
-      "respondingApis": 152,
-      "availableCount": 152,
-      "categoryVerifiedCount": 112,
-      "categoryMetadataOnlyCount": 39,
-      "categoryMissingCount": 1,
-      "categoryUnknownCount": 0,
-      "pendingCount": 0,
-      "addedCount": 0,
-      "retiredOrReplacedCount": 1,
+      "updatedAt": "2027-01-02T11:28:05.222293+00:00",
+      "candidateCount": 191,
+      "sourceCount": 199,
+      "retainedLastGoodCandidates": 152,
+      "respondingApis": 166,
+      "availableCount": 149,
+      "categoryVerifiedCount": 133,
+      "categoryMetadataOnlyCount": 30,
+      "categoryMissingCount": 3,
+      "categoryUnknownCount": 5,
+      "pendingCount": 5,
+      "addedCount": 19,
+      "retiredOrReplacedCount": 0,
       "belowMinimum": false,
       "outcome": "complete",
       "minimumRequired": 100,
       "maximumAllowed": 500,
       "feedCount": 4,
       "failedFeeds": 0,
-      "elapsedMs": 29309,
+      "elapsedMs": 28128,
       "ratingCounts": {
         "noadult": {
-          "count": 152,
-          "available": 152,
-          "pending": 0,
+          "count": 154,
+          "available": 149,
+          "pending": 5,
           "minimum": 100,
           "belowMinimum": false
         },
@@ -49,47 +49,47 @@
       "ratingErrors": {}
     },
     "live": {
-      "updatedAt": "2027-01-02T03:39:22.575648+00:00",
-      "candidateRoutes": 3364,
+      "updatedAt": "2027-01-02T11:33:19.679201+00:00",
+      "candidateRoutes": 3799,
       "previousRoutes": 3000,
-      "previousAvailableRoutes": 2994,
+      "previousAvailableRoutes": 2919,
       "recentlyVerifiedRoutesReused": 0,
       "historicalRoutesRechecked": 3000,
       "historicalRoutesDeferredByCooldown": 0,
-      "freshCandidates": 364,
-      "freshProbedRoutes": 364,
-      "freshActuallyProbedRoutes": 364,
+      "freshCandidates": 799,
+      "freshProbedRoutes": 799,
+      "freshActuallyProbedRoutes": 799,
       "freshProbeSkippedByCooldown": 0,
-      "freshAvailableRoutes": 49,
+      "freshAvailableRoutes": 48,
       "freshProbeSkippedByBudget": 0,
       "channelRoutes": 3000,
-      "channels": 2104,
+      "channels": 2102,
       "requiredChannelCoverage": null,
       "routeCoverage": null,
       "videoFrameDecodePassedRoutes": null,
-      "availableCount": 3000,
-      "pendingCount": 0,
+      "availableCount": 2956,
+      "pendingCount": 44,
       "belowMinimum": false,
-      "addedCount": 39,
-      "retiredOrReplacedCount": 39,
+      "addedCount": 40,
+      "retiredOrReplacedCount": 40,
       "outcome": "partial",
       "qualityLimits": null,
       "verificationScope": "transport-sample",
       "retainedLastGoodCandidates": 3000,
-      "retiredOrReplacedPreviousRoutes": 6,
+      "retiredOrReplacedPreviousRoutes": 81,
       "minimumRequired": 1000,
       "maximumAllowed": 3000,
       "maximumRoutesPerChannel": 5,
       "feedCount": 2,
       "failedFeeds": 0,
-      "elapsedMs": 152932,
-      "version": "5e5d2da819b16888",
-      "contentSha256": "5e5d2da819b1688850c5ec550031fada5b3d16d4270f81de0b212a4c3a9630bb",
+      "elapsedMs": 202615,
+      "version": "61509010d9463fc4",
+      "contentSha256": "61509010d9463fc4f9cf3b7414c6812bd584b0a5fd37116fbd4b6014cde1b8dc",
       "ratingCounts": {
         "noadult": {
           "count": 3000,
-          "available": 3000,
-          "pending": 0,
+          "available": 2956,
+          "pending": 44,
           "minimum": 1000,
           "belowMinimum": false
         },
@@ -114,61 +114,61 @@
       },
       "ratingReports": {
         "noadult": {
-          "updatedAt": "2027-01-02T03:39:19.881301+00:00",
-          "candidateRoutes": 3364,
+          "updatedAt": "2027-01-02T11:33:17.451679+00:00",
+          "candidateRoutes": 3799,
           "previousRoutes": 3000,
-          "previousAvailableRoutes": 2994,
+          "previousAvailableRoutes": 2919,
           "recentlyVerifiedRoutesReused": 0,
           "historicalRoutesRechecked": 3000,
           "historicalRoutesDeferredByCooldown": 0,
-          "freshCandidates": 364,
-          "freshProbedRoutes": 364,
-          "freshActuallyProbedRoutes": 364,
+          "freshCandidates": 799,
+          "freshProbedRoutes": 799,
+          "freshActuallyProbedRoutes": 799,
           "freshProbeSkippedByCooldown": 0,
-          "freshAvailableRoutes": 49,
+          "freshAvailableRoutes": 48,
           "freshProbeSkippedByBudget": 0,
           "channelRoutes": 3000,
-          "channels": 2104,
+          "channels": 2102,
           "requiredChannelCoverage": null,
           "routeCoverage": null,
           "videoFrameDecodePassedRoutes": null,
-          "availableCount": 3000,
-          "pendingCount": 0,
+          "availableCount": 2956,
+          "pendingCount": 44,
           "belowMinimum": false,
-          "addedCount": 39,
-          "retiredOrReplacedCount": 39,
+          "addedCount": 40,
+          "retiredOrReplacedCount": 40,
           "outcome": "partial",
           "qualityLimits": null,
           "verificationScope": "transport-sample",
           "retainedLastGoodCandidates": 3000,
-          "retiredOrReplacedPreviousRoutes": 6,
+          "retiredOrReplacedPreviousRoutes": 81,
           "minimumRequired": 1000,
           "maximumAllowed": 3000,
           "maximumRoutesPerChannel": 5,
           "feedCount": 2,
           "failedFeeds": 0,
-          "elapsedMs": 152932,
-          "version": "e7a7407510ef894e",
-          "contentSha256": "e7a7407510ef894eab314c97355243478bc1f723fcc6b18a96e8727e40d5c143"
+          "elapsedMs": 202615,
+          "version": "3363b96eaf244bbd",
+          "contentSha256": "3363b96eaf244bbd78cd3166b73d5196723ac3d8e0a8894f6412937af44b5515"
         }
       }
     },
     "television": {
-      "updatedAt": "2027-01-02T03:36:46.890954+00:00",
-      "candidateRoutes": 3366,
+      "updatedAt": "2027-01-02T11:29:54.807482+00:00",
+      "candidateRoutes": 3373,
       "previousRoutes": 95,
-      "previousAvailableRoutes": 78,
-      "recentlyVerifiedRoutesReused": 74,
-      "historicalRoutesRechecked": 12,
+      "previousAvailableRoutes": 65,
+      "recentlyVerifiedRoutesReused": 11,
+      "historicalRoutesRechecked": 83,
       "historicalRoutesDeferredByCooldown": 0,
-      "freshCandidates": 3271,
-      "freshProbedRoutes": 3271,
-      "freshActuallyProbedRoutes": 3221,
-      "freshProbeSkippedByCooldown": 48,
-      "freshAvailableRoutes": 7,
+      "freshCandidates": 3278,
+      "freshProbedRoutes": 3278,
+      "freshActuallyProbedRoutes": 23,
+      "freshProbeSkippedByCooldown": 3202,
+      "freshAvailableRoutes": 2,
       "freshProbeSkippedByBudget": 0,
-      "channelRoutes": 95,
-      "channels": 85,
+      "channelRoutes": 77,
+      "channels": 72,
       "requiredChannelCoverage": {
         "required": [
           "cctv1",
@@ -189,9 +189,7 @@
           "cctv16",
           "cctv17"
         ],
-        "present": [
-          "cctv12"
-        ],
+        "present": [],
         "missing": [
           "cctv1",
           "cctv2",
@@ -204,6 +202,7 @@
           "cctv9",
           "cctv10",
           "cctv11",
+          "cctv12",
           "cctv13",
           "cctv14",
           "cctv15",
@@ -216,14 +215,30 @@
         "channelsWithTarget": 0,
         "channelsBelowTarget": {
           "cctv12": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 28
+          },
+          "东南卫视": {
+            "playable": 1,
+            "candidates": 11
+          },
+          "东方卫视4k": {
+            "playable": 1,
+            "candidates": 3
           },
           "东森美洲卫视": {
             "playable": 1,
             "candidates": 1
           },
+          "人间卫视": {
+            "playable": 1,
+            "candidates": 1
+          },
           "andotv": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "baichengtv": {
             "playable": 1,
             "candidates": 1
           },
@@ -260,10 +275,14 @@
             "candidates": 1
           },
           "dongguancomprehensivenewschannel": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
           },
           "guangzhoutv": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "hebeitv": {
             "playable": 1,
             "candidates": 1
           },
@@ -276,12 +295,16 @@
             "candidates": 2
           },
           "lanzhoucomprehensivenewschannel": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "lanzhouculturetourismchannel": {
             "playable": 1,
             "candidates": 1
+          },
+          "neimonggoltv": {
+            "playable": 1,
+            "candidates": 5
           },
           "neimonggoltv2mongolianculturechannel": {
             "playable": 1,
@@ -292,7 +315,7 @@
             "candidates": 1
           },
           "tvbsasia": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "tvbs亚洲台": {
@@ -304,7 +327,7 @@
             "candidates": 3
           },
           "tw台视新闻": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
           },
           "xinjiangtv2": {
@@ -316,15 +339,19 @@
             "candidates": 1
           },
           "xizangtvtibetan": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 2
           },
-          "九台综合": {
+          "东丰综合": {
             "playable": 1,
             "candidates": 1
           },
+          "九台综合": {
+            "playable": 0,
+            "candidates": 1
+          },
           "亚洲新闻": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "伊拉克sharqiyanews": {
@@ -356,7 +383,7 @@
             "candidates": 2
           },
           "台视新闻": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
           },
           "吉林市新闻综合": {
@@ -376,7 +403,7 @@
             "candidates": 1
           },
           "嵊州综合": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "敦化一套": {
@@ -384,7 +411,7 @@
             "candidates": 2
           },
           "有線新聞": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "有线新闻台": {
@@ -415,12 +442,16 @@
             "playable": 1,
             "candidates": 1
           },
+          "武进新闻": {
+            "playable": 1,
+            "candidates": 1
+          },
           "民視新聞": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
           },
           "民视新闻台": {
-            "playable": 2,
+            "playable": 1,
             "candidates": 2
           },
           "汪清综合": {
@@ -452,6 +483,10 @@
             "candidates": 1
           },
           "福州广播电视台新闻综合频道fztv1": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "福州广播电视台都市生活频道fztv3": {
             "playable": 1,
             "candidates": 1
           },
@@ -460,11 +495,11 @@
             "candidates": 1
           },
           "舒兰新闻综合": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "荣昌综合": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "辉南新闻综合": {
@@ -484,7 +519,7 @@
             "candidates": 1
           },
           "铜梁综合": {
-            "playable": 1,
+            "playable": 0,
             "candidates": 1
           },
           "长春综合": {
@@ -516,42 +551,6 @@
             "candidates": 1
           },
           "龙井综合": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "东南卫视": {
-            "playable": 1,
-            "candidates": 11
-          },
-          "baichengtv": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "hunaneconomychannel": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "thaipbs3": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "东丰综合": {
-            "playable": 1,
-            "candidates": 1
-          },
-          "新加坡中文台": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "東森超視345": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "武进生活": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "福州广播电视台都市生活频道fztv3": {
             "playable": 1,
             "candidates": 1
           },
@@ -4379,10 +4378,6 @@
             "playable": 0,
             "candidates": 4
           },
-          "东方卫视4k": {
-            "playable": 1,
-            "candidates": 3
-          },
           "东森亚洲卫视": {
             "playable": 0,
             "candidates": 2
@@ -4488,11 +4483,11 @@
             "candidates": 2
           },
           "harbinmoviechannel": {
-            "playable": 0,
+            "playable": 1,
             "candidates": 1
           },
-          "hebeitv": {
-            "playable": 1,
+          "hunaneconomychannel": {
+            "playable": 0,
             "candidates": 1
           },
           "hunanentertainmentchannel": {
@@ -4550,10 +4545,6 @@
           "nanchangnewsgeneralistchannel": {
             "playable": 0,
             "candidates": 1
-          },
-          "neimonggoltv": {
-            "playable": 1,
-            "candidates": 5
           },
           "qinghaitv": {
             "playable": 0,
@@ -5047,8 +5038,8 @@
             "playable": 0,
             "candidates": 1
           },
-          "武进新闻": {
-            "playable": 1,
+          "武进生活": {
+            "playable": 0,
             "candidates": 1
           },
           "江津经济生活": {
@@ -5419,54 +5410,6 @@
             "playable": 0,
             "candidates": 1
           },
-          "cctvplus1": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvplus2": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvbilliards": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvcultureofquality": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvgolftennis": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvnostalgiatheater": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvstormfootball": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvweapontechnology": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "cctvworldgeography": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "guangdongsatellitetv": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "shandongsatellitetv": {
-            "playable": 0,
-            "candidates": 1
-          },
-          "tvbricschinese": {
-            "playable": 0,
-            "candidates": 1
-          },
           "bddocumentaryplusgeoblocked": {
             "playable": 0,
             "candidates": 2
@@ -5665,11 +5608,11 @@
           },
           "hd广州综合": {
             "playable": 0,
-            "candidates": 4
+            "candidates": 5
           },
           "hd广州综合geoblocked": {
             "playable": 0,
-            "candidates": 2
+            "candidates": 1
           },
           "bd广东少儿高清": {
             "playable": 0,
@@ -5715,7 +5658,7 @@
             "playable": 0,
             "candidates": 4
           },
-          "sd广东体育高清": {
+          "bd广东体育高清": {
             "playable": 0,
             "candidates": 2
           },
@@ -5877,15 +5820,15 @@
           },
           "vga湖南国际": {
             "playable": 0,
-            "candidates": 1
+            "candidates": 2
           },
           "vga湖南娱乐": {
             "playable": 0,
-            "candidates": 1
+            "candidates": 2
           },
           "vga湖南经视": {
             "playable": 0,
-            "candidates": 1
+            "candidates": 2
           },
           "bd湖南卫视": {
             "playable": 0,
@@ -5893,9 +5836,9 @@
           },
           "vga湖南都市": {
             "playable": 0,
-            "candidates": 1
+            "candidates": 2
           },
-          "hd湖州公共geoblocked": {
+          "hd湖州公共": {
             "playable": 0,
             "candidates": 1
           },
@@ -5969,6 +5912,10 @@
           },
           "vga金鹰卡通": {
             "playable": 0,
+            "candidates": 2
+          },
+          "vga金鹰纪实": {
+            "playable": 0,
             "candidates": 1
           },
           "vga江夏新闻综合": {
@@ -5989,7 +5936,7 @@
           },
           "vga长沙新闻": {
             "playable": 0,
-            "candidates": 1
+            "candidates": 2
           },
           "vga陕西卫视": {
             "playable": 0,
@@ -6024,6 +5971,54 @@
             "candidates": 3
           },
           "bd黑龙江卫视geoblocked": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvplus1": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvplus2": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvbilliards": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvcultureofquality": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvgolftennis": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvnostalgiatheater": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvstormfootball": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvweapontechnology": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "cctvworldgeography": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "guangdongsatellitetv": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "shandongsatellitetv": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "tvbricschinese": {
             "playable": 0,
             "candidates": 1
           },
@@ -7139,6 +7134,10 @@
             "playable": 0,
             "candidates": 2
           },
+          "東森超視345": {
+            "playable": 0,
+            "candidates": 1
+          },
           "hkibc": {
             "playable": 0,
             "candidates": 1
@@ -7203,10 +7202,6 @@
             "playable": 0,
             "candidates": 1
           },
-          "人间卫视": {
-            "playable": 1,
-            "candidates": 1
-          },
           "香港卫视文旅": {
             "playable": 0,
             "candidates": 1
@@ -7224,6 +7219,10 @@
             "candidates": 5
           },
           "channelnewsasia蓝光": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "thaipbs3": {
             "playable": 0,
             "candidates": 1
           },
@@ -7336,6 +7335,10 @@
             "candidates": 1
           },
           "环球电视台": {
+            "playable": 0,
+            "candidates": 1
+          },
+          "新加坡中文台": {
             "playable": 0,
             "candidates": 1
           },
@@ -8229,12 +8232,12 @@
           }
         }
       },
-      "videoFrameDecodePassedRoutes": 95,
-      "availableCount": 95,
+      "videoFrameDecodePassedRoutes": 77,
+      "availableCount": 77,
       "pendingCount": 0,
       "belowMinimum": true,
-      "addedCount": 7,
-      "retiredOrReplacedCount": 7,
+      "addedCount": 2,
+      "retiredOrReplacedCount": 20,
       "outcome": "partial",
       "qualityLimits": {
         "continuousDecode": "sampled-only",
@@ -8242,27 +8245,27 @@
       },
       "verificationScope": "playable-video-frame-and-bounded-hls-quality",
       "retainedLastGoodCandidates": 95,
-      "retiredOrReplacedPreviousRoutes": 17,
+      "retiredOrReplacedPreviousRoutes": 30,
       "minimumRequired": 1000,
       "maximumAllowed": 3000,
       "maximumRoutesPerChannel": 5,
       "feedCount": 13,
       "failedFeeds": 0,
-      "elapsedMs": 536566,
+      "elapsedMs": 99345,
       "qualitySummary": {
-        "measuredRoutes": 85,
-        "adaptiveRoutes": 0,
-        "lowRateFallbackRoutes": 1,
+        "measuredRoutes": 67,
+        "adaptiveRoutes": 3,
+        "lowRateFallbackRoutes": 10,
         "bandwidthLimitedRoutes": 0,
-        "averageResponseMs": 106
+        "averageResponseMs": 891
       },
       "coverageState": "partial",
-      "version": "3daa6e8410e14c96",
-      "contentSha256": "3daa6e8410e14c965215f24d24b827c4d7cf5fb695646c64e03cfa1fae66534c",
+      "version": "60e6eaefe4f2fada",
+      "contentSha256": "60e6eaefe4f2fadaadfc177b886c3ca8ddca70be9f07d479f6d5c5c0dd08022b",
       "ratingCounts": {
         "noadult": {
-          "count": 95,
-          "available": 95,
+          "count": 77,
+          "available": 77,
           "pending": 0,
           "minimum": 1000,
           "belowMinimum": true
@@ -8288,21 +8291,21 @@
       },
       "ratingReports": {
         "noadult": {
-          "updatedAt": "2027-01-02T03:36:39.815659+00:00",
-          "candidateRoutes": 3366,
+          "updatedAt": "2027-01-02T11:29:44.747737+00:00",
+          "candidateRoutes": 3373,
           "previousRoutes": 95,
-          "previousAvailableRoutes": 78,
-          "recentlyVerifiedRoutesReused": 74,
-          "historicalRoutesRechecked": 12,
+          "previousAvailableRoutes": 65,
+          "recentlyVerifiedRoutesReused": 11,
+          "historicalRoutesRechecked": 83,
           "historicalRoutesDeferredByCooldown": 0,
-          "freshCandidates": 3271,
-          "freshProbedRoutes": 3271,
-          "freshActuallyProbedRoutes": 3221,
-          "freshProbeSkippedByCooldown": 48,
-          "freshAvailableRoutes": 7,
+          "freshCandidates": 3278,
+          "freshProbedRoutes": 3278,
+          "freshActuallyProbedRoutes": 23,
+          "freshProbeSkippedByCooldown": 3202,
+          "freshAvailableRoutes": 2,
           "freshProbeSkippedByBudget": 0,
-          "channelRoutes": 95,
-          "channels": 85,
+          "channelRoutes": 77,
+          "channels": 72,
           "requiredChannelCoverage": {
             "required": [
               "cctv1",
@@ -8323,9 +8326,7 @@
               "cctv16",
               "cctv17"
             ],
-            "present": [
-              "cctv12"
-            ],
+            "present": [],
             "missing": [
               "cctv1",
               "cctv2",
@@ -8338,6 +8339,7 @@
               "cctv9",
               "cctv10",
               "cctv11",
+              "cctv12",
               "cctv13",
               "cctv14",
               "cctv15",
@@ -8350,14 +8352,30 @@
             "channelsWithTarget": 0,
             "channelsBelowTarget": {
               "cctv12": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 28
+              },
+              "东南卫视": {
+                "playable": 1,
+                "candidates": 11
+              },
+              "东方卫视4k": {
+                "playable": 1,
+                "candidates": 3
               },
               "东森美洲卫视": {
                 "playable": 1,
                 "candidates": 1
               },
+              "人间卫视": {
+                "playable": 1,
+                "candidates": 1
+              },
               "andotv": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "baichengtv": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -8394,10 +8412,14 @@
                 "candidates": 1
               },
               "dongguancomprehensivenewschannel": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
               },
               "guangzhoutv": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "hebeitv": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -8410,12 +8432,16 @@
                 "candidates": 2
               },
               "lanzhoucomprehensivenewschannel": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "lanzhouculturetourismchannel": {
                 "playable": 1,
                 "candidates": 1
+              },
+              "neimonggoltv": {
+                "playable": 1,
+                "candidates": 5
               },
               "neimonggoltv2mongolianculturechannel": {
                 "playable": 1,
@@ -8426,7 +8452,7 @@
                 "candidates": 1
               },
               "tvbsasia": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "tvbs亚洲台": {
@@ -8438,7 +8464,7 @@
                 "candidates": 3
               },
               "tw台视新闻": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
               },
               "xinjiangtv2": {
@@ -8450,15 +8476,19 @@
                 "candidates": 1
               },
               "xizangtvtibetan": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 2
               },
-              "九台综合": {
+              "东丰综合": {
                 "playable": 1,
                 "candidates": 1
               },
+              "九台综合": {
+                "playable": 0,
+                "candidates": 1
+              },
               "亚洲新闻": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "伊拉克sharqiyanews": {
@@ -8490,7 +8520,7 @@
                 "candidates": 2
               },
               "台视新闻": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
               },
               "吉林市新闻综合": {
@@ -8510,7 +8540,7 @@
                 "candidates": 1
               },
               "嵊州综合": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "敦化一套": {
@@ -8518,7 +8548,7 @@
                 "candidates": 2
               },
               "有線新聞": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "有线新闻台": {
@@ -8549,12 +8579,16 @@
                 "playable": 1,
                 "candidates": 1
               },
+              "武进新闻": {
+                "playable": 1,
+                "candidates": 1
+              },
               "民視新聞": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
               },
               "民视新闻台": {
-                "playable": 2,
+                "playable": 1,
                 "candidates": 2
               },
               "汪清综合": {
@@ -8586,6 +8620,10 @@
                 "candidates": 1
               },
               "福州广播电视台新闻综合频道fztv1": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "福州广播电视台都市生活频道fztv3": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -8594,11 +8632,11 @@
                 "candidates": 1
               },
               "舒兰新闻综合": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "荣昌综合": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "辉南新闻综合": {
@@ -8618,7 +8656,7 @@
                 "candidates": 1
               },
               "铜梁综合": {
-                "playable": 1,
+                "playable": 0,
                 "candidates": 1
               },
               "长春综合": {
@@ -8650,42 +8688,6 @@
                 "candidates": 1
               },
               "龙井综合": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "东南卫视": {
-                "playable": 1,
-                "candidates": 11
-              },
-              "baichengtv": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "hunaneconomychannel": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "thaipbs3": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "东丰综合": {
-                "playable": 1,
-                "candidates": 1
-              },
-              "新加坡中文台": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "東森超視345": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "武进生活": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "福州广播电视台都市生活频道fztv3": {
                 "playable": 1,
                 "candidates": 1
               },
@@ -12513,10 +12515,6 @@
                 "playable": 0,
                 "candidates": 4
               },
-              "东方卫视4k": {
-                "playable": 1,
-                "candidates": 3
-              },
               "东森亚洲卫视": {
                 "playable": 0,
                 "candidates": 2
@@ -12622,11 +12620,11 @@
                 "candidates": 2
               },
               "harbinmoviechannel": {
-                "playable": 0,
+                "playable": 1,
                 "candidates": 1
               },
-              "hebeitv": {
-                "playable": 1,
+              "hunaneconomychannel": {
+                "playable": 0,
                 "candidates": 1
               },
               "hunanentertainmentchannel": {
@@ -12684,10 +12682,6 @@
               "nanchangnewsgeneralistchannel": {
                 "playable": 0,
                 "candidates": 1
-              },
-              "neimonggoltv": {
-                "playable": 1,
-                "candidates": 5
               },
               "qinghaitv": {
                 "playable": 0,
@@ -13181,8 +13175,8 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "武进新闻": {
-                "playable": 1,
+              "武进生活": {
+                "playable": 0,
                 "candidates": 1
               },
               "江津经济生活": {
@@ -13553,54 +13547,6 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "cctvplus1": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvplus2": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvbilliards": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvcultureofquality": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvgolftennis": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvnostalgiatheater": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvstormfootball": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvweapontechnology": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "cctvworldgeography": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "guangdongsatellitetv": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "shandongsatellitetv": {
-                "playable": 0,
-                "candidates": 1
-              },
-              "tvbricschinese": {
-                "playable": 0,
-                "candidates": 1
-              },
               "bddocumentaryplusgeoblocked": {
                 "playable": 0,
                 "candidates": 2
@@ -13799,11 +13745,11 @@
               },
               "hd广州综合": {
                 "playable": 0,
-                "candidates": 4
+                "candidates": 5
               },
               "hd广州综合geoblocked": {
                 "playable": 0,
-                "candidates": 2
+                "candidates": 1
               },
               "bd广东少儿高清": {
                 "playable": 0,
@@ -13849,7 +13795,7 @@
                 "playable": 0,
                 "candidates": 4
               },
-              "sd广东体育高清": {
+              "bd广东体育高清": {
                 "playable": 0,
                 "candidates": 2
               },
@@ -14011,15 +13957,15 @@
               },
               "vga湖南国际": {
                 "playable": 0,
-                "candidates": 1
+                "candidates": 2
               },
               "vga湖南娱乐": {
                 "playable": 0,
-                "candidates": 1
+                "candidates": 2
               },
               "vga湖南经视": {
                 "playable": 0,
-                "candidates": 1
+                "candidates": 2
               },
               "bd湖南卫视": {
                 "playable": 0,
@@ -14027,9 +13973,9 @@
               },
               "vga湖南都市": {
                 "playable": 0,
-                "candidates": 1
+                "candidates": 2
               },
-              "hd湖州公共geoblocked": {
+              "hd湖州公共": {
                 "playable": 0,
                 "candidates": 1
               },
@@ -14103,6 +14049,10 @@
               },
               "vga金鹰卡通": {
                 "playable": 0,
+                "candidates": 2
+              },
+              "vga金鹰纪实": {
+                "playable": 0,
                 "candidates": 1
               },
               "vga江夏新闻综合": {
@@ -14123,7 +14073,7 @@
               },
               "vga长沙新闻": {
                 "playable": 0,
-                "candidates": 1
+                "candidates": 2
               },
               "vga陕西卫视": {
                 "playable": 0,
@@ -14158,6 +14108,54 @@
                 "candidates": 3
               },
               "bd黑龙江卫视geoblocked": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvplus1": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvplus2": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvbilliards": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvcultureofquality": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvgolftennis": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvnostalgiatheater": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvstormfootball": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvweapontechnology": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "cctvworldgeography": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "guangdongsatellitetv": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "shandongsatellitetv": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "tvbricschinese": {
                 "playable": 0,
                 "candidates": 1
               },
@@ -15273,6 +15271,10 @@
                 "playable": 0,
                 "candidates": 2
               },
+              "東森超視345": {
+                "playable": 0,
+                "candidates": 1
+              },
               "hkibc": {
                 "playable": 0,
                 "candidates": 1
@@ -15337,10 +15339,6 @@
                 "playable": 0,
                 "candidates": 1
               },
-              "人间卫视": {
-                "playable": 1,
-                "candidates": 1
-              },
               "香港卫视文旅": {
                 "playable": 0,
                 "candidates": 1
@@ -15358,6 +15356,10 @@
                 "candidates": 5
               },
               "channelnewsasia蓝光": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "thaipbs3": {
                 "playable": 0,
                 "candidates": 1
               },
@@ -15470,6 +15472,10 @@
                 "candidates": 1
               },
               "环球电视台": {
+                "playable": 0,
+                "candidates": 1
+              },
+              "新加坡中文台": {
                 "playable": 0,
                 "candidates": 1
               },
@@ -16363,12 +16369,12 @@
               }
             }
           },
-          "videoFrameDecodePassedRoutes": 95,
-          "availableCount": 95,
+          "videoFrameDecodePassedRoutes": 77,
+          "availableCount": 77,
           "pendingCount": 0,
           "belowMinimum": true,
-          "addedCount": 7,
-          "retiredOrReplacedCount": 7,
+          "addedCount": 2,
+          "retiredOrReplacedCount": 20,
           "outcome": "partial",
           "qualityLimits": {
             "continuousDecode": "sampled-only",
@@ -16376,23 +16382,23 @@
           },
           "verificationScope": "playable-video-frame-and-bounded-hls-quality",
           "retainedLastGoodCandidates": 95,
-          "retiredOrReplacedPreviousRoutes": 17,
+          "retiredOrReplacedPreviousRoutes": 30,
           "minimumRequired": 1000,
           "maximumAllowed": 3000,
           "maximumRoutesPerChannel": 5,
           "feedCount": 13,
           "failedFeeds": 0,
-          "elapsedMs": 536566,
+          "elapsedMs": 99345,
           "qualitySummary": {
-            "measuredRoutes": 85,
-            "adaptiveRoutes": 0,
-            "lowRateFallbackRoutes": 1,
+            "measuredRoutes": 67,
+            "adaptiveRoutes": 3,
+            "lowRateFallbackRoutes": 10,
             "bandwidthLimitedRoutes": 0,
-            "averageResponseMs": 106
+            "averageResponseMs": 891
           },
           "coverageState": "partial",
-          "version": "535ee6654e9b27b2",
-          "contentSha256": "535ee6654e9b27b264a81b164a8dafe34ee4495cacac6b30e0a14cf876dc7896"
+          "version": "203c6225f78bdb84",
+          "contentSha256": "203c6225f78bdb845299750c7e99bc17bfbf021b6f841ee9cc87b4d5bfbd7a19"
         }
       }
     },
@@ -16407,22 +16413,22 @@
   "errors": {},
   "attempts": {
     "vod": {
-      "at": "2027-01-01T08:20:07.448724+00:00",
-      "startedAt": "2027-01-01T08:13:02.878217+00:00",
+      "at": "2027-01-02T11:33:20.030608+00:00",
+      "startedAt": "2027-01-02T11:26:43.947071+00:00",
       "trigger": "scheduled",
       "failures": 0,
       "outcome": "complete"
     },
     "television": {
-      "at": "2027-01-02T03:39:23.152072+00:00",
-      "startedAt": "2027-01-02T03:27:08.365377+00:00",
+      "at": "2027-01-02T11:33:20.030644+00:00",
+      "startedAt": "2027-01-02T11:26:43.947071+00:00",
       "trigger": "below-minimum",
       "failures": 0,
       "outcome": "partial"
     },
     "live": {
-      "at": "2027-01-02T03:39:23.152096+00:00",
-      "startedAt": "2027-01-02T03:27:08.365377+00:00",
+      "at": "2027-01-02T11:33:20.030650+00:00",
+      "startedAt": "2027-01-02T11:26:43.947071+00:00",
       "trigger": "below-minimum",
       "failures": 0,
       "outcome": "partial"
