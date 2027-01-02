@@ -1,0 +1,117 @@
+{
+  "kind": "education-lessons",
+  "lessons": [
+    {
+      "id": "f7311453dbd941a9856096ed20052ca2",
+      "title": "《同上一堂课·直播课堂》 20200212 高三英语知识点串讲 王健（北京师范大学第二附属中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/12/VIDEfJe6CBUF2uAD9EUwyLIh200212.shtml",
+      "publishedAt": "2020-02-12 13:35:02",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/f7311453dbd941a9856096ed20052ca2/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3423,
+          "checkedAt": "2027-01-02T00:22:25.535339+00:00",
+          "validUntil": "2027-01-02T12:22:25.535325+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "f7311453dbd941a9856096ed20052ca2"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 3
+    },
+    {
+      "id": "ee4ffc1df93f449a905619201d860d3d",
+      "title": "《同上一堂课·直播课堂》 20200214 高三英语知识点串讲 王健（北京师范大学第二附属中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/14/VIDEdOScrQkMieKepUDY1VQa200214.shtml",
+      "publishedAt": "2020-02-14 15:21:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/ee4ffc1df93f449a905619201d860d3d/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3385,
+          "checkedAt": "2027-01-02T00:22:25.497503+00:00",
+          "validUntil": "2027-01-02T12:22:25.497482+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "ee4ffc1df93f449a905619201d860d3d"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 9
+    },
+    {
+      "id": "1b951e0a6dfa448388d98975f0c12c12",
+      "title": "《同上一堂课·直播课堂》 20200218 高三英语知识点串讲 陈林林（北京师范大学附属实验中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/18/VIDE1fWaXR0Wv0kixCHcv1Zj200218.shtml",
+      "publishedAt": "2020-02-18 17:09:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/1b951e0a6dfa448388d98975f0c12c12/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3378,
+          "checkedAt": "2027-01-02T00:22:25.498843+00:00",
+          "validUntil": "2027-01-02T12:22:25.498831+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "1b951e0a6dfa448388d98975f0c12c12"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 16
+    },
+    {
+      "id": "d6a977f5cbb94fb5944ac5c41d12f3b6",
+      "title": "《同上一堂课·直播课堂》 20200220 高三英语知识点串讲 陈林林（北京师范大学附属实验中学）",
+      "unit": "同上一堂课",
+      "sourceUrl": "https://edu.cctv.com/2020/02/20/VIDEcL4jNEm6gaIQF6YwZsbQ200220.shtml",
+      "publishedAt": "2020-02-20 16:50:03",
+      "chapterIds": [],
+      "media": [
+        {
+          "url": "https://hls.cntv.cdn20.com/asp/hls/main/0303000a/3/default/d6a977f5cbb94fb5944ac5c41d12f3b6/main.m3u8?maxbr=2048",
+          "label": "公开教学视频",
+          "headers": {},
+          "latencyMs": 3394,
+          "checkedAt": "2027-01-02T00:22:25.512935+00:00",
+          "validUntil": "2027-01-02T12:22:25.512923+00:00",
+          "width": 480,
+          "height": 270,
+          "codec": "h264",
+          "verification": "bounded-video-frame",
+          "validityBasis": "probe-freshness-upper-bound",
+          "resolver": "cctv-public",
+          "resourceId": "d6a977f5cbb94fb5944ac5c41d12f3b6"
+        }
+      ],
+      "status": "available",
+      "unitOrder": 0,
+      "lessonOrder": 22
+    }
+  ]
+}
